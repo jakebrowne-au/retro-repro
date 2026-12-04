@@ -26,3 +26,11 @@ export async function buildManualPdf(mode,{B,status=()=>{}}){
           doc.setFontSize(6.5);doc.setTextColor(0);doc.text('50 mm – check at 100%',x+52,ry-.2);doc.setLineWidth(.1);doc.setTextColor(110)}status(`Rendered sheet side ${s+1} of ${N/2}…`);await new Promise(r=>setTimeout(r,0))}}
     else{doc=new jsPDF({orientation:W>H?'l':'p',unit:'mm',format:[W,H]});pages.forEach((pg,i)=>{if(i)doc.addPage([W,H],W>H?'l':'p');doc.addImage(pageCanvas(pg,i,K).toDataURL('image/png'),'PNG',0,0,W,H,undefined,'FAST')})}
     return{data:doc.output('arraybuffer'),N}}}
+
+// Booklet pages for a print shop's own saddle stitching (Officeworks booklets: A5, 300 dpi, CMYK): each page is drawn
+// with bleed on its three outer edges only, and none at the spine, where it meets its neighbour on the fold. Odd
+// pages (1, 3, …) are right-hand pages, so the spine is on their left. The PDF itself is put together in Node
+// (scripts/lib/booklet-pdf.js), which converts to CMYK and adds the crop marks as vector lines in black only.
+export const BOOKLET_BLEED = 3;
+export function bookletPages(){const[W,H]=dims(),K=300/25.4,E=BOOKLET_BLEED,pages=paged();
+  return{W,H,E,pages:pages.map((pg,i)=>{const right=i%2===0;return{right,png:pageCanvas(pg,i,K,{l:right?0:E,r:right?E:0,t:E,b:E}).toDataURL('image/png')}})}}
