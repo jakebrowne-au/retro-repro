@@ -9,6 +9,8 @@ import { wrap, fitFont, justify, vtext } from '../../src/render/text.js';
 import { gingham } from '../../src/render/patterns.js';
 import { ean13 } from '../../src/render/barcode.js';
 import { featIcon, kindOf } from '../../src/render/icons.js';
+import { food } from '../../src/render/manual/picnic.js';
+import { iconKind } from '../../src/render/manual/icons.js';
 
 export function spine(c,x,sp,H,prev){
   c.fillStyle='#000';c.fillRect(x,-50,sp,H+100);
@@ -58,9 +60,11 @@ function menuBack(c,k,lx,lw,y,bottom,drawCh,prev){
   // Menu card: blurb, then the menu line. The font shrinks until it fits above the feature row.
   const cw=lw*.6,cx=lx,pd=3,tw=cw-2*pd,paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),
     items=String(S.menu||'').split('\n').map(s=>s.trim()).filter(Boolean),maxH=bottom-1.5-y;
+  // Every menu item with a food doodle (potato, ice cream, pie, jelly…) is served on a little plate instead of a text line.
+  const plates=items.length>0&&items.length<=5&&items.every(t=>iconKind(t));
   let fs=2.3,lay;
   const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.28,ps=paras.map(p=>wrap(c,p,tw));let h=pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.45;
-    if(items.length)h+=f*1.2+2.4+f*1.6+f*1.3;return{lh,ps,h:h+pd}};
+    if(items.length)h+=f*1.2+2.4+(plates?f*1.1+9.6:f*1.6+f*1.3);return{lh,ps,h:h+pd}};
   while((lay=layout(fs)).h>maxH&&fs>1.7)fs-=.05;
   const ch=Math.min(lay.h,maxH);
   c.save();c.shadowColor='rgba(0,0,0,.35)';c.shadowBlur=1.2*k;c.fillStyle=cream;c.fillRect(cx,y,cw,ch);c.restore();
@@ -70,8 +74,12 @@ function menuBack(c,k,lx,lw,y,bottom,drawCh,prev){
   if(items.length){ty+=1.2;const t=String(S.menuTitle||'On the menu').toUpperCase();c.font=`800 ${fs*.95}px ${SMF()}`;c.fillStyle=red;c.textAlign='center';
     const mx=cx+cw/2,tw2=c.measureText(t).width;c.fillText(t,mx,ty);c.strokeStyle=red;c.lineWidth=.2;c.setLineDash([.4,.6]);
     for(const [a,b] of [[cx+pd,mx-tw2/2-1.5],[mx+tw2/2+1.5,cx+cw-pd]]){c.beginPath();c.moveTo(a,ty+fs*.45);c.lineTo(b,ty+fs*.45);c.stroke()}c.setLineDash([]);
-    ty+=fs*1.2+1.2;let f2=fs*1.25;const line=items.join('  ·  ');c.font=`800 ${f2}px ${SF()}`;while(c.measureText(line).width>tw&&f2>1.6)c.font=`800 ${f2-=.05}px ${SF()}`;
-    c.fillStyle=ink;c.fillText(line,mx,ty)}
+    ty+=fs*1.2+1.2;
+    if(plates){const n2=items.length,cell=(tw)/n2,ps2=Math.min(7.6,cell-1.6);items.forEach((t,i)=>{const px=cx+pd+i*cell+cell/2,py=ty+ps2/2;
+      c.fillStyle='#fff';c.beginPath();c.arc(px,py,ps2/2,0,7);c.fill();c.strokeStyle=ink;c.lineWidth=.18;c.stroke();c.strokeStyle='#e9a7ad';c.lineWidth=.3;c.beginPath();c.arc(px,py,ps2/2-.7,0,7);c.stroke();
+      food(c,iconKind(t),px-ps2/2+1.1,py-ps2/2+1.1,ps2-2.2,{a:red,a2:ink});c.fillStyle=ink;c.font=`800 ${fs*1.1}px ${SF()}`;c.textAlign='center';c.textBaseline='top';c.fillText(t,px,ty+ps2+.9,cell-.4)});}
+    else{let f2=fs*1.25;const line=items.join('  ·  ');c.font=`800 ${f2}px ${SF()}`;while(c.measureText(line).width>tw&&f2>1.6)c.font=`800 ${f2-=.05}px ${SF()}`;
+    c.fillStyle=ink;c.fillText(line,mx,ty)}}
   drawCh();
 }
 export function drawBackPal(c,k,b,prev){

@@ -38,6 +38,7 @@
     "title": "Harmful Park",
     "accent": "#c8202e",
     "accent2": "#4a2c20",
+    "theme": "picnic",
     "serial": "SLPS 00498",
     "pw": "119",
     "ph": "119",
@@ -53,7 +54,8 @@
         "type": "warning",
         "title": "Before you play",
         "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
-        "id": "warning"
+        "id": "warning",
+        "scene": "balloons"
       },
       {
         "type": "contents",
@@ -64,14 +66,18 @@
         "type": "text",
         "title": "Getting started",
         "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
-        "id": "getting-started"
+        "id": "getting-started",
+        "tickets": "Easy|Normal|Hard|Very Hard",
+        "ticketsTitle": "Difficulty",
+        "scene": "picnic"
       },
       {
         "type": "controls",
         "title": "Controls",
         "items": "Square | Fire your weapon\nTriangle | Use a Special\nCross | Next weapon\nCircle | Previous weapon\nR1 | Select Potato\nR2 | Select Ice\nL1 | Select Pie\nL2 | Select Jelly\nD-pad | Fly\nStart | Pause",
         "body": "Weapons cycle in the order Potato, Ice, Pie, Jelly. Each has four power levels, and losing a life drops the weapon you were holding back to level 1.",
-        "id": "controls"
+        "id": "controls",
+        "cycle": "Potato|Ice|Pie|Jelly"
       },
       {
         "type": "text",
@@ -79,7 +85,8 @@
         "body": "Heartful Park was the happiest amusement park in the land, until the mad scientist Dr. Tequila sent its rides and machines berserk and turned the whole park into a fortified base.\n\nNow its gorillas, inflatable dinosaurs and runaway rides are out of control, and the visitors are being held hostage.\n\nA rival scientist sends her two fearless daughters in on flying machines, armed with nothing but a full-course meal of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
         "id": "story",
         "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
-        "imgPos": "top"
+        "imgPos": "top",
+        "scene": "fireworks"
       },
       {
         "type": "entries",
@@ -91,7 +98,8 @@
         "type": "entries",
         "title": "Items",
         "items": "Gem | Each gem you collect in a row is worth 500 more than the last. Let one slip away and the value starts again at 500.\nSnowman | Every stage hides at least one. Shoot its hiding spot, keep firing until it turns white, then grab it for 50,000 points.\nPower Up | Raises your current weapon by one level.\nSpecial | Adds one Special to your stock.",
-        "id": "items"
+        "id": "items",
+        "scene": "treats"
       },
       {
         "type": "text",
@@ -99,13 +107,18 @@
         "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn 5,000 points for each Special in stock and 100 for each gem collected, plus a bonus for the share of enemies destroyed – and 200,000 for wiping out every one. An extra life is awarded every 500,000 points.",
         "id": "scoring",
         "caption": "When giant weapons keep coming, let rip with a Special Attack",
-        "imgPos": "top"
+        "imgPos": "top",
+        "sticker": "×16",
+        "stickerNote": "Max chain",
+        "scene": "scoreboard",
+        "board": "5,000|each Special left;100|each gem;200,000|every enemy"
       },
       {
         "type": "text",
         "title": "Hints and tips",
         "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock, so a spare life can buy a fresh stock in a tight spot.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
-        "id": "tips"
+        "id": "tips",
+        "scene": "teacups"
       },
       {
         "type": "credits",
