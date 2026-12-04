@@ -57,3 +57,7 @@ Picnic scenes drawn from the game rather than invented: `arsenal` (the four weap
 Specials) and `chain` (rising gem values and the 50,000 snowman). A page can also set `capture` (what to grab, such as
 "a bonus illustration"); the image `manual.pages["<id>:art"]` then prints as a taped photo in the scene's place, and
 the preview shows a labelled gap until it is supplied.
+
+`images.fpubL` (a list) stacks developer and publisher logos in the front's bottom-left corner above the band, on a
+white plate unless `cover.fpubPlate` is false, as on PAL fronts such as Crash Bandicoot 2. `images.fpub` stays the
+single logo on the right (for example the Sony Computer Entertainment mark).
