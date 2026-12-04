@@ -1,0 +1,52 @@
+// Headless cover renderer: the same draw and export code as the cover builder's export buttons.
+import { jsPDF } from 'jspdf';
+import { EX } from '../schema/cover-defaults.js';
+import { migrate, coverSettings } from '../schema/migrate.js';
+import { getPlatform, resolveSpec } from '../platforms.js';
+import { bindCover, num, dim } from '../render/cover/state.js';
+import { keyImage } from '../render/images.js';
+import { createCoverExporters } from '../render/export/sheet.js';
+import { png300 } from '../render/export/png.js';
+import { coverPsd } from '../render/export/psd.js';
+import { loadGameImages } from '../ui/games.js';
+import { b64, fontsReady } from './common.js';
+
+/** Binds a game's cover for drawing. Returns { S, IMG, LIMG, spec, DRAW }. Also used by the audit. */
+export async function prepareCover(slug, rawDoc) {
+  const doc = migrate(rawDoc);
+  if (!doc.cover) throw new Error(`games/${slug} has no cover settings`);
+  const S = coverSettings(doc, EX);
+  if (!Array.isArray(S.layers)) S.layers = [];
+  const images = await loadGameImages(slug, doc);
+  const IMG = { ch: null, chK: null, tlK: null, cd: null, discArt: null, art: null, logo: null, mark: null, bg: null, tlogo: null, panel: null, pub: null, fpub: null, shots: [], badges: [], flags: [], ...images.cover };
+  // As rekey() in the editor: background removal for the character art and the back title logo.
+  IMG.chK = IMG.ch ? keyImage(IMG.ch, S.chKey, num(S.chTol, 14)) : null;
+  IMG.tlK = IMG.tlogo ? keyImage(IMG.tlogo, S.tlKey, num(S.tlTol, 18)) : null;
+  const LIMG = {};
+  for (const L of S.layers) if (L.kind === 'img' && images.layers[L.id]) { const img = images.layers[L.id]; LIMG[L.id] = { img, keyed: L.key && L.key !== 'none' ? keyImage(img, L.key, +L.tol || 14) : null }; }
+  const spec = resolveSpec(doc.platform || 'ps1-pal', doc.specOverrides);
+  const frames = getPlatform(doc.platform || 'ps1-pal').frames;
+  const bind = () => bindCover({ S, IMG, LIMG, SEL: null, spec });
+  const DRAW = { front: (...a) => { bind(); return frames.front(...a); }, back: (...a) => { bind(); return frames.back(...a); }, disc: (...a) => { bind(); return frames.disc(...a); } };
+  bind();
+  return { doc, S, IMG, LIMG, spec, DRAW, bind };
+}
+
+window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
+  await fontsReady();
+  const { S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
+  const { piece, sheet } = createCoverExporters(DRAW);
+  const out = {}, notes = [];
+  const b = S.bleed ? 3 : 0;
+  for (const x of ['back', 'front', 'disc']) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
+  bind();
+  const sh = sheet();
+  out['cover-sheet-A4.png'] = b64(await png300(sh));
+  if (!sheet.fits) notes.push('These sizes run past the printable edge of A4, so print the back and front PNGs separately.');
+  const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
+  pdf.addImage(sh.toDataURL('image/png'), 'PNG', 0, 0, 210, 297, undefined, 'FAST');
+  out['cover-sheet-A4.pdf'] = b64(pdf.output('arraybuffer'));
+  if (psd) for (const id of ['back', 'front']) { bind(); out[`${id}.psd`] = b64(coverPsd(id, { draw: DRAW[id], dim, bleed: b, spec, S })); }
+  return { files: out, notes };
+};
+window.rrReady = true;

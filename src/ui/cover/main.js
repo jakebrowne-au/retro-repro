@@ -160,4 +160,4 @@ setupGames();
 function setupGames(){gamesPanel({part:'cover',status:st,
   get:()=>({platform:PLATFORM,game:{title:S.title,serial:S.serial},cover:S}),
   set:async(doc,images)=>{PLATFORM=doc.platform||'ps1-pal';GAME=doc;S={...EX,layers:[],...(doc.game&&doc.game.title!==undefined?{title:doc.game.title}:{}),...(doc.game&&doc.game.serial!==undefined?{serial:doc.game.serial}:{}),...(doc.cover||{})};if(!Array.isArray(S.layers))S.layers=[];
-    for(const k of Object.keys(IMG))IMG[k]=Array.isArray(IMG[k])?[]:null;Object.assign(IMG,images.cover||{});SEL=null;fill();save();showProps();rekey()}})}
+    for(const k of Object.keys(IMG))IMG[k]=Array.isArray(IMG[k])?[]:null;Object.assign(IMG,images.cover||{});for(const k of Object.keys(LIMG))delete LIMG[k];for(const L of S.layers)if(L.kind==='img'&&images.layers[L.id]){const img=images.layers[L.id];LIMG[L.id]={img,keyed:L.key&&L.key!=='none'?keyImage(img,L.key,+L.tol||14):null}}SEL=null;fill();save();showProps();rekey()}})}

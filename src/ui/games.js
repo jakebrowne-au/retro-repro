@@ -9,18 +9,20 @@ function loadUrl(url) {
   return new Promise((res, rej) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => rej(new Error('could not load ' + url)); im.src = url; });
 }
 
-/** Loads every image a game file names, as { cover: {...IMG slots}, manual: {...PIMG keys} }. Missing files are skipped. */
+/** Loads every image a game file names, as { cover: {...IMG slots}, manual: {...PIMG keys}, layers: {...free-layout images} }. Missing files are skipped. */
 export async function loadGameImages(slug, doc, base = '/games/') {
   const im = doc.images || {}, url = p => `${base}${encodeURIComponent(slug)}/${p.split('/').map(encodeURIComponent).join('/')}`;
   const one = async p => { if (!p) return null; try { return await loadUrl(url(p)); } catch { console.warn('missing image', p); return null; } };
-  const cover = {}, manual = {};
+  const cover = {}, manual = {}, layers = {};
   for (const k of IMAGE_KEYS.cover) { const i = await one(im[k]); if (i) cover[k] = i; }
   for (const k of IMAGE_KEYS.coverLists) cover[k] = (await Promise.all((im[k] || []).map(one))).filter(Boolean);
   const m = im.manual || {};
   for (const k of IMAGE_KEYS.manual) { const i = await one(m[k]); if (i) manual[k] = i; }
   // Page pictures: { "<page id>": "art/x.png", "<page id>:s1": ..., "<page id>:0": ... } as in the editor.
   for (const [k, p] of Object.entries(m.pages || {})) { const i = await one(p); if (i) manual[k] = i; }
-  return { cover, manual };
+  // Free-layout image layers: { "<layer id>": "art/x.png" }.
+  for (const [id, p] of Object.entries(im.layers || {})) { const i = await one(p); if (i) layers[id] = i; }
+  return { cover, manual, layers };
 }
 
 export async function gamesPanel({ part, status, get, set }) {
