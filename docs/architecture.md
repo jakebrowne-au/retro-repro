@@ -47,3 +47,8 @@ page, all original artwork from generic shapes:
 - `tickets` (`"Easy|Normal|Hard"`) with `ticketsTitle`; `sticker` (`"×16"`) with `stickerNote`; `board`
   (`"5,000|each Special left;100|each gem"`) for the scoreboard scene; `cycle` (`"Potato|Ice|Pie|Jelly"`) on a
   controls page. Their words are copy like any other: source them in `sources.md`.
+
+## Logo files
+Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
+`assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
+`cover.wmRight` (mm) overrides how far the front band wordmark sits from the right trim (spec default 3.8).
