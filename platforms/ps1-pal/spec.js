@@ -48,6 +48,8 @@ export default {
   // Spine, back-panel and disc PAL bars use the front bar's lettering and hairline (front.palBar), as on PAL packaging,
   // instead of the prototype's small condensed type (requested by the owner, 2026-12-04).
   palMatch: true,
+  // The manual cover's band wordmark is centred, as on PAL manuals such as Tekken 3 (owner's request, 2026-12-04).
+  manualMarkCentre: true,
 
   front: {
     // Black band from 0.828 x H.

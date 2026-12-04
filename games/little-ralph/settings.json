@@ -200,7 +200,9 @@
         "bosses:p2": "art/jp-back-pharaoh.png",
         "tips:p1": "art/psxdc/ss13-4x.png",
         "tips:p2": "art/psxdc/ss7-4x.png",
-        "notes-history:p1": "art/scans/jp-F.jpg"
+        "notes-history:p1": "art/scans/jp-F.jpg",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:pub": "art/publisher-new-outline.png"
       }
     },
     "ch": "art/character.png",

@@ -408,8 +408,33 @@ function pContents(c, pg, W, H, k, prev, idx) {
   specials(c, M.x - 1, M.x1 + 1, BASE(H));
   return false;
 }
+/** Bestiary cards (an entries page with cards: true): each entry a taped snapshot from the game (manual.pages
+ *  "<id>:<n>") with its name and a line or two, two to a row, tilted a little like photos pinned up at the park.
+ *  The page's body follows under the cards. */
+function pCards(c, pg, W, H, k, prev, idx) {
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), gap = 5, cw = (M.w - gap) / 2, ih = cw * (its.length > 2 ? .5 : .62);
+  let y = TOP + 3;
+  for (let r = 0; r * 2 < its.length; r++) {
+    let rowH = 0; const row = its.slice(r * 2, r * 2 + 2);
+    row.forEach(([name, desc], j) => {
+      const i = r * 2 + j, x = M.x + j * (cw + gap), im = PIMG[pg.id + ':' + i], tilt = ((i % 3) - 1) * .9 * P / 180;
+      c.font = `400 2.3px ${SMF}`; const ls = wrap(c, desc || '', cw - 1).slice(0, 3), h = ih + 2.4 + 4.6 + ls.length * 2.9;
+      c.save(); c.translate(x + cw / 2, y + ih / 2 + 1.2); c.rotate(tilt);
+      c.save(); c.shadowColor = 'rgba(74,44,32,.4)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-cw / 2, -ih / 2 - 1.2, cw, ih + 2.4); c.restore();
+      if (im) cover(c, im, -cw / 2 + 1.2, -ih / 2, cw - 2.4, ih); else if (prev) { c.strokeStyle = tint(a2, .5); c.lineWidth = .3; c.setLineDash([1.2, 1]); c.strokeRect(-cw / 2 + 1.2, -ih / 2, cw - 2.4, ih); c.setLineDash([]); }
+      c.fillStyle = 'rgba(242,178,58,.7)'; c.save(); c.rotate(-.08 + j * .14); c.fillRect(-4.5, -ih / 2 - 2.6, 9, 2.6); c.restore(); c.restore();
+      const ty = y + ih + 2.4 + 4; c.fillStyle = a; c.font = `400 3.6px ${CF}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText(name, x, ty);
+      c.fillStyle = INK; c.font = `400 2.3px ${SMF}`; ls.forEach((l, q) => c.fillText(l, x, ty + 3.3 + q * 2.9)); rowH = Math.max(rowH, h);
+    });
+    y += rowH + 4;
+  }
+  if (pg.body) { c.font = `400 2.45px ${SMF}`; c.fillStyle = INK; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+    for (const para of String(pg.body).split(/\n\s*\n/)) { for (const l of wrap(c, para.replace(/\n/g, ' '), M.w)) { if (y > BASE(H) - 2) return true; c.fillText(l, M.x, y + 2); y += 3.2; } y += 1.6; } }
+  return y - 4 > H - 12;
+}
 function pEntries(c, pg, W, H, k, prev, idx) {
-  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), weap = /weapon/i.test(pg.title || ''), T = 13, tx = M.x + T + 3.5, tw = M.x1 - tx, top = TOP + 1.5, maxY = H - 12, gap = 3.2, d0 = weap ? 7.4 : 5.4;
+  if (pg.cards) return pCards(c, pg, W, H, k, prev, idx);
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), weap = /weapon/i.test(pg.title || ''), T = its.length > 5 ? 9.6 : 13, tx = M.x + T + 3.5, tw = M.x1 - tx, top = TOP + 1.5, maxY = H - 12, gap = 3.2, d0 = weap ? 7.4 : 5.4;
   let size = 2.6, L = [], hs = []; for (size of [2.6, 2.45, 2.3, 2.15]) { L = its.map(([, d]) => richLines(c, descRuns(d), tw, size)); hs = L.map(ls => Math.max(T, d0 + ls.length * size * 1.32)); if (top + hs.reduce((s, h) => s + h, 0) + gap * (its.length - 1) <= maxY) break; }
   const lh = size * 1.32; let y = top, over = false;
   its.forEach(([name], i) => { if (over) return; if (y + hs[i] > maxY) { over = true; return; } const im = PIMG[pg.id + ':' + i], kind = foodOf(name), cx = M.x + T / 2, cy = y + T / 2;
@@ -472,20 +497,28 @@ function cycleStrip(c, names, M, y) { const n = names.length, s = 9, gap = (M.w 
   c.beginPath(); c.moveTo(xb, y - .3); c.quadraticCurveTo(xb, yl - 1.2, (xa + xb) / 2, yl - 1.2); c.quadraticCurveTo(xa, yl - 1.2, xa, y - .3); c.stroke(); c.setLineDash([]);
   c.fillStyle = tint(ACC(), .6); poly(c, [[xa, y - .2], [xa - .9, y - 1.6], [xa + .9, y - 1.6]]); c.fill(); }
 function pCredits(c, pg, W, H, k, prev, idx) {
-  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const cols = pal(), a2 = ACC2(), cw = M.w * .74, cx = M.x + M.w / 2;
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const cols = pal(), a2 = ACC2();
   const lines = String(pg.body || '').split('\n').map(s => s.trim()).filter(Boolean);
-  c.font = `600 3.1px ${SMF}`; const L = lines.map(l => { const m = l.match(/^([^:]{1,60}):\s*(.+)$/); return m ? { role: m[1], name: wrap(c, m[2], cw - 6) } : { role: '', name: wrap(c, l, cw - 6) }; });
-  const hOf = e => (e.role ? 4.6 : 1.6) + e.name.length * 3.9 + 2.2, gap = 3.2, total = L.reduce((s, e) => s + hOf(e) + gap, 0) - gap;
-  const scene = H - FOOT - 24; let y = TOP + 2 + Math.max(0, (scene - TOP - 2 - total) * .5), over = false;
-  L.forEach((e, i) => { const h = hOf(e); if (y + h > H - 13) { over = true; return; } const x = cx - cw / 2, tilt = (i % 2 ? 2.2 : -2) * P / 180;
+  // One column of name cards, or two when a long staff list would not fit above the scene (the scene is then left out).
+  const lay = n => { const cw = n === 1 ? M.w * .74 : (M.w - 4) / 2; c.font = `600 3.1px ${SMF}`;
+    const L = lines.map(l => { const m = l.match(/^([^:]{1,60}):\s*(.+)$/); return m ? { role: m[1], name: wrap(c, m[2], cw - 4) } : { role: '', name: wrap(c, l, cw - 4) }; });
+    const hOf = e => (e.role ? 4.6 : 1.6) + e.name.length * 3.9 + 2.2, per = Math.ceil(L.length / n), colH = q => L.slice(q * per, q * per + per).reduce((s, e) => s + hOf(e) + 3.2, 0) - 3.2;
+    return { cw, L, hOf, per, total: Math.max(...Array.from({ length: n }, (_, q) => colH(q))) }; };
+  let n = 1, Lo = lay(1); const scene = H - FOOT - 24;
+  if (TOP + 2 + Lo.total > (pg.scene ? scene : H - 13)) { n = 2; Lo = lay(2); }
+  const { cw, L, hOf, per, total } = Lo, gap = 3.2, room = (n === 1 && pg.scene ? scene : H - 13) - TOP - 2;
+  const y0 = TOP + 2 + Math.max(0, (room - total) * .5); let over = false;
+  L.forEach((e, i) => { const q = Math.floor(i / per), cx = n === 1 ? M.x + M.w / 2 : M.x + cw / 2 + q * (cw + 4);
+    let y = y0; for (let j = q * per; j < i; j++) y += hOf(L[j]) + gap;
+    const h = hOf(e); if (y + h > H - 13) { over = true; return; } const x = cx - cw / 2, tilt = (i % 2 ? 2.2 : -2) * P / 180 / n;
     c.save(); c.translate(cx, y + h / 2); c.rotate(tilt); c.translate(-cx, -(y + h / 2));
     c.save(); c.shadowColor = 'rgba(74,44,32,.3)'; c.shadowBlur = .8; c.shadowOffsetY = .3; c.fillStyle = WHITE; rr(c, x, y, cw, h, 1.6); c.fill(); c.restore();
     if (e.role) { c.save(); rr(c, x, y, cw, h, 1.6); c.clip(); c.fillStyle = cols[i % cols.length]; c.fillRect(x, y, cw, 3.6); c.restore();
       c.fillStyle = i % cols.length === 0 ? WHITE : a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(e.role, cx, y + 2.65); }
-    c.fillStyle = INK; c.font = `600 3.1px ${SMF}`; c.textAlign = 'center'; let ny = y + (e.role ? 4.6 : 1.6) + 3; for (const n of e.name) { c.fillText(n, cx, ny); ny += 3.9; }
+    c.fillStyle = INK; c.font = `600 3.1px ${SMF}`; c.textAlign = 'center'; let ny = y + (e.role ? 4.6 : 1.6) + 3; for (const nm of e.name) { c.fillText(nm, cx, ny); ny += 3.9; }
     c.fillStyle = 'rgba(242,178,58,.75)'; c.save(); c.translate(i % 2 ? x + cw - 3 : x + 3, y - .2); c.rotate(i % 2 ? .6 : -.6); c.fillRect(-3, -1, 6, 2); c.restore();
-    c.restore(); y += h + gap; });
-  PV = prev; if (pg.scene) fitScene(c, pg.scene, M, H, H - FOOT - 24, pg);
+    c.restore(); });
+  PV = prev; if (pg.scene && n === 1) fitScene(c, pg.scene, M, H, scene, pg);
   return over;
 }
 function pNotes(c, pg, W, H, k, prev, idx) { const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); c.strokeStyle = tint(ACC(), .3); c.lineWidth = .2; for (let y = 29; y < H - 13; y += 7) { c.beginPath(); c.moveTo(M.x, y); c.lineTo(M.x1, y); c.stroke(); } }

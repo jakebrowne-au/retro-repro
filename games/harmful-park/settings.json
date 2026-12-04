@@ -100,7 +100,7 @@
       {
         "type": "text",
         "title": "Getting started",
-        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
+        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack in the Starlight Dome – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
         "id": "getting-started",
         "tickets": "Easy|Normal|Hard|Very Hard",
         "ticketsTitle": "Difficulty",
@@ -114,6 +114,13 @@
         "body": "Weapons cycle in the order Potato, Ice, Pie, Jelly. Each has four power levels, and losing a life drops the weapon you were holding back to level 1.",
         "id": "controls",
         "cycle": "Potato|Ice|Pie|Jelly"
+      },
+      {
+        "type": "entries",
+        "id": "attractions",
+        "title": "The attractions",
+        "items": "1 Opening Field | The gates are open and the welcome committee has gone haywire.\n2 Horror House | A haunted ride where the scares fight back.\n3 Animal Zone | The park’s animals, and some very large stand-ins.\n4 Coaster World | Rides at full tilt, and you are in the firing line.\n5 Ray Night Parade | The evening parade marches on, floats and all.\n6 Central Castle | The heart of the park, and Dr. Tequila’s fortress.",
+        "body": ""
       },
       {
         "type": "text",
@@ -139,6 +146,21 @@
         "scene": "chain"
       },
       {
+        "type": "entries",
+        "id": "bestiary",
+        "title": "Bestiary",
+        "cards": true,
+        "items": "Inflatable dinosaur | A patched-up balloon monster that has clearly been popped before. It is still very big.\nThe big blue ghost | It drifts out of the gloom with its mouth wide open. Keep out of the way of whatever comes out.\nRock-face fortress | A whole wall of red stone with a furnace for a mouth, guarding the way in.\nRunaway ride | A fairground ride in a pink-and-white suit that has decided to fly about on its own."
+      },
+      {
+        "type": "entries",
+        "id": "residents",
+        "title": "More park residents",
+        "cards": true,
+        "items": "The purple diva | Lipstick, earrings and a stream of glowing bubbles. She has the stage, and she knows it.\nThe flying genie | Whooshes about in a whirl of sparkles, while a hostage waits on the shelf behind him.",
+        "body": "The park’s own mascots, the Mamesu – little blue fellows with yellow antennae – turn up everywhere: floating on balloons, dressed as ghosts, riding the attractions. Look out too for clowns, flying gumball machines, pandas, and bats swinging baseball bats."
+      },
+      {
         "type": "text",
         "title": "Scoring",
         "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn 5,000 points for each Special in stock and 100 for each gem collected, plus a bonus for the share of enemies destroyed – and 200,000 for wiping out every one. An extra life is awarded every 500,000 points.",
@@ -159,9 +181,18 @@
         "capture": "the stage-end bonus tally"
       },
       {
+        "type": "text",
+        "id": "behind",
+        "title": "Behind the scenes",
+        "body": "Harmful Park was made by Sky Think System and released in Japan on 14 February 1997 – Valentine’s Day. It was the studio’s last game, and it never left Japan, not even when it came back on the PlayStation Network in 2012.\n\nIts makers wanted a shooter anyone could enjoy, whatever their age, and reviewers called it a cute ’em up in the line of Parodius. Retro Gamer later named it one of the greatest PlayStation games you’ve never played.\n\nAbout the translation: the menus and the score display were already in English. Hilltop’s 2022 fan translation adds English subtitles to the opening and the cutscenes between stages, and re-letters the park signs and enemy drops that were printed in Japanese.",
+        "caption": "The opening, with its original Japanese subtitles",
+        "imgPos": "top",
+        "scene": "skyline"
+      },
+      {
         "type": "credits",
         "title": "Park staff",
-        "body": "Original game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
+        "body": "Director: Kenichi Fujita\nProducers: Junji Ōura, Masahiro Kubota\nGame design: Hisato Igami\nProgramming: Tomohisa Yamagata\nArt: Chinatsu Shibata, Eiji Kuroda, Hideki Nishimura\nMusic: Hitoshi Sawa\nOriginal game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction",
         "id": "credits",
         "scene": "arsenal",
         "capture": "a bonus illustration"
@@ -201,7 +232,16 @@
         "back:s2": "art/psxdc/ss6-4x.png",
         "back:s3": "art/psxdc/ss9-4x.png",
         "tips:art": "art/psxdc/ss8-4x.png",
-        "story:art": "art/psxdc/ss2-4x.png"
+        "story:art": "art/psxdc/ss2-4x.png",
+        "bestiary:0": "art/bestiary/dinosaur.png",
+        "bestiary:1": "art/bestiary/ghost.png",
+        "bestiary:2": "art/bestiary/colossus.png",
+        "bestiary:3": "art/bestiary/serpent.png",
+        "residents:0": "art/bestiary/seahorse.png",
+        "residents:1": "art/bestiary/oldman.png",
+        "behind": "art/psxdc/ss1-4x.png",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:pub": "art/publisher-sky-think-lowres.png"
       }
     },
     "ch": "art/character.png",
