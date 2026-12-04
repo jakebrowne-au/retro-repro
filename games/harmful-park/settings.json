@@ -26,10 +26,13 @@
     "chKey": "none",
     "tlKey": "none",
     "showTitle": false,
-    "chS": 0.4,
-    "chX": 0.72,
-    "chY": 0.7,
-    "reproBadge": true
+    "chS": 0.42,
+    "chX": 0.725,
+    "chY": 0.66,
+    "reproBadge": true,
+    "backStyle": "menu",
+    "menu": "Potato\nIce\nPie\nJelly",
+    "menuTitle": "Four weapons on the menu"
   },
   "manual": {
     "title": "Harmful Park",
@@ -59,14 +62,6 @@
       },
       {
         "type": "text",
-        "title": "Story",
-        "body": "Harmful Park was the happiest amusement park in the land, until the mad scientist Dr. Tequila sent its rides and machines berserk.\n\nNow the park is a fortress crawling with wacky robots, and its visitors are being held hostage.\n\nTwo fearless girls on flying motorbikes are heading in to set things right, armed with nothing but a full-course menu of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
-        "id": "story",
-        "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
-        "imgPos": "top"
-      },
-      {
-        "type": "text",
         "title": "Getting started",
         "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
         "id": "getting-started"
@@ -79,9 +74,17 @@
         "id": "controls"
       },
       {
+        "type": "text",
+        "title": "Story",
+        "body": "Heartful Park was the happiest amusement park in the land, until the mad scientist Dr. Tequila sent its rides and machines berserk and turned the whole park into a fortified base.\n\nNow its gorillas, inflatable dinosaurs and runaway rides are out of control, and the visitors are being held hostage.\n\nA rival scientist sends her two fearless daughters in on flying machines, armed with nothing but a full-course meal of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
+        "id": "story",
+        "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
+        "imgPos": "top"
+      },
+      {
         "type": "entries",
         "title": "Weapons",
-        "items": "Potato | A dependable rapid-fire shot. Special: a giant sweet potato hovers around you, then explodes across the whole screen.\nIce | A long ice cream beam that pierces enemies. Special: a giant sundae fires a huge laser.\nPie | Lobbed in an arc and best up close. Special: a spinning ring of cakes, the strongest attack of all. Stay on top of your target.\nJelly | Homing blobs that seek out enemies. Special: a jelly shield that soaks up damage, but you keep the Jelly weapon until it wears off.",
+        "items": "Potato | A dependable rapid-fire shot. Special: a giant sweet potato hovers around you, then explodes across the whole screen.\nIce | A long ice cream beam that pierces enemies. Special: a giant sundae fires a huge laser.\nPie | Lobbed in an arc and best up close. Special: a spinning ring of cakes, the strongest attack of all. Stay on top of your target.\nJelly | Homing blobs that seek out enemies, though they hit softly. Special: a giant Jelly bowl that shields you from damage. Once it is up, it stays until it wears off.",
         "id": "weapons"
       },
       {
@@ -93,7 +96,7 @@
       {
         "type": "text",
         "title": "Scoring",
-        "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn a bonus for Specials in stock, gems collected and enemies destroyed, with a big reward for wiping out every enemy. An extra life is awarded every 500,000 points.",
+        "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn 5,000 points for each Special in stock and 100 for each gem collected, plus a bonus for the share of enemies destroyed – and 200,000 for wiping out every one. An extra life is awarded every 500,000 points.",
         "id": "scoring",
         "caption": "When giant weapons keep coming, let rip with a Special Attack",
         "imgPos": "top"
@@ -101,7 +104,7 @@
       {
         "type": "text",
         "title": "Hints and tips",
-        "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
+        "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock, so a spare life can buy a fresh stock in a tight spot.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
         "id": "tips"
       },
       {
