@@ -33,3 +33,21 @@ window.rrManual = async function build(slug, rawDoc) {
   return { files: out, notes };
 };
 window.rrReady = true;
+
+/** Draws every page (with notes pages added, as printed) with a recording context. */
+window.rrAuditManual = async function audit(slug, rawDoc) {
+  await fontsReady();
+  const { recorder } = await import('./record.js');
+  const { dims } = await import('../render/manual/state.js');
+  const { B, bind } = await prepareManual(slug, rawDoc);
+  bind();
+  const [W, H] = dims(), pages = paged(), out = [];
+  pages.forEach((pg, i) => {
+    bind();
+    const cv = document.createElement('canvas'); cv.width = Math.ceil(W); cv.height = Math.ceil(H);
+    const r = recorder(cv.getContext('2d'));
+    const over = drawPage(r.ctx, pg, i, 1, false);
+    out.push({ index: i, type: pg.type, title: pg.title || '', over: !!over, texts: r.texts });
+  });
+  return { W, H, title: B.title, pages: out, spec: (await import('../render/manual/state.js')).PSPEC };
+};

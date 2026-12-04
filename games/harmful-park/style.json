@@ -1,0 +1,5 @@
+{
+  "terms": ["Potato", "Ice", "Pie", "Jelly", "Special", "Score Attack", "Options"],
+  "allow": ["sweet potato", "ice cream", "jelly shield", "a special stage"],
+  "features": []
+}

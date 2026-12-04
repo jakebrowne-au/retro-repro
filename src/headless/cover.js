@@ -50,3 +50,22 @@ window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
   return { files: out, notes };
 };
 window.rrReady = true;
+
+/** Draws each piece at 1 unit = 1 mm with a recording context and returns what was drawn. */
+window.rrAuditCover = async function audit(slug, rawDoc) {
+  await fontsReady();
+  const { recorder } = await import('./record.js');
+  const { S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
+  const pieces = {};
+  for (const id of ['back', 'front', 'disc']) {
+    bind();
+    const [w, h] = dim(id), cv = document.createElement('canvas');
+    cv.width = Math.ceil(w); cv.height = Math.ceil(h);
+    const r = recorder(cv.getContext('2d'));
+    DRAW[id](r.ctx, 1, 0, false);
+    pieces[id] = { w, h, texts: r.texts, rects: r.rects };
+  }
+  const sp = num(S.sp, 13), P0 = sp, P1 = pieces.back.w - sp;
+  const RC = Math.min(spec.back.rightColumn.max, (P1 - P0) * spec.back.rightColumn.maxShare);
+  return { spec, settings: S, pieces, geometry: { sp, P0, P1, MX: P1 - RC, RC } };
+};

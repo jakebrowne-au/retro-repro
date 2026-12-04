@@ -1,5 +1,5 @@
 // Renders every scenario from the untouched prototypes in legacy/ and stores the exports as
-// the golden snapshots. Run once (already done); re-run only if you deliberately change a render.
+// the golden snapshots. npm test makes them on first run; re-run this after updating Chromium or fonts.
 import path from 'node:path';
 import fs from 'node:fs';
 import { capture } from './harness.js';

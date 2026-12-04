@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measure a scan</title>
+<style>
+  :root { --bg:#f4f1ea; --ink:#231815; --line:#c8202e; --muted:#6b625c; }
+  body { margin:0; font:14px/1.45 system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:12px 16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; border-bottom:1px solid #d9d2c5; }
+  header label { display:flex; gap:6px; align-items:center; }
+  input[type=number] { width:80px; }
+  #help { padding:8px 16px; color:var(--muted); }
+  #wrap { overflow:auto; max-height:calc(100vh - 160px); margin:0 16px; border:1px solid #d9d2c5; background:#fff; }
+  canvas { display:block; cursor:crosshair; }
+  #out { padding:8px 16px; font-family:ui-monospace,monospace; white-space:pre-wrap; }
+  button { font:inherit; }
+</style>
+</head>
+<body>
+<header>
+  <label>Scan <input type="file" id="file" accept="image/*"></label>
+  <label>Insert width <input type="number" id="width" value="164" step="0.1"> mm</label>
+  <label>Zoom <input type="range" id="zoom" min="0.1" max="2" step="0.05" value="0.5"></label>
+  <button id="clear">Clear points</button>
+  <button id="copy">Copy as JSON</button>
+</header>
+<p id="help">Click the insert’s top-left corner, then its top-right corner, to set the scale. After that, every click prints a point in mm from the top-left trim, and the distance from the previous point. Nothing leaves your computer.</p>
+<div id="wrap"><canvas id="cv" width="10" height="10"></canvas></div>
+<div id="out"></div>
+<script type="module">
+const $ = id => document.getElementById(id), cv = $('cv'), c = cv.getContext('2d');
+let img = null, pts = [], origin = null, axis = null;
+const draw = () => {
+  if (!img) return; const z = +$('zoom').value;
+  cv.width = img.width * z; cv.height = img.height * z; c.drawImage(img, 0, 0, cv.width, cv.height);
+  c.fillStyle = '#c8202e'; for (const p of [origin, axis, ...pts].filter(Boolean)) { c.beginPath(); c.arc(p.x * z, p.y * z, 4, 0, 7); c.fill(); }
+};
+const report = () => {
+  if (!origin) return $('out').textContent = 'Click the top-left corner of the insert.';
+  if (!axis) return $('out').textContent = 'Now click the top-right corner.';
+  const dx = axis.x - origin.x, dy = axis.y - origin.y, len = Math.hypot(dx, dy), pxmm = len / +$('width').value, ux = dx / len, uy = dy / len;
+  const mm = p => { const vx = p.x - origin.x, vy = p.y - origin.y; return [(vx * ux + vy * uy) / pxmm, (-vx * uy + vy * ux) / pxmm]; };
+  const lines = [`${(pxmm * 25.4).toFixed(1)} dpi, skew ${(Math.atan2(dy, dx) * 180 / Math.PI).toFixed(2)}° (corrected below)`];
+  pts.forEach((p, i) => { const [x, y] = mm(p); let s = `${String(i + 1).padStart(2)}  x ${x.toFixed(2).padStart(7)}  y ${y.toFixed(2).padStart(7)}`;
+    if (i) { const [a, b] = mm(pts[i - 1]); s += `   Δx ${(x - a).toFixed(2)}  Δy ${(y - b).toFixed(2)}  dist ${Math.hypot(x - a, y - b).toFixed(2)}`; } lines.push(s); });
+  $('out').textContent = lines.join('\n'); window.__pts = pts.map(mm).map(([x, y]) => ({ x: +x.toFixed(2), y: +y.toFixed(2) }));
+};
+$('file').onchange = e => { const f = e.target.files[0]; if (!f) return; const i = new Image(); i.onload = () => { img = i; pts = []; origin = axis = null; draw(); report(); }; i.src = URL.createObjectURL(f); };
+cv.onclick = e => { const z = +$('zoom').value, r = cv.getBoundingClientRect(), p = { x: (e.clientX - r.left) / z, y: (e.clientY - r.top) / z };
+  if (!origin) origin = p; else if (!axis) axis = p; else pts.push(p); draw(); report(); };
+$('zoom').oninput = draw; $('width').oninput = report;
+$('clear').onclick = () => { pts = []; draw(); report(); };
+$('copy').onclick = () => navigator.clipboard.writeText(JSON.stringify(window.__pts || [], null, 2));
+report();
+</script>
+</body>
+</html>

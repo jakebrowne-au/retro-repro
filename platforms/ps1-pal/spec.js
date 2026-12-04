@@ -59,7 +59,9 @@ export default {
 
   // Checked by `npm run audit`.
   safe: {
-    trim: 3.5,          // all text at least 3.5 mm from trim
+    trim: 3.5,          // recommended: main text at least 3.5 mm from trim (warning below this)
+    trimHard: 2,        // assumed: never closer than 2 mm, to allow for hand trimming (error below this)
+    spineFold: 1,       // assumed: spine text at least 1 mm from either fold (error below this)
     minReversed: 1.8,   // smallest reversed (light on dark) type
     discEdge: 2.5,      // assumed: text distance from the disc's outer edge
   },
