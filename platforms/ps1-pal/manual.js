@@ -2,15 +2,15 @@
 // Moved verbatim from legacy/ps1-manual-maker.html; measured values now come from spec.js (PSPEC).
 import { B, PIMG, BL, PSPEC, SMF, CF, ACC } from '../../src/render/manual/state.js';
 import { cover, containC } from '../../src/render/images.js';
+import { logoCorner } from './front.js';
 
 // pg.band false: early PAL style, cover art to the bottom edge with no black band or console wordmark.
 export function pCover(c,pg,W,H,k,prev){const hasBand=pg.band!==false,band=hasBand?H*PSPEC.front.band:H+BL.b,a=ACC(),t=B.title||'';
   if(PIMG.cover)cover(c,PIMG.cover,-BL.l,-BL.t,W+BL.l+BL.r,band+BL.t);else{c.fillStyle=a;c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,band+BL.t);
     let sz=16;c.font=`400 ${sz}px ${CF}`;while(c.measureText(t).width>W-16&&sz>6)c.font=`400 ${sz-=.25}px ${CF}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.fillText(t,W/2,band*.55);
     if(prev){c.font=`400 3px ${SMF}`;c.fillText('Add cover art in Booklet settings',W/2,band*.55+12)}}
-  const bx=W*PSPEC.front.logo.x,by=H*PSPEC.front.logo.y,bw=W*PSPEC.front.logo.w,bh=H*PSPEC.front.logo.h;c.fillStyle='#000';c.fillRect(bx,by,bw,bh);
-  const lp=bw*.08;if(PIMG.logo)containC(c,PIMG.logo,bx+lp,by+lp,bw-2*lp,(bh-2*lp)*(PIMG.mark?.68:1));if(PIMG.mark)containC(c,PIMG.mark,bx+lp,by+bh*.74,bw-2*lp,bh*.18);
-  const py=H*PSPEC.front.palBar.y,ph=H*PSPEC.front.palBar.h;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);c.strokeStyle='#000';c.lineWidth=.3;c.strokeRect(bx,py,bw,ph);c.fillStyle='#000';c.font=`700 ${ph*.72}px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bw/2,py+ph/2+.15);
+  const bx=W*PSPEC.front.logo.x,by=H*PSPEC.front.logo.y,bw=W*PSPEC.front.logo.w,bh=H*PSPEC.front.logo.h;
+  logoCorner(c,PSPEC.front,PSPEC.logoMark,PIMG.logo,PIMG.mark,bx,by,bw,bh,H*PSPEC.front.palBar.y,H*PSPEC.front.palBar.h,SMF,false);
   if(hasBand){
   c.fillStyle='#000';c.fillRect(-BL.l,band,W+BL.l+BL.r,H-band+BL.b);
   // console wordmark: right-aligned in the band, x 29.2 to W-3.8

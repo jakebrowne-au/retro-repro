@@ -15,7 +15,9 @@
     "feat": "1–2 Players\nMemory Card 1 Block",
     "foot": "Fan-made reproduction",
     "legal": "Harmful Park © 1997 Sky Think System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.",
-    "warn": "REPRODUCTION\nFan-made cover. Not an official release – please do not resell it as an original.",
+    "warn": "",
+    "frontDigits": false,
+    "cdScale": 1.4,
     "disc_style": "art",
     "discCol": "#4a2c20",
     "discInk": "light",
@@ -58,7 +60,7 @@
       {
         "type": "text",
         "title": "Story",
-        "body": "Heartful Park was the happiest amusement park in the land, until a mad scientist moved in and turned every ride into a weapon.\n\nNow the park is a fortress crawling with wacky robots, and its visitors are being held hostage.\n\nTwo fearless girls on flying motorbikes are heading in to set things right, armed with nothing but a full-course menu of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
+        "body": "Harmful Park was the happiest amusement park in the land, until the mad scientist Dr. Tequila sent its rides and machines berserk.\n\nNow the park is a fortress crawling with wacky robots, and its visitors are being held hostage.\n\nTwo fearless girls on flying motorbikes are heading in to set things right, armed with nothing but a full-course menu of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
         "id": "story",
         "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
         "imgPos": "top"
@@ -105,7 +107,7 @@
       {
         "type": "credits",
         "title": "Park staff",
-        "body": "Original game: Sky Think System, 1997\nEnglish translation: (translation team)\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
+        "body": "Original game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
         "id": "credits"
       },
       {

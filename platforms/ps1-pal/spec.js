@@ -42,13 +42,24 @@ export default {
     serialShare: 0.22, serialMax: 2.9, serialBaseline: 3.5, serialStep: 1.18,
   },
 
+  // Logo boxes (front, back, spines, disc) hold one console logo: the uploaded logo already carries the
+  // PlayStation name under the symbol, so the wordmark is not repeated under it (it stays in the front band).
+  logoMark: false,
+
   front: {
     // Black band from 0.828 x H.
     band: 0.828,
     // Logo box as fractions of W and H: 20 mm square at (3.1, 3.2) on the 123 x 125 booklet.
     logo: { x: 0.025, y: 0.0256, w: 0.1625, h: 0.159 },
     // PAL bar under the logo box.
-    palBar: { y: 0.209, h: 0.027 },
+    palBar: {
+      y: 0.209, h: 0.027,
+      // Look matched to PAL front scans (Devil's Deception, Resident Evil): "PAL" cap height about 0.6 of the bar,
+      // letters wide (about 1.1 x cap height), so a bold grotesque stretched 1.25 across; hairline edge only.
+      text: { size: 0.84, stretch: 1.25, font: 'Arial,Helvetica,"Liberation Sans",sans-serif' }, stroke: 0.1,
+    },
+    // Thin light keyline round the logo box, as on PAL fronts.
+    keyline: 0.2,
     // Wordmark area in the band: from 29.2 mm to 3.8 mm short of the right trim, right-aligned.
     wordmark: { left: 29.2, right: 3.8 },
   },

@@ -105,7 +105,7 @@ export function drawBackPal(c,k,b,prev){
     c.font=`700 2.45px ${SMF()}`;body.forEach((l,i)=>c.fillText(l,rx+rw/2,hb+3.4+i*2.8));rb-=1.6}
   // Compact disc logo slot (reuses the disc logo upload) below the small print, about y 50-61 mm.
   let topLim=ry;
-  if(IMG.cd){const cw2=20,ch2=7.5,cy2=Math.min(Math.max(50,ry+1),rb-ch2-1);if(cy2>=ry-.5){containC(c,IMG.cd,rx+(rw-cw2)/2,cy2,cw2,ch2);topLim=cy2+ch2+1.5}}
+  if(IMG.cd){const cs=+S.cdScale||1,cw2=20*cs,ch2=7.5*cs,cy2=Math.min(Math.max(50,ry+1),rb-ch2-1);if(cy2>=ry-.5){containC(c,IMG.cd,rx+(rw-cw2)/2,cy2,cw2,ch2);topLim=cy2+ch2+1.5}}
   // Badges stack upward from just above the notice box, keeping their top-to-bottom upload order.
   const av=rb-topLim,n=IMG.badges.length;
   if(n&&av>2){const gap=1.6,bh2=Math.min(16,(av-gap*(n-1))/n),y0=rb-(n*bh2+(n-1)*gap);IMG.badges.forEach((im,i)=>containC(c,im,rx,y0+i*(bh2+gap),rw,bh2))}else if(!n&&S.reproBadge&&av>14){reproBadge(c,rx,rb-Math.min(16,av),rw,Math.min(16,av))}else if(!n&&prev&&av>8){const dh=Math.min(av,24);dashed(c,rx,rb-dh,rw,dh,'badges')}
