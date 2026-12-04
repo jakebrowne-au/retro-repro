@@ -63,15 +63,17 @@ function findInsert({ w, h, L }) {
 // Edge strength per column (vertical edges) or row (horizontal edges): the share of pixels along that
 // line with a strong step to the next column or row. A fold or panel edge scores near 1.
 // Positions are pixel boundaries: a step between pixel a and a+1 sits at a+1.
-function edges({ w, L }, box, axis, pxmm) {
+function edges({ w, h, L }, box, axis, pxmm) {
   const [ax0, ay0, ax1, ay1] = box, out = [];
+  // Compare pixels about 0.15 mm apart, so soft edges in high-resolution scans still count as steps.
+  const st = Math.max(1, Math.round(pxmm * 0.15));
   const lenA = axis === 'v' ? ax1 - ax0 : ay1 - ay0, lenB = axis === 'v' ? ay1 - ay0 : ax1 - ax0;
   const prof = new Float32Array(lenA);
   for (let a = 1; a < lenA - 1; a++) {
     let hits = 0, n = 0;
     for (let b = 0; b < lenB; b += 2) {
       const [x, y] = axis === 'v' ? [ax0 + a, ay0 + b] : [ax0 + b, ay0 + a];
-      const d = axis === 'v' ? L[y * w + x + 1] - L[y * w + x] : L[(y + 1) * w + x] - L[y * w + x];
+      const d = axis === 'v' ? L[y * w + Math.min(w - 1, x + st)] - L[y * w + x] : L[Math.min(h - 1, y + st) * w + x] - L[y * w + x];
       if (Math.abs(d) > 40) hits++; n++;
     }
     prof[a] = hits / n;
@@ -80,7 +82,7 @@ function edges({ w, L }, box, axis, pxmm) {
   for (let a = 2; a < lenA - 2; a++) {
     if (prof[a] < minStrength) continue;
     let peak = true; for (let j = Math.max(0, a - win); j <= Math.min(lenA - 1, a + win); j++) if (prof[j] > prof[a] || (prof[j] === prof[a] && j < a)) { peak = false; break; }
-    if (peak) out.push({ mm: +((a + 1 + (axis === 'v' ? ax0 - box.ox : ay0 - box.oy)) / pxmm).toFixed(2), strength: +prof[a].toFixed(2) });
+    if (peak) out.push({ mm: +((a + st / 2 + 0.5 + (axis === 'v' ? ax0 - box.ox : ay0 - box.oy)) / pxmm).toFixed(2), strength: +prof[a].toFixed(2) });
   }
   return out;
 }
