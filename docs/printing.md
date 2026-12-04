@@ -20,10 +20,10 @@ The PRO-1000 is an A2 desktop pigment printer, so A4 and A3+ sheets are easy and
 The XP-6100 prints directly on printable CDs and DVDs from its disc tray, using Epson Print CD (or the
 Epson Photo+ app).
 - Use the disc PNG from the build: 120 mm (the 118 mm label plus 1 mm bleed), centred on the disc, sRGB, 300 dpi.
-- In Epson Print CD, place it to fill the disc and set the outer and inner diameters to match your blanks (often
-  116–118 mm outer, 21–44 mm inner; check the blank’s printable area). The printer masks outside those circles.
-- Use inkjet-printable discs with a white (or silver, for the “silver” disc style) printable surface. Let them dry
-  fully before handling.
+- In Epson Print CD, place it to fill the disc and set the print area to outer 118 mm and inner 23 mm, matching the
+  label (the software allows 18–120 mm). The printer masks outside those circles.
+- Use hub-printable inkjet discs; a glossy water-resistant surface (e.g. WaterShield) gives the best colour. Choose a
+  premium disc-surface setting and let discs dry for 24 hours before handling or casing them.
 - Its inks are dye-based, so colours run brighter than the PRO-1000’s pigments. Keep a test disc of each blank brand
   and adjust the colour slider in Epson Print CD rather than editing the design.
 - Disc print quality tips and settings are being researched separately; record what works in the paper log.
