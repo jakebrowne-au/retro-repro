@@ -65,3 +65,23 @@ single logo on the right (for example the Sony Computer Entertainment mark).
 On the PS1 PAL menu back, a fourth and fifth `images.shots` entry fill the column beside the menu card as taped prints
 when there is no character cut-out. In the picnic manual, `manual.pages["back:art"]` puts real key art across the back
 page with `back:s1` to `back:s3` as screenshot prints beneath it.
+
+## Quest theme (The Adventure of Little Ralph)
+`manual.theme: "quest"` (`src/render/manual/quest.js`) draws parchment pages under a crenellated castle wall, titles
+in the game’s own black dialogue boxes, a stone-and-grass footer and orange HUD-style folios. Warning, contents,
+controls, entries and credits pages reuse the house layouts underneath. Extras per page:
+- `scene`: `fruits` (the fruit chain), `sword`, `stages` (with `stagesEasy`, the stage where Easy ends, and
+  `stagesNote`), `versus` (a boss duel). Shrunk or left out rather than pushing copy off the page.
+- `icons` (`"fruit|heart|img:who:0|shield|chest"`): a small tile beside each entry, drawn (`fruit`, `heart`, `shield`,
+  `chest`, `sword`, `slash`, `thrust`, `charge`, `power`) or taken from a page image with `img:<key>`.
+- `manual.pages["<id>:fig"]` with `figH` (mm): a cut-out figure beside an entries page.
+- `manual.pages["<id>:screen"]` with `screen` (`"Score@.8,.08;Hearts@.3,.08"`, label at fractions of the image) and
+  `screenTitle`: a labelled screenshot diagram.
+- `manual.pages["<id>:p1"]` to `p3` with `printCaps` (`|`-separated) and `printAspect`: framed prints with captions.
+- `capture`: what to grab; the preview shows a labelled gap in the scene’s place until `<id>:art` is supplied.
+
+`cover.backStyle: "quest"` on the PS1 PAL back sets the tagline and blurb in dialogue boxes, overlaps four framed
+screenshots and adds a fruit-chain row from `cover.chain` (`|`-separated values), `chainTitle` and `heartNote`.
+
+Game art that is cut from scans is rebuilt by a script per game, such as `npm run prep:little-ralph`
+(`scripts/prep/little-ralph/`), so the untracked files can always be made again from the owner’s scans.
