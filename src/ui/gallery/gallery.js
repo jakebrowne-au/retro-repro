@@ -19,6 +19,13 @@ async function coverPieces(slug, doc) {
   const { DRAW, bind } = await prepareCover(slug, doc);
   const { piece } = createCoverExporters(DRAW), out = {};
   for (const id of ['front', 'back', 'disc']) { bind(); out[id] = await url(piece(id, id === 'disc' ? 1 : 0)); }
+  // cover.discVariants: [{ name, cover: {…}, images: {…} }] are alternative discs to compare, drawn over the same game.
+  out.variants = [];
+  for (const v of doc.cover.discVariants || []) {
+    const d2 = structuredClone(doc); Object.assign(d2.cover, v.cover || {}); Object.assign(d2.images, v.images || {}); delete d2.cover.discVariants;
+    const p2 = await prepareCover(slug, d2), x2 = createCoverExporters(p2.DRAW); p2.bind();
+    out.variants.push({ name: v.name || 'Variant', src: await url(x2.piece('disc', 1)) });
+  }
   return out;
 }
 
@@ -51,6 +58,7 @@ for (const g of games) {
     if (doc.cover) {
       const c = await coverPieces(g.slug, doc);
       html += `<h3>Cover</h3><div class="row">${fig(c.front, 'Front')}${fig(c.back, 'Back with spines')}${fig(c.disc, 'Disc', 'disc')}</div>`;
+      if (c.variants.length) html += `<h3>Disc variations</h3><div class="row">${c.variants.map(v => fig(v.src, v.name, 'disc')).join('')}</div>`;
     }
     if (doc.manual) {
       const p = await manualPages(g.slug, doc);

@@ -35,7 +35,41 @@
     "menuTitle": "Four weapons on the menu",
     "wmRight": 8,
     "frontRepro": false,
-    "fpubBox": true
+    "fpubBox": true,
+    "discVariants": [
+      {
+        "name": "Red gingham with chocolate lettering",
+        "cover": {
+          "disc_style": "gingham",
+          "discCol": "#c8202e",
+          "discLogo": true,
+          "discInk": "dark"
+        }
+      },
+      {
+        "name": "Silver with chocolate lettering",
+        "cover": {
+          "disc_style": "silver",
+          "discLogo": true
+        }
+      },
+      {
+        "name": "Chocolate disc",
+        "cover": {
+          "disc_style": "colour",
+          "discCol": "#4a2c20",
+          "discInk": "light",
+          "discLogo": true
+        }
+      },
+      {
+        "name": "Black disc",
+        "cover": {
+          "disc_style": "black",
+          "discLogo": true
+        }
+      }
+    ]
   },
   "manual": {
     "title": "Harmful Park",
