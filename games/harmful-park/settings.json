@@ -148,7 +148,9 @@
     "shots": [
       "art/shot-1.png",
       "art/shot-2.png",
-      "art/shot-3.png"
+      "art/shot-3.png",
+      "art/shot-4.png",
+      "art/shot-5.png"
     ],
     "badges": [],
     "flags": [],
@@ -159,7 +161,13 @@
       "pages": {
         "story": "art/shot-1.png",
         "story:s1": "art/shot-2.png",
-        "scoring": "art/shot-3.png"
+        "scoring": "art/shot-3.png",
+        "back:art": "art/manual-back-art.png",
+        "back:s1": "art/psxdc/ss4-4x.png",
+        "back:s2": "art/psxdc/ss6-4x.png",
+        "back:s3": "art/psxdc/ss9-4x.png",
+        "tips:art": "art/psxdc/ss8-4x.png",
+        "story:art": "art/psxdc/ss2-4x.png"
       }
     },
     "ch": "art/character.png",

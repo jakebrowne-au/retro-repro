@@ -61,3 +61,7 @@ the preview shows a labelled gap until it is supplied.
 `images.fpubL` (a list) stacks developer and publisher logos in the front's bottom-left corner above the band, on a
 white plate unless `cover.fpubPlate` is false, as on PAL fronts such as Crash Bandicoot 2. `images.fpub` stays the
 single logo on the right (for example the Sony Computer Entertainment mark).
+
+On the PS1 PAL menu back, a fourth and fifth `images.shots` entry fill the column beside the menu card as taped prints
+when there is no character cut-out. In the picnic manual, `manual.pages["back:art"]` puts real key art across the back
+page with `back:s1` to `back:s3` as screenshot prints beneath it.
