@@ -1,0 +1,126 @@
+// PS1 PAL back inlay frame: two spines, the panel (PAL, Free or Simple layout) and the black right column.
+// Moved verbatim from legacy/ps1-cover-builder.html. The measured values now come from spec.js (P);
+// the DOM side effect in drawBack (touch-action on the preview) moved to the editor.
+import { S, IMG, P, SF, SMF, B, num, dim } from '../../src/render/cover/state.js';
+import { art, dashed, logoBox } from '../../src/render/cover/common.js';
+import { drawLayer } from '../../src/render/cover/layers.js';
+import { cover, containC } from '../../src/render/images.js';
+import { wrap, fitFont, justify, vtext } from '../../src/render/text.js';
+import { gingham } from '../../src/render/patterns.js';
+import { ean13 } from '../../src/render/barcode.js';
+import { featIcon, kindOf } from '../../src/render/icons.js';
+
+export function spine(c,x,sp,H,prev){
+  c.fillStyle='#000';c.fillRect(x,-50,sp,H+100);
+  const bw=sp*P.spine.logoShare,bh=bw*P.spine.logoAspect,bx=x+(sp-bw)/2,by=P.spine.logoTop;
+  c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(bx,by,bw,bh);logoBox(c,bx,by,bw,bh,prev);
+  const py=by+bh+P.spine.palGap,ph=P.spine.palH;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);
+  c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1);
+  const parts=String(S.serial).trim().split(/\s+/).filter(Boolean),ssz=Math.min(sp*P.spine.serialShare,P.spine.serialMax);c.fillStyle='#fff';c.textBaseline='alphabetic';
+  let yy=H-P.spine.serialBaseline;for(let i=parts.length-1;i>=0;i--){let f=ssz;c.font=`700 ${f}px ${SMF()}`;while(c.measureText(parts[i]).width>sp-1.4&&f>1)c.font=`700 ${f-=.1}px ${SMF()}`;c.fillText(parts[i],x+sp/2,yy);yy-=ssz*P.spine.serialStep}
+  const catEnd=yy-2;c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
+  if(S.cat){c.textAlign='right';vtext(c,S.cat,x+sp/2,catEnd,c.font,'#fff',Math.PI/2)}
+  const top=py+ph+3,bot=catEnd-cl-4,mw=bot-top;let sz=Math.min(sp*P.spine.titleShare,P.spine.titleMax);
+  c.font=`800 ${sz}px ${SF()}`;while(c.measureText(S.spine).width>mw&&sz>2)c.font=`800 ${sz-=.1}px ${SF()}`;
+  c.textAlign='center';vtext(c,S.spine,x+sp/2,(top+bot)/2,c.font,'#fff',Math.PI/2);c.textAlign='left';c.textBaseline='alphabetic';
+}
+/* Feature box text: one line if it fits, else two balanced lines (every word kept), shrinking the font if needed. Leaves c.font set. */
+export function featLines(c,f,maxW){const font=fs=>c.font=`600 ${fs}px ${SMF()}`;let fs=2.3;font(fs);if(c.measureText(f).width<=maxW)return{lines:[f],fs};
+  const ws=f.split(/\s+/).filter(Boolean),best=()=>{let b=[f],bm=c.measureText(f).width;for(let i=1;i<ws.length;i++){const l1=ws.slice(0,i).join(' '),l2=ws.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);if(m<bm){bm=m;b=[l1,l2]}}return[b,bm]};
+  fs=ws.length>1?2.1:2.3;font(fs);let[lines,m]=best();while(m>maxW&&fs>1.6){font(fs-=.05);[lines,m]=best()}return{lines,fs}}
+export function drawBackPal(c,k,b,prev){
+  const[W,H]=dim('back'),sp=num(S.sp,13),P0=sp,P1=W-sp,PW=P1-P0,RC=Math.min(P.back.rightColumn.max,PW*P.back.rightColumn.maxShare),MX=P1-RC;
+  c.save();c.scale(k,k);c.translate(b,b);
+  c.fillStyle='#000';c.fillRect(-b,-b,W+2*b,H+2*b);
+  const GH=S.backBg==='gingham'&&!IMG.panel,AE=(S.rcBlack||GH)?MX:P1;
+  c.save();c.beginPath();c.rect(P0,-b,AE-P0,H+2*b);c.clip();
+  if(IMG.panel)cover(c,IMG.panel,P0,-b,AE-P0,H+2*b,1,0,0);
+  else if(GH)gingham(c,P0,-b,AE-P0,H+2*b,S.ginCol);
+  else if(IMG.bg)cover(c,IMG.bg,P0,-b,AE-P0,H+2*b,1,0,0);
+  else{art(c,P0,-b,AE-P0,H+2*b);c.fillStyle='rgba(10,8,6,.8)';c.fillRect(P0,-b,AE-P0,H+2*b)}
+  c.restore();
+  c.save();c.beginPath();c.rect(-b,-b,sp+b,H+2*b);c.clip();spine(c,0,sp,H,prev);c.restore();
+  c.save();c.beginPath();c.rect(P1,-b,sp+b,H+2*b);c.clip();spine(c,P1,sp,H,prev);c.restore();
+  const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
+  if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
+  else if(!IMG.panel){
+    if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}
+    let y=3;const th=13;
+    if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
+    else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
+      c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
+    else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
+    y+=th+3;const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
+    y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
+    const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;
+    paras.forEach((p,i)=>{if(y>bottom-5)return;const lines=wrap(c,p,tw),rh=Math.max(lines.length*lhh+1.5,ic*.66+1.4);
+      if(ic){const fy=y+(rh-ic*.66)/2;if(IMG.flags[i])cover(c,IMG.flags[i],lx,fy,ic,ic*.66,1,0,0);else if(prev)dashed(c,lx,fy,ic,ic*.66,'',GH)}
+      const rx0=tx-1.2,rw0=lx+lw-tx+1.2;
+      if(GH){c.fillStyle='#fbf3e4';c.fillRect(rx0,y,rw0,rh);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(rx0,y,rw0,rh);c.fillStyle='#2b1a12'}
+      else{c.fillStyle='rgba(255,255,255,.94)';c.fillRect(rx0,y,rw0,rh);c.fillStyle='#111'}
+      c.textAlign='left';c.textBaseline='top';
+      lines.forEach((l,j)=>c.fillText(l,tx,y+.95+j*lhh));y+=rh+1.6});
+  }else if(prev){c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=.25;c.setLineDash([1,1]);c.strokeRect(P0+.3,.3,MX-P0-.6,bottom-.6);c.setLineDash([])}
+  const feats=String(S.feat).split('\n').map(s=>s.trim()).filter(Boolean).slice(0,4),fh=P.back.feature.h,fy=H-P.back.feature.top;let fx=lx;
+  const fend=(IMG.pub||prev)?MX-m-19:MX-m;
+  for(const f of feats){const kd=kindOf(f),iw=kd?fh:0,fl=featLines(c,f,17);const tw=Math.max(...fl.lines.map(l=>c.measureText(l).width))+2.6;
+    if(fx+iw+tw>fend)break;
+    if(kd){c.fillStyle='#f1e3c4';c.fillRect(fx,fy,iw,fh);featIcon(c,kd,fx+.5,fy+.5,fh-1)}
+    c.fillStyle='#fff';c.fillRect(fx+iw,fy,tw,fh);c.fillStyle='#111';c.textAlign='left';c.textBaseline='middle';
+    fl.lines.forEach((l,i)=>c.fillText(l,fx+iw+1.3,fy+fh/2+(i-(fl.lines.length-1)/2)*fl.fs*1.08));
+    c.strokeStyle='#7a7a7a';c.lineWidth=.15;c.strokeRect(fx,fy,iw+tw,fh);fx+=iw+tw+P.back.feature.gap}
+  if(IMG.pub)containC(c,IMG.pub,MX-m-18,fy-.4,18,fh+.8);else if(prev)dashed(c,MX-m-18,fy,18,fh,'publisher',GH);
+  // Footer baseline H-3.8; the PAL box (10.8 x 1.7 mm) has its top at H-4.9 beside it.
+  c.font=`500 2.5px ${SMF()}`;const ftw=c.measureText(S.foot).width,pbx=lx+ftw+2,pbw=P.back.palBox.w,pbh=P.back.palBox.h,pby=H-P.back.palBox.top;
+  if(GH&&S.foot){c.fillStyle='#fbf3e4';c.fillRect(lx-1,H-6.2,ftw+14.8,3.4);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(lx-1,H-6.2,ftw+14.8,3.4)}
+  c.fillStyle=GH?'#2b1a12':'#fff';c.textAlign='left';c.textBaseline='alphabetic';c.fillText(S.foot,lx,H-P.back.footBaseline);
+  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08);
+  const rx=MX+P.back.rightColumn.pad,rw=RC-2*P.back.rightColumn.pad;let ry=3.4;const lbw=Math.min(rw*.48,14.2),lbh=lbw*1.02,lbx=rx+(rw-lbw)/2;
+  c.fillStyle='#000';c.fillRect(lbx,ry,lbw,lbh);c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(lbx,ry,lbw,lbh);logoBox(c,lbx,ry,lbw,lbh,prev);ry+=lbh+3.6;
+  // Reversed small print: 1.9 mm, weight 500, justified (last line of each paragraph ragged).
+  c.font=`500 1.9px ${SMF()}`;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';ry=justify(c,S.legal,rx,ry,rw,2.25)+2;
+  let rb=H-P.back.barcode.bottom;
+  if(String(S.ean).replace(/\D/g,'').length>=12){const eh=P.back.barcode.h;rb-=eh;c.fillStyle='#fff';c.fillRect(rx,rb,rw,eh);ean13(c,S.ean,rx+1,rb+1.6,rw-2,eh-3,SMF());rb-=2}
+  if(String(S.warn).trim()){const ls2=String(S.warn).split('\n'),head=ls2[0];c.font=`700 2.45px ${SMF()}`;const body=wrap(c,ls2.slice(1).join(' '),rw-3).filter(Boolean);
+    let hs=4;c.font=`800 ${hs}px ${SMF()}`;while(c.measureText(head).width>rw-3&&hs>2)c.font=`800 ${hs-=.1}px ${SMF()}`;
+    // At least 20 mm tall; the text block (head cap top to last body baseline) is centred vertically.
+    const cH=hs*.71+(body.length?3.4+(body.length-1)*2.8:0),hh=Math.max(P.back.notice.minH,cH+4);rb-=hh;c.fillStyle='#e3141b';c.fillRect(rx,rb,rw,hh);
+    const hb=rb+(hh-cH)/2+hs*.71;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='alphabetic';c.fillText(head,rx+rw/2,hb);
+    c.font=`700 2.45px ${SMF()}`;body.forEach((l,i)=>c.fillText(l,rx+rw/2,hb+3.4+i*2.8));rb-=1.6}
+  // Compact disc logo slot (reuses the disc logo upload) below the small print, about y 50-61 mm.
+  let topLim=ry;
+  if(IMG.cd){const cw2=20,ch2=7.5,cy2=Math.min(Math.max(50,ry+1),rb-ch2-1);if(cy2>=ry-.5){containC(c,IMG.cd,rx+(rw-cw2)/2,cy2,cw2,ch2);topLim=cy2+ch2+1.5}}
+  // Badges stack upward from just above the notice box, keeping their top-to-bottom upload order.
+  const av=rb-topLim,n=IMG.badges.length;
+  if(n&&av>2){const gap=1.6,bh2=Math.min(16,(av-gap*(n-1))/n),y0=rb-(n*bh2+(n-1)*gap);IMG.badges.forEach((im,i)=>containC(c,im,rx,y0+i*(bh2+gap),rw,bh2))}else if(!n&&prev&&av>8){const dh=Math.min(av,24);dashed(c,rx,rb-dh,rw,dh,'badges')}
+  if(prev){c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=.25;c.setLineDash([1,1]);for(const fx2 of[P0,P1]){c.beginPath();c.moveTo(fx2,0);c.lineTo(fx2,H);c.stroke()}}
+  c.restore();
+}
+export function drawBack(c,k,b,prev){return S.layout==='simple'?drawBackSimple(c,k,b,prev):drawBackPal(c,k,b,prev)}
+export function drawBackSimple(c,k,b,prev){
+  const[W,H]=dim('back'),sp=num(S.sp,6.5);c.save();c.scale(k,k);c.translate(b,b);
+  c.fillStyle='#000';c.fillRect(-b,-b,W+2*b,H+2*b);
+  c.save();c.beginPath();c.rect(-b,-b,sp+b,H+2*b);c.clip();spine(c,0,sp,H);c.restore();
+  c.save();c.beginPath();c.rect(W-sp,-b,sp+b,H+2*b);c.clip();spine(c,W-sp,sp,H);c.restore();
+  const x0=sp+7,x1=W-sp-7,w=x1-x0;let y=8;
+  const tsz=fitFont(c,S.title,800,SF(),11,6,w,1);c.font=`800 ${tsz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';c.fillText(S.title,x0,y);y+=tsz+1;
+  if(S.tag){c.font=`600 3.6px ${B}`;c.fillStyle='#d6d6d6';for(const l of wrap(c,S.tag,w)){c.fillText(l,x0,y);y+=4.4}}
+  y+=3;c.fillStyle='#fff';c.fillRect(x0,y,w,.3);y+=4;
+  const shots=IMG.shots.slice(0,4),has=shots.length>0||prev;
+  const tw=has?w*.52:w,gx=x0+tw+4,gw=x1-gx;
+  c.font=`400 3.15px ${SMF()}`;c.fillStyle='#ececec';let ty=y;
+  for(const l of wrap(c,S.blurb,tw)){c.fillText(l,x0,ty);ty+=4.25}
+  ty+=2.5;c.font=`700 3px ${SMF()}`;
+  for(const f of String(S.feat).split('\n').filter(Boolean)){c.fillStyle='#e6007e';c.fillRect(x0,ty+.9,1.4,1.4);c.fillStyle='#fff';c.fillText(f,x0+3,ty);ty+=4.2}
+  if(has){const cw=(gw-2.5)/2,ch=cw*.75;
+    for(let i=0;i<4;i++){const sxp=gx+(i%2)*(cw+2.5),syp=y+Math.floor(i/2)*(ch+2.5);
+      if(shots[i])cover(c,shots[i],sxp,syp,cw,ch,1,0,0);else if(prev)dashed(c,sxp,syp,cw,ch,'screenshot')}}
+  const by=H-15;c.fillStyle='#444';c.fillRect(x0,by,w,.25);
+  c.font=`400 2.5px ${SMF()}`;c.fillStyle='#a8a8a8';c.textBaseline='top';
+  wrap(c,S.pub+' · Fan-made cover, not affiliated with the original publisher or platform holder.',w*.62).forEach((l,i)=>c.fillText(l,x0,by+3+i*3.2));
+  c.font=`700 2.9px ${SMF()}`;const rw=c.measureText(S.repro).width+5;c.strokeStyle='#fff';c.lineWidth=.35;c.strokeRect(x1-rw,by+2.6,rw,6);c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.fillText(S.repro,x1-rw/2,by+5.7);
+  if(prev){c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=.25;c.setLineDash([1,1]);for(const fx of[sp,W-sp]){c.beginPath();c.moveTo(fx,0);c.lineTo(fx,H);c.stroke()}}
+  c.restore();
+}

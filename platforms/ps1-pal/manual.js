@@ -1,0 +1,18 @@
+// PS1 PAL manual: the front cover page repeats the front booklet frame (logo box, PAL bar, band).
+// Moved verbatim from legacy/ps1-manual-maker.html; measured values now come from spec.js (PSPEC).
+import { B, PIMG, BL, PSPEC, SMF, CF, ACC } from '../../src/render/manual/state.js';
+import { cover, containC } from '../../src/render/images.js';
+
+export function pCover(c,pg,W,H,k,prev){const band=H*PSPEC.front.band,a=ACC(),t=B.title||'';
+  if(PIMG.cover)cover(c,PIMG.cover,-BL.l,-BL.t,W+BL.l+BL.r,band+BL.t);else{c.fillStyle=a;c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,band+BL.t);
+    let sz=16;c.font=`400 ${sz}px ${CF}`;while(c.measureText(t).width>W-16&&sz>6)c.font=`400 ${sz-=.25}px ${CF}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.fillText(t,W/2,band*.55);
+    if(prev){c.font=`400 3px ${SMF}`;c.fillText('Add cover art in Booklet settings',W/2,band*.55+12)}}
+  const bx=W*PSPEC.front.logo.x,by=H*PSPEC.front.logo.y,bw=W*PSPEC.front.logo.w,bh=H*PSPEC.front.logo.h;c.fillStyle='#000';c.fillRect(bx,by,bw,bh);
+  const lp=bw*.08;if(PIMG.logo)containC(c,PIMG.logo,bx+lp,by+lp,bw-2*lp,(bh-2*lp)*(PIMG.mark?.68:1));if(PIMG.mark)containC(c,PIMG.mark,bx+lp,by+bh*.74,bw-2*lp,bh*.18);
+  const py=H*PSPEC.front.palBar.y,ph=H*PSPEC.front.palBar.h;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);c.strokeStyle='#000';c.lineWidth=.3;c.strokeRect(bx,py,bw,ph);c.fillStyle='#000';c.font=`700 ${ph*.72}px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bw/2,py+ph/2+.15);
+  c.fillStyle='#000';c.fillRect(-BL.l,band,W+BL.l+BL.r,H-band+BL.b);
+  // console wordmark: right-aligned in the band, x 29.2 to W-3.8
+  const mx=PSPEC.front.wordmark.left,mw=Math.max(1,W-PSPEC.front.wordmark.right-mx),my=band+(H-band)*.12,mh=(H-band)*.76;
+  if(PIMG.mark){const im=PIMG.mark,s=Math.min(mw/im.width,mh/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,mx+mw-dw,my+(mh-dh)/2,dw,dh)}
+  else if(prev){c.save();c.strokeStyle='rgba(255,255,255,.4)';c.setLineDash([1.2,1]);c.lineWidth=.3;c.strokeRect(mx,my,mw,mh);c.restore()}
+  c.fillStyle='#c8c8c8';c.font=`400 1.8px ${SMF}`;c.textAlign='left';c.textBaseline='alphabetic';c.fillText('Instruction manual',W*.03,H-6.2);c.fillText('Fan-made reproduction',W*.03,H-4)}

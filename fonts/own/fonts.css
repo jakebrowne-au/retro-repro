@@ -1,0 +1,6 @@
+/* Fonts you own go here, and they load before the open fallbacks.
+   Drop the font files in this folder (they are gitignored) and declare them, for example:
+
+   @font-face{font-family:'Franklin Gothic';font-weight:700;src:url(./FranklinGothic-Demi.woff2) format('woff2')}
+
+   Then type the exact family name into "Spine and title font" or "Small print font" in the cover builder. */

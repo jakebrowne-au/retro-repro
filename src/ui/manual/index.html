@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<title>PS1 Manual Maker</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="/fonts/own/fonts.css">
+<link rel="stylesheet" href="/fonts/manual.css">
+<style>
+/* VOICE everyday hobby tool, the companion to the cover builder
+   IDEA a print shop cutting mat with the booklet's pages laid out in reading order
+   PICTURE the open page drawn large, with the whole booklet as spreads beside it
+   COLOUR mat green ground, white paper panels, registration magenta for actions
+   TYPE Barlow Condensed + Barlow for the tool; Libre Franklin heads, Archivo body and Lilita One for the typeset cover title on the pages
+   LAYOUT laptop: editor left 380px, page and spreads right; phone: title, page, editor, spreads */
+:root{color-scheme:light dark;--mat:light-dark(#2c5a49,#14322a);--grid:light-dark(rgba(255,255,255,.10),rgba(255,255,255,.07));--paper:light-dark(#ffffff,#1a211e);--ink:light-dark(#16201b,#e9eee9);--muted:light-dark(#5b6a62,#9fb0a7);--line:light-dark(#d5ddd8,#33403a);--acc:#e6007e;--field:light-dark(#f6f8f6,#121815)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--mat);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1360px;margin:0 auto;padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));display:grid;gap:20px;grid-template-areas:"head" "stage" "panel" "book"}
+header{grid-area:head;color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between}
+h1{font:800 clamp(34px,4.4vw,50px)/1.05 "Barlow Condensed",sans-serif;margin:0}
+header p{margin:0;max-width:560px;color:rgba(255,255,255,.82)}
+.stage{grid-area:stage;display:grid;gap:10px;justify-items:center}
+.stage canvas{width:min(100%,560px);display:block;box-shadow:0 1px 0 rgba(0,0,0,.25),0 8px 22px rgba(0,0,0,.28)}
+.nav{display:flex;gap:10px;align-items:center;color:#fff;flex-wrap:wrap;justify-content:center}
+.nav button{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.3)}
+#warn{color:#ffd0e6;font-size:14px;min-height:21px;margin:0;text-align:center}
+.book{grid-area:book;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.spread{display:flex;gap:2px;justify-content:center;align-items:start}
+.spread canvas{width:72px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.3);outline-offset:2px}
+.spread canvas.on{outline:3px solid var(--acc)}
+.spread span{display:block}
+.panel{grid-area:panel;background:var(--paper);border-radius:10px;padding:18px;display:grid;gap:18px;align-content:start}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 0;display:grid;gap:10px}
+fieldset:first-of-type{border-top:0;padding-top:0}
+legend{font:800 20px/1 "Barlow Condensed",sans-serif;padding:0 0 4px}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted);font-weight:500}
+input[type=text],textarea,select{font:16px/1.4 Barlow,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%}
+textarea{resize:vertical;min-height:110px}
+input[type=color]{height:44px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--field)}
+input[type=file]{font-size:14px;color:var(--ink)}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.check{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px}
+.check input{width:18px;height:18px;accent-color:var(--acc)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--muted)}
+button:active{transform:translateY(1px)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.55;cursor:wait}
+.note{font-size:14px;color:var(--muted);margin:0}
+@media(min-width:960px){.wrap{grid-template-columns:380px minmax(0,1fr);grid-template-areas:"head head" "panel stage" "panel book";grid-template-rows:auto auto 1fr;align-items:start}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>PS1 Manual Maker</h1>
+    <p><a href="/" style="color:inherit">Studio home</a> · Write and lay out a PAL-style instruction booklet, draft it with AI from your notes, and print it ready to fold and staple.</p>
+  </header>
+
+  <section class="stage" aria-label="Page preview">
+    <div class="nav"><button type="button" id="prev">Previous</button><span id="pgLbl">Page 1</span><button type="button" id="next">Next</button></div>
+    <canvas id="page"></canvas>
+    <p id="warn"></p>
+  </section>
+
+  <section class="book" id="book" aria-label="Booklet in reading order"></section>
+
+  <form class="panel" id="f" autocomplete="off">
+    <fieldset>
+      <legend>This page</legend>
+      <div class="duo">
+        <label>Layout<select id="pType"><option value="cover">Front cover</option><option value="warning">Health warning</option><option value="contents">Contents</option><option value="text">Text</option><option value="controls">Controls diagram</option><option value="entries">Entries (weapons, items, characters)</option><option value="credits">Credits</option><option value="notes">Notes</option><option value="back">Back cover</option></select></label>
+        <label>Heading<input type="text" id="pTitle"></label>
+      </div>
+      <label id="bodyL">Text (a blank line starts a new paragraph)<textarea id="pBody"></textarea></label>
+      <label id="itemsL">Entries, one per line as Name | description<textarea id="pItems"></textarea></label>
+      <div id="picL" style="display:grid;gap:10px">
+        <div class="duo">
+          <label>Page picture<input type="file" id="pImg" accept="image/*"></label>
+          <label>Picture position<select id="pImgPos"><option value="bottom">Bottom</option><option value="top">Top</option></select></label>
+        </div>
+        <label>Sidebar pictures (up to 3, replaces the page picture)<input type="file" id="pImgs" accept="image/*" multiple></label>
+        <label>Picture caption (separate captions for several pictures with |)<input type="text" id="pCaption"></label>
+        <div class="duo"><label class="check"><input type="checkbox" id="pDrop"> Drop cap</label><label class="check"><input type="checkbox" id="pBul"> Bulleted</label></div>
+      </div>
+      <label id="itemImgL">Entry pictures, in entry order<input type="file" id="pItemImgs" accept="image/*" multiple></label>
+      <div class="btns"><button type="button" id="addPg">Add page after</button><button type="button" id="upPg">Move earlier</button><button type="button" id="downPg">Move later</button><button type="button" id="delPg">Delete page</button></div>
+      <div id="aiPage" hidden style="display:grid;gap:10px">
+        <label>Ask AI to rewrite this page<input type="text" id="pAsk" placeholder="e.g. shorter, more playful, add a tip about bosses"></label>
+        <div class="btns"><button type="button" id="aiOne">Rewrite with AI</button></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Booklet</legend>
+      <label>Game title<input type="text" id="title"></label>
+      <div class="trio">
+        <label>Main colour<input type="color" id="accent"></label>
+        <label>Second colour<input type="color" id="accent2"></label>
+        <label>Serial<input type="text" id="serial"></label>
+        <label>Page W mm<input type="text" inputmode="decimal" id="pw"></label>
+        <label>Page H mm<input type="text" inputmode="decimal" id="ph"></label>
+        <label class="check" style="align-self:end"><input type="checkbox" id="trim"> Check trim</label>
+      </div>
+      <label>Cover art<input type="file" id="coverFile" accept="image/*"></label>
+      <div class="duo">
+        <label>Console logo (your own PNG)<input type="file" id="logoFile" accept="image/*"></label>
+        <label>Console wordmark (your own PNG)<input type="file" id="markFile" accept="image/*"></label>
+      </div>
+    </fieldset>
+    <fieldset id="aiAll" hidden>
+      <legend>Draft with AI</legend>
+      <label>Reference notes (paste a wiki page, FAQ or your own notes)<textarea id="notes" style="min-height:140px"></textarea></label>
+      <div class="btns"><button type="button" class="go" id="aiDraft">Draft the whole manual</button></div>
+      <p class="note">Keeps the cover, warning, contents, credits, notes and back cover, and rewrites the pages in between in fresh manual-style copy.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Export</legend>
+      <div class="btns"><button type="button" class="go" id="expPrint">Print PDF (folded booklet)</button><button type="button" id="expRead">Reading PDF</button></div>
+      <p class="note" id="status">The print PDF puts two pages per A4 sheet in folding order, with 3 mm bleed and crop marks. Print double-sided, flip on the short edge, at 100%, then fold, staple and trim.</p>
+      <div class="btns"><button type="button" id="expJson">Export settings (JSON)</button><button type="button" id="impJson">Import settings (JSON)</button><input type="file" id="impFile" accept=".json,application/json" hidden></div>
+      <div class="btns" id="gameRow" hidden><label>Game folder<select id="gameSel"></select></label><button type="button" id="gameOpen">Open game</button><button type="button" id="gameSave">Save to game folder</button></div>
+      <div class="btns"><button type="button" id="reset">Load Harmful Park example</button></div>
+    </fieldset>
+  </form>
+</div>
+
+<script type="module" src="./main.js"></script>
+</html>
