@@ -52,3 +52,8 @@ page, all original artwork from generic shapes:
 Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
 `assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
 `cover.wmRight` (mm) overrides how far the front band wordmark sits from the right trim (spec default 3.8).
+
+Picnic scenes drawn from the game rather than invented: `arsenal` (the four weapons on plates), `attacks` (their
+Specials) and `chain` (rising gem values and the 50,000 snowman). A page can also set `capture` (what to grab, such as
+"a bonus illustration"); the image `manual.pages["<id>:art"]` then prints as a taped photo in the scene's place, and
+the preview shows a labelled gap until it is supplied.
