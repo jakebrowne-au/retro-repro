@@ -103,6 +103,24 @@ Extras per page:
 screenshots (`cover.arkShotW`, its share of the panel width) beside the character cut-out, and the blurb in a granite
 window with white text.
 
+## Blueprint theme (Gradius Gaiden)
+`manual.theme: "blueprint"` (`src/render/manual/blueprint.js`) follows the game's own inlay: pale drafting paper on
+2.5 mm and 10 mm blue grids, a black grid title band with the page title in neon Share Tech Mono and a strip of six
+power-meter cells, a black grid foot, and the folio in a lit orange meter cell. The fonts are Share Tech and Share Tech
+Mono (OFL), loaded from `fonts/themes.css`. Extras per page:
+- `ship`: a black panel with the fighter's wireframe (`wire`, an image key), `shipName`, `role`, and its own meter
+  (`gauge`, letters, and `gaugeNames`); `panelH` sets its height. The page's entries sit below it.
+- `scene: "meter"`: the power meter (`meter`, `gaugeNames`, `meterNote`), with `meterEdit` and `editNote` for a
+  Gauge Edit row underneath.
+- `icons`: `cell:X` (a meter cell lettered X), `num:N`, `shield`, `force`, `guard`, `limit`, `capsule`, `blue`, or
+  `img:<key>`. `<id>:p1` to `p3` with `printCaps` and `footPrints`, as in the quest theme.
+
+`cover.backStyle: "blueprint"` on the PS1 PAL back puts the tagline in a neon grid bar, `cover.bpShots` (default 3)
+neon-framed screenshots with `shotCaps`, the blurb in a black grid window, a row of fighters (`cover.fighters`, drawn
+from the shot images after the screenshots) and the power meter (`cover.meter`, with `cover.meterLit` cells lit).
+On the disc, `cover.discFpub: false` leaves out the publisher's mark at the top, and `cover.discFootY` (mm) moves the
+foot line.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
