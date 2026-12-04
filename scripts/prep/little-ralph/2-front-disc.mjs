@@ -52,7 +52,10 @@ const out=await p.evaluate(async ({F,L,LF})=>{
    for(let it=0;it<60;it++){for(let y=376;y<440;y++)for(let X=276;X<1196;X++){const i=y*W+X;if(!er[i])continue;let s=[0,0,0],n=0;for(const j of [i-1,i+1,i-W,i+W]){if(!er[j]||it>0){s[0]+=cd[j*4];s[1]+=cd[j*4+1];s[2]+=cd[j*4+2];n++}}if(n){cd[i*4]=s[0]/n;cd[i*4+1]=s[1]/n;cd[i*4+2]=s[2]/n}}}
    cx.putImageData(ci,0,0)}
   dx.drawImage(clean,0,0,W,H,(1400-W*1400/H)/2,0,W*1400/H,1400);
-  dx.fillStyle='#16110e';dx.fillRect(1170,1160,230,240);
+  // cover the Japanese PS mark in the corner with the art beside it, mirrored, under a soft vertical fade
+  {const m=document.createElement('canvas');m.width=260;m.height=260;const mx=m.getContext('2d');mx.translate(260,0);mx.scale(-1,1);mx.drawImage(dc,880,1140,260,260,0,0,260,260);
+   mx.setTransform(1,0,0,1,0,0);mx.globalCompositeOperation='destination-in';const g=mx.createLinearGradient(0,0,60,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');mx.fillStyle=g;mx.fillRect(0,0,260,260);
+   dx.drawImage(m,1140,1140)}
   const lgF=await load(LF);const fw=1000,fh=fw*lgF.height/lgF.width;dx.drawImage(lgF,(1400-fw)/2,150,fw,fh);
   const di=dx.getImageData(0,0,1400,1400),dd=di.data;const lo=[34,31,30],hi=[236,231,222];
   for(let i=0;i<1400*1400;i++){let l=(.3*dd[i*4]+.59*dd[i*4+1]+.11*dd[i*4+2])/255;l=Math.pow(l,.85);for(let k=0;k<3;k++)dd[i*4+k]=lo[k]+(hi[k]-lo[k])*l}
