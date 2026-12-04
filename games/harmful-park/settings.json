@@ -119,8 +119,8 @@
   "images": {
     "art": "art/front.png",
     "logo": "../../assets/logos/ps1-pal/console-logo.png",
-    "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
-    "cd": "../../assets/logos/ps1-pal/disc-logo.png",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
     "shots": [
       "art/shot-1.png",
       "art/shot-2.png",
@@ -131,7 +131,7 @@
     "manual": {
       "cover": "art/front.png",
       "logo": "../../assets/logos/ps1-pal/console-logo.png",
-      "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
       "pages": {
         "story": "art/shot-1.png",
         "story:s1": "art/shot-2.png",
@@ -140,6 +140,8 @@
     },
     "ch": "art/character.png",
     "tlogo": "art/title-logo.png",
-    "discArt": "art/disc-art.png"
+    "discArt": "art/disc-art.png",
+    "pub": "art/publisher-sky-think-lowres.png",
+    "discPub": "art/publisher-sky-think-white.png"
   }
 }

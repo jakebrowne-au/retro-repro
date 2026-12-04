@@ -18,7 +18,7 @@ const PRESETS={pal:PLATFORMS['ps1-pal'].spec.case,jewel:PLATFORMS['ps1-jewel'].s
 let PLATFORM='ps1-pal',GAME=null;
 let S={...EX};
 try{const saved=JSON.parse(localStorage.getItem('ps1cb5')||'null');if(saved)S={...EX,...saved};else{const old=JSON.parse(localStorage.getItem('ps1cb4')||'null');if(old)S=migHub({...EX,...old})}}catch(e){}
-const IMG={ch:null,chK:null,tlK:null,cd:null,discArt:null,art:null,logo:null,mark:null,bg:null,tlogo:null,panel:null,pub:null,fpub:null,shots:[],badges:[],flags:[]};
+const IMG={ch:null,chK:null,tlK:null,cd:null,discArt:null,art:null,logo:null,mark:null,bg:null,tlogo:null,panel:null,pub:null,fpub:null,discPub:null,shots:[],badges:[],flags:[]};
 const $=id=>document.getElementById(id);
 const keys=Object.keys(EX);
 

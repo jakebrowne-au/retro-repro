@@ -42,7 +42,7 @@ export function drawDisc(c,k,b,prev){
   c.fillStyle=ink;c.font=`700 1.8px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(String(S.serial).replace(/\s+/,'-')+' #',bx+bs/2,41.2);c.fillStyle='#000';c.fillRect(bx,by,bs,bs);logoBox(c,bx,by,bs,bs,prev);
   c.fillStyle='#fff';c.fillRect(bx,63.5,bs,2.2);c.strokeStyle='#000';c.lineWidth=.25;c.strokeRect(bx,63.5,bs,2.2);c.fillStyle='#000';c.font=`700 1.6px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bs/2,64.7);
   if(IMG.cd)containC(c,IMG.cd,17.6,71.5,13,6.2);else if(prev)dashed(c,17.6,71.5,13,6.2,'disc logo');
-  if(IMG.pub)containC(c,IMG.pub,78.5,44.2,17,4.8);else if(prev)dashed(c,78.5,44.2,17,4.8,'developer');
+  if((IMG.discPub||IMG.pub))containC(c,IMG.discPub||IMG.pub,78.5,44.2,17,4.8);else if(prev)dashed(c,78.5,44.2,17,4.8,'developer');
   if(IMG.fpub)containC(c,IMG.fpub,76,78.5,12.5,16.5);else if(prev)dashed(c,76,78.5,12.5,16.5,'publisher');
   c.fillStyle=ink;c.font=`500 1.5px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(S.pub+' · '+S.repro,59,97.4);
   if(S.ring)ringText(c,String(S.legal).replace(/\s*\n\s*/g,' ')+'  '+S.repro,P.disc.ringTextR,1.35,SMF(),ink);
