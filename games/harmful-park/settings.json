@@ -16,11 +16,17 @@
     "foot": "Fan-made reproduction",
     "legal": "Harmful Park © 1997 Sky Think System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.",
     "warn": "REPRODUCTION\nFan-made cover. Not an official release – please do not resell it as an original.",
-    "disc_style": "colour",
+    "disc_style": "art",
     "discCol": "#4a2c20",
     "discInk": "light",
     "backBg": "gingham",
-    "blurb": "An all-out battle breaks loose across Harmful Park – the most gigantic amusement park ever built! Smash the wacky enemy robots and rescue the hostages they’ve taken.\n\nA comical side-scrolling shoot ’em up the whole family can enjoy.\n\nStorm the giant theme park turned fortress of evil! Switch between four kinds of weapons and slip past every trap and gimmick.\n\nGiant weapons just keep coming. When things get hairy, let rip with a Special Attack!"
+    "blurb": "An all-out battle breaks loose across Harmful Park – the most gigantic amusement park ever built! Smash the wacky robots, rescue their hostages and enjoy a comical shoot ’em up the whole family can play.\n\nSwitch between four kinds of weapons, slip past every trap and gimmick, and when things get hairy, let rip with a Special Attack!",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "chS": 0.4,
+    "chX": 0.72,
+    "chY": 0.7
   },
   "manual": {
     "title": "Harmful Park",
@@ -122,6 +128,9 @@
       "logo": "../../assets/logos/ps1-pal/console-logo.png",
       "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
       "pages": {}
-    }
+    },
+    "ch": "art/character.png",
+    "tlogo": "art/title-logo.png",
+    "discArt": "art/disc-art.png"
   }
 }
