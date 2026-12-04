@@ -1,0 +1,222 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Night Raid",
+    "serial": "SLPM 87048"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "NIGHT RAID",
+    "tag": "Wings with a will of their own",
+    "pub": "Takumi",
+    "cat": "",
+    "feat": "1 Player\nMemory Card 1 Block\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "Night Raid © 2002 Takumi Corporation. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Night Raid was released only in Japan: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "dark",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "AD 3309. The machines have won. Mankind is gone, and from the South Pole the mother computer Batinbo is turning the green Earth into a planet of machines. But in the desert once called Asia, one program has woken: Vector, left behind by mankind to bring it back to life.\n\nBreak into Batinbo through six stages of machinery and nightmare. Fire your ship’s own wings with the Hug Launcher and they hunt the enemy down by themselves, blast after blast, while your ship stays untouchable. Catch the falling score items to drive the thermometer up – or let them fall, and chase a score below zero. The arcade favourite from the makers of Giga Wing, with a new Score Attack mode.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Cross fires the Hug Launcher|It goes after the enemy by itself|Chain blasts wipe out the enemy|Invincible when the chain ends",
+    "reproBadge": true,
+    "backStyle": "raid",
+    "menu": "",
+    "fpubPlate": false,
+    "waveSteps": "Fill the gauge|Launch the wings|Chain the blasts",
+    "waveNote": "Hug Launcher"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss2.jpg",
+      "art/psxdc/ss9.jpg",
+      "art/psxdc/ss7.jpg",
+      "art/psxdc/ss12.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "theme:nebula": "art/nebula.png",
+        "cover:fpub": "art/takumi.png",
+        "story:p1": "art/psxdc/ss1.jpg",
+        "getting-started:p1": "art/launchbox/title.jpg",
+        "stages:p1": "art/psxdc/ss3.jpg",
+        "stages:p2": "art/psxdc/ss6.jpg",
+        "stages:p3": "art/psxdc/ss11.jpg",
+        "tips:p1": "art/psxdc/ss13.jpg",
+        "tips:p2": "art/psxdc/ss10.jpg",
+        "history:p1": "art/psxdc/F-ALL.jpg",
+        "history:p2": "art/psxdc/D-ALL.jpg",
+        "back:art": "art/launchbox/clear-logo.png",
+        "thermometer:p1": "art/psxdc/ss5.jpg"
+      }
+    },
+    "tlogo": "art/launchbox/clear-logo.png",
+    "bg": "art/nebula.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "art/takumi.png",
+    "pub": "art/takumi.png",
+    "discPub": "art/takumi.png"
+  },
+  "manual": {
+    "title": "Night Raid",
+    "accent": "#c4203c",
+    "accent2": "#2a0c18",
+    "theme": "raid",
+    "serial": "SLPM 87048",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Night Raid",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "AD 3309",
+        "id": "story",
+        "body": "AD 3309. Mankind lives under the rule of its computers.\n\nFrom Batinbo, the mother computer at the South Pole, the machines are turning the green planet into a planet of machines. Mankind has lost its war against them and been wiped out, and it seems that no living thing is left anywhere on Earth.\n\nBut mankind’s war is not over.\n\nEighty-seven years after the great war, in the desert that was once called Asia, a single computer starts a program. It is Vector, the life program that mankind left behind as it died. Its last mission is to bring mankind back – and without a sound, Vector slips inside Batinbo…",
+        "printCaps": "From the opening",
+        "dropcap": false
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Modes",
+        "id": "getting-started",
+        "body": "Insert the disc, close the disc cover and switch the console on. At the title screen, choose a mode.\n\nArcade is the arcade game, six stages long, for one player. The arcade game’s two-player mode is not in this version.\n\nScore Attack is new to this version. Play for score and chase three records: the highest score, the lowest score and the score nearest zero.\n\nHigh scores and settings are saved to a memory card with 1 free block. Night Raid works with the standard controller and the analogue controller, and vibrates with a DUALSHOCK.",
+        "printCaps": "The title screen"
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Hold, tap, launch",
+        "id": "controls",
+        "items": "D-pad | Move your ship (or the left stick)\nSquare | Shot\nCross | Hug Launcher\nCircle | Bomb",
+        "body": "Hold Square for automatic fire. Once your shot is at level 3 or higher, tapping Square quickly makes it stronger. After a Hug Launcher has hit, tap Cross to keep its chain going."
+      },
+      {
+        "type": "text",
+        "title": "Hug Launcher",
+        "sub": "Wings with a will",
+        "id": "hug-launcher",
+        "scene": "wave",
+        "waveNote": "WAVE gauge",
+        "waveSteps": "Fill|Launch|Chain",
+        "body": "When the WAVE gauge at the foot of the screen is full, press Cross. Your ship’s wings break away and fly at the enemies ahead, wiping out their bullets as they go. The wings home in on enemies by themselves, and every enemy they hit turns into score items.\n\nThe Hug Launcher only protects you once it connects. While the wings are hitting enemies your ship is invincible, and it stays so as the chain ends. Launch at empty space and you have no such cover: it is no last-moment escape.\n\nThe WAVE gauge fills again with time, and faster while you work the D-pad."
+      },
+      {
+        "type": "entries",
+        "title": "Chain blasts",
+        "sub": "Renbaku",
+        "id": "chains",
+        "icons": "wing|chain|enemy|item|gauge",
+        "items": "Launch | With the WAVE gauge full, press Cross. The wings go for the enemies ahead.\nChain | While the wings are on an enemy, tap Cross quickly to send them on to the next, and the next. Steer with the D-pad as you tap for longer chains.\nKeep it going | The chain carries on while there are enemies near the last one hit, and every hit makes the launch last longer.\nBonus | Each launch scores a bonus for the number of hits in its chain.\nRecharge | When the chain ends the wings return. The WAVE gauge refills over time."
+      },
+      {
+        "type": "text",
+        "title": "Score thermometer",
+        "sub": "Multiplier",
+        "id": "thermometer",
+        "scene": "thermo",
+        "thermoNote": "Score thermometer",
+        "thermoUp": "+4 for each item caught",
+        "thermoDown": "−5 for each item missed",
+        "body": "Destroyed enemies drop small score items. The thermometer at the left of the screen is your score multiplier: every point you score is multiplied by it.\n\nEach item you catch raises the thermometer by 4, and each item that slips off the screen lowers it by 5. Left alone it drifts slowly back towards zero. It runs from +100 down to −100 – and below zero, every enemy you destroy takes points away. In Night Raid your score can fall below zero.",
+        "printCaps": "The thermometer, far left"
+      },
+      {
+        "type": "entries",
+        "title": "Three ways to score",
+        "sub": "Plus · Minus · Near Zero",
+        "id": "scoring",
+        "icons": "plus|minus|zero",
+        "items": "Plus | The usual race. Catch everything, keep the thermometer high, and the highest score wins.\nMinus | Let the items fall, sink the thermometer below zero and dig as deep as you dare. The lowest score wins.\nNear Zero | Play the whole game and finish with a score as close to zero as you can manage."
+      },
+      {
+        "type": "entries",
+        "title": "Items",
+        "sub": "Pick-ups",
+        "id": "items",
+        "icons": "power|bomb|item|num:?",
+        "items": "Power-up | Raises your shot one level, up to four. At the top level your shot spreads.\nBomb | One more bomb in stock. A bomb clears the screen.\nScore item | Dropped by destroyed enemies, and by every enemy the Hug Launcher hits. Catch them to raise the thermometer.\nHidden items | Besides these, a few hidden items wait to be found."
+      },
+      {
+        "type": "text",
+        "title": "Six stages",
+        "sub": "Inside Batinbo",
+        "id": "stages",
+        "body": "The way to Batinbo’s heart is six stages long. You fly through corridors of machinery lit red, caverns overgrown with something that was once alive, fields of crystal, works of turning gears and a fortress of moving blocks, with a guardian waiting at the end of each.\n\nThe sixth stage is the last guardian alone.",
+        "printCaps": "Machine corridors|Overgrown caverns|The gear works"
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Survival",
+        "id": "tips",
+        "bullets": true,
+        "body": "The Hug Launcher only protects you once it hits. Launch it at enemies, never as a last-moment escape.\n\nThe wings wipe out the bullets ahead of them, so a launch into a thick spray of bullets clears the way.\n\nEvery item that falls off the screen costs 5 on the thermometer. Stay where you can catch the drops, or the multiplier will sink.\n\nEach extra hit lengthens the launch: keep tapping Cross while there are enemies about.\n\nPlayers of the arcade game found that in the top left corner of the screen most enemies stop firing. Whether you use it is up to you.",
+        "printCaps": "A fortress of blocks|A guardian"
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "body": "Night Raid was made by Takumi Corporation, a small Tokyo studio. It was Takumi’s fourth shooting game, after Giga Wing, Mars Matrix and Giga Wing 2, and like them it pairs an unusual scoring system with a move that is attack and defence at once.\n\nIt reached arcades in 2001 on Taito’s G-NET hardware, with Taito as publisher. The PlayStation version followed in Japan on 10 October 2002. It added Score Attack mode and a new rendered opening, but left out the arcade game’s two-player mode. It never left Japan; this edition imagines the PAL release it never had.",
+        "printCaps": "The Japanese cover|The Japanese disc"
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "Hug Launcher. ハグランチャー, hagu ranchā: English words written in katakana. The wings ‘hug’ an enemy before moving on to the next. Some players write it Hagu Launcher.\n\nChain blasts. 連爆, renbaku, ‘linked blasts’: the run of explosions the wings set off. The Japanese back cover’s battle cry is 連爆せよ!, ‘Chain them!’\n\nBatinbo and Vector. バティンボ and ベクタ, the mother computer and the life program of the story. Neither has an official English spelling; ours are the ones English-speaking players have used. ベクタ is closer to ‘Vecta’, but Vector is surely what was meant.\n\nWAVE. The gauge is labelled in English on the screen, so it keeps its name here."
+      },
+      {
+        "type": "back",
+        "title": "Night Raid",
+        "id": "back",
+        "line": "But mankind’s war is not over.",
+        "body": "Night Raid © 2002 Takumi Corporation. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Night Raid was released only in Japan: this is an imagined PAL edition."
+      }
+    ]
+  }
+}
