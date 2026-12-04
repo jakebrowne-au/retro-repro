@@ -1,0 +1,38 @@
+# Architecture
+
+```
+legacy/                 the two original prototypes, untouched; the visual tests compare against them
+platforms/<id>/         everything console-specific: spec.js (measurements in mm) and the frame renderers
+  ps1-pal/              back.js (back inlay and spines), front.js, disc.js, manual.js (manual cover), index.js
+  ps1-jewel/            the PAL frames on a jewel case size
+src/platforms.js        registry: id → { spec, frames, manual }, plus resolveSpec(id, overrides)
+src/render/             shared drawing code: text, colour, patterns, barcode, images, icons
+  cover/  manual/       renderer state (bound before drawing) and shared pieces
+  export/               png300 (pHYs), the A4 sheet, manual PDFs (jsPDF), layered PSD (ag-psd)
+src/schema/             defaults and migrate(): prototype exports (ps1-cover v1–2, manual) → schema 3
+src/ui/                 the cover and manual editors (Vite pages), downloads, AI client, game folders
+src/server/             Vite dev-server endpoints: /api/ai (Anthropic API, key from .env) and /api/games
+src/headless/           the same renderers without UI, driven by Playwright for the CLI
+scripts/                build-game, audit, lint-copy, new-platform, measure
+games/<slug>/           settings.json (schema 3, names its platform), sources.md, style.json, art/ (untracked)
+assets/logos/<id>/      your own logo files (untracked)
+fonts/                  open fonts bundled; fonts/own/ for fonts you own (untracked)
+tests/                  harness (same clicks on legacy and new), compare, visual.test.js
+```
+
+## How rendering works
+Renderers are the prototype code moved verbatim. They read module-level state (`S`, `IMG`, `P` for the spec) that
+the editor or headless page binds just before each draw, so the bodies didn’t need rewriting. Every measured value
+comes from `platforms/<id>/spec.js`; some are ratios because the prototypes computed them that way, and the comments
+give the mm they produce.
+
+## Settings file (schema 3)
+`{ schema: 3, platform, specOverrides, game: { title, serial }, cover: {…}, manual: { …, pages }, images: {…} }`.
+`specOverrides` deep-merges over the platform spec for one game. `images` maps slots to files under
+`games/<slug>/art/` or `assets/logos/`. Old exports from the prototypes load through `migrate()`.
+
+## Tests
+`npm test` renders goldens from `legacy/` on first run (rendering differs slightly between machines, so goldens are
+per machine and not committed), then drives the refactored editors through the same scenarios and compares every
+export pixel for pixel, plus the CLI build output. `npm run test:golden` rebuilds the goldens after a Chromium or
+font update.

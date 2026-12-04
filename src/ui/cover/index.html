@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en-GB">
+<title>PS1 Cover Builder</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="/fonts/own/fonts.css">
+<link rel="stylesheet" href="/fonts/cover.css">
+<style>
+/* VOICE everyday hobby tool, a print shop at home
+   IDEA a cutting mat on the desk with the proofs laid out at true proportion
+   PICTURE the live inlay, front booklet and disc label, redrawn as you type
+   COLOUR mat green ground, white paper panel, black covers, registration magenta for actions
+   TYPE Barlow Condensed (PAL spine lettering) + Barlow
+   LAYOUT laptop: controls left 380px, proofs right; phone: title, proofs, controls */
+:root{color-scheme:light dark;--mat:light-dark(#2c5a49,#14322a);--grid:light-dark(rgba(255,255,255,.10),rgba(255,255,255,.07));--paper:light-dark(#ffffff,#1a211e);--ink:light-dark(#16201b,#e9eee9);--muted:light-dark(#5b6a62,#9fb0a7);--line:light-dark(#d5ddd8,#33403a);--acc:#e6007e;--field:light-dark(#f6f8f6,#121815)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--mat);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1360px;margin:0 auto;padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));display:grid;gap:20px;grid-template-areas:"head" "stage" "panel"}
+header{grid-area:head;color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between}
+h1{font:800 clamp(34px,4.4vw,50px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+header p{margin:0;max-width:560px;color:rgba(255,255,255,.82)}
+.stage{grid-area:stage;display:grid;gap:18px}
+.proof{display:grid;gap:6px}
+.proof span{color:rgba(255,255,255,.85);font-size:14px}
+.proof canvas{width:100%;display:block;border-radius:2px;box-shadow:0 1px 0 rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.25)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.disc canvas{box-shadow:none;border-radius:50%}
+#front.drag{outline:3px dashed var(--acc);outline-offset:4px}
+.panel{grid-area:panel;background:var(--paper);border-radius:10px;padding:18px;display:grid;gap:18px;align-content:start}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 0;display:grid;gap:10px}
+fieldset:first-of-type{border-top:0;padding-top:0}
+legend{font:800 20px/1 "Barlow Condensed",sans-serif;padding:0 0 4px}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted);font-weight:500}
+input[type=text],textarea,select{font:16px/1.4 Barlow,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%}
+textarea{resize:vertical;min-height:96px}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+input[type=file]{font-size:14px;color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.btnlike{display:inline-flex;align-items:center;font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+#layerList button{min-height:36px;font-size:14px}
+.check{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px}
+.check input{width:18px;height:18px;accent-color:var(--acc)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--muted)}
+button:active{transform:translateY(1px)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.55;cursor:wait}
+.note{font-size:14px;color:var(--muted);margin:0}
+#status{min-height:21px}
+@media(min-width:960px){.wrap{grid-template-columns:380px minmax(0,1fr);grid-template-areas:"head head" "panel stage";align-items:start}.stage{position:sticky;top:16px}}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.disc{max-width:320px;justify-self:center;width:100%}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>PS1 Cover Builder</h1>
+    <p><a href="/" style="color:inherit">Studio home</a> · PAL-style inserts for your own repro and translation projects. Exports 300 dpi PNGs that open at true size in Photoshop.</p>
+  </header>
+
+  <section class="stage" aria-label="Live proofs">
+    <div class="proof"><span id="backLbl">Back inlay</span><canvas id="back"></canvas></div>
+    <div class="row">
+      <div class="proof"><span id="frontLbl">Front booklet</span><canvas id="front"></canvas></div>
+      <div class="proof disc"><span>Disc label · 118 mm</span><canvas id="disc" data-w="118" data-h="118"></canvas></div>
+    </div>
+  </section>
+
+  <form class="panel" id="f" autocomplete="off">
+    <fieldset>
+      <legend>Game</legend>
+      <label>Title<input type="text" id="title"></label>
+      <label>Spine text<input type="text" id="spine"></label>
+      <label>Tagline<input type="text" id="tag"></label>
+      <label>Publisher line<input type="text" id="pub"></label>
+      <label class="check"><input type="checkbox" id="showTitle"> Print title on the front (untick if the art has a logo)</label>
+    </fieldset>
+    <fieldset>
+      <legend>Case size and type</legend>
+      <label>Preset<select id="preset"><option value="pal">PAL PS1 case (r/psx measurements)</option><option value="jewel">Standard CD jewel case</option></select></label>
+      <div class="trio">
+        <label>Front W mm<input type="text" inputmode="decimal" id="fw"></label>
+        <label>Front H mm<input type="text" inputmode="decimal" id="fh"></label>
+        <label>Spine mm<input type="text" inputmode="decimal" id="sp"></label>
+        <label>Back W mm<input type="text" inputmode="decimal" id="bw"></label>
+        <label>Back H mm<input type="text" inputmode="decimal" id="bh"></label>
+      </div>
+      <p class="note">Back width includes both spines. Measure one of your cases with a steel ruler and adjust before printing.</p>
+      <label>Spine and title font<input type="text" id="sf"></label>
+      <label>Small print font<input type="text" id="smf"></label>
+      <p class="note">Defaults are free stand-ins. If you own Franklin Gothic or Helvetica Condensed, type the exact installed name and the page uses it from your computer.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Artwork</legend>
+      <label>Front art<input type="file" id="artFile" accept="image/*"></label>
+      <div class="trio">
+        <label>Zoom<input type="range" id="zoom" min="1" max="3" step="0.01"></label>
+        <label>Left / right<input type="range" id="ax" min="-1" max="1" step="0.01"></label>
+        <label>Up / down<input type="range" id="ay" min="-1" max="1" step="0.01"></label>
+      </div>
+      <label>Console logo (your own PNG, inside the front and spine logo boxes)<input type="file" id="logoFile" accept="image/*"></label>
+      <label>Console wordmark (your own PNG; front bottom band and inside the logo boxes)<input type="file" id="markFile" accept="image/*"></label>
+      <label>Front corner logo (publisher, bottom right of the front art)<input type="file" id="fpubFile" accept="image/*"></label>
+      <label>Screenshots, up to 4 (classic layout uses 3)<input type="file" id="shotFiles" accept="image/*" multiple></label>
+      <label>Your own designed back panel (PNG/JPG, fills the middle; the frame stays standard)<input type="file" id="panelFile" accept="image/*"></label>
+      <label>Publisher logo (bottom right of the panel)<input type="file" id="pubFile" accept="image/*"></label>
+      <label>Back background (optional, else darkened front art)<input type="file" id="bgFile" accept="image/*"></label>
+      <label>Title logo for the back (optional PNG, else the title is typeset)<input type="file" id="tlogoFile" accept="image/*"></label>
+      <div class="trio"><label>Logo background<select id="tlKey"><option value="none">Keep</option><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option></select></label><label>Tolerance<input type="range" id="tlTol" min="2" max="80" step="1"></label><label>Logo size<input type="range" id="tlS" min="0.4" max="1" step="0.01"></label></div>
+      <label>Character art for the back panel (sits behind the text rows)<input type="file" id="chFile" accept="image/*"></label>
+      <div class="trio"><label>Background<select id="chKey"><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option><option value="none">Keep</option></select></label><label>Tolerance<input type="range" id="chTol" min="2" max="80" step="1"></label><label>Size<input type="range" id="chS" min="0.2" max="1.6" step="0.01"></label>
+      <label>Left / right<input type="range" id="chX" min="0" max="1" step="0.01"></label><label>Up / down<input type="range" id="chY" min="0" max="1" step="0.01"></label><label class="check" style="align-self:end"><input type="checkbox" id="chFlip"> Mirror</label></div>
+      <p class="note">Remove from edges suits gradients and keeps enclosed areas. Raise tolerance a step at a time until the background clears.</p>
+      <label>Right-column badges, top to bottom (disc logo, rating box…)<input type="file" id="badgeFiles" accept="image/*" multiple></label>
+      <label>Row icons, one per blurb paragraph (flags or your own icons)<input type="file" id="flagFiles" accept="image/*" multiple></label>
+      <div class="btns"><button type="button" id="clearImg">Clear images</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Back of box</legend>
+      <label>Back layout<select id="layout"><option value="pal">PAL frame (spines, black right column, feature boxes)</option><option value="free">Free layout (drag text and images)</option><option value="simple">Simple (blurb and screenshot grid)</option></select></label>
+      <div class="trio" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)"><label>Back background<select id="backBg"><option value="art">Art (uploaded background, else darkened front art)</option><option value="gingham">Gingham</option></select></label><label>Gingham colour<input type="color" id="ginCol" style="height:44px;width:100%"></label></div>
+      <p class="note">Gingham fills the PAL and Free layout panels with 1.8 mm checks; the right column stays black. An uploaded designed back panel still takes priority.</p>
+      <label>Blurb (a blank line starts a new row)<textarea id="blurb"></textarea></label>
+      <div class="trio">
+        <label>Serial code<input type="text" id="serial"></label>
+        <label>Catalogue no.<input type="text" id="cat"></label>
+        <label>Barcode digits<input type="text" inputmode="numeric" id="ean"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="rcBlack"> Solid black right column</label>
+      <label>Right-column small print<textarea id="legal" style="min-height:72px"></textarea></label>
+      <label>Red notice box<textarea id="warn" style="min-height:60px"></textarea></label>
+      <label>Bottom line<input type="text" id="foot"></label>
+      <label>Features, one per line<textarea id="feat" style="min-height:72px"></textarea></label>
+      <div class="btns" id="aiRow" hidden><button type="button" id="ai">Write back text with AI</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Free layout</legend>
+      <p class="note">Set Back layout to Free layout, then drag layers on the back preview. Drag the pink corner to resize. Arrow keys nudge, Delete removes.</p>
+      <div class="btns"><button type="button" id="addText">Add text</button><label class="btnlike">Add images<input type="file" id="addImg" accept="image/*" multiple hidden></label><button type="button" id="seed">Start from my text</button></div>
+      <div id="layerList" class="btns"></div>
+      <div id="props" hidden style="display:grid;gap:10px">
+        <div id="pTextWrap" style="display:grid;gap:10px">
+          <label>Text<textarea id="pText" style="min-height:72px"></textarea></label>
+          <div class="trio"><label>Size<input type="range" id="pSize" min="1.5" max="16" step="0.1"></label><label>Colour<input type="color" id="pColor" style="height:44px;width:100%"></label><label>Font<select id="pFont"><option value="title">Title</option><option value="small">Small print</option></select></label>
+          <label>Align<select id="pAlign"><option value="left">Left</option><option value="center">Centre</option><option value="right">Right</option></select></label><label>Weight<select id="pBold"><option value="400">Regular</option><option value="700">Bold</option><option value="800">Heavy</option></select></label><label class="check" style="align-self:end"><input type="checkbox" id="pBox"> White box</label></div>
+        </div>
+        <div id="pImgWrap" class="trio">
+          <label>Background<select id="pKey"><option value="none">Keep</option><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option></select></label><label>Tolerance<input type="range" id="pTol" min="2" max="80" step="1"></label><label class="check" style="align-self:end"><input type="checkbox" id="pFlip"> Mirror</label>
+        </div>
+        <div class="btns"><button type="button" id="pUp">Bring forward</button><button type="button" id="pDown">Send back</button><button type="button" id="pDel">Delete</button></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Disc and print</legend>
+      <label>Disc style<select id="disc_style"><option value="art">Front art</option><option value="black">Black, white text</option><option value="silver">Silver-top (unprinted areas stay clear)</option><option value="colour">Solid colour</option></select></label>
+      <label>Disc colour (for Solid colour)<input type="color" id="discCol" style="height:44px;width:100%"></label>
+      <label>Disc art (optional, else the front art)<input type="file" id="discArtFile" accept="image/*"></label>
+      <label>Disc logo (your own PNG, under the PAL bar)<input type="file" id="cdFile" accept="image/*"></label>
+      <div class="trio"><label>Disc text<select id="discInk"><option value="auto">Auto</option><option value="dark">Black</option><option value="light">White</option></select></label><label>Hub diameter mm<input type="text" inputmode="decimal" id="hub"></label></div>
+      <label class="check"><input type="checkbox" id="ring"> Small-print ring around the disc edge</label>
+      <label class="check"><input type="checkbox" id="discRing"> Black ring around the hub</label>
+      <label class="check"><input type="checkbox" id="discTitle"> Print the title on the disc</label>
+      <label class="check"><input type="checkbox" id="bleed"> Add 3 mm bleed to the front and back PNGs (the A4 sheet always has it)</label>
+      <label>Repro mark<input type="text" id="repro"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Export</legend>
+      <div class="btns" id="exp">
+        <button type="button" class="go" data-x="sheet">A4 print sheet</button>
+        <button type="button" data-x="back">Back PNG</button>
+        <button type="button" data-x="front">Front PNG</button>
+        <button type="button" data-x="disc">Disc PNG</button>
+        <button type="button" data-x="back-psd">Back PSD (layers)</button>
+        <button type="button" data-x="front-psd">Front PSD (layers)</button>
+      </div>
+      <p class="note" id="status">The sheet holds the inlay and booklet with crop marks. The disc PNG is 120 mm (118 mm label plus 1 mm bleed), centred on the disc. Print it on disc label stock, or through a printer with a disc tray.</p>
+      <div class="btns" id="gameRow" hidden><label>Game folder<select id="gameSel"></select></label><button type="button" id="gameOpen">Open game</button><button type="button" id="gameSave">Save to game folder</button></div>
+      <div class="btns"><button type="button" id="reset">Load example</button><button type="button" id="loadHP">Load Harmful Park</button></div>
+      <p class="note">Example text is sample copy. Placeholder art is generated until you add your own.</p>
+      <div class="btns"><button type="button" id="expJson">Export settings (JSON)</button><label class="btnlike">Import settings (JSON)<input type="file" id="impJson" accept="application/json,.json" hidden></label></div>
+      <p class="note">Settings files hold the text, sizes and layout only. Images are not included, so re-add them after importing.</p>
+    </fieldset>
+  </form>
+</div>
+
+<script type="module" src="./main.js"></script>
+</html>

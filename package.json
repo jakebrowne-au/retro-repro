@@ -1,0 +1,37 @@
+{
+  "name": "retro-repro",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fan-made PAL-style reproduction packaging and manual studio",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:game": "node scripts/build-game.js",
+    "build:all": "node scripts/build-game.js --all",
+    "audit": "node scripts/audit.js",
+    "lint:copy": "node scripts/lint-copy.js",
+    "new:platform": "node scripts/new-platform.js",
+    "measure": "node scripts/measure.js",
+    "test": "node tests/fixtures/make-images.js && node --test --test-concurrency=1 tests/visual.test.js",
+    "test:golden": "node tests/fixtures/make-images.js && node tests/capture-golden.js"
+  },
+  "devDependencies": {
+    "jpeg-js": "^0.4.4",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.63.0",
+    "pngjs": "^7.0.0",
+    "vite": "^8.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@fontsource/archivo": "^5.3.0",
+    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/libre-franklin": "^5.3.0",
+    "@fontsource/lilita-one": "^5.3.0",
+    "@fontsource/roboto-condensed": "^5.3.0",
+    "ag-psd": "^34.2.3",
+    "jspdf": "^2.5.1"
+  }
+}

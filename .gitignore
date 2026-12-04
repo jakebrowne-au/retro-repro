@@ -1,0 +1,26 @@
+node_modules/
+dist/
+out/
+.env
+.env.*
+!.env.example
+
+# Golden captures are rendered on each machine from legacy/ (rendering differs between systems).
+tests/golden/
+tests/output/
+tests/fixtures/images/
+
+# Your own files never go in git: traced logos, owned fonts, game art and reference scans.
+assets/logos/**/*
+!assets/logos/**/
+!assets/logos/README.md
+fonts/own/*
+!fonts/own/fonts.css
+games/*/art/*
+!games/*/art/README.md
+reference/**/*.png
+reference/**/*.jpg
+reference/**/*.jpeg
+reference/**/*.tif
+reference/**/*.tiff
+.DS_Store

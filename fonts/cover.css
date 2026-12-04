@@ -1,0 +1,14 @@
+/* Open-licence fallback fonts for the cover tool (SIL OFL, from Fontsource).
+   The weights match the original prototype's Google Fonts request exactly, so renders stay pixel-identical.
+   Do not add weights here; put fonts you own in fonts/own/fonts.css instead. */
+@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:block;src:url(./open/barlow-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:block;src:url(./open/barlow-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:block;src:url(./open/barlow-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:block;src:url(./open/barlow-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:block;src:url(./open/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:500;font-display:block;src:url(./open/libre-franklin-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:600;font-display:block;src:url(./open/libre-franklin-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:700;font-display:block;src:url(./open/libre-franklin-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:800;font-display:block;src:url(./open/libre-franklin-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Condensed';font-style:normal;font-weight:400;font-display:block;src:url(./open/roboto-condensed-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto Condensed';font-style:normal;font-weight:700;font-display:block;src:url(./open/roboto-condensed-latin-700-normal.woff2) format('woff2')}

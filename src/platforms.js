@@ -1,0 +1,27 @@
+// Platform registry: settings name a platform by id, and everything console-specific comes from here.
+// `npm run new:platform -- <id>` adds a folder under platforms/ and a line below.
+import ps1Pal from '../platforms/ps1-pal/index.js';
+import ps1Jewel from '../platforms/ps1-jewel/index.js';
+
+export const PLATFORMS = {
+  'ps1-pal': ps1Pal,
+  'ps1-jewel': ps1Jewel,
+  // new:platform inserts here
+};
+
+export function getPlatform(id) {
+  const p = PLATFORMS[id];
+  if (!p) throw new Error(`Unknown platform "${id}". Known: ${Object.keys(PLATFORMS).join(', ')}`);
+  return p;
+}
+
+/** A game's spec: the platform spec with the game's specOverrides deep-merged on top. */
+export function resolveSpec(id, overrides) {
+  const merge = (a, b) => {
+    if (!b || typeof b !== 'object' || Array.isArray(b)) return b === undefined ? a : b;
+    const out = { ...a };
+    for (const k of Object.keys(b)) out[k] = merge(a ? a[k] : undefined, b[k]);
+    return out;
+  };
+  return merge(getPlatform(id).spec, overrides || {});
+}
