@@ -24,6 +24,20 @@ export function spine(c,x,sp,H,prev){
   c.font=`800 ${sz}px ${SF()}`;while(c.measureText(S.spine).width>mw&&sz>2)c.font=`800 ${sz-=.1}px ${SF()}`;
   c.textAlign='center';vtext(c,S.spine,x+sp/2,(top+bot)/2,c.font,'#fff',Math.PI/2);c.textAlign='left';c.textBaseline='alphabetic';
 }
+/* Fan reproduction panel for the age-rating slot: an original design (no ratings-body marks), laid out like a
+   PAL rating panel: a header line, two boxed statements and a round seal. */
+export function reproBadge(c,x,y,w,h){
+  c.save();c.fillStyle='#d6ebf3';c.strokeStyle='#1d3f5e';c.lineWidth=.25;rrect(c,x,y,w,h,1.2);c.fill();c.stroke();
+  c.fillStyle='#1d3f5e';c.textAlign='center';c.textBaseline='alphabetic';c.font=`700 1.9px ${SMF()}`;c.fillText('FAN REPRODUCTION · NOT FOR RESALE',x+w/2,y+2.7,w-2);
+  const bx=x+1.2,bw=w*.6,bh=(h-5.6)/2;
+  ['Not an official release','For display and personal use'].forEach((t,i)=>{const by=y+3.6+i*(bh+.8);c.fillStyle='#fff';rrect(c,bx,by,bw,bh,.8);c.fill();c.stroke();
+    c.fillStyle='#1d3f5e';let f=1.9;c.font=`700 ${f}px ${SMF()}`;const ls=t.split(' ');const l1=ls.slice(0,Math.ceil(ls.length/2)).join(' '),l2=ls.slice(Math.ceil(ls.length/2)).join(' ');
+    while(Math.max(c.measureText(l1).width,c.measureText(l2).width)>bw-1.4&&f>1.3)c.font=`700 ${f-=.05}px ${SMF()}`;c.fillText(l1,bx+bw/2,by+bh/2-.2);c.fillText(l2,bx+bw/2,by+bh/2+f*.95)});
+  const r=Math.min((w-bw-3.2)/2,(h-5)/2),cx=x+w-1.2-r,cy=y+3.4+(h-3.4)/2;c.fillStyle='#1d3f5e';c.beginPath();c.arc(cx,cy,r,0,7);c.fill();
+  c.strokeStyle='#fff';c.lineWidth=.3;c.beginPath();c.arc(cx,cy,r-.7,0,7);c.stroke();c.fillStyle='#fff';c.font=`800 ${r*.48}px ${SMF()}`;c.fillText('FAN',cx,cy-.1);c.font=`800 ${r*.42}px ${SMF()}`;c.fillText('MADE',cx,cy+r*.5);
+  c.restore();
+}
+function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 /* Feature box text: one line if it fits, else two balanced lines (every word kept), shrinking the font if needed. Leaves c.font set. */
 export function featLines(c,f,maxW){const font=fs=>c.font=`600 ${fs}px ${SMF()}`;let fs=2.3;font(fs);if(c.measureText(f).width<=maxW)return{lines:[f],fs};
   const ws=f.split(/\s+/).filter(Boolean),best=()=>{let b=[f],bm=c.measureText(f).width;for(let i=1;i<ws.length;i++){const l1=ws.slice(0,i).join(' '),l2=ws.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);if(m<bm){bm=m;b=[l1,l2]}}return[b,bm]};
@@ -94,7 +108,7 @@ export function drawBackPal(c,k,b,prev){
   if(IMG.cd){const cw2=20,ch2=7.5,cy2=Math.min(Math.max(50,ry+1),rb-ch2-1);if(cy2>=ry-.5){containC(c,IMG.cd,rx+(rw-cw2)/2,cy2,cw2,ch2);topLim=cy2+ch2+1.5}}
   // Badges stack upward from just above the notice box, keeping their top-to-bottom upload order.
   const av=rb-topLim,n=IMG.badges.length;
-  if(n&&av>2){const gap=1.6,bh2=Math.min(16,(av-gap*(n-1))/n),y0=rb-(n*bh2+(n-1)*gap);IMG.badges.forEach((im,i)=>containC(c,im,rx,y0+i*(bh2+gap),rw,bh2))}else if(!n&&prev&&av>8){const dh=Math.min(av,24);dashed(c,rx,rb-dh,rw,dh,'badges')}
+  if(n&&av>2){const gap=1.6,bh2=Math.min(16,(av-gap*(n-1))/n),y0=rb-(n*bh2+(n-1)*gap);IMG.badges.forEach((im,i)=>containC(c,im,rx,y0+i*(bh2+gap),rw,bh2))}else if(!n&&S.reproBadge&&av>14){reproBadge(c,rx,rb-Math.min(16,av),rw,Math.min(16,av))}else if(!n&&prev&&av>8){const dh=Math.min(av,24);dashed(c,rx,rb-dh,rw,dh,'badges')}
   if(prev){c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=.25;c.setLineDash([1,1]);for(const fx2 of[P0,P1]){c.beginPath();c.moveTo(fx2,0);c.lineTo(fx2,H);c.stroke()}}
   c.restore();
 }

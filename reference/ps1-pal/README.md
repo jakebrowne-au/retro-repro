@@ -37,5 +37,8 @@ Other findings:
   (Devil’s Deception 1997, FF VI) have the band from about 0.83 H. The frame always draws the band.
 - Spine values applied to `platforms/ps1-pal/spec.js` on 2026-12-04 (logoTop 2.6, logoAspect 0.97, palGap 1.9,
   palH 1.5). The visual tests keep the prototype values through `tests/legacy-spec.js`.
-- If the manual scans were made at the same resolution as the fronts, PAL manuals are about 119 × 119 mm, smaller
-  than the 123 × 125 mm front insert. Confirm with a ruler before changing the manual size.
+- Manual size: all the scans are 300 dpi (fronts measure 123 × 125.4 mm, backs 163.9 × 122.2 mm at 11.81 px/mm), so
+  the three manual scans give about 118.7 × 118.5 mm. `spec.manual` and Harmful Park now use 119 × 119 mm, marked
+  assumed until checked with a ruler (inferred 2026-12-04 at Jake’s request).
+- Inside the case (still assumed, but consistent with the scans): tray floor 164 − 2 × 13 = 138 mm wide by 122 mm,
+  spine depth 13 mm, booklet opening at least the front insert’s 123 × 125 mm.

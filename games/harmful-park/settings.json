@@ -26,15 +26,16 @@
     "showTitle": false,
     "chS": 0.4,
     "chX": 0.72,
-    "chY": 0.7
+    "chY": 0.7,
+    "reproBadge": true
   },
   "manual": {
     "title": "Harmful Park",
     "accent": "#c8202e",
     "accent2": "#4a2c20",
     "serial": "SLPS 00498",
-    "pw": "123",
-    "ph": "125",
+    "pw": "119",
+    "ph": "119",
     "trim": true,
     "notes": "",
     "pages": [
