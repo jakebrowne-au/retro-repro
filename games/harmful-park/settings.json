@@ -35,7 +35,6 @@
     "menuTitle": "Four weapons on the menu",
     "wmRight": 8,
     "frontRepro": false,
-    "fpubBox": true,
     "discVariants": [
       {
         "name": "Red gingham with chocolate lettering",
@@ -213,6 +212,6 @@
     "fpubL": [
       "art/publisher-sky-think-lowres.png"
     ],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }

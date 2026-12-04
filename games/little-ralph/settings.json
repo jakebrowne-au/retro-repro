@@ -38,7 +38,6 @@
     "chain": "100|200|400|800|1,600|3,200|6,400",
     "chainTitle": "Fruit chain – each one doubles",
     "heartNote": "Heart",
-    "fpubBox": true,
     "backLight": true,
     "fpubPlate": false
   },
@@ -213,6 +212,6 @@
     "fpubL": [
       "art/publisher-new-outline.png"
     ],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }
