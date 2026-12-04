@@ -433,7 +433,7 @@ function pControls(c, pg, W, H, k, prev, idx) {
   // the controller sits on a round picnic plate
   const cx = M.x + M.w / 2, cy = 52;
   c.save(); c.shadowColor = 'rgba(74,44,32,.22)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.beginPath(); c.ellipse(cx, cy - .5, 29, 15.5, 0, 0, 7); c.fill(); c.restore();
-  c.strokeStyle = tint(ACC(), .3); c.lineWidth = .5; c.setLineDash([.9, .7]); c.beginPath(); c.ellipse(cx, cy - .5, 27, 13.6, 0, 0, 7); c.stroke(); c.setLineDash([]);
+  c.strokeStyle = tint(ACC(), .3); c.lineWidth = .5; c.setLineDash([.9, .7]); c.beginPath(); c.ellipse(cx, cy + 1.5, 26.5, 15, 0, 0, 7); c.stroke(); c.setLineDash([]);
   return pControlsBody(c, pg, W, H, M);
 }
 // The prototype's controller layout (src/render/manual/controls.js) with the picnic text styling.

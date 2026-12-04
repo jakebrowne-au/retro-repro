@@ -1,11 +1,48 @@
 // Moved verbatim from legacy/ps1-manual-maker.html. Only imports and exports were added.
-import { INK, SMF, ACC, MG, items } from './state.js';
+import { INK, SMF, ACC, MG, items, B } from './state.js';
 import { header, flow } from './pages.js';
 import { wrap } from '../text.js';
 import { rr, dot } from '../images.js';
 
-// controller diagram (generic, original drawing)
-export function pad(c,cx,cy,w){const h=w*.46,A={},S=[];c.save();c.lineWidth=.3;c.strokeStyle='#4a4a4a';
+// Controller diagram. Themed booklets (manual.theme set, or manual.pad "ps1") get padPS1, a line drawing of the
+// original PlayStation digital controller as PAL manuals showed it; the prototype's generic pad stays the default.
+export function pad(c,cx,cy,w){return B&&(B.pad==='ps1'||(B.theme&&B.pad!=='legacy'))?padPS1(c,cx,cy-2.5,w*.9):padLegacy(c,cx,cy,w)}
+
+// Smooth closed outline through points (Catmull-Rom as cubic Béziers).
+function smooth(c,P){const n=P.length;c.beginPath();c.moveTo(...P[0]);for(let i=0;i<n;i++){const p0=P[(i-1+n)%n],p1=P[i],p2=P[(i+1)%n],p3=P[(i+2)%n];
+  c.bezierCurveTo(p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6,p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6,p2[0],p2[1])}c.closePath()}
+// The original PlayStation digital controller, drawn from its proportions: a wide body with two long grips angled out,
+// stacked L1/L2 and R1/R2 on the top edge, a cross-shaped directional pad in a round well, four face buttons with
+// their coloured symbols, and Select and Start between them. No logos. Returns the same anchors as padLegacy.
+function padPS1(c,cx,cy,w){const A={},S=[],U=(x,y)=>[cx+x*w,cy+y*w],line='#3c3c42',body='#d8d8dc',dark='#b9b9bf';c.save();c.lineJoin='round';
+  // shoulder buttons, drawn first so the body overlaps their lower edge
+  for(const sx of[-1,1])for(const[nm,dy,f]of[[sx<0?'l2':'r2',-.235,'#a9a9b0'],[sx<0?'l1':'r1',-.205,'#c4c4ca']]){const x0=cx+sx*w*.29-w*.085,y0=cy+dy*w;
+    c.fillStyle=f;c.strokeStyle=line;c.lineWidth=.28;rr(c,x0,y0,w*.17,w*.06,w*.02);c.fill();c.stroke();A[nm]=[cx+sx*(w*.29+w*.085),y0+w*.017];S.push({k:nm,x:x0,y:y0,w:w*.17,h:w*.034})}
+  // body outline (right half, mirrored)
+  const R=[[0,-.15],[.14,-.165],[.3,-.185],[.41,-.166],[.47,-.1],[.497,0],[.507,.12],[.5,.25],[.474,.35],[.43,.386],[.385,.362],[.36,.27],[.33,.165],[.27,.09],[.15,.064],[.05,.058]];
+  const pts=[...R,[0,.057],...R.slice(1).reverse().map(([x,y])=>[-x,y])].map(([x,y])=>U(x,y));
+  c.fillStyle=body;c.strokeStyle=line;c.lineWidth=.32;smooth(c,pts);c.fill();c.stroke();
+  // soft shading down each grip
+  c.save();smooth(c,pts);c.clip();for(const sx of[-1,1]){const g=c.createLinearGradient(...U(sx*.3,0),...U(sx*.5,.3));g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.12)');c.fillStyle=g;c.fillRect(cx-w*.55,cy-w*.25,w*1.1,w*.66)}c.restore();
+  // directional pad: round well and a cross with pointed tips
+  const [dx,dy]=U(-.29,-.065),wr=w*.1;c.fillStyle=dark;c.beginPath();c.arc(dx,dy,wr,0,7);c.fill();c.lineWidth=.22;c.stroke();
+  const a=w*.026,L=w*.075;c.fillStyle='#4a4a50';c.beginPath();
+  for(let q=0;q<4;q++){const ang=q*Math.PI/2,co=Math.cos(ang),si=Math.sin(ang),P2=(u,v)=>[dx+u*co-v*si,dy+u*si+v*co];const pA=P2(a,-a),pB=P2(L-a*.5,-a),pC=P2(L,0),pD=P2(L-a*.5,a);q?c.lineTo(...pA):c.moveTo(...pA);c.lineTo(...pB);c.lineTo(...pC);c.lineTo(...pD)}
+  c.closePath();c.fill();c.fillStyle='rgba(255,255,255,.18)';for(let q=0;q<4;q++){const ang=q*Math.PI/2;c.beginPath();c.moveTo(dx+Math.cos(ang)*L*.86,dy+Math.sin(ang)*L*.86);c.lineTo(dx+Math.cos(ang+.22)*L*.62,dy+Math.sin(ang+.22)*L*.62);c.lineTo(dx+Math.cos(ang-.22)*L*.62,dy+Math.sin(ang-.22)*L*.62);c.fill()}
+  A.dpad=[dx-L,dy];S.push({k:'dpad',x:dx,y:dy,r:wr});
+  // face buttons in their own round well, symbols in the controller's colours
+  const [fx,fy]=U(.29,-.065),o=w*.062,r=w*.03;c.fillStyle=dark;c.beginPath();c.arc(fx,fy,wr,0,7);c.fill();c.strokeStyle=line;c.lineWidth=.22;c.stroke();
+  const fb={triangle:[0,-1,'#1aa37a'],circle:[1,0,'#e2343c'],cross:[0,1,'#4a73c9'],square:[-1,0,'#e06aa8']};
+  for(const[nm,[ox,oy,sc]]of Object.entries(fb)){const bx=fx+ox*o,by=fy+oy*o;c.fillStyle='#4a4a50';c.beginPath();c.arc(bx,by,r,0,7);c.fill();c.strokeStyle=line;c.lineWidth=.18;c.stroke();
+    c.strokeStyle=sc;c.lineWidth=.36;const q=r*.5;c.beginPath();
+    if(nm==='triangle'){c.moveTo(bx,by-q);c.lineTo(bx+q*.95,by+q*.7);c.lineTo(bx-q*.95,by+q*.7);c.closePath()}else if(nm==='circle'){c.arc(bx,by,q*.8,0,7)}else if(nm==='cross'){c.moveTo(bx-q*.7,by-q*.7);c.lineTo(bx+q*.7,by+q*.7);c.moveTo(bx+q*.7,by-q*.7);c.lineTo(bx-q*.7,by+q*.7)}else c.rect(bx-q*.7,by-q*.7,q*1.4,q*1.4);c.stroke();
+    A[nm]=[bx+r,by];S.push({k:nm,x:bx,y:by,r})}
+  // Select and Start: small angled pills with their names printed under them
+  for(const[nm,sx]of[['select',-1],['start',1]]){const[sx0,sy0]=U(sx*.075,-.035);c.save();c.translate(sx0,sy0);c.rotate(sx*-.32);c.fillStyle='#55555b';rr(c,-w*.03,-w*.011,w*.06,w*.022,w*.011);c.fill();c.restore();
+    c.fillStyle='#55555b';c.font=`600 ${w*.022}px ${SMF}`;c.textAlign='center';c.textBaseline='top';c.fillText(nm.toUpperCase(),sx0,sy0+w*.022);A[nm]=[sx0,sy0];S.push({k:nm,x:sx0,y:sy0,r:w*.032})}
+  c.restore();A._s=S;A._fc=[fx,fy];A._box={l:cx-w*.51,r:cx+w*.51,t:cy-.25*w,b:cy+.39*w};return A}
+
+function padLegacy(c,cx,cy,w){const h=w*.46,A={},S=[];c.save();c.lineWidth=.3;c.strokeStyle='#4a4a4a';
   for(const[nm,sx,dy]of[['l2',-1,-.6],['l1',-1,-.48],['r2',1,-.6],['r1',1,-.48]]){c.fillStyle=nm.endsWith('2')?'#bdbdc2':'#cfcfd4';const rx=cx+sx*w*.3-w*.085,ry=cy+dy*h;rr(c,rx,ry,w*.17,h*.13,1);c.fill();c.stroke();A[nm]=[cx+sx*(w*.3+w*.085),ry+h*.065];S.push({k:nm,x:rx,y:ry,w:w*.17,h:h*.13})}
   c.fillStyle='#dcdce0';for(const sx of[-1,1]){c.beginPath();c.ellipse(cx+sx*w*.31,cy+h*.12,w*.13,h*.42,sx*.25,0,7);c.fill();c.stroke()}
   rr(c,cx-w*.42,cy-h*.38,w*.84,h*.48,h*.22);c.fill();c.stroke();
