@@ -67,6 +67,10 @@ export default {
     keyline: 0.2,
     // Wordmark area in the band: from 29.2 mm to 3.8 mm short of the right trim, right-aligned.
     wordmark: { left: 29.2, right: 3.8 },
+    // Manual cover band wordmark (with spec.manualMarkCentre), measured from the Crash Bandicoot 2 PAL manual (owner's
+    // scan, 2026-12-04): the wordmark is 0.73 of the band tall with its top 0.125 of the band down, centred on 0.52 of
+    // the width; maxW caps its width as a share of the cover. The small print moves under the wordmark's baseline.
+    manualWordmark: { h: 0.74, top: 0.125, cx: 0.52, maxW: 0.84 },
   },
 
   disc: {

@@ -20,9 +20,14 @@ export function pCover(c,pg,W,H,k,prev){const hasBand=pg.band!==false,band=hasBa
   // console wordmark: right-aligned in the band, x 29.2 to W-3.8
   const mx=PSPEC.front.wordmark.left,mw=Math.max(1,W-PSPEC.front.wordmark.right-mx),my=band+(H-band)*.12,mh=(H-band)*.76;
   // spec.manualMarkCentre: centred in the band as on PAL manual covers (Tekken 3), clear of the small print at the left
-  if(PIMG.mark&&PSPEC.manualMarkCentre){const im=PIMG.mark,cw2=W-52,s=Math.min(cw2/im.width,mh/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,(W-dw)/2,my+(mh-dh)/2,dw,dh)}
+  const MW=PSPEC.manualMarkCentre&&PSPEC.front.manualWordmark,bh=H-band;
+  // spec.front.manualWordmark: sized as on the Crash Bandicoot 2 PAL manual, nearly filling the band
+  if(PIMG.mark&&MW){const im=PIMG.mark,s=Math.min(W*MW.maxW/im.width,bh*MW.h/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,Math.min(W-3.5-dw,Math.max(3.5,W*MW.cx-dw/2)),band+bh*MW.top,dw,dh)}
+  else if(PIMG.mark&&PSPEC.manualMarkCentre){const im=PIMG.mark,cw2=W-52,s=Math.min(cw2/im.width,mh/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,(W-dw)/2,my+(mh-dh)/2,dw,dh)}
   else if(PIMG.mark){const im=PIMG.mark,s=Math.min(mw/im.width,mh/im.height),dw=im.width*s,dh=im.height*s;c.drawImage(im,mx+mw-dw,my+(mh-dh)/2,dw,dh)}
   else if(prev){c.save();c.strokeStyle='rgba(255,255,255,.4)';c.setLineDash([1.2,1]);c.lineWidth=.3;c.strokeRect(mx,my,mw,mh);c.restore()}
   }
   else{c.font=`400 1.8px ${SMF}`;c.fillStyle='rgba(0,0,0,.75)';c.fillRect(W*.03-.8,H-8.2,c.measureText('Fan-made reproduction').width+1.6,5)}
+  // With the large wordmark the small print runs in one line under its baseline, at the right; otherwise bottom left.
+  if(hasBand&&PSPEC.manualMarkCentre&&PSPEC.front.manualWordmark){c.fillStyle='#c8c8c8';c.font=`400 1.5px ${SMF}`;c.textAlign='right';c.textBaseline='alphabetic';c.fillText('Instruction manual · Fan-made reproduction',W-5,H-3.8);c.textAlign='left';return}
   c.fillStyle='#c8c8c8';c.font=`400 1.8px ${SMF}`;c.textAlign='left';c.textBaseline='alphabetic';c.fillText('Instruction manual',W*.03,H-6.2);c.fillText('Fan-made reproduction',W*.03,H-4)}
