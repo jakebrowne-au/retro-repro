@@ -492,6 +492,17 @@ function pNotes(c, pg, W, H, k, prev, idx) { const M = MG(idx, W); paper(c, W, H
 /** Back page: the prototype's back (logo box, serial and small print stay put) with a scalloped awning and a picnic spread. */
 function pBackPicnic(c, pg, W, H, k, prev) {
   pBack(c, pg, W, H, k, prev);
+  const art = PIMG['back:art'], shots = ['back:s1', 'back:s2', 'back:s3'].map(q => PIMG[q]).filter(Boolean);
+  if (art) { // real key art across the top, then the game's own screenshots as taped prints
+    const ay = 9.5, ah = H * .42; c.save(); c.beginPath(); c.rect(-BL.l, ay, W + BL.l + BL.r, ah); c.clip(); cover(c, art, -BL.l, ay, W + BL.l + BL.r, ah); c.restore();
+    c.fillStyle = ACC(); c.fillRect(-BL.l, ay + ah, W + BL.l + BL.r, .8);
+    awning(c, W, 8.2);
+    if (shots.length) { const n = shots.length, g = 4, fw = Math.min(31, (W - 16 - g * (n - 1)) / n), fh = fw * .75, tot = n * fw + (n - 1) * g, x0 = (W - tot) / 2, y0 = ay + ah + 5.5, tilts = [-3, 2, -2.4];
+      shots.forEach((im, i) => { const cx = x0 + i * (fw + g) + fw / 2, cy = y0 + fh / 2 + (i === 1 ? .8 : 0); c.save(); c.translate(cx, cy); c.rotate(tilts[i % 3] * P / 180);
+        c.save(); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 1.1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-fw / 2 - 1.1, -fh / 2 - 1.1, fw + 2.2, fh + 2.2); c.restore();
+        cover(c, im, -fw / 2, -fh / 2, fw, fh); c.fillStyle = 'rgba(242,178,58,.75)'; c.save(); c.rotate(-.08); c.fillRect(-4.5, -fh / 2 - 2.4, 9, 2.6); c.restore(); c.restore(); }); }
+    return;
+  }
   awning(c, W, 8.2);
   const kinds = ['potato', 'cone', 'pie', 'jelly'], s = 13, g = 4.5, tot = kinds.length * s + (kinds.length - 1) * g, x0 = (W - tot) / 2, y = H * .42 + 8;
   kinds.forEach((kd, i) => { const cx = x0 + i * (s + g) + s / 2, cy = y + s / 2; c.fillStyle = WHITE; dot(c, cx, cy, s / 2); c.strokeStyle = tint(ACC(), .5); c.lineWidth = .5; c.beginPath(); c.arc(cx, cy, s / 2 - 1.1, 0, 7); c.stroke(); food(c, kd, cx - s / 2 + 2.2, cy - s / 2 + 2.2, s - 4.4); });

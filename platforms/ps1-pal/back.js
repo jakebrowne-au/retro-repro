@@ -80,6 +80,12 @@ function menuBack(c,k,lx,lw,y,bottom,drawCh,prev){
       food(c,iconKind(t),px-ps2/2+1.1,py-ps2/2+1.1,ps2-2.2,{a:red,a2:ink});c.fillStyle=ink;c.font=`800 ${fs*1.1}px ${SF()}`;c.textAlign='center';c.textBaseline='top';c.fillText(t,px,ty+ps2+.9,cell-.4)});}
     else{let f2=fs*1.25;const line=items.join('  ·  ');c.font=`800 ${f2}px ${SF()}`;while(c.measureText(line).width>tw&&f2>1.6)c.font=`800 ${f2-=.05}px ${SF()}`;
     c.fillStyle=ink;c.fillText(line,mx,ty)}}
+  // No character cut-out: the fourth and fifth screenshots fill the column beside the menu card as taped prints.
+  const extra=IMG.shots.slice(3,5);if(!IMG.chK&&extra.length){const rx=cx+cw+3.5,rw=lx+lw-rx-1,top=y+.5,room=bottom-1.5-top,n=extra.length,gap=3.4,pad2=1.1;
+    let pw=rw-2*pad2,ph=pw*.75;if(n*(ph+2*pad2)+(n-1)*gap>room){ph=(room-(n-1)*gap)/n-2*pad2;pw=ph/.75}
+    extra.forEach((im,i)=>{const pcx=rx+rw/2+(i%2?-1:1),pcy=top+i*(ph+2*pad2+gap)+(ph+2*pad2)/2;c.save();c.translate(pcx,pcy);c.rotate((i%2?2.6:-2.2)*Math.PI/180);
+      c.save();c.shadowColor='rgba(0,0,0,.45)';c.shadowBlur=1.4*k;c.shadowOffsetY=.4*k;c.fillStyle='#fff';c.fillRect(-pw/2-pad2,-ph/2-pad2,pw+2*pad2,ph+2*pad2);c.restore();
+      cover(c,im,-pw/2,-ph/2,pw,ph,1,0,0);c.fillStyle='rgba(242,178,58,.8)';c.save();c.rotate(-.07);c.fillRect(-4.5,-ph/2-pad2-1.3,9,2.6);c.restore();c.restore()})}
   drawCh();
 }
 export function drawBackPal(c,k,b,prev){
