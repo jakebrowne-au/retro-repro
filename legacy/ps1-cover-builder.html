@@ -1,0 +1,623 @@
+<title>PS1 Cover Builder</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;800&family=Libre+Franklin:wght@500;600;700;800&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday hobby tool, a print shop at home
+   IDEA a cutting mat on the desk with the proofs laid out at true proportion
+   PICTURE the live inlay, front booklet and disc label, redrawn as you type
+   COLOUR mat green ground, white paper panel, black covers, registration magenta for actions
+   TYPE Barlow Condensed (PAL spine lettering) + Barlow
+   LAYOUT laptop: controls left 380px, proofs right; phone: title, proofs, controls */
+:root{color-scheme:light dark;--mat:light-dark(#2c5a49,#14322a);--grid:light-dark(rgba(255,255,255,.10),rgba(255,255,255,.07));--paper:light-dark(#ffffff,#1a211e);--ink:light-dark(#16201b,#e9eee9);--muted:light-dark(#5b6a62,#9fb0a7);--line:light-dark(#d5ddd8,#33403a);--acc:#e6007e;--field:light-dark(#f6f8f6,#121815)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--mat);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1360px;margin:0 auto;padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));display:grid;gap:20px;grid-template-areas:"head" "stage" "panel"}
+header{grid-area:head;color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:end;justify-content:space-between}
+h1{font:800 clamp(34px,4.4vw,50px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0}
+header p{margin:0;max-width:560px;color:rgba(255,255,255,.82)}
+.stage{grid-area:stage;display:grid;gap:18px}
+.proof{display:grid;gap:6px}
+.proof span{color:rgba(255,255,255,.85);font-size:14px}
+.proof canvas{width:100%;display:block;border-radius:2px;box-shadow:0 1px 0 rgba(0,0,0,.25),0 6px 18px rgba(0,0,0,.25)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.disc canvas{box-shadow:none;border-radius:50%}
+#front.drag{outline:3px dashed var(--acc);outline-offset:4px}
+.panel{grid-area:panel;background:var(--paper);border-radius:10px;padding:18px;display:grid;gap:18px;align-content:start}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 0;display:grid;gap:10px}
+fieldset:first-of-type{border-top:0;padding-top:0}
+legend{font:800 20px/1 "Barlow Condensed",sans-serif;padding:0 0 4px}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted);font-weight:500}
+input[type=text],textarea,select{font:16px/1.4 Barlow,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:6px;padding:8px 10px;width:100%}
+textarea{resize:vertical;min-height:96px}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+input[type=file]{font-size:14px;color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--acc);height:28px}
+.btnlike{display:inline-flex;align-items:center;font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+#layerList button{min-height:36px;font-size:14px}
+.check{display:flex;gap:8px;align-items:center;color:var(--ink);font-size:15px}
+.check input{width:18px;height:18px;accent-color:var(--acc)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border-radius:6px;border:1px solid var(--line);background:var(--field);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--muted)}
+button:active{transform:translateY(1px)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.55;cursor:wait}
+.note{font-size:14px;color:var(--muted);margin:0}
+#status{min-height:21px}
+@media(min-width:960px){.wrap{grid-template-columns:380px minmax(0,1fr);grid-template-areas:"head head" "panel stage";align-items:start}.stage{position:sticky;top:16px}}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}.disc{max-width:320px;justify-self:center;width:100%}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>PS1 Cover Builder</h1>
+    <p>PAL-style inserts for your own repro and translation projects. Exports 300 dpi PNGs that open at true size in Photoshop.</p>
+  </header>
+
+  <section class="stage" aria-label="Live proofs">
+    <div class="proof"><span id="backLbl">Back inlay</span><canvas id="back"></canvas></div>
+    <div class="row">
+      <div class="proof"><span id="frontLbl">Front booklet</span><canvas id="front"></canvas></div>
+      <div class="proof disc"><span>Disc label · 118 mm</span><canvas id="disc" data-w="118" data-h="118"></canvas></div>
+    </div>
+  </section>
+
+  <form class="panel" id="f" autocomplete="off">
+    <fieldset>
+      <legend>Game</legend>
+      <label>Title<input type="text" id="title"></label>
+      <label>Spine text<input type="text" id="spine"></label>
+      <label>Tagline<input type="text" id="tag"></label>
+      <label>Publisher line<input type="text" id="pub"></label>
+      <label class="check"><input type="checkbox" id="showTitle"> Print title on the front (untick if the art has a logo)</label>
+    </fieldset>
+    <fieldset>
+      <legend>Case size and type</legend>
+      <label>Preset<select id="preset"><option value="pal">PAL PS1 case (r/psx measurements)</option><option value="jewel">Standard CD jewel case</option></select></label>
+      <div class="trio">
+        <label>Front W mm<input type="text" inputmode="decimal" id="fw"></label>
+        <label>Front H mm<input type="text" inputmode="decimal" id="fh"></label>
+        <label>Spine mm<input type="text" inputmode="decimal" id="sp"></label>
+        <label>Back W mm<input type="text" inputmode="decimal" id="bw"></label>
+        <label>Back H mm<input type="text" inputmode="decimal" id="bh"></label>
+      </div>
+      <p class="note">Back width includes both spines. Measure one of your cases with a steel ruler and adjust before printing.</p>
+      <label>Spine and title font<input type="text" id="sf"></label>
+      <label>Small print font<input type="text" id="smf"></label>
+      <p class="note">Defaults are free stand-ins. If you own Franklin Gothic or Helvetica Condensed, type the exact installed name and the page uses it from your computer.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Artwork</legend>
+      <label>Front art<input type="file" id="artFile" accept="image/*"></label>
+      <div class="trio">
+        <label>Zoom<input type="range" id="zoom" min="1" max="3" step="0.01"></label>
+        <label>Left / right<input type="range" id="ax" min="-1" max="1" step="0.01"></label>
+        <label>Up / down<input type="range" id="ay" min="-1" max="1" step="0.01"></label>
+      </div>
+      <label>Console logo (your own PNG, inside the front and spine logo boxes)<input type="file" id="logoFile" accept="image/*"></label>
+      <label>Console wordmark (your own PNG; front bottom band and inside the logo boxes)<input type="file" id="markFile" accept="image/*"></label>
+      <label>Front corner logo (publisher, bottom right of the front art)<input type="file" id="fpubFile" accept="image/*"></label>
+      <label>Screenshots, up to 4 (classic layout uses 3)<input type="file" id="shotFiles" accept="image/*" multiple></label>
+      <label>Your own designed back panel (PNG/JPG, fills the middle; the frame stays standard)<input type="file" id="panelFile" accept="image/*"></label>
+      <label>Publisher logo (bottom right of the panel)<input type="file" id="pubFile" accept="image/*"></label>
+      <label>Back background (optional, else darkened front art)<input type="file" id="bgFile" accept="image/*"></label>
+      <label>Title logo for the back (optional PNG, else the title is typeset)<input type="file" id="tlogoFile" accept="image/*"></label>
+      <div class="trio"><label>Logo background<select id="tlKey"><option value="none">Keep</option><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option></select></label><label>Tolerance<input type="range" id="tlTol" min="2" max="80" step="1"></label><label>Logo size<input type="range" id="tlS" min="0.4" max="1" step="0.01"></label></div>
+      <label>Character art for the back panel (sits behind the text rows)<input type="file" id="chFile" accept="image/*"></label>
+      <div class="trio"><label>Background<select id="chKey"><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option><option value="none">Keep</option></select></label><label>Tolerance<input type="range" id="chTol" min="2" max="80" step="1"></label><label>Size<input type="range" id="chS" min="0.2" max="1.6" step="0.01"></label>
+      <label>Left / right<input type="range" id="chX" min="0" max="1" step="0.01"></label><label>Up / down<input type="range" id="chY" min="0" max="1" step="0.01"></label><label class="check" style="align-self:end"><input type="checkbox" id="chFlip"> Mirror</label></div>
+      <p class="note">Remove from edges suits gradients and keeps enclosed areas. Raise tolerance a step at a time until the background clears.</p>
+      <label>Right-column badges, top to bottom (disc logo, rating box…)<input type="file" id="badgeFiles" accept="image/*" multiple></label>
+      <label>Row icons, one per blurb paragraph (flags or your own icons)<input type="file" id="flagFiles" accept="image/*" multiple></label>
+      <div class="btns"><button type="button" id="clearImg">Clear images</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Back of box</legend>
+      <label>Back layout<select id="layout"><option value="pal">PAL frame (spines, black right column, feature boxes)</option><option value="free">Free layout (drag text and images)</option><option value="simple">Simple (blurb and screenshot grid)</option></select></label>
+      <div class="trio" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)"><label>Back background<select id="backBg"><option value="art">Art (uploaded background, else darkened front art)</option><option value="gingham">Gingham</option></select></label><label>Gingham colour<input type="color" id="ginCol" style="height:44px;width:100%"></label></div>
+      <p class="note">Gingham fills the PAL and Free layout panels with 1.8 mm checks; the right column stays black. An uploaded designed back panel still takes priority.</p>
+      <label>Blurb (a blank line starts a new row)<textarea id="blurb"></textarea></label>
+      <div class="trio">
+        <label>Serial code<input type="text" id="serial"></label>
+        <label>Catalogue no.<input type="text" id="cat"></label>
+        <label>Barcode digits<input type="text" inputmode="numeric" id="ean"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="rcBlack"> Solid black right column</label>
+      <label>Right-column small print<textarea id="legal" style="min-height:72px"></textarea></label>
+      <label>Red notice box<textarea id="warn" style="min-height:60px"></textarea></label>
+      <label>Bottom line<input type="text" id="foot"></label>
+      <label>Features, one per line<textarea id="feat" style="min-height:72px"></textarea></label>
+      <div class="btns" id="aiRow" hidden><button type="button" id="ai">Write back text with AI</button></div>
+    </fieldset>
+    <fieldset>
+      <legend>Free layout</legend>
+      <p class="note">Set Back layout to Free layout, then drag layers on the back preview. Drag the pink corner to resize. Arrow keys nudge, Delete removes.</p>
+      <div class="btns"><button type="button" id="addText">Add text</button><label class="btnlike">Add images<input type="file" id="addImg" accept="image/*" multiple hidden></label><button type="button" id="seed">Start from my text</button></div>
+      <div id="layerList" class="btns"></div>
+      <div id="props" hidden style="display:grid;gap:10px">
+        <div id="pTextWrap" style="display:grid;gap:10px">
+          <label>Text<textarea id="pText" style="min-height:72px"></textarea></label>
+          <div class="trio"><label>Size<input type="range" id="pSize" min="1.5" max="16" step="0.1"></label><label>Colour<input type="color" id="pColor" style="height:44px;width:100%"></label><label>Font<select id="pFont"><option value="title">Title</option><option value="small">Small print</option></select></label>
+          <label>Align<select id="pAlign"><option value="left">Left</option><option value="center">Centre</option><option value="right">Right</option></select></label><label>Weight<select id="pBold"><option value="400">Regular</option><option value="700">Bold</option><option value="800">Heavy</option></select></label><label class="check" style="align-self:end"><input type="checkbox" id="pBox"> White box</label></div>
+        </div>
+        <div id="pImgWrap" class="trio">
+          <label>Background<select id="pKey"><option value="none">Keep</option><option value="edges">Remove from edges</option><option value="colour">Remove colour everywhere</option></select></label><label>Tolerance<input type="range" id="pTol" min="2" max="80" step="1"></label><label class="check" style="align-self:end"><input type="checkbox" id="pFlip"> Mirror</label>
+        </div>
+        <div class="btns"><button type="button" id="pUp">Bring forward</button><button type="button" id="pDown">Send back</button><button type="button" id="pDel">Delete</button></div>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Disc and print</legend>
+      <label>Disc style<select id="disc_style"><option value="art">Front art</option><option value="black">Black, white text</option><option value="silver">Silver-top (unprinted areas stay clear)</option><option value="colour">Solid colour</option></select></label>
+      <label>Disc colour (for Solid colour)<input type="color" id="discCol" style="height:44px;width:100%"></label>
+      <label>Disc art (optional, else the front art)<input type="file" id="discArtFile" accept="image/*"></label>
+      <label>Disc logo (your own PNG, under the PAL bar)<input type="file" id="cdFile" accept="image/*"></label>
+      <div class="trio"><label>Disc text<select id="discInk"><option value="auto">Auto</option><option value="dark">Black</option><option value="light">White</option></select></label><label>Hub diameter mm<input type="text" inputmode="decimal" id="hub"></label></div>
+      <label class="check"><input type="checkbox" id="ring"> Small-print ring around the disc edge</label>
+      <label class="check"><input type="checkbox" id="discRing"> Black ring around the hub</label>
+      <label class="check"><input type="checkbox" id="discTitle"> Print the title on the disc</label>
+      <label class="check"><input type="checkbox" id="bleed"> Add 3 mm bleed to the front and back PNGs (the A4 sheet always has it)</label>
+      <label>Repro mark<input type="text" id="repro"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Export</legend>
+      <div class="btns" id="exp">
+        <button type="button" class="go" data-x="sheet">A4 print sheet</button>
+        <button type="button" data-x="back">Back PNG</button>
+        <button type="button" data-x="front">Front PNG</button>
+        <button type="button" data-x="disc">Disc PNG</button>
+      </div>
+      <p class="note" id="status">The sheet holds the inlay and booklet with crop marks. Print the disc PNG through Epson Print CD: it is 120 mm (118 mm label plus 1 mm bleed), centred on the disc.</p>
+      <div class="btns"><button type="button" id="reset">Load example</button><button type="button" id="loadHP">Load Harmful Park</button></div>
+      <p class="note">Example text is sample copy. Placeholder art is generated until you add your own.</p>
+      <div class="btns"><button type="button" id="expJson">Export settings (JSON)</button><label class="btnlike">Import settings (JSON)<input type="file" id="impJson" accept="application/json,.json" hidden></label></div>
+      <p class="note">Settings files hold the text, sizes and layout only. Images are not included, so re-add them after importing.</p>
+    </fieldset>
+  </form>
+</div>
+
+<script>
+{
+const EX={title:'Gaia Master',spine:'GAIA MASTER',tag:'The gods have a board game. You are the newest player.',pub:'English fan translation edition',blurb:'Roll the dice, claim the land and summon gods to defend it. Gaia Master mixes a property board game with fantasy battles, where every square you own can turn into a fight.\n\nBuild up your territory, collect relics and outplay up to three rivals, now fully readable in English.',feat:'1–4 Players\nMemory Card 1 Block\nVibration Function Compatible',showTitle:true,zoom:1,ax:0,ay:0,disc_style:'art',ring:true,bleed:false,repro:'REPRODUCTION · NOT FOR RESALE',fw:123,fh:125,bw:164,bh:122,sp:13,strip:14,rcBlack:true,sf:'Libre Franklin',smf:'Roboto Condensed',layout:'pal',layers:[],tlKey:'edges',tlTol:18,tlS:1,chKey:'edges',chTol:14,chS:0.95,chX:0.7,chY:0.55,chFlip:false,hub:23,discCol:'#5b3a2c',discInk:'auto',backBg:'art',ginCol:'#c8202e',discRing:true,discTitle:false,serial:'SLES 00000',cat:'0000000',ean:'200000000001',legal:'Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Game and artwork belong to their respective owners.\nTranslation patch by its fan authors.',warn:'REPRODUCTION\nThis is a fan-made cover. Please do not resell it as an original.',foot:'Fan-made reproduction · English fan translation'};
+const HP={title:'Harmful Park',spine:'HARMFUL PARK',tag:'High-brow gag & pure shooting',pub:'English fan translation edition',serial:'SLPS 00498',cat:'',feat:'1–2 Players\nMemory Card 1 Block',foot:'Fan-made reproduction',
+  legal:'Harmful Park © 1997 Sky Think System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.',
+  warn:'REPRODUCTION\nFan-made cover. Not an official release – please do not resell it as an original.',disc_style:'colour',discCol:'#4a2c20',discInk:'light',backBg:'gingham',
+  blurb:"An all-out battle breaks loose across Harmful Park – the most gigantic amusement park ever built! Smash the wacky enemy robots and rescue the hostages they’ve taken.\n\nA comical side-scrolling shoot ’em up the whole family can enjoy.\n\nStorm the giant theme park turned fortress of evil! Switch between four kinds of weapons and slip past every trap and gimmick.\n\nGiant weapons just keep coming. When things get hairy, let rip with a Special Attack!"};
+const PRESETS={pal:{fw:123,fh:125,bw:164,bh:122,sp:13,strip:14},jewel:{fw:120,fh:120,bw:151,bh:118,sp:6.5,strip:14}};
+let S={...EX};
+// Hub was stored as a radius before ps1cb5; old saves (and old settings files) with hub <= 15 are doubled to a diameter once.
+const migHub=o=>{const h=parseFloat(o.hub);if(h>0&&h<=15)o.hub=h*2;return o};
+try{const saved=JSON.parse(localStorage.getItem('ps1cb5')||'null');if(saved)S={...EX,...saved};else{const old=JSON.parse(localStorage.getItem('ps1cb4')||'null');if(old)S=migHub({...EX,...old})}}catch(e){}
+const IMG={ch:null,chK:null,tlK:null,cd:null,discArt:null,art:null,logo:null,mark:null,bg:null,tlogo:null,panel:null,pub:null,fpub:null,shots:[],badges:[],flags:[]};
+const $=id=>document.getElementById(id);
+const keys=Object.keys(EX);
+const F='"Barlow Condensed",sans-serif',B='Barlow,sans-serif';
+const SF=()=>`"${String(S.sf).replace(/"/g,'')}",${F}`,SMF=()=>`"${String(S.smf).replace(/"/g,'')}",${B}`;
+const num=(v,d)=>{const n=parseFloat(v);return n>0?n:d};
+function dim(id){return id==='front'?[num(S.fw,120),num(S.fh,120)]:id==='back'?[num(S.bw,151),num(S.bh,118)]:[118,118]}
+function markRot(c,img,cx,yb,maxLen,maxTh,rot){const s=Math.min(maxLen/img.width,maxTh/img.height),L=img.width*s,T=img.height*s;c.save();if(rot<0){c.translate(cx,yb)}else{c.translate(cx,yb-L)}c.rotate(rot);c.drawImage(img,0,-T/2,L,T);c.restore();return L}
+
+function fill(){for(const k of keys){const el=$(k);if(!el)continue;if(el.type==='checkbox')el.checked=!!S[k];else el.value=S[k]}}
+function save(){try{localStorage.setItem('ps1cb5',JSON.stringify(S))}catch(e){}}
+
+function hash(s){let h=7;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return h}
+function placeholder(c,x,y,w,h){
+  const hu=hash(S.title)%360;const g=c.createLinearGradient(x,y,x+w,y+h);
+  g.addColorStop(0,`hsl(${hu} 55% 32%)`);g.addColorStop(1,`hsl(${(hu+50)%360} 60% 12%)`);
+  c.fillStyle=g;c.fillRect(x,y,w,h);
+  let s=hash(S.title+'x')%2147483646+1;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  c.save();c.beginPath();c.rect(x,y,w,h);c.clip();
+  for(let i=0;i<9;i++){c.fillStyle=`hsla(${(hu+rnd()*80)%360} 70% ${40+rnd()*30}% / .22)`;c.beginPath();c.arc(x+rnd()*w,y+rnd()*h,8+rnd()*w*.35,0,7);c.fill()}
+  c.restore();
+}
+function cover(c,img,x,y,w,h,z,ox,oy){
+  const s=Math.max(w/img.width,h/img.height)*z,dw=img.width*s,dh=img.height*s;
+  c.save();c.beginPath();c.rect(x,y,w,h);c.clip();
+  c.drawImage(img,x+(w-dw)/2+ox*(dw-w)/2,y+(h-dh)/2+oy*(dh-h)/2,dw,dh);c.restore();
+}
+function contain(c,img,x,y,w,h){const s=Math.min(w/img.width,h/img.height);c.drawImage(img,x+(w-img.width*s)/2,y,img.width*s,img.height*s)}
+function art(c,x,y,w,h){IMG.art?cover(c,IMG.art,x,y,w,h,+S.zoom,+S.ax,+S.ay):placeholder(c,x,y,w,h)}
+function wrap(c,text,maxW){const out=[];for(const para of String(text).split('\n')){let line='';for(const w of para.split(/\s+/)){if(!w)continue;const t=line?line+' '+w:w;if(c.measureText(t).width>maxW&&line){out.push(line);line=w}else line=t}out.push(line)}return out}
+function fitFont(c,text,weight,fam,max,min,maxW,lines){let sz=max;for(;sz>min;sz-=.25){c.font=`${weight} ${sz}px ${fam}`;if(wrap(c,text,maxW).length<=lines)break}return sz}
+function dashed(c,x,y,w,h,label,dk){c.save();c.strokeStyle=dk?'rgba(74,44,32,.6)':'rgba(255,255,255,.35)';c.lineWidth=.3;c.setLineDash([1.2,1]);c.strokeRect(x,y,w,h);c.fillStyle=dk?'rgba(74,44,32,.8)':'rgba(255,255,255,.5)';c.font=`500 2.4px ${B}`;c.textAlign='center';c.textBaseline='middle';c.fillText(label,x+w/2,y+h/2);c.restore()}
+const hexOk=v=>/^#[0-9a-f]{6}$/i.test(String(v));
+const rgbOf=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mixWhite=(h,t)=>'#'+rgbOf(h).map(v=>Math.round(v*t+255*(1-t)).toString(16).padStart(2,'0')).join('');
+const lumOf=([r,g,b])=>{const f=v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4};return .2126*f(r)+.7152*f(g)+.0722*f(b)};
+/* Gingham: 1.8 mm cells anchored to the trim corner. (col odd,row odd) both = main, one = 45% tint, none = white. */
+function gingham(c,x,y,w,h){const cs=1.8,main=hexOk(S.ginCol)?S.ginCol:'#c8202e',pale=mixWhite(main,.45);
+  c.fillStyle='#fff';c.fillRect(x,y,w,h);
+  const i0=Math.floor(x/cs),i1=Math.ceil((x+w)/cs),j0=Math.floor(y/cs),j1=Math.ceil((y+h)/cs),odd=n=>((n%2)+2)%2===1;
+  c.fillStyle=pale;for(let i=i0;i<i1;i++)if(odd(i))c.fillRect(i*cs,y,cs,h);for(let j=j0;j<j1;j++)if(odd(j))c.fillRect(x,j*cs,w,cs);
+  c.fillStyle=main;for(let i=i0;i<i1;i++)if(odd(i))for(let j=j0;j<j1;j++)if(odd(j))c.fillRect(i*cs,j*cs,cs,cs)}
+function vtext(c,txt,x,y,font,color,rot){c.save();c.translate(x,y);c.rotate(rot);c.font=font;c.fillStyle=color;c.textBaseline='middle';c.fillText(txt,0,0);c.restore()}
+
+function drawFront(c,k,b,prev){
+  const[W,H]=dim('front');c.save();c.scale(k,k);c.translate(b,b);
+  c.fillStyle='#000';c.fillRect(-b,-b,W+2*b,H+2*b);
+  const band=H*.828;art(c,-b,-b,W+2*b,band+b);
+  if(prev&&!IMG.art){c.fillStyle='rgba(255,255,255,.6)';c.font=`600 4px ${B}`;c.textAlign='center';c.textBaseline='middle';c.fillText('Drop front art here',W/2,band/2)}
+  if(S.showTitle&&S.title){const mw=W*.62,sz=fitFont(c,S.title,800,SF(),15,6,mw,2);c.font=`800 ${sz}px ${SF()}`;
+    const lines=wrap(c,S.title,mw);c.save();c.shadowColor='rgba(0,0,0,.75)';c.shadowBlur=2*k;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='alphabetic';
+    lines.forEach((l,i)=>c.fillText(l,W*.05,band-5-(lines.length-1-i)*sz*.95));c.restore()}
+  const cx=W*.845,cw=W*.13,cy=band-cw-3;if(IMG.fpub)containC(c,IMG.fpub,cx,cy,cw,cw);else if(prev)dashed(c,cx,cy,cw,cw,'publisher');
+  const bx=W*.025,by=H*.0256,bw=W*.1625,bh=H*.159;c.fillStyle='#000';c.fillRect(bx,by,bw,bh);logoBox(c,bx,by,bw,bh,prev);
+  const py=H*.209,ph=H*.027;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);c.strokeStyle='#000';c.lineWidth=.3;c.strokeRect(bx,py,bw,ph);
+  c.fillStyle='#000';c.font=`700 ${ph*.72}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bw/2,py+ph/2+.15);
+  c.fillStyle='#000';c.fillRect(-b,band,W+2*b,H-band+b);
+  // Wordmark sits right-aligned in its band area (29.2 mm to 3.8 mm from the right trim), as on PAL fronts.
+  const mx=29.2,mw2=W-3.8-mx,my=band+(H-band)*.12,mh=(H-band)*.76;
+  if(IMG.mark){const s2=Math.min(mw2/IMG.mark.width,mh/IMG.mark.height),dw=IMG.mark.width*s2,dh=IMG.mark.height*s2;c.drawImage(IMG.mark,mx+mw2-dw,my+(mh-dh)/2,dw,dh)}else if(prev)dashed(c,mx,my,mw2,mh,'console wordmark');
+  // Digits and repro mark: 1.8 mm, kept above the trim (baselines H-3.6 and H-5.5) and left of the wordmark area.
+  const tx0=W*.03,tmw=mx-1-tx0,small=t=>{let f=1.8;c.font=`400 ${f}px ${SMF()}`;while(c.measureText(t).width>tmw&&f>1.2)c.font=`400 ${f-=.05}px ${SMF()}`};
+  c.fillStyle='#c8c8c8';c.textAlign='left';c.textBaseline='alphabetic';
+  const dg=String(S.ean).replace(/\D/g,'');small(dg);c.fillText(dg,tx0,H-3.6);small(S.repro);c.fillText(S.repro,tx0,H-5.5);
+  c.restore();
+}
+
+function keyImage(img,mode,tol){
+  const sc=Math.min(1,2400/Math.max(img.width,img.height)),w=Math.round(img.width*sc),h=Math.round(img.height*sc);
+  const cv=document.createElement('canvas');cv.width=w;cv.height=h;const c=cv.getContext('2d');c.drawImage(img,0,0,w,h);if(mode==='none')return cv;
+  const d=c.getImageData(0,0,w,h),p=d.data,n=w*h,dist=(i,j)=>Math.abs(p[i*4]-p[j*4])+Math.abs(p[i*4+1]-p[j*4+1])+Math.abs(p[i*4+2]-p[j*4+2]);
+  if(mode==='colour'){const cs=[0,w-1,n-w,n-1];const ref=[0,1,2].map(ch=>cs.reduce((a,i)=>a+p[i*4+ch],0)/4);
+    for(let i=0;i<n;i++){const dd=Math.abs(p[i*4]-ref[0])+Math.abs(p[i*4+1]-ref[1])+Math.abs(p[i*4+2]-ref[2]);if(dd<tol*3)p[i*4+3]=0;else if(dd<tol*4.5)p[i*4+3]=Math.min(p[i*4+3],Math.round(255*(dd-tol*3)/(tol*1.5)))}}
+  else{const seen=new Uint8Array(n),st=[];const push=i=>{if(!seen[i]){seen[i]=1;st.push(i)}};
+    for(let x=0;x<w;x++){push(x);push(n-w+x)}for(let y=0;y<h;y++){push(y*w);push(y*w+w-1)}
+    while(st.length){const i=st.pop();p[i*4+3]=0;const x=i%w;
+      for(const j of[x>0?i-1:-1,x<w-1?i+1:-1,i-w,i+w])if(j>=0&&j<n&&!seen[j]&&dist(i,j)<tol){seen[j]=1;st.push(j)}}
+    for(let i=0;i<n;i++)if(p[i*4+3]){const x=i%w;let cnt=0;for(const j of[x>0?i-1:-1,x<w-1?i+1:-1,i-w,i+w])if(j>=0&&j<n&&p[j*4+3]===0)cnt++;if(cnt)p[i*4+3]=Math.min(p[i*4+3],255-cnt*50)}}
+  c.putImageData(d,0,0);return cv}
+let kt=0;function rekey(){clearTimeout(kt);kt=setTimeout(()=>{try{IMG.chK=IMG.ch?keyImage(IMG.ch,S.chKey,num(S.chTol,14)):null;IMG.tlK=IMG.tlogo?keyImage(IMG.tlogo,S.tlKey,num(S.tlTol,18)):null}catch(e){console.error(e)}render()},120)}
+function containC(c,img,x,y,w,h){const s=Math.min(w/img.width,h/img.height);c.drawImage(img,x+(w-img.width*s)/2,y+(h-img.height*s)/2,img.width*s,img.height*s)}
+function logoBox(c,x,y,w,h,prev){const p=w*.08;
+  if(IMG.logo)containC(c,IMG.logo,x+p,y+p,w-2*p,(h-2*p)*(IMG.mark?.68:1));
+  if(IMG.mark)containC(c,IMG.mark,x+p,y+h*.74,w-2*p,h*.18);
+  if(!IMG.logo&&!IMG.mark&&prev)dashed(c,x+.6,y+.6,w-1.2,h-1.2,'logo')}
+function spine(c,x,sp,H,prev){
+  c.fillStyle='#000';c.fillRect(x,-50,sp,H+100);
+  const bw=sp*.83,bh=bw*1.04,bx=x+(sp-bw)/2,by=3.2;
+  c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(bx,by,bw,bh);logoBox(c,bx,by,bw,bh,prev);
+  const py=by+bh+1.5,ph=1.6;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);
+  c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1);
+  const parts=String(S.serial).trim().split(/\s+/).filter(Boolean),ssz=Math.min(sp*.22,2.9);c.fillStyle='#fff';c.textBaseline='alphabetic';
+  let yy=H-3.5;for(let i=parts.length-1;i>=0;i--){let f=ssz;c.font=`700 ${f}px ${SMF()}`;while(c.measureText(parts[i]).width>sp-1.4&&f>1)c.font=`700 ${f-=.1}px ${SMF()}`;c.fillText(parts[i],x+sp/2,yy);yy-=ssz*1.18}
+  const catEnd=yy-2;c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
+  if(S.cat){c.textAlign='right';vtext(c,S.cat,x+sp/2,catEnd,c.font,'#fff',Math.PI/2)}
+  const top=py+ph+3,bot=catEnd-cl-4,mw=bot-top;let sz=Math.min(sp*.58,7.6);
+  c.font=`800 ${sz}px ${SF()}`;while(c.measureText(S.spine).width>mw&&sz>2)c.font=`800 ${sz-=.1}px ${SF()}`;
+  c.textAlign='center';vtext(c,S.spine,x+sp/2,(top+bot)/2,c.font,'#fff',Math.PI/2);c.textAlign='left';c.textBaseline='alphabetic';
+}
+function ean13(c,raw,x,y,w,h){let d=String(raw).replace(/\D/g,'');if(d.length<12)return false;d=d.slice(0,12);let s=0;for(let i=0;i<12;i++)s+=(+d[i])*(i%2?3:1);d+=(10-s%10)%10;
+  const L=['0001101','0011001','0010011','0111101','0100011','0110001','0101111','0111011','0110111','0001011'],R=L.map(p=>p.replace(/./g,ch=>ch==='0'?'1':'0')),G=R.map(p=>[...p].reverse().join(''));
+  const par=['LLLLLL','LLGLGG','LLGGLG','LLGGGL','LGLLGG','LGGLLG','LGGGLL','LGLGLG','LGLGGL','LGGLGL'][+d[0]];
+  let bits='101';for(let i=1;i<7;i++)bits+=(par[i-1]==='L'?L:G)[+d[i]];bits+='01010';for(let i=7;i<13;i++)bits+=R[+d[i]];bits+='101';
+  const mw=w/104,x0=x+9*mw,dh=h*.2,bh=h-dh;c.fillStyle='#000';
+  for(let i=0;i<95;i++)if(bits[i]==='1'){const gd=i<3||(i>=45&&i<50)||i>=92;c.fillRect(x0+i*mw,y,mw*1.02,gd?bh+dh*.55:bh)}
+  // Human-readable digits: 0.8 × digit band, cap tops sit below the short bars, each digit fits its 7-module group between the guards.
+  let fs=dh*.8;c.font=`400 ${fs}px ${SMF()}`;while(c.measureText('0').width>mw*6&&fs>.5)c.font=`400 ${fs-=.05}px ${SMF()}`;
+  const base=Math.min(y+h-dh*.06,y+bh+dh*.12+fs*.74);c.textAlign='center';c.textBaseline='alphabetic';c.fillText(d[0],x+4.5*mw,base);
+  for(let j=0;j<6;j++){c.fillText(d[1+j],x0+(3+7*j+3.5)*mw,base);c.fillText(d[7+j],x0+(50+7*j+3.5)*mw,base)}return true}
+function featIcon(c,kind,x,y,s){c.save();c.fillStyle='#2b2b2b';c.strokeStyle='#2b2b2b';c.lineWidth=.3;const cx=x+s/2,cy=y+s/2;
+  if(kind==='players'){c.beginPath();c.arc(cx,y+s*.3,s*.16,0,7);c.fill();c.beginPath();c.ellipse(cx,y+s*.92,s*.3,s*.38,0,Math.PI,0);c.fill()}
+  else if(kind==='memory'){c.strokeRect(x+s*.2,y+s*.14,s*.6,s*.72);c.beginPath();c.moveTo(x+s*.32,y+s*.4);c.lineTo(cx,y+s*.24);c.lineTo(x+s*.68,y+s*.4);c.closePath();c.stroke();for(let i=0;i<3;i++)c.fillRect(x+s*.3,y+s*(.52+i*.1),s*.4,s*.04)}
+  else if(kind==='vibration'){c.beginPath();c.arc(cx,cy,s*.1,0,7);c.fill();for(const r of[.22,.36])for(const a of[0,Math.PI]){c.beginPath();c.arc(cx,cy,s*r,a-.7,a+.7);c.stroke()}}
+  else if(kind==='controller'){c.beginPath();c.ellipse(x+s*.3,cy+s*.06,s*.18,s*.24,0,0,7);c.fill();c.beginPath();c.ellipse(x+s*.7,cy+s*.06,s*.18,s*.24,0,0,7);c.fill();c.fillRect(x+s*.28,y+s*.32,s*.44,s*.22)}
+  c.restore()}
+const kindOf=t=>/player/i.test(t)?'players':/memory|block/i.test(t)?'memory':/vibrat|rumble/i.test(t)?'vibration':/controller|analog|pad|mouse|link/i.test(t)?'controller':'';
+/* Feature box text: one line if it fits, else two balanced lines (every word kept), shrinking the font if needed. Leaves c.font set. */
+function featLines(c,f,maxW){const font=fs=>c.font=`600 ${fs}px ${SMF()}`;let fs=2.3;font(fs);if(c.measureText(f).width<=maxW)return{lines:[f],fs};
+  const ws=f.split(/\s+/).filter(Boolean),best=()=>{let b=[f],bm=c.measureText(f).width;for(let i=1;i<ws.length;i++){const l1=ws.slice(0,i).join(' '),l2=ws.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);if(m<bm){bm=m;b=[l1,l2]}}return[b,bm]};
+  fs=ws.length>1?2.1:2.3;font(fs);let[lines,m]=best();while(m>maxW&&fs>1.6){font(fs-=.05);[lines,m]=best()}return{lines,fs}}
+/* Simple justification: word spacing stretched to fill the width; the last line of each paragraph stays ragged. Returns the next y. */
+function justify(c,text,x,y,w,step){
+  for(const para of String(text).split('\n')){const ls=wrap(c,para,w);
+    ls.forEach((l,i)=>{const ws=l.split(' ');const tw=ws.reduce((a,t)=>a+c.measureText(t).width,0),g=ws.length>1?(w-tw)/(ws.length-1):0;
+      if(i===ls.length-1||ws.length<2)c.fillText(l,x,y);else{let xx=x;for(const t of ws){c.fillText(t,xx,y);xx+=c.measureText(t).width+g}}
+      y+=step})}
+  return y}
+function drawBackPal(c,k,b,prev){
+  const[W,H]=dim('back'),sp=num(S.sp,13),P0=sp,P1=W-sp,PW=P1-P0,RC=Math.min(35,PW*.26),MX=P1-RC;
+  c.save();c.scale(k,k);c.translate(b,b);
+  c.fillStyle='#000';c.fillRect(-b,-b,W+2*b,H+2*b);
+  const GH=S.backBg==='gingham'&&!IMG.panel,AE=(S.rcBlack||GH)?MX:P1;
+  c.save();c.beginPath();c.rect(P0,-b,AE-P0,H+2*b);c.clip();
+  if(IMG.panel)cover(c,IMG.panel,P0,-b,AE-P0,H+2*b,1,0,0);
+  else if(GH)gingham(c,P0,-b,AE-P0,H+2*b);
+  else if(IMG.bg)cover(c,IMG.bg,P0,-b,AE-P0,H+2*b,1,0,0);
+  else{art(c,P0,-b,AE-P0,H+2*b);c.fillStyle='rgba(10,8,6,.8)';c.fillRect(P0,-b,AE-P0,H+2*b)}
+  c.restore();
+  c.save();c.beginPath();c.rect(-b,-b,sp+b,H+2*b);c.clip();spine(c,0,sp,H,prev);c.restore();
+  c.save();c.beginPath();c.rect(P1,-b,sp+b,H+2*b);c.clip();spine(c,P1,sp,H,prev);c.restore();
+  const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
+  if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
+  else if(!IMG.panel){
+    if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}
+    let y=3;const th=13;
+    if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
+    else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
+      c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
+    else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
+    y+=th+3;const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
+    y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
+    const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;
+    paras.forEach((p,i)=>{if(y>bottom-5)return;const lines=wrap(c,p,tw),rh=Math.max(lines.length*lhh+1.5,ic*.66+1.4);
+      if(ic){const fy=y+(rh-ic*.66)/2;if(IMG.flags[i])cover(c,IMG.flags[i],lx,fy,ic,ic*.66,1,0,0);else if(prev)dashed(c,lx,fy,ic,ic*.66,'',GH)}
+      const rx0=tx-1.2,rw0=lx+lw-tx+1.2;
+      if(GH){c.fillStyle='#fbf3e4';c.fillRect(rx0,y,rw0,rh);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(rx0,y,rw0,rh);c.fillStyle='#2b1a12'}
+      else{c.fillStyle='rgba(255,255,255,.94)';c.fillRect(rx0,y,rw0,rh);c.fillStyle='#111'}
+      c.textAlign='left';c.textBaseline='top';
+      lines.forEach((l,j)=>c.fillText(l,tx,y+.95+j*lhh));y+=rh+1.6});
+  }else if(prev){c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=.25;c.setLineDash([1,1]);c.strokeRect(P0+.3,.3,MX-P0-.6,bottom-.6);c.setLineDash([])}
+  const feats=String(S.feat).split('\n').map(s=>s.trim()).filter(Boolean).slice(0,4),fh=4.9,fy=H-11.8;let fx=lx;
+  const fend=(IMG.pub||prev)?MX-m-19:MX-m;
+  for(const f of feats){const kd=kindOf(f),iw=kd?fh:0,fl=featLines(c,f,17);const tw=Math.max(...fl.lines.map(l=>c.measureText(l).width))+2.6;
+    if(fx+iw+tw>fend)break;
+    if(kd){c.fillStyle='#f1e3c4';c.fillRect(fx,fy,iw,fh);featIcon(c,kd,fx+.5,fy+.5,fh-1)}
+    c.fillStyle='#fff';c.fillRect(fx+iw,fy,tw,fh);c.fillStyle='#111';c.textAlign='left';c.textBaseline='middle';
+    fl.lines.forEach((l,i)=>c.fillText(l,fx+iw+1.3,fy+fh/2+(i-(fl.lines.length-1)/2)*fl.fs*1.08));
+    c.strokeStyle='#7a7a7a';c.lineWidth=.15;c.strokeRect(fx,fy,iw+tw,fh);fx+=iw+tw+1.0}
+  if(IMG.pub)containC(c,IMG.pub,MX-m-18,fy-.4,18,fh+.8);else if(prev)dashed(c,MX-m-18,fy,18,fh,'publisher',GH);
+  // Footer baseline H-3.8; the PAL box (10.8 x 1.7 mm) has its top at H-4.9 beside it.
+  c.font=`500 2.5px ${SMF()}`;const ftw=c.measureText(S.foot).width,pbx=lx+ftw+2,pbw=10.8,pbh=1.7,pby=H-4.9;
+  if(GH&&S.foot){c.fillStyle='#fbf3e4';c.fillRect(lx-1,H-6.2,ftw+14.8,3.4);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(lx-1,H-6.2,ftw+14.8,3.4)}
+  c.fillStyle=GH?'#2b1a12':'#fff';c.textAlign='left';c.textBaseline='alphabetic';c.fillText(S.foot,lx,H-3.8);
+  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08);
+  const rx=MX+2.5,rw=RC-5;let ry=3.4;const lbw=Math.min(rw*.48,14.2),lbh=lbw*1.02,lbx=rx+(rw-lbw)/2;
+  c.fillStyle='#000';c.fillRect(lbx,ry,lbw,lbh);c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(lbx,ry,lbw,lbh);logoBox(c,lbx,ry,lbw,lbh,prev);ry+=lbh+3.6;
+  // Reversed small print: 1.9 mm, weight 500, justified (last line of each paragraph ragged).
+  c.font=`500 1.9px ${SMF()}`;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';ry=justify(c,S.legal,rx,ry,rw,2.25)+2;
+  let rb=H-3.5;
+  if(String(S.ean).replace(/\D/g,'').length>=12){const eh=20;rb-=eh;c.fillStyle='#fff';c.fillRect(rx,rb,rw,eh);ean13(c,S.ean,rx+1,rb+1.6,rw-2,eh-3);rb-=2}
+  if(String(S.warn).trim()){const ls2=String(S.warn).split('\n'),head=ls2[0];c.font=`700 2.45px ${SMF()}`;const body=wrap(c,ls2.slice(1).join(' '),rw-3).filter(Boolean);
+    let hs=4;c.font=`800 ${hs}px ${SMF()}`;while(c.measureText(head).width>rw-3&&hs>2)c.font=`800 ${hs-=.1}px ${SMF()}`;
+    // At least 20 mm tall; the text block (head cap top to last body baseline) is centred vertically.
+    const cH=hs*.71+(body.length?3.4+(body.length-1)*2.8:0),hh=Math.max(20,cH+4);rb-=hh;c.fillStyle='#e3141b';c.fillRect(rx,rb,rw,hh);
+    const hb=rb+(hh-cH)/2+hs*.71;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='alphabetic';c.fillText(head,rx+rw/2,hb);
+    c.font=`700 2.45px ${SMF()}`;body.forEach((l,i)=>c.fillText(l,rx+rw/2,hb+3.4+i*2.8));rb-=1.6}
+  // Compact disc logo slot (reuses the disc logo upload) below the small print, about y 50-61 mm.
+  let topLim=ry;
+  if(IMG.cd){const cw2=20,ch2=7.5,cy2=Math.min(Math.max(50,ry+1),rb-ch2-1);if(cy2>=ry-.5){containC(c,IMG.cd,rx+(rw-cw2)/2,cy2,cw2,ch2);topLim=cy2+ch2+1.5}}
+  // Badges stack upward from just above the notice box, keeping their top-to-bottom upload order.
+  const av=rb-topLim,n=IMG.badges.length;
+  if(n&&av>2){const gap=1.6,bh2=Math.min(16,(av-gap*(n-1))/n),y0=rb-(n*bh2+(n-1)*gap);IMG.badges.forEach((im,i)=>containC(c,im,rx,y0+i*(bh2+gap),rw,bh2))}else if(!n&&prev&&av>8){const dh=Math.min(av,24);dashed(c,rx,rb-dh,rw,dh,'badges')}
+  if(prev){c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=.25;c.setLineDash([1,1]);for(const fx2 of[P0,P1]){c.beginPath();c.moveTo(fx2,0);c.lineTo(fx2,H);c.stroke()}}
+  c.restore();
+}
+function drawBack(c,k,b,prev){const bkc=document.getElementById('back');if(bkc)bkc.style.touchAction=S.layout==='free'?'none':'';return S.layout==='simple'?drawBackSimple(c,k,b,prev):drawBackPal(c,k,b,prev)}
+function drawBackSimple(c,k,b,prev){
+  const[W,H]=dim('back'),sp=num(S.sp,6.5);c.save();c.scale(k,k);c.translate(b,b);
+  c.fillStyle='#000';c.fillRect(-b,-b,W+2*b,H+2*b);
+  c.save();c.beginPath();c.rect(-b,-b,sp+b,H+2*b);c.clip();spine(c,0,sp,H);c.restore();
+  c.save();c.beginPath();c.rect(W-sp,-b,sp+b,H+2*b);c.clip();spine(c,W-sp,sp,H);c.restore();
+  const x0=sp+7,x1=W-sp-7,w=x1-x0;let y=8;
+  const tsz=fitFont(c,S.title,800,SF(),11,6,w,1);c.font=`800 ${tsz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';c.fillText(S.title,x0,y);y+=tsz+1;
+  if(S.tag){c.font=`600 3.6px ${B}`;c.fillStyle='#d6d6d6';for(const l of wrap(c,S.tag,w)){c.fillText(l,x0,y);y+=4.4}}
+  y+=3;c.fillStyle='#fff';c.fillRect(x0,y,w,.3);y+=4;
+  const shots=IMG.shots.slice(0,4),has=shots.length>0||prev;
+  const tw=has?w*.52:w,gx=x0+tw+4,gw=x1-gx;
+  c.font=`400 3.15px ${SMF()}`;c.fillStyle='#ececec';let ty=y;
+  for(const l of wrap(c,S.blurb,tw)){c.fillText(l,x0,ty);ty+=4.25}
+  ty+=2.5;c.font=`700 3px ${SMF()}`;
+  for(const f of String(S.feat).split('\n').filter(Boolean)){c.fillStyle='#e6007e';c.fillRect(x0,ty+.9,1.4,1.4);c.fillStyle='#fff';c.fillText(f,x0+3,ty);ty+=4.2}
+  if(has){const cw=(gw-2.5)/2,ch=cw*.75;
+    for(let i=0;i<4;i++){const sxp=gx+(i%2)*(cw+2.5),syp=y+Math.floor(i/2)*(ch+2.5);
+      if(shots[i])cover(c,shots[i],sxp,syp,cw,ch,1,0,0);else if(prev)dashed(c,sxp,syp,cw,ch,'screenshot')}}
+  const by=H-15;c.fillStyle='#444';c.fillRect(x0,by,w,.25);
+  c.font=`400 2.5px ${SMF()}`;c.fillStyle='#a8a8a8';c.textBaseline='top';
+  wrap(c,S.pub+' · Fan-made cover, not affiliated with the original publisher or platform holder.',w*.62).forEach((l,i)=>c.fillText(l,x0,by+3+i*3.2));
+  c.font=`700 2.9px ${SMF()}`;const rw=c.measureText(S.repro).width+5;c.strokeStyle='#fff';c.lineWidth=.35;c.strokeRect(x1-rw,by+2.6,rw,6);c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.fillText(S.repro,x1-rw/2,by+5.7);
+  if(prev){c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=.25;c.setLineDash([1,1]);for(const fx of[sp,W-sp]){c.beginPath();c.moveTo(fx,0);c.lineTo(fx,H);c.stroke()}}
+  c.restore();
+}
+
+/* PAL-style legal arc: centred on the bottom edge (angle +pi/2), laid out counter-clockwise so it reads
+   left to right with glyph tops toward the hub, kept within about 200 degrees; the font shrinks to fit, never below 1.2 mm, then truncates with an ellipsis. */
+function ringText(c,txt,R,size,fam,color){
+  const maxL=R*200*Math.PI/180;txt=String(txt).trim();
+  c.save();c.fillStyle=color;c.textAlign='center';c.textBaseline='middle';let f=size;c.font=`500 ${f}px ${fam}`;
+  while(c.measureText(txt).width>maxL&&f>1.2){f=Math.max(1.2,f-.05);c.font=`500 ${f}px ${fam}`}
+  if(c.measureText(txt).width>maxL){while(txt.length>1&&c.measureText(txt+'…').width>maxL)txt=txt.slice(0,-1);txt=txt.trimEnd()+'…'}
+  const L=c.measureText(txt).width;let a=Math.PI/2+L/R/2;
+  for(const ch of txt){const cw=c.measureText(ch).width;a-=cw/2/R;c.save();c.translate(59+R*Math.cos(a),59+R*Math.sin(a));c.rotate(a-Math.PI/2);c.fillText(ch,0,0);c.restore();a-=cw/2/R}
+  c.restore();
+}
+/* Disc ink: black discs always take light ink, silver discs dark (white on bare silver vanishes); Auto picks from the disc colour (or the art's average tone). */
+function discInkCol(st){
+  if(st==='black')return'#fff';if(st==='silver')return'#111';
+  if(S.discInk==='light')return'#fff';if(S.discInk==='dark')return'#111';
+  if(st==='colour')return lumOf(rgbOf(hexOk(S.discCol)?S.discCol:'#5b3a2c'))>.32?'#111':'#fff';
+  if(st==='art'){try{const t=document.createElement('canvas');t.width=t.height=24;const tc=t.getContext('2d');tc.scale(24/118,24/118);
+    if(IMG.discArt)cover(tc,IMG.discArt,0,0,118,118,1,0,0);else art(tc,0,0,118,118);
+    const p=tc.getImageData(0,0,24,24).data;let s=0;for(let i=0;i<p.length;i+=4)s+=lumOf([p[i],p[i+1],p[i+2]]);return s/(p.length/4)>.4?'#111':'#fff'}catch(e){return'#fff'}}
+  return'#111'}
+function drawDisc(c,k,b,prev){
+  // b is bleed: the export passes 1 (a 120 mm canvas) and the art/colour runs out to radius 60; Epson Print CD masks it.
+  const R=59,RA=prev?R:60,r=num(S.hub,23)/2,st=S.disc_style;c.save();c.scale(k,k);c.translate(b,b);
+  if(prev){const g=c.createConicGradient?c.createConicGradient(0,59,59):null;if(g){['#cfd3d6','#f4f5f6','#b7bcc0','#eef0f1','#c4c9cc','#cfd3d6'].forEach((col,i)=>g.addColorStop(i/5,col));c.fillStyle=g}else c.fillStyle='#d9dcde';c.beginPath();c.arc(59,59,R,0,7);c.fill()}
+  c.save();c.beginPath();c.arc(59,59,RA,0,7);c.arc(59,59,r,0,7);c.clip('evenodd');
+  if(st==='art'){if(IMG.discArt)cover(c,IMG.discArt,-1,-1,120,120,1,0,0);else art(c,-1,-1,120,120)}else if(st==='black'){c.fillStyle='#0b0b0b';c.fillRect(-1,-1,120,120)}else if(st==='colour'){c.fillStyle=hexOk(S.discCol)?S.discCol:'#5b3a2c';c.fillRect(-1,-1,120,120)}
+  const ink=discInkCol(st);
+  if(S.discRing){c.strokeStyle='#111';c.lineWidth=1;c.beginPath();c.arc(59,59,18.1,0,7);c.stroke()}
+  if(S.discTitle&&S.title){const sz=fitFont(c,S.title,800,SF(),9,4,60,2);c.font=`800 ${sz}px ${SF()}`;const lines=wrap(c,S.title,60);
+    c.save();if(st==='art'){c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=1.5*k;c.fillStyle='#fff'}else c.fillStyle=ink;c.textAlign='center';c.textBaseline='alphabetic';
+    lines.forEach((l,i)=>c.fillText(l,59,30-(lines.length-1-i)*sz*.95));c.restore()}
+  const bx=16.2,by=45.8,bs=15.6;
+  c.fillStyle=ink;c.font=`700 1.8px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(String(S.serial).replace(/\s+/,'-')+' #',bx+bs/2,41.2);c.fillStyle='#000';c.fillRect(bx,by,bs,bs);logoBox(c,bx,by,bs,bs,prev);
+  c.fillStyle='#fff';c.fillRect(bx,63.5,bs,2.2);c.strokeStyle='#000';c.lineWidth=.25;c.strokeRect(bx,63.5,bs,2.2);c.fillStyle='#000';c.font=`700 1.6px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bs/2,64.7);
+  if(IMG.cd)containC(c,IMG.cd,17.6,71.5,13,6.2);else if(prev)dashed(c,17.6,71.5,13,6.2,'disc logo');
+  if(IMG.pub)containC(c,IMG.pub,78.5,44.2,17,4.8);else if(prev)dashed(c,78.5,44.2,17,4.8,'developer');
+  if(IMG.fpub)containC(c,IMG.fpub,76,78.5,12.5,16.5);else if(prev)dashed(c,76,78.5,12.5,16.5,'publisher');
+  c.fillStyle=ink;c.font=`500 1.5px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(S.pub+' · '+S.repro,59,97.4);
+  if(S.ring)ringText(c,String(S.legal).replace(/\s*\n\s*/g,' ')+'  '+S.repro,55.6,1.35,SMF(),ink);
+  c.restore();
+  if(prev){c.strokeStyle='rgba(0,0,0,.25)';c.lineWidth=.25;c.beginPath();c.arc(59,59,R,0,7);c.stroke();c.beginPath();c.arc(59,59,r,0,7);c.stroke();c.globalCompositeOperation='destination-out';c.beginPath();c.arc(59,59,7.5,0,7);c.fill();c.globalCompositeOperation='source-over'}
+  c.restore();
+}
+const DRAW={front:drawFront,back:drawBack,disc:drawDisc};
+function renderPreview(id){
+  const cv=$(id),[w,h]=dim(id),css=cv.clientWidth;if(!css)return;
+  const dpr=Math.min(devicePixelRatio||1,2),k=css*dpr/w;
+  cv.width=Math.round(w*k);cv.height=Math.round(h*k);const c=cv.getContext('2d');c.clearRect(0,0,cv.width,cv.height);DRAW[id](c,k,0,true);
+}
+let raf=0;function render(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const[bw,bh]=dim('back'),[fw,fh]=dim('front');
+  $('backLbl').textContent=`Back inlay · ${bw} × ${bh} mm, spines ${num(S.sp,6.5)} mm`;$('frontLbl').textContent=`Front booklet · ${fw} × ${fh} mm (drop art here)`;
+  for(const id in DRAW)try{renderPreview(id)}catch(e){console.error(e)}})}
+const ro=new ResizeObserver(render);for(const id in DRAW)ro.observe($(id));
+
+$('f').addEventListener('input',e=>{const el=e.target;if(!keys.includes(el.id))return;S[el.id]=el.type==='checkbox'?el.checked:el.value;save();if(/^(chKey|chTol|tlKey|tlTol)$/.test(el.id))rekey();else render();
+  if((el.id==='sf'||el.id==='smf')&&document.fonts)document.fonts.load(`700 20px "${String(el.value).replace(/"/g,'')}"`).then(render,()=>{})});
+$('preset').addEventListener('change',e=>{Object.assign(S,PRESETS[e.target.value]);fill();save();render()});
+$('markFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.mark=await loadImg(f);render()}});
+$('panelFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.panel=await loadImg(f);render()}});
+$('cdFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.cd=await loadImg(f);render()}});
+$('discArtFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.discArt=await loadImg(f);render()}});
+$('fpubFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.fpub=await loadImg(f);render()}});
+$('pubFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.pub=await loadImg(f);render()}});
+$('bgFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.bg=await loadImg(f);render()}});
+$('tlogoFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.tlogo=await loadImg(f);rekey()}});
+$('chFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.ch=await loadImg(f);rekey()}});
+$('badgeFiles').addEventListener('change',async e=>{IMG.badges=await Promise.all([...e.target.files].slice(0,5).map(loadImg));render()});
+$('flagFiles').addEventListener('change',async e=>{IMG.flags=await Promise.all([...e.target.files].slice(0,10).map(loadImg));render()});
+$('f').addEventListener('submit',e=>e.preventDefault());
+function loadImg(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src=u})}
+$('artFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.art=await loadImg(f);render()}});
+$('logoFile').addEventListener('change',async e=>{const f=e.target.files[0];if(f){IMG.logo=await loadImg(f);render()}});
+$('shotFiles').addEventListener('change',async e=>{IMG.shots=await Promise.all([...e.target.files].slice(0,4).map(loadImg));render()});
+$('clearImg').addEventListener('click',()=>{IMG.art=IMG.logo=IMG.mark=IMG.bg=IMG.tlogo=IMG.panel=IMG.pub=IMG.fpub=IMG.cd=IMG.discArt=IMG.ch=IMG.chK=IMG.tlK=null;IMG.shots=[];IMG.badges=[];IMG.flags=[];for(const id of['artFile','logoFile','markFile','shotFiles','bgFile','tlogoFile','badgeFiles','flagFiles','panelFile','pubFile','fpubFile','cdFile','discArtFile','chFile'])$(id).value='';render()});
+
+const LIMG={};let SEL=null,drag=null;
+if(!Array.isArray(S.layers))S.layers=[];
+const uid=()=>'L'+Math.random().toString(36).slice(2,8);
+function pbox(){const[W,H]=dim('back'),sp=num(S.sp,13),P0=sp,P1=W-sp,RC=Math.min(35,(P1-P0)*.26);return{P0,MX:P1-RC,H,W}}
+const selL=()=>S.layers.find(l=>l.id===SEL);
+function drawLayer(c,L,k,prev){
+  if(L.kind==='img'){const e=LIMG[L.id],src=e&&(e.keyed||e.img);
+    if(src){c.save();c.translate(L.x+(L.flip?L.w:0),L.y);if(L.flip)c.scale(-1,1);c.drawImage(src,0,0,L.w,L.h);c.restore()}else if(prev)dashed(c,L.x,L.y,L.w,L.h,'re-add image')}
+  else{const fam=L.font==='title'?SF():SMF(),pad=L.box?1.2:0;c.font=`${L.bold} ${L.size}px ${fam}`;const lines=wrap(c,L.text,L.w-2*pad),lh=L.size*1.22;L.h=lines.length*lh+(L.box?1.8:0);
+    if(L.box){c.fillStyle='rgba(255,255,255,.94)';c.fillRect(L.x,L.y,L.w,L.h)}
+    c.save();if(!L.box){c.shadowColor='rgba(0,0,0,.65)';c.shadowBlur=1.1*k}c.fillStyle=L.color;c.textBaseline='top';c.textAlign=L.align;
+    const tx=L.align==='center'?L.x+L.w/2:L.align==='right'?L.x+L.w-pad:L.x+pad;lines.forEach((l,i)=>c.fillText(l,tx,L.y+(L.box?1:0)+i*lh));c.restore()}
+  if(prev&&L.id===SEL){c.save();c.strokeStyle='#e6007e';c.lineWidth=.35;c.setLineDash([]);c.strokeRect(L.x,L.y,L.w,L.h);c.fillStyle='#e6007e';c.fillRect(L.x+L.w-1.8,L.y+L.h-1.8,3.6,3.6);c.restore()}
+}
+function listLayers(){const el=$('layerList');el.textContent='';S.layers.slice().reverse().forEach(L=>{const bt=document.createElement('button');bt.type='button';
+  bt.textContent=L.kind==='img'?'Image'+(LIMG[L.id]?'':' (re-add)'):(L.text||'Text').slice(0,22);if(L.id===SEL){bt.className='go'}bt.onclick=()=>{SEL=L.id;showProps();render()};el.appendChild(bt)})}
+function showProps(){const L=selL();$('props').hidden=!L;listLayers();if(!L)return;$('pTextWrap').hidden=L.kind!=='text';$('pImgWrap').hidden=L.kind!=='img';
+  if(L.kind==='text'){$('pText').value=L.text;$('pSize').value=L.size;$('pColor').value=L.color;$('pFont').value=L.font;$('pAlign').value=L.align;$('pBold').value=String(L.bold);$('pBox').checked=!!L.box}
+  else{$('pKey').value=L.key||'none';$('pTol').value=L.tol||14;$('pFlip').checked=!!L.flip}}
+let lk=0;function relayerKey(L){clearTimeout(lk);lk=setTimeout(()=>{const e=LIMG[L.id];if(e){try{e.keyed=L.key&&L.key!=='none'?keyImage(e.img,L.key,+L.tol||14):null}catch(err){console.error(err)}}render()},120)}
+function ensureFree(){if(S.layout!=='free'){S.layout='free';$('layout').value='free'}}
+$('addText').onclick=()=>{ensureFree();const{P0,MX}=pbox();const L={id:uid(),kind:'text',text:'New text',x:P0+4,y:30,w:(MX-P0)*.55,size:3,color:'#ffffff',box:false,bold:700,font:'small',align:'left'};S.layers.push(L);SEL=L.id;save();showProps();render()};
+$('addImg').addEventListener('change',async e=>{ensureFree();const{P0,MX}=pbox();for(const f of[...e.target.files]){const img=await loadImg(f),id=uid(),w=(MX-P0)*.5,h=w*img.height/img.width;
+  LIMG[id]={img,keyed:null};S.layers.push({id,kind:'img',x:P0+(MX-P0-w)/2,y:20,w,h,key:'none',tol:14,flip:false});SEL=id}e.target.value='';save();showProps();render()});
+$('seed').onclick=()=>{ensureFree();const{P0,MX}=pbox(),lw=MX-P0-6;S.layers=S.layers.filter(l=>l.kind==='img');
+  S.layers.push({id:uid(),kind:'text',text:S.title,x:P0+3,y:3,w:lw,size:10,color:'#ffffff',box:false,bold:800,font:'title',align:'center'});
+  let y=44;String(S.blurb).split(/\n\s*\n/).map(t=>t.replace(/\n/g,' ').trim()).filter(Boolean).forEach(t=>{S.layers.push({id:uid(),kind:'text',text:t,x:P0+3,y,w:lw*.62,size:2.5,color:'#111111',box:true,bold:700,font:'small',align:'left'});y+=15});
+  SEL=null;save();showProps();render()};
+for(const id of['pText','pSize','pColor','pFont','pAlign','pBold','pBox','pKey','pTol','pFlip'])$(id).addEventListener('input',e=>{e.stopPropagation();const L=selL();if(!L)return;
+  const map={pText:'text',pSize:'size',pColor:'color',pFont:'font',pAlign:'align',pBold:'bold',pBox:'box',pKey:'key',pTol:'tol',pFlip:'flip'},el=$(id),key=map[id];
+  L[key]=el.type==='checkbox'?el.checked:(id==='pSize'||id==='pTol'||id==='pBold')?+el.value:el.value;if(id==='pKey'||id==='pTol')relayerKey(L);else render();if(id==='pText')listLayers();save()});
+$('pUp').onclick=()=>{const i=S.layers.findIndex(l=>l.id===SEL);if(i>=0&&i<S.layers.length-1){S.layers.splice(i+1,0,S.layers.splice(i,1)[0]);save();showProps();render()}};
+$('pDown').onclick=()=>{const i=S.layers.findIndex(l=>l.id===SEL);if(i>0){S.layers.splice(i-1,0,S.layers.splice(i,1)[0]);save();showProps();render()}};
+const delSel=()=>{S.layers=S.layers.filter(l=>l.id!==SEL);delete LIMG[SEL];SEL=null;save();showProps();render()};$('pDel').onclick=delSel;
+const bk=$('back');
+function toMM(e){const r=bk.getBoundingClientRect(),[W,H]=dim('back');return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H,8/r.width*W]}
+bk.addEventListener('pointerdown',e=>{if(S.layout!=='free')return;const[mx,my,t]=toMM(e),sel=selL();
+  if(sel&&Math.abs(mx-(sel.x+sel.w))<t&&Math.abs(my-(sel.y+sel.h))<t)drag={mode:'size',l:sel,sx:mx,w:sel.w,h:sel.h};
+  else{const hit=S.layers.slice().reverse().find(l=>mx>=l.x&&mx<=l.x+l.w&&my>=l.y&&my<=l.y+(l.h||0));SEL=hit?hit.id:null;drag=hit?{mode:'move',l:hit,sx:mx,sy:my,x:hit.x,y:hit.y}:null;showProps()}
+  if(drag){try{bk.setPointerCapture(e.pointerId)}catch(err){}e.preventDefault()}render()});
+bk.addEventListener('pointermove',e=>{if(!drag)return;const[mx,my]=toMM(e),l=drag.l;
+  if(drag.mode==='move'){l.x=drag.x+mx-drag.sx;l.y=drag.y+my-drag.sy}else{const nw=Math.max(4,drag.w+mx-drag.sx);if(l.kind==='img'){l.h=nw*drag.h/drag.w}l.w=nw}render()});
+bk.addEventListener('pointerup',()=>{if(drag){drag=null;save()}});
+document.addEventListener('keydown',e=>{const L=selL();if(!L||S.layout!=='free'||/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement&&document.activeElement.tagName))return;
+  const st=e.shiftKey?2:.5,mv={ArrowLeft:[-st,0],ArrowRight:[st,0],ArrowUp:[0,-st],ArrowDown:[0,st]}[e.key];
+  if(mv){L.x+=mv[0];L.y+=mv[1];e.preventDefault();save();render()}else if(e.key==='Delete'||e.key==='Backspace'){e.preventDefault();delSel()}});
+showProps();
+$('reset').addEventListener('click',()=>{S={...EX,layers:[]};SEL=null;fill();save();showProps();render()});
+$('loadHP').addEventListener('click',()=>{S={...EX,...HP,layers:[]};SEL=null;fill();save();showProps();render()});
+// Settings JSON: S as-is plus a kind marker. Images live in IMG/LIMG and are never included.
+$('expJson').addEventListener('click',async()=>{
+  if(!downloads){st.textContent='Saving files is not available in this view. Open the page in claude.ai or the Claude app.';return}
+  try{await downloads.save({filename:`${slug()} settings.json`,data:JSON.stringify({kind:'ps1-cover',ver:2,...S},null,2)});st.textContent='Settings saved.'}
+  catch(err){st.textContent=err&&err.code==='declined'?'Save cancelled.':err&&err.code==='rate_limited'?'One moment, a save is already open.':'Could not save the settings. '+(err&&err.message||'')}});
+function cleanLayers(v){if(!Array.isArray(v))return[];return v.filter(l=>l&&typeof l==='object'&&!Array.isArray(l)&&(l.kind==='text'||l.kind==='img')&&[l.x,l.y,l.w].every(n=>typeof n==='number'&&isFinite(n))).slice(0,60).map(l=>{
+  const o={id:typeof l.id==='string'?l.id.slice(0,16):uid(),kind:l.kind,x:l.x,y:l.y,w:Math.max(1,l.w),h:typeof l.h==='number'&&isFinite(l.h)?l.h:10};
+  if(l.kind==='text')Object.assign(o,{text:String(l.text??''),size:num(l.size,3),color:hexOk(l.color)?l.color:'#ffffff',box:!!l.box,bold:[400,700,800].includes(+l.bold)?+l.bold:700,font:l.font==='title'?'title':'small',align:['left','center','right'].includes(l.align)?l.align:'left'});
+  else Object.assign(o,{key:['none','edges','colour'].includes(l.key)?l.key:'none',tol:num(l.tol,14),flip:!!l.flip});return o})}
+$('impJson').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{const o=JSON.parse(await f.text());if(!o||typeof o!=='object'||Array.isArray(o))throw new Error('not an object');
+    if(o.kind!==undefined&&o.kind!=='ps1-cover')throw new Error('not a PS1 cover settings file');
+    const next={...EX};for(const k of keys){if(!(k in o))continue;const v=o[k];
+      if(k==='layers')next.layers=cleanLayers(v);
+      else if(typeof EX[k]==='boolean')next[k]=!!v;
+      else if(typeof v==='string'||(typeof v==='number'&&isFinite(v)))next[k]=v}
+    if(!(o.ver>=2))migHub(next);S=next;SEL=null;fill();save();showProps();rekey();st.textContent='Settings imported. Re-add your images.'}
+  catch(err){st.textContent='That file could not be imported ('+(err&&err.message||'invalid JSON')+').'}});
+const fr=$('front');
+fr.addEventListener('dragover',e=>{e.preventDefault();fr.classList.add('drag')});
+fr.addEventListener('dragleave',()=>fr.classList.remove('drag'));
+fr.addEventListener('drop',async e=>{e.preventDefault();fr.classList.remove('drag');const f=[...e.dataTransfer.files].find(x=>x.type.startsWith('image/'));if(f){IMG.art=await loadImg(f);render()}});
+
+const K=300/25.4;
+// Scale per axis from the rounded canvas size so the artwork fills every pixel row and column (no half-transparent edge).
+function piece(id,b){const[w,h]=dim(id);const cv=document.createElement('canvas');cv.width=Math.round((w+2*b)*K);cv.height=Math.round((h+2*b)*K);
+  const c=cv.getContext('2d');c.scale(cv.width/((w+2*b)*K),cv.height/((h+2*b)*K));DRAW[id](c,K,b,false);return cv}
+function marks(c,x,y,w,h,b,folds){c.strokeStyle='#000';c.lineWidth=.15;const o=b+1.5,L=5;
+  for(const[px,py]of[[x,y],[x+w,y],[x,y+h],[x+w,y+h]]){const sx=px===x?-1:1,sy=py===y?-1:1;c.beginPath();c.moveTo(px+sx*o,py);c.lineTo(px+sx*(o+L),py);c.moveTo(px,py+sy*o);c.lineTo(px,py+sy*(o+L));c.stroke()}
+  for(const fx of folds){c.beginPath();c.moveTo(x+fx,y-o);c.lineTo(x+fx,y-o-L);c.moveTo(x+fx,y+h+o);c.lineTo(x+fx,y+h+o+L);c.stroke()}}
+function sheet(){const b=3;const cv=document.createElement('canvas');cv.width=Math.round(210*K);cv.height=Math.round(297*K);const c=cv.getContext('2d');
+  c.fillStyle='#fff';c.fillRect(0,0,cv.width,cv.height);
+  const[BW,BH]=dim('back'),[FW,FH]=dim('front'),sp=num(S.sp,6.5);
+  // Each piece needs its trim, bleed and crop-mark zone (bleed + 1.5 offset + 5 mm ticks) on every side.
+  // Labels sit inside the zone under each piece, between the tick marks, so nothing overlaps.
+  const ext=b+1.5+5,gap=2,totalH=BH+FH+4*ext+gap,top=(297-totalH)/2;
+  // Trim positions snap to whole pixels so crop marks and piece edges land on pixel boundaries.
+  const px=v=>Math.round(v*K)/K,bx=px((210-BW)/2),by=px(top+ext),fx=px((210-FW)/2),fy=px(by+BH+2*ext+gap);
+  sheet.fits=top>=4&&(210-Math.max(BW,FW))/2-ext>=4;
+  c.drawImage(piece('back',b),Math.round((bx-b)*K),Math.round((by-b)*K));c.drawImage(piece('front',b),Math.round((fx-b)*K),Math.round((fy-b)*K));
+  c.save();c.scale(K,K);marks(c,bx,by,BW,BH,b,[sp,BW-sp]);marks(c,fx,fy,FW,FH,b,[]);
+  const label=(t,x0,x1,y)=>{let f=2.6;c.font=`500 ${f}px ${B}`;while(c.measureText(t).width>x1-x0&&f>1.2)c.font=`500 ${f-=.1}px ${B}`;c.fillText(t,x0,y)};
+  c.fillStyle='#555';c.textAlign='left';c.textBaseline='middle';
+  label(`${S.title} · back inlay ${BW} × ${BH} mm, fold at the spine ticks`,bx+sp+2,bx+BW-sp-2,by+BH+b+1.5+2.5);
+  label(`${S.title} · front booklet ${FW} × ${FH} mm · print at 100%, no scaling`,fx+2,fx+FW-2,fy+FH+b+1.5+2.5);
+  // 50 mm scale ruler in the left margin beside the front booklet, clear of its crop marks.
+  const rlx=Math.max(9,fx-ext-4),rly=px(fy+(FH-50)/2);c.strokeStyle='#000';c.lineWidth=.2;c.beginPath();c.moveTo(rlx,rly);c.lineTo(rlx,rly+50);
+  for(let i=0;i<=50;i++){const tl=i%10===0?3:i%5===0?2:1;c.moveTo(rlx,rly+i);c.lineTo(rlx-tl,rly+i)}c.stroke();
+  c.textAlign='center';vtext(c,'50 mm — check at 100%',rlx-4.6,rly+25,`500 2.2px ${B}`,'#555',-Math.PI/2);c.restore();return cv}
+
+const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc(u){let c=0xFFFFFFFF;for(const x of u)c=CRC[(c^x)&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+async function png300(cv){const blob=await new Promise(r=>cv.toBlob(r,'image/png'));const u=new Uint8Array(await blob.arrayBuffer());
+  for(let i=8;i<u.length-8;){const len=new DataView(u.buffer).getUint32(i);const type=String.fromCharCode(...u.subarray(i+4,i+8));if(type==='pHYs')return u;if(type==='IDAT')break;i+=12+len}
+  const ch=new Uint8Array(21),dv=new DataView(ch.buffer);dv.setUint32(0,9);ch.set([112,72,89,115],4);dv.setUint32(8,11811);dv.setUint32(12,11811);ch[16]=1;dv.setUint32(17,crc(ch.subarray(4,17)));
+  const out=new Uint8Array(u.length+21);out.set(u.subarray(0,33));out.set(ch,33);out.set(u.subarray(33),54);return out}
+
+let downloads=null,sample=null;const st=$('status');
+const slug=()=>(S.title||'cover').replace(/[^\w]+/g,' ').trim().replace(/\s+/g,'-');
+$('exp').addEventListener('click',async e=>{const btn=e.target.closest('button');if(!btn)return;
+  if(!downloads){st.textContent='Saving files is not available in this view. Open the page in claude.ai or the Claude app.';return}
+  btn.disabled=true;st.textContent='Rendering at 300 dpi…';
+  try{const x=btn.dataset.x,b=S.bleed?3:0;const cv=x==='sheet'?sheet():piece(x,x==='disc'?1:b);
+    const data=await png300(cv);await downloads.save({filename:`${slug()} ${x==='sheet'?'A4 sheet':x}.png`,data});st.textContent=`Saved. ${cv.width} × ${cv.height} px at 300 dpi.`+(x==='sheet'&&!sheet.fits?' These sizes run past the printable edge of A4, so print the back and front PNGs separately.':'')}
+  catch(err){st.textContent=err&&err.code==='declined'?'Save cancelled.':err&&err.code==='rate_limited'?'One moment, a save is already open.':'Could not save that file. '+(err&&err.message||'')}
+  finally{btn.disabled=false}});
+
+$('ai').addEventListener('click',async()=>{const btn=$('ai');btn.disabled=true;btn.textContent='Writing…';
+  try{const out=await sample.json(`You write back-of-box copy for a fan-made PAL-style PlayStation 1 reproduction case of the game "${S.title}". Current draft for context: ${S.blurb}. Reply with JSON only: {"spine": the title in capitals, max 28 characters, "tagline": one punchy line, max 70 characters, "blurb": 55 to 85 words in the style of a 1990s PAL game box, accurate to the real game if you know it and vague rather than invented if you do not, no review quotes or awards, "features": an array of exactly 3 short lines such as player count, memory card blocks, or "English fan translation"}.`,{modelTier:'quick'});
+    if(out&&typeof out==='object'){if(out.spine)S.spine=String(out.spine).slice(0,40);if(out.tagline)S.tag=String(out.tagline);if(out.blurb)S.blurb=String(out.blurb);if(Array.isArray(out.features))S.feat=out.features.slice(0,4).map(String).join('\n');fill();save();render()}}
+  catch(err){if(err&&err.code==='not_granted')$('aiRow').hidden=true;else st.textContent='The AI writer is busy. Try again in a moment.'}
+  finally{btn.disabled=false;btn.textContent='Write back text with AI'}});
+
+fill();render();
+if(document.fonts)Promise.all(['800 20px "Barlow Condensed"','600 20px Barlow','400 20px Barlow','500 20px Barlow','700 20px "Libre Franklin"','800 20px "Libre Franklin"','400 20px "Roboto Condensed"','700 20px "Roboto Condensed"',`700 20px "${String(S.sf).replace(/"/g,'')}"`].map(f=>document.fonts.load(f))).then(render,render);
+if(window.claude&&window.claude.use){
+  window.claude.use('downloads').then(d=>{downloads=d;if(!d)st.textContent='Saving files works when this page is opened in claude.ai or the Claude app.'});
+  window.claude.use('sample').then(s=>{sample=s;$('aiRow').hidden=!s});
+}else st.textContent='Saving files works when this page is opened in claude.ai or the Claude app.';
+}
+</script>
