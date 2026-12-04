@@ -3,7 +3,7 @@ import { migrate, manualSettings } from '../schema/migrate.js';
 import { getPlatform, resolveSpec } from '../platforms.js';
 import { bindManual, uid } from '../render/manual/state.js';
 import { drawPage, paged } from '../render/manual/pages.js';
-import { buildManualPdf } from '../render/export/manual-pdf.js';
+import { buildManualPdf, bookletPages } from '../render/export/manual-pdf.js';
 import { loadGameImages } from '../ui/games.js';
 import { b64, fontsReady } from './common.js';
 
@@ -21,7 +21,7 @@ export async function prepareManual(slug, rawDoc) {
   return { doc, B, bind, drawPage, paged };
 }
 
-window.rrManual = async function build(slug, rawDoc) {
+window.rrManual = async function build(slug, rawDoc, opts = {}) {
   await fontsReady();
   const { B, bind } = await prepareManual(slug, rawDoc);
   const out = {}, notes = [];
@@ -30,7 +30,10 @@ window.rrManual = async function build(slug, rawDoc) {
     const r = await buildManualPdf(mode, { B });
     if (r.error) notes.push(r.error); else out[`manual-${mode === 'print' ? 'print' : 'reading'}.pdf`] = b64(r.data);
   }
-  return { files: out, notes };
+  // opts.booklet: the A5 booklet's pages as PNGs, which build-game makes into a CMYK PDF
+  let booklet;
+  if (opts.booklet) { bind(); const b = bookletPages(); booklet = { ...b, pages: b.pages.map(p => ({ right: p.right, png: p.png.split(',')[1] })) }; }
+  return { files: out, notes, booklet };
 };
 window.rrReady = true;
 
