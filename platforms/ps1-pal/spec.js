@@ -70,6 +70,9 @@ export default {
     discEdge: 2.5,      // assumed: text distance from the disc's outer edge
   },
 
-  manual: { pw: 123, ph: 125, bleed: 3 },
+  // Manual booklet: about 119 x 119 mm, inferred from three PAL manual scans made at the same 300 dpi as the
+  // fronts and backs (which measure 123 x 125 and 164 x 122). Assumed until checked with a ruler. The prototype
+  // used the front insert's 123 x 125. A game's manual size is set in its settings (manual.pw, manual.ph).
+  manual: { pw: 119 /* assumed */, ph: 119 /* assumed */, bleed: 3 },
   print: { sheet: 'A4' },
 };
