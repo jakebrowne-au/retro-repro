@@ -121,6 +121,22 @@ from the shot images after the screenshots) and the power meter (`cover.meter`, 
 On the disc, `cover.discFpub: false` leaves out the publisher's mark at the top, and `cover.discFootY` (mm) moves the
 foot line.
 
+## Raid theme (Night Raid)
+`manual.theme: "raid"` (`src/render/manual/raid.js`) follows Night Raid's own look: pale silver pages (the disc is a
+silver print) with faint blue speed streaks from the front, a title band of the red nebula from the Japanese inlay's
+story page (`manual.pages["theme:nebula"]`, made by `npm run prep:night-raid`) with the page title in widely spaced
+glowing capitals over a bracketed subtitle (`sub`), the game's green score thermometer down the outer edge, and the
+folio as the red WAVE gauge with the bombs as green dots, filling as the book goes on. Extras per page:
+- `scene: "wave"` (the WAVE gauge filling, the wings launched, a chain, from `waveNote`, `waveSteps` and `waveH`) or
+  `scene: "thermo"` (the score thermometer from −100 to +100, from `thermoNote`, `thermoUp` and `thermoDown`).
+- `icons`: `wing`, `chain`, `guard`, `gauge`, `item`, `power`, `bomb`, `plus`, `minus`, `zero`, `enemy`, `num:<n>` or
+  `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and `footPrints` on entries pages, as in the other themes.
+- The back page takes `line`, a line set across the nebula, and `back:art` (the clear logo).
+
+`cover.backStyle: "raid"` on the PS1 PAL back (on `images.bg`, the nebula) sets the tagline in spaced capitals, four
+screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
+WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
