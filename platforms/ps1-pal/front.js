@@ -46,8 +46,14 @@ export function logoCorner(c,f,logoMark,logo,mark,bx,by,bw,bh,py,ph,smallFont,pr
   if(withMark)containC(c,mark,bx+p,by+bh*.74,bw-2*p,bh*.18);
   if(!logo&&!mark&&prev)dashed(c,bx+.6,by+.6,bw-1.2,bh-1.2,'logo');
   if(f.keyline){const kl=f.keyline;c.strokeStyle='rgba(255,255,255,.8)';c.lineWidth=kl;c.strokeRect(bx+kl/2,by+kl/2,bw-kl,bh-kl)}
-  const t=f.palBar.text||{},st=f.palBar.stroke??.3,sx=t.stretch||1;
+  const t=f.palBar.text||{},st=f.palBar.stroke??.3;
   c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);if(st){c.strokeStyle='#000';c.lineWidth=st;c.strokeRect(bx,py,bw,ph)}
-  c.save();c.translate(bx+bw/2,py+ph/2+.15);c.scale(sx,1);
+  palText(c,bx+bw/2,py+ph/2+.15,ph,t,smallFont);
+}
+
+// "PAL" in the front bar's lettering (spec.front.palBar.text), centred at (cx, cy) in a bar ph tall. The spines and
+// disc (and the back panel) use it too when spec.palMatch is set, so all three PAL bars read the same.
+export function palText(c,cx,cy,ph,t,smallFont){
+  c.save();c.translate(cx,cy);c.scale(t.stretch||1,1);
   c.fillStyle='#000';c.font=`700 ${ph*(t.size||.72)}px ${t.font||smallFont}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',0,0);c.restore();
 }
