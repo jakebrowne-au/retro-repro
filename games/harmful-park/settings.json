@@ -56,8 +56,7 @@
         "type": "warning",
         "title": "Before you play",
         "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
-        "id": "warning",
-        "scene": "balloons"
+        "id": "warning"
       },
       {
         "type": "contents",
@@ -71,7 +70,8 @@
         "id": "getting-started",
         "tickets": "Easy|Normal|Hard|Very Hard",
         "ticketsTitle": "Difficulty",
-        "scene": "picnic"
+        "scene": "arsenal",
+        "capture": "the difficulty select screen"
       },
       {
         "type": "controls",
@@ -88,7 +88,8 @@
         "id": "story",
         "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
         "imgPos": "top",
-        "scene": "fireworks"
+        "scene": "attacks",
+        "capture": "a bonus illustration (100% kills)"
       },
       {
         "type": "entries",
@@ -101,7 +102,7 @@
         "title": "Items",
         "items": "Gem | Each gem you collect in a row is worth 500 more than the last. Let one slip away and the value starts again at 500.\nSnowman | Every stage hides at least one. Shoot its hiding spot, keep firing until it turns white, then grab it for 50,000 points.\nPower Up | Raises your current weapon by one level.\nSpecial | Adds one Special to your stock.",
         "id": "items",
-        "scene": "treats"
+        "scene": "chain"
       },
       {
         "type": "text",
@@ -120,13 +121,16 @@
         "title": "Hints and tips",
         "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock, so a spare life can buy a fresh stock in a tight spot.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
         "id": "tips",
-        "scene": "teacups"
+        "scene": "chain",
+        "capture": "the stage-end bonus tally"
       },
       {
         "type": "credits",
         "title": "Park staff",
         "body": "Original game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
-        "id": "credits"
+        "id": "credits",
+        "scene": "arsenal",
+        "capture": "a bonus illustration"
       },
       {
         "type": "back",

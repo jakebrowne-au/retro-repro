@@ -275,7 +275,8 @@ function fireworks(c, x0, x1, base) {
   c.restore();
 }
 /** Draws a scene in the room left between y and the foot, shrunk (never enlarged) to fit; skipped below 55% size. */
-function fitScene(c, name, M, H, y) { const S = SCENES[name], h = SCENE_H[name]; if (!S) return; const room = BASE(H) - y - 1, f = Math.min(1, room / h); if (f < .55) return;
+function fitScene(c, name, M, H, y, pg) { const S = SCENES[name], h = SCENE_H[name]; if (!S) return; const room = BASE(H) - y - 1, f = Math.min(1, room / h); if (f < .55) return;
+  if (pg && room >= 18 && capture(c, pg, M, H, Math.min(room, 40))) return;
   const cx = (M.x + M.x1) / 2, b = BASE(H); c.save(); c.translate(cx, b); c.scale(f, f); c.translate(-cx, -b); S(c, cx - (M.w / 2 + 1) / f, cx + (M.w / 2 + 1) / f, b); c.restore(); }
 let BOARD = [];
 function scoreboard(c, x0, x1, base) { const w = x1 - x0, cols = [ACC(), MUSTARD, MINT, SKY, PINK], a2 = ACC2(), n = BOARD.length; if (!n) return fireworks(c, x0, x1, base);
@@ -284,9 +285,38 @@ function scoreboard(c, x0, x1, base) { const w = x1 - x0, cols = [ACC(), MUSTARD
     sticker(c, cx, cy, r, { text: fig, fill: cols[i % 5], ink: i % 5 === 0 ? WHITE : a2, tilt: [-7, 5, -4, 6][i % 4], burst: i % 2 === 0 });
     c.fillStyle = a2; c.font = `600 2.2px ${SMF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(note, cx, base + 1.8, w / n - 2); });
   c.restore(); }
-const SCENES = { scoreboard, fireworks, skyline, balloons: balloonsScene, picnic: picnicScene, treats: treatsScene, teacups: teacupsScene };
+// Scenes drawn only from the game itself: its four weapons, their Specials and the gem chain.
+const WEAPONS = [['potato', 'Potato'], ['cone', 'Ice'], ['pie', 'Pie'], ['jelly', 'Jelly']];
+function plateDoodle(c, kind, cx, cy, s, ring) { c.save(); c.shadowColor = 'rgba(74,44,32,.3)'; c.shadowBlur = .8; c.shadowOffsetY = .3; c.fillStyle = WHITE; dot(c, cx, cy, s / 2); c.restore();
+  c.strokeStyle = tint(ring, .8); c.lineWidth = .55; c.beginPath(); c.arc(cx, cy, s / 2 - 1, 0, 7); c.stroke(); food(c, kind, cx - s / 2 + 2, cy - s / 2 + 2, s - 4); }
+function arsenal(c, x0, x1, base) { const w = x1 - x0, cols = pal(), a2 = ACC2(), n = WEAPONS.length, s = Math.min(14, w / n - 4); c.save();
+  c.strokeStyle = tint(a2, .35); c.lineWidth = .3; c.setLineDash([.8, .7]); c.beginPath(); c.moveTo(x0 + w / n / 2, base - 5 - s / 2); c.lineTo(x1 - w / n / 2, base - 5 - s / 2); c.stroke(); c.setLineDash([]);
+  WEAPONS.forEach(([k, name], i) => { const cx = x0 + w * (i + .5) / n, cy = base - 5 - s / 2; plateDoodle(c, k, cx, cy, s, cols[i % 5]);
+    c.fillStyle = a2; c.font = `400 2.9px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(name, cx, base - .6); });
+  c.restore(); }
+function specials(c, x0, x1, base) { const w = x1 - x0, cols = pal(), a2 = ACC2(), sp = [['potato', 'Sweet potato'], ['cone', 'Sundae laser'], ['pie', 'Cake ring'], ['jelly', 'Jelly shield']], n = sp.length, r = Math.min(7.6, w / n / 2 - 2); c.save();
+  c.fillStyle = a2; c.font = `600 2.1px ${SMF}`; LS(c, '.25px'); c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText('SPECIAL ATTACKS', (x0 + x1) / 2, base - 2 * r - 6.2); LS(c, '0px');
+  sp.forEach(([k, name], i) => { const cx = x0 + w * (i + .5) / n, cy = base - r - 3.4; sticker(c, cx, cy, r, { fill: cols[i % 5], tilt: [-6, 5, -4, 7][i], burst: true });
+    food(c, k, cx - r * .62, cy - r * .62, r * 1.24); c.fillStyle = a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.fillText(name, cx, base, w / n - 1); });
+  c.restore(); }
+function chain(c, x0, x1, base) { const w = x1 - x0, a = ACC(), a2 = ACC2(), vals = ['500', '1,000', '1,500', '2,000'], n = vals.length; c.save();
+  const gx = i => x0 + 4 + i * (w * .62) / (n - 1), gy = i => base - 6 - i * 2.6, s = i => 5.2 + i * 1.1;
+  c.strokeStyle = tint(a2, .4); c.lineWidth = .3; c.setLineDash([.6, .6]); c.beginPath(); vals.forEach((v, i) => i ? c.lineTo(gx(i), gy(i) - s(i) / 2) : c.moveTo(gx(i), gy(i) - s(i) / 2)); c.stroke(); c.setLineDash([]);
+  vals.forEach((v, i) => { food(c, 'gem', gx(i) - s(i) / 2, gy(i) - s(i), s(i)); c.fillStyle = a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(v, gx(i), gy(i) + 2.6); });
+  const sx = x1 - w * .14, ss = 13; food(c, 'snowman', sx - ss / 2, base - ss - 1, ss); sticker(c, sx + ss * .55, base - ss - 1.5, 4.6, { text: '50,000', fill: a, tilt: 9, burst: true });
+  c.fillStyle = a2; c.font = `600 2px ${SMF}`; LS(c, '.2px'); c.textAlign = 'left'; c.fillText('GEMS: +500 EACH IN A RUN', x0 + 2, base + 1.4); LS(c, '0px');
+  c.restore(); }
+/** A real capture (bonus illustration, screenshot) as a taped print in the scene's place; a labelled gap in preview when it is missing. */
+let PV = false;
+function capture(c, pg, M, H, h) { const im = PIMG[pg.id + ':art']; if (!im && !(PV && pg.capture)) return false;
+  const fh = h - 4, fw = Math.min(M.w * .8, fh * 4 / 3), cx = (M.x + M.x1) / 2, cy = BASE(H) - h / 2 + .5; c.save(); c.translate(cx, cy); c.rotate(-1.4 * P / 180);
+  c.save(); c.shadowColor = 'rgba(74,44,32,.4)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-fw / 2 - 1.2, -fh / 2 - 1.2, fw + 2.4, fh + 2.4); c.restore();
+  if (im) cover(c, im, -fw / 2, -fh / 2, fw, fh); else { c.strokeStyle = tint(ACC2(), .5); c.lineWidth = .3; c.setLineDash([1.2, 1]); c.strokeRect(-fw / 2, -fh / 2, fw, fh); c.setLineDash([]);
+    c.fillStyle = ACC2(); c.font = `600 2.4px ${SMF}`; c.textAlign = 'center'; c.textBaseline = 'middle'; wrap(c, 'Capture: ' + pg.capture, fw - 4).slice(0, 3).forEach((l, i, a) => c.fillText(l, 0, (i - (a.length - 1) / 2) * 3)); }
+  c.fillStyle = 'rgba(242,178,58,.7)'; c.save(); c.rotate(-.06); c.fillRect(-5, -fh / 2 - 2.6, 10, 2.8); c.restore(); c.restore(); return true; }
+const SCENES = { arsenal, attacks: specials, chain, scoreboard, fireworks, skyline, balloons: balloonsScene, picnic: picnicScene, treats: treatsScene, teacups: teacupsScene };
 
-const SCENE_H = { scoreboard: 26, fireworks: 26, skyline: 24, balloons: 22, picnic: 25, treats: 22, teacups: 25 };
+const SCENE_H = { arsenal: 22, attacks: 25, chain: 24, scoreboard: 26, fireworks: 26, skyline: 24, balloons: 22, picnic: 25, treats: 22, teacups: 25 };
 
 /** A row of admission tickets, one per label, gently tilted. */
 function ticketRow(c, labels, title, x, w, y) {
@@ -325,12 +355,12 @@ function feet(c, pg, W, H, M, sc, tk, y) {
   let ty = y;
   if (tk.length) { const lim = H - 12.5 - (sc ? sc + 1 : 0) - 14; ticketRow(c, tk, pg.ticketsTitle || '', M.x, M.w, Math.min(lim, ty + 2 + Math.max(0, (lim - ty - 2) * .5))); }
   BOARD = String(pg.board || '').split(';').map(e => e.split('|').map(t => t.trim())).filter(e => e[0]);
-  const S = SCENES[pg.scene]; if (S) S(c, M.x - 1, M.x1 + 1, BASE(H) - (pg.scene === 'scoreboard' ? 2.5 : 0));
+  const S = SCENES[pg.scene]; if (S && !capture(c, pg, M, H, sc)) S(c, M.x - 1, M.x1 + 1, BASE(H) - (pg.scene === 'scoreboard' ? 2.5 : 0));
 }
 function pText(c, pg, W, H, k, prev, idx, bare) {
   // Decoration never pushes copy off the page: if the text would not fit with the scene and tickets, they are left out.
   if (!bare && (pg.scene || pg.tickets) && pTextFits(c, pg, W, H, idx)) return pText(c, pg, W, H, k, prev, idx, true);
-  const { M, sc, tk, maxY } = bodyBox(pg, W, H, idx, bare); paper(c, W, H); header(c, pg, W, M);
+  PV = prev; const { M, sc, tk, maxY } = bodyBox(pg, W, H, idx, bare); paper(c, W, H); header(c, pg, W, M);
   const ims = Object.keys(PIMG).length ? [pg.id, pg.id + ':s1', pg.id + ':s2'].map(q => PIMG[q]).filter(Boolean) : []; let x = M.x, w = M.w;
   if (ims.length) { w = 63; x = M.right ? M.x : M.x1 - 63; snapshots(c, pg, ims, M.right ? M.x1 - 33 : M.x, TOP + 1, maxY); }
   let cut;
@@ -355,7 +385,7 @@ function pWarning(c, pg, W, H, k, prev, idx) {
   c.strokeStyle = ACC(); c.lineWidth = .3; c.setLineDash([.9, .6]); rr(c, bx + 1.1, by + 1.1, bw - 2.2, bh - 2.2, 1.3); c.stroke(); c.setLineDash([]);
   c.fillStyle = MUSTARD; c.save(); c.translate(bx + bw - 6, by + 5.6); c.rotate(.2); poly(c, [[0, -3], [3.2, 2.4], [-3.2, 2.4]]); c.fill(); c.strokeStyle = ACC2(); c.lineWidth = .3; c.lineJoin = 'round'; c.stroke();
   c.fillStyle = ACC2(); c.fillRect(-.3, -1.2, .6, 2); dot(c, 0, 1.6, .35); c.restore();
-  const wr = draw(); if (!wr.over) fitScene(c, pg.scene, M, H, by + bh + 2); return wr.over;
+  const wr = draw(); PV = prev; if (!wr.over) fitScene(c, pg.scene, M, H, by + bh + 2, pg); return wr.over;
 }
 function pContents(c, pg, W, H, k, prev, idx) {
   const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const a2 = ACC2(), cols = pal();
@@ -375,7 +405,7 @@ function pContents(c, pg, W, H, k, prev, idx) {
     c.fillStyle = n % cols.length === 0 ? WHITE : a2; c.font = `400 4.4px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(String(i + 1), x, y + 1.55);
     c.font = `600 2.55px ${SMF}`; c.fillStyle = INK; const ls = wrap(c, p.title.trim(), cw - 3).slice(0, 2); ls.forEach((l, j) => c.fillText(l, x, y + sr + 3.6 + j * 2.9)); });
   { const n = rows.length - 1, r = Math.floor(n / nc), j = n % nc, ex = X(r % 2 ? nc - 1 - j : j) + (r % 2 ? -8.5 : 8.5); c.fillStyle = MUSTARD; star(c, ex, Y(r), 2.4, 1.1); c.strokeStyle = a2; c.lineWidth = .25; c.stroke(); }
-  skyline(c, M.x - 1, M.x1 + 1, BASE(H));
+  specials(c, M.x - 1, M.x1 + 1, BASE(H));
   return false;
 }
 function pEntries(c, pg, W, H, k, prev, idx) {
@@ -393,7 +423,7 @@ function pEntries(c, pg, W, H, k, prev, idx) {
     if (weap) { for (let p = 0; p < 4; p++) { c.fillStyle = MUSTARD; star(c, tx + 1 + p * 2.5, y + 5.5, 1.05, .48); c.strokeStyle = a2; c.lineWidth = .18; c.stroke(); } c.fillStyle = a2; c.font = `600 1.75px ${SMF}`; LS(c, '.12px'); c.fillText('POWER 1–4', tx + 10.6, y + 6.15); LS(c, '0px'); }
     let dy = y + d0; for (const ln of L[i]) { drawRich(c, ln, tx, dy + size * .8, size); dy += lh; }
     y += hs[i] + gap; if (i < its.length - 1) { c.fillStyle = tint(a2, .4); for (let x = M.x; x < M.x1; x += 1.3) dot(c, x, y - gap / 2, .16); } });
-  if (!over) fitScene(c, pg.scene, M, H, y);
+  PV = prev; if (!over) fitScene(c, pg.scene, M, H, y, pg);
   return over;
 }
 function drawRich(c, line, x, y, size) { c.font = `400 ${size}px ${SMF}`; const sp = c.measureText(' ').width, a = ACC(); c.textAlign = 'left'; c.textBaseline = 'alphabetic';
@@ -455,7 +485,7 @@ function pCredits(c, pg, W, H, k, prev, idx) {
     c.fillStyle = INK; c.font = `600 3.1px ${SMF}`; c.textAlign = 'center'; let ny = y + (e.role ? 4.6 : 1.6) + 3; for (const n of e.name) { c.fillText(n, cx, ny); ny += 3.9; }
     c.fillStyle = 'rgba(242,178,58,.75)'; c.save(); c.translate(i % 2 ? x + cw - 3 : x + 3, y - .2); c.rotate(i % 2 ? .6 : -.6); c.fillRect(-3, -1, 6, 2); c.restore();
     c.restore(); y += h + gap; });
-  balloonsScene(c, M.x, M.x1, BASE(H));
+  PV = prev; if (pg.scene) fitScene(c, pg.scene, M, H, H - FOOT - 24, pg);
   return over;
 }
 function pNotes(c, pg, W, H, k, prev, idx) { const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); c.strokeStyle = tint(ACC(), .3); c.lineWidth = .2; for (let y = 29; y < H - 13; y += 7) { c.beginPath(); c.moveTo(M.x, y); c.lineTo(M.x1, y); c.stroke(); } }
