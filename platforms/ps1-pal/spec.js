@@ -29,10 +29,14 @@ export default {
   },
 
   spine: {
-    // Logo box: 0.83 x spine width (10.8 mm at 13 mm), 1.04 times as tall, top at 3.2 mm, centred (x 1.1).
-    logoShare: 0.83, logoAspect: 1.04, logoTop: 3.2,
-    // PAL bar: 1.5 mm under the logo box (y 15.9 at 13 mm), 1.6 mm tall.
-    palGap: 1.5, palH: 1.6,
+    // Measured from five PAL backs (reference/ps1-pal/README.md), approved 2026-12-04. The prototype had
+    // logoAspect 1.04, logoTop 3.2, palGap 1.5 and palH 1.6, which put the PAL bar about 0.9 mm low; the visual
+    // tests still check that version (tests/legacy-spec.js).
+    // Logo box: 0.83 x spine width (10.8 mm at 13 mm), 0.97 times as tall (10.5 mm, 10.8 mm outside the 0.3 mm
+    // outline), top at 2.6 mm, centred (x 1.1).
+    logoShare: 0.83, logoAspect: 0.97, logoTop: 2.6,
+    // PAL bar: 1.9 mm under the logo box (y 15.0 at 13 mm), 1.5 mm tall.
+    palGap: 1.9, palH: 1.5,
     // Title: min(sp x 0.58, 7.6) mm. Serial: min(sp x 0.22, 2.9) mm, baselines from H - 3.5, 1.18 x size apart.
     titleShare: 0.58, titleMax: 7.6,
     serialShare: 0.22, serialMax: 2.9, serialBaseline: 3.5, serialStep: 1.18,

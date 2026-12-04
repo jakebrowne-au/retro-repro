@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { LEGACY_SPEC } from './legacy-spec.js';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const img = n => path.join(root, 'tests/fixtures/images', n);
@@ -104,6 +105,7 @@ export async function capture(which, outDir, baseUrl) {
         const errors = [];
         page.on('pageerror', e => errors.push(String(e)));
         await page.addInitScript(STUB);
+        await page.addInitScript(o => { window.__rrSpecOverrides = o; }, LEGACY_SPEC);
         if (which === 'legacy') { await routeLegacy(page, tool); await page.goto('file://' + path.join(root, `legacy/ps1-${tool}-${tool === 'cover' ? 'builder' : 'maker'}.html`)); }
         else await page.goto(`${baseUrl}/src/ui/${tool}/index.html`);
         await settle(page);

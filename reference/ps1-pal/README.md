@@ -35,5 +35,7 @@ The backs are about 11.8 px/mm (Tekken 47 px/mm); scale from the 164 mm width.
 Other findings:
 - Fronts come in two styles: early ones (Resident Evil, 1996) have no bottom PlayStation band; later ones
   (Devil’s Deception 1997, FF VI) have the band from about 0.83 H. The frame always draws the band.
+- Spine values applied to `platforms/ps1-pal/spec.js` on 2026-12-04 (logoTop 2.6, logoAspect 0.97, palGap 1.9,
+  palH 1.5). The visual tests keep the prototype values through `tests/legacy-spec.js`.
 - If the manual scans were made at the same resolution as the fronts, PAL manuals are about 119 × 119 mm, smaller
   than the 123 × 125 mm front insert. Confirm with a ruler before changing the manual size.

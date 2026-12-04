@@ -8,7 +8,8 @@ import path from 'node:path';
 import { migrate, SCHEMA } from '../schema/migrate.js';
 
 const root = path.resolve(import.meta.dirname, '../..');
-const gamesDir = path.join(root, 'games');
+// RR_GAMES_DIR points somewhere else (the tests use a fixture copy of Harmful Park).
+const gamesDir = process.env.RR_GAMES_DIR ? path.resolve(process.env.RR_GAMES_DIR) : path.join(root, 'games');
 const SLUG = /^[a-z0-9][a-z0-9-]{0,60}$/;
 
 export function readGame(slug) {

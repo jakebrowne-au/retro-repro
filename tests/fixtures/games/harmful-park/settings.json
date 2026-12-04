@@ -1,0 +1,127 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Harmful Park",
+    "serial": "SLPS 00498"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "HARMFUL PARK",
+    "tag": "High-brow gag & pure shooting",
+    "pub": "English fan translation edition",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block",
+    "foot": "Fan-made reproduction",
+    "legal": "Harmful Park © 1997 Sky Think System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.",
+    "warn": "REPRODUCTION\nFan-made cover. Not an official release – please do not resell it as an original.",
+    "disc_style": "colour",
+    "discCol": "#4a2c20",
+    "discInk": "light",
+    "backBg": "gingham",
+    "blurb": "An all-out battle breaks loose across Harmful Park – the most gigantic amusement park ever built! Smash the wacky enemy robots and rescue the hostages they’ve taken.\n\nA comical side-scrolling shoot ’em up the whole family can enjoy.\n\nStorm the giant theme park turned fortress of evil! Switch between four kinds of weapons and slip past every trap and gimmick.\n\nGiant weapons just keep coming. When things get hairy, let rip with a Special Attack!"
+  },
+  "manual": {
+    "title": "Harmful Park",
+    "accent": "#c8202e",
+    "accent2": "#4a2c20",
+    "serial": "SLPS 00498",
+    "pw": "123",
+    "ph": "125",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Harmful Park",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
+        "id": "warning"
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "body": "Heartful Park was the happiest amusement park in the land, until a mad scientist moved in and turned every ride into a weapon.\n\nNow the park is a fortress crawling with wacky robots, and its visitors are being held hostage.\n\nTwo fearless girls on flying motorbikes are heading in to set things right, armed with nothing but a full-course menu of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
+        "id": "story"
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
+        "id": "getting-started"
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "items": "Square | Fire your weapon\nTriangle | Use a Special\nCross | Next weapon\nCircle | Previous weapon\nR1 | Select Potato\nR2 | Select Ice\nL1 | Select Pie\nL2 | Select Jelly\nD-pad | Fly\nStart | Pause",
+        "body": "Weapons cycle in the order Potato, Ice, Pie, Jelly. Each has four power levels, and losing a life drops the weapon you were holding back to level 1.",
+        "id": "controls"
+      },
+      {
+        "type": "entries",
+        "title": "Weapons",
+        "items": "Potato | A dependable rapid-fire shot. Special: a giant sweet potato hovers around you, then explodes across the whole screen.\nIce | A long ice cream beam that pierces enemies. Special: a giant sundae fires a huge laser.\nPie | Lobbed in an arc and best up close. Special: a spinning ring of cakes, the strongest attack of all. Stay on top of your target.\nJelly | Homing blobs that seek out enemies. Special: a jelly shield that soaks up damage, but you keep the Jelly weapon until it wears off.",
+        "id": "weapons"
+      },
+      {
+        "type": "entries",
+        "title": "Items",
+        "items": "Gem | Each gem you collect in a row is worth 500 more than the last. Let one slip away and the value starts again at 500.\nSnowman | Every stage hides at least one. Shoot its hiding spot, keep firing until it turns white, then grab it for 50,000 points.\nPower Up | Raises your current weapon by one level.\nSpecial | Adds one Special to your stock.",
+        "id": "items"
+      },
+      {
+        "type": "text",
+        "title": "Scoring",
+        "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn a bonus for Specials in stock, gems collected and enemies destroyed, with a big reward for wiping out every enemy. An extra life is awarded every 500,000 points.",
+        "id": "scoring"
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
+        "id": "tips"
+      },
+      {
+        "type": "credits",
+        "title": "Park staff",
+        "body": "Original game: Sky Think System, 1997\nEnglish translation: (translation team)\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
+        "id": "credits"
+      },
+      {
+        "type": "back",
+        "title": "Harmful Park",
+        "body": "Harmful Park © 1997 Sky Think System. This is a fan-made reproduction manual created for personal display. Not an official release and not for resale.",
+        "id": "back"
+      }
+    ]
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.png",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
+    "cd": "../../assets/logos/ps1-pal/disc-logo.png",
+    "shots": [
+      "art/shot-1.png",
+      "art/shot-2.png",
+      "art/shot-3.png"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.png",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
+      "pages": {}
+    }
+  }
+}

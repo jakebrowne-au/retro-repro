@@ -6,14 +6,17 @@ import { chromium } from 'playwright';
 
 export const root = path.resolve(import.meta.dirname, '../..');
 
+// RR_GAMES_DIR points somewhere else (the tests use a fixture copy of Harmful Park).
+export const gamesDir = process.env.RR_GAMES_DIR ? path.resolve(process.env.RR_GAMES_DIR) : path.join(root, 'games');
+
 export function readSettings(slug) {
-  const file = path.join(root, 'games', slug, 'settings.json');
+  const file = path.join(gamesDir, slug, 'settings.json');
   if (!fs.existsSync(file)) throw new Error(`No games/${slug}/settings.json. Known games: ${listSlugs().join(', ') || 'none'}`);
   return JSON.parse(fs.readFileSync(file, 'utf8'));
 }
 
 export function listSlugs() {
-  const dir = path.join(root, 'games');
+  const dir = gamesDir;
   return fs.existsSync(dir) ? fs.readdirSync(dir).filter(s => fs.existsSync(path.join(dir, s, 'settings.json'))) : [];
 }
 
@@ -28,6 +31,10 @@ export async function startHeadless() {
     async withPage(tool, fn) {
       const ctx = await browser.newContext({ deviceScaleFactor: 1 });
       const page = await ctx.newPage();
+      // Tests only: RR_GAMES_DIR serves game images from a fixture folder, and RR_SPEC_OVERRIDES holds JSON spec
+      // overrides per platform (see tests/legacy-spec.js).
+      if (process.env.RR_GAMES_DIR) await page.addInitScript(b => { window.__rrGamesBase = b; }, '/' + path.relative(root, gamesDir).split(path.sep).join('/') + '/');
+      if (process.env.RR_SPEC_OVERRIDES) await page.addInitScript(o => { window.__rrSpecOverrides = o; }, JSON.parse(process.env.RR_SPEC_OVERRIDES));
       const errors = [];
       page.on('pageerror', e => errors.push(String(e)));
       try {
