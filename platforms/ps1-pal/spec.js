@@ -45,6 +45,9 @@ export default {
   // Logo boxes (front, back, spines, disc) hold one console logo: the uploaded logo already carries the
   // PlayStation name under the symbol, so the wordmark is not repeated under it (it stays in the front band).
   logoMark: false,
+  // Spine, back-panel and disc PAL bars use the front bar's lettering and hairline (front.palBar), as on PAL packaging,
+  // instead of the prototype's small condensed type (requested by the owner, 2026-12-04).
+  palMatch: true,
 
   front: {
     // Black band from 0.828 x H.

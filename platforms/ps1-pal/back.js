@@ -12,13 +12,15 @@ import { featIcon, kindOf } from '../../src/render/icons.js';
 import { food } from '../../src/render/manual/picnic.js';
 import { dialogue, fruit } from '../../src/render/manual/quest.js';
 import { iconKind } from '../../src/render/manual/icons.js';
+import { palText } from './front.js';
 
 export function spine(c,x,sp,H,prev){
   c.fillStyle='#000';c.fillRect(x,-50,sp,H+100);
   const bw=sp*P.spine.logoShare,bh=bw*P.spine.logoAspect,bx=x+(sp-bw)/2,by=P.spine.logoTop;
   c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(bx,by,bw,bh);logoBox(c,bx,by,bw,bh,prev);
   const py=by+bh+P.spine.palGap,ph=P.spine.palH;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);
-  c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1);
+  if(P.palMatch){palText(c,x+sp/2,py+ph*.545,ph,P.front.palBar.text||{},SMF());c.textAlign='center';c.textBaseline='middle'}
+  else{c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1)}
   const parts=String(S.serial).trim().split(/\s+/).filter(Boolean),ssz=Math.min(sp*P.spine.serialShare,P.spine.serialMax);c.fillStyle='#fff';c.textBaseline='alphabetic';
   let yy=H-P.spine.serialBaseline;for(let i=parts.length-1;i>=0;i--){let f=ssz;c.font=`700 ${f}px ${SMF()}`;while(c.measureText(parts[i]).width>sp-1.4&&f>1)c.font=`700 ${f-=.1}px ${SMF()}`;c.fillText(parts[i],x+sp/2,yy);yy-=ssz*P.spine.serialStep}
   const catEnd=yy-2;c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
@@ -158,7 +160,7 @@ export function drawBackPal(c,k,b,prev){
   c.font=`500 2.5px ${SMF()}`;const ftw=c.measureText(S.foot).width,pbx=lx+ftw+2,pbw=P.back.palBox.w,pbh=P.back.palBox.h,pby=H-P.back.palBox.top;
   if(GH&&S.foot){c.fillStyle='#fbf3e4';c.fillRect(lx-1,H-6.2,ftw+14.8,3.4);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(lx-1,H-6.2,ftw+14.8,3.4)}
   c.fillStyle=GH?'#2b1a12':'#fff';c.textAlign='left';c.textBaseline='alphabetic';c.fillText(S.foot,lx,H-P.back.footBaseline);
-  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08);
+  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}if(P.palMatch){palText(c,pbx+pbw/2,pby+pbh*.545,pbh,P.front.palBar.text||{},SMF());c.textAlign='center';c.textBaseline='middle'}else{c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08)}
   const rx=MX+P.back.rightColumn.pad,rw=RC-2*P.back.rightColumn.pad;let ry=3.4;const lbw=Math.min(rw*.48,14.2),lbh=lbw*1.02,lbx=rx+(rw-lbw)/2;
   c.fillStyle='#000';c.fillRect(lbx,ry,lbw,lbh);c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(lbx,ry,lbw,lbh);logoBox(c,lbx,ry,lbw,lbh,prev);ry+=lbh+3.6;
   // Reversed small print: 1.9 mm, weight 500, justified (last line of each paragraph ragged).
