@@ -48,13 +48,13 @@ new ResizeObserver(()=>renderAll()).observe($('page'));
 const BK=['title','accent','accent2','serial','pw','ph','trim','notes'];
 function fillBook(){for(const k of BK){const el=$(k);if(el.type==='checkbox')el.checked=!!B[k];else el.value=B[k]??''}}
 function fillPage(){const pg=B.pages[CUR];$('pType').value=pg.type;$('pTitle').value=pg.title||'';$('pBody').value=pg.body||'';$('pItems').value=pg.items||'';$('pImgPos').value=pg.imgPos||'bottom';$('pCaption').value=pg.caption||'';
-  $('pDrop').checked=flag(pg,'dropcap');$('pBul').checked=flag(pg,'bullets');
-  const t=pg.type;$('bodyL').hidden=['cover','notes','entries','contents'].includes(t);$('itemsL').hidden=!(t==='controls'||t==='entries');$('itemImgL').hidden=t!=='entries';$('picL').hidden=t!=='text';
+  $('pDrop').checked=flag(pg,'dropcap');$('pBul').checked=flag(pg,'bullets');$('pBand').checked=pg.band!==false;
+  const t=pg.type;$('bodyL').hidden=['cover','notes','entries','contents'].includes(t);$('itemsL').hidden=!(t==='controls'||t==='entries');$('itemImgL').hidden=t!=='entries';$('picL').hidden=t!=='text';$('bandL').hidden=t!=='cover';
   $('pImg').value='';$('pImgs').value='';$('pItemImgs').value=''}
 $('f').addEventListener('submit',e=>e.preventDefault());
 $('f').addEventListener('input',e=>{const el=e.target,id=el.id;
   if(BK.includes(id)){B[id]=el.type==='checkbox'?el.checked:el.value}
-  else{const pg=B.pages[CUR],m={pType:'type',pTitle:'title',pBody:'body',pItems:'items',pImgPos:'imgPos',pCaption:'caption'},cb={pDrop:'dropcap',pBul:'bullets'};
+  else{const pg=B.pages[CUR],m={pType:'type',pTitle:'title',pBody:'body',pItems:'items',pImgPos:'imgPos',pCaption:'caption'},cb={pDrop:'dropcap',pBul:'bullets',pBand:'band'};
     if(cb[id])pg[cb[id]]=el.checked;else if(m[id]){pg[m[id]]=el.value;if(id==='pType')fillPage()}else return}
   save();renderAll()});
 function loadImg(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>res(im);im.onerror=rej;im.src=u})}
@@ -84,7 +84,7 @@ function cleanSettings(o){if(!o||typeof o!=='object'||!Array.isArray(o.pages)||!
   const s=(v,n=20000)=>typeof v==='string'?v.slice(0,n):typeof v==='number'?String(v):'',seen=new Set();
   const pages=o.pages.map(p=>{if(!p||typeof p!=='object')throw new Error('A page in that file is not valid.');let id=typeof p.id==='string'&&/^[\w-]{1,40}$/.test(p.id)&&!seen.has(p.id)?p.id:uid();seen.add(id);
     const q={id,type:TYPES.includes(p.type)?p.type:'text',title:s(p.title,200),body:s(p.body),items:s(p.items),imgPos:p.imgPos==='top'?'top':'bottom',caption:s(p.caption,500)};
-    if(typeof p.dropcap==='boolean')q.dropcap=p.dropcap;if(typeof p.bullets==='boolean')q.bullets=p.bullets;return q});
+    if(typeof p.dropcap==='boolean')q.dropcap=p.dropcap;if(typeof p.bullets==='boolean')q.bullets=p.bullets;if(p.band===false)q.band=false;return q});
   return{title:s(o.title,200),serial:s(o.serial,60),accent:col(o.accent,'#c8202e'),accent2:col(o.accent2,'#4a2c20'),pw:String(num(o.pw,123)),ph:String(num(o.ph,125)),trim:!!o.trim,notes:s(o.notes,60000),pages}}
 $('expJson').onclick=async e=>{if(!downloads){st.textContent='Saving files works when this page is opened in claude.ai or the Claude app.';return}const btn=e.currentTarget;btn.disabled=true;
   try{const o={title:B.title,serial:B.serial,accent:B.accent,accent2:B.accent2,pw:B.pw,ph:B.ph,trim:!!B.trim,notes:B.notes,pages:B.pages};
@@ -106,7 +106,7 @@ $('aiDraft').onclick=async e=>{const btn=e.currentTarget;if(!String(B.notes).tri
   finally{btn.disabled=false;btn.textContent='Draft the whole manual'}};
 $('aiOne').onclick=async e=>{const btn=e.currentTarget,pg=B.pages[CUR];btn.disabled=true;btn.textContent='Rewriting…';
   try{const out=await sample.json(`Rewrite one page of a fan-made PAL-style instruction manual for the PlayStation game "${B.title}". Current page as JSON: ${JSON.stringify({type:pg.type,title:pg.title,body:pg.body,items:items(pg)})}. Request: ${$('pAsk').value||'tighten the copy and make it read like a 1990s manual'}. Stay accurate to the current page and these reference notes, in your own words: ${String(B.notes).slice(0,6000)}. Return JSON for the single page. ${SHAPE}`,{modelTier:'default'});
-    if(out&&typeof out==='object'){const np=toPage({...out,type:out.type||pg.type});if(!['text','controls','entries'].includes(pg.type)){np.type=pg.type;np.items=pg.items||''}np.id=pg.id;for(const k of['imgPos','caption','dropcap','bullets'])if(k in pg)np[k]=pg[k];B.pages[CUR]=np;save();fillPage();renderAll()}}
+    if(out&&typeof out==='object'){const np=toPage({...out,type:out.type||pg.type});if(!['text','controls','entries'].includes(pg.type)){np.type=pg.type;np.items=pg.items||''}np.id=pg.id;for(const k of['imgPos','caption','dropcap','bullets','band'])if(k in pg)np[k]=pg[k];B.pages[CUR]=np;save();fillPage();renderAll()}}
   catch(err){st.textContent='The AI could not rewrite that page just now.'}finally{btn.disabled=false;btn.textContent='Rewrite with AI'}};
 
 fillBook();fillPage();renderAll();
