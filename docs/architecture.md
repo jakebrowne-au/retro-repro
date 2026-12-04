@@ -10,7 +10,7 @@ src/render/             shared drawing code: text, colour, patterns, barcode, im
   cover/  manual/       renderer state (bound before drawing) and shared pieces
   export/               png300 (pHYs), the A4 sheet, manual PDFs (jsPDF), layered PSD (ag-psd)
 src/schema/             defaults and migrate(): prototype exports (ps1-cover v1–2, manual) → schema 3
-src/ui/                 the cover and manual editors (Vite pages), downloads, AI client, game folders
+src/ui/                 the cover and manual editors and the gallery (Vite pages), downloads, AI client, game folders
 src/server/             Vite dev-server endpoints: /api/ai (Anthropic API, key from .env) and /api/games
 src/headless/           the same renderers without UI, driven by Playwright for the CLI
 scripts/                build-game, audit, lint-copy, new-platform, measure
@@ -85,3 +85,20 @@ screenshots and adds a fruit-chain row from `cover.chain` (`|`-separated values)
 
 Game art that is cut from scans is rebuilt by a script per game, such as `npm run prep:little-ralph`
 (`scripts/prep/little-ralph/`), so the untracked files can always be made again from the owner’s scans.
+
+## Gallery
+`npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
+`games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
+
+## Logos over art, discs and light backs
+- `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
+  `cover.fpubBox` (off by default) instead puts a white plate behind the right-hand front logo and the disc's.
+- `cover.discVariants: [{ name, cover: {…}, images: {…} }]` are alternative discs for the same game; the gallery shows
+  them under the main disc. `disc_style: "gingham"` (with `discCol`) and `cover.discLogo` (the back's title logo across
+  the top of the disc) are there for them, and for any game.
+- `cover.backLight` sets the back's footer in dark ink for a light back ground.
+- Manual covers: the band wordmark is centred (`spec.manualMarkCentre`), and `manual.pages["cover:pub"]` and
+  `["cover:fpub"]` put the publisher and Sony logos on the art above the band, as on PAL manuals such as Tekken 3.
+- Themed manuals draw the original PS1 controller on the controls page (`manual.pad: "legacy"` keeps the old pad).
+- Picnic entries pages with `cards: true` lay out each entry as a taped snapshot (`manual.pages["<id>:<n>"]`) with its
+  name and description, two to a row (the bestiary); a long staff list goes into two columns.

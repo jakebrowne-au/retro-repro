@@ -37,7 +37,9 @@
     "menu": "",
     "chain": "100|200|400|800|1,600|3,200|6,400",
     "chainTitle": "Fruit chain – each one doubles",
-    "heartNote": "Heart"
+    "heartNote": "Heart",
+    "backLight": true,
+    "fpubPlate": false
   },
   "manual": {
     "title": "The Adventure of Little Ralph",
@@ -198,17 +200,20 @@
         "bosses:p2": "art/jp-back-pharaoh.png",
         "tips:p1": "art/psxdc/ss13-4x.png",
         "tips:p2": "art/psxdc/ss7-4x.png",
-        "notes-history:p1": "art/scans/jp-F.jpg"
+        "notes-history:p1": "art/scans/jp-F.jpg",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:pub": "art/publisher-new-outline.png"
       }
     },
     "ch": "art/character.png",
-    "tlogo": "art/title-logo.png",
+    "tlogo": "art/title-logo-dark.png",
     "bg": "art/back-bg.png",
     "discArt": "art/disc-art.png",
     "pub": "art/publisher-new.png",
     "discPub": "art/publisher-new-white.png",
     "fpubL": [
-      "art/publisher-new.png"
-    ]
+      "art/publisher-new-outline.png"
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }
