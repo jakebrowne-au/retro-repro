@@ -14,7 +14,7 @@ export async function prepareManual(slug, rawDoc) {
   const B = manualSettings(doc);
   if (!Array.isArray(B.pages) || !B.pages.length) throw new Error('the manual has no pages');
   B.pages.forEach(p => { p.id = p.id || uid(); });
-  const images = await loadGameImages(slug, doc);
+  const images = await loadGameImages(slug, doc, window.__rrGamesBase || '/games/');
   const platform = getPlatform(doc.platform || 'ps1-pal');
   const bind = () => bindManual({ B, PIMG: images.manual, spec: resolveSpec(doc.platform || 'ps1-pal', doc.specOverrides), coverPage: platform.manual.coverPage });
   bind();

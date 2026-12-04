@@ -12,6 +12,7 @@ import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { capture } from './harness.js';
 import { compareDirs } from './compare.js';
+import { LEGACY_SPEC } from './legacy-spec.js';
 
 const here = path.dirname(new URL(import.meta.url).pathname);
 const golden = path.join(here, 'golden'), actual = path.join(here, 'output', 'actual'), diffs = path.join(here, 'output', 'diff');
@@ -38,11 +39,11 @@ test('refactored editors reproduce every original export exactly', { timeout: 90
   assert.deepEqual(problems, [], problems.map(p => `${p.file}: ${p.problem}`).join('\n'));
 });
 
-// The batch build (npm run build:game) runs the same code headless. Its harmful-park output must match
-// the original prototype's Harmful Park cover and example manual exports exactly.
+// The batch build (npm run build:game) runs the same code headless. Built from a fixture copy of the original
+// Harmful Park settings (tests/fixtures/games/, no art), its output must match the prototype's exports exactly.
 test('batch build matches the original exports', { timeout: 600000 }, () => {
   const out = path.join(here, 'output', 'build');
-  execFileSync(process.execPath, [path.join(here, '..', 'scripts/build-game.js'), 'harmful-park', '--no-psd', `--out=${out}`], { stdio: 'inherit' });
+  execFileSync(process.execPath, [path.join(here, '..', 'scripts/build-game.js'), 'harmful-park', '--no-psd', `--out=${out}`], { stdio: 'inherit', env: { ...process.env, RR_SPEC_OVERRIDES: JSON.stringify(LEGACY_SPEC), RR_GAMES_DIR: path.join(here, 'fixtures', 'games') } });
   const dir = path.join(out, 'harmful-park');
   const pairs = [['cover/harmful-park/back.png', 'back.png'], ['cover/harmful-park/front.png', 'front.png'], ['cover/harmful-park/disc.png', 'disc.png'],
     ['cover/harmful-park/sheet.png', 'cover-sheet-A4.png'], ['manual/example/print.pdf', 'manual-print.pdf'], ['manual/example/reading.pdf', 'manual-reading.pdf']];

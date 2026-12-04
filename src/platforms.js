@@ -23,5 +23,8 @@ export function resolveSpec(id, overrides) {
     for (const k of Object.keys(b)) out[k] = merge(a ? a[k] : undefined, b[k]);
     return out;
   };
-  return merge(getPlatform(id).spec, overrides || {});
+  // The visual tests set globalThis.__rrSpecOverrides to the prototype's values where the spec has since been
+  // corrected from real scans, so the refactor can still be compared pixel for pixel with legacy/.
+  const test = globalThis.__rrSpecOverrides && globalThis.__rrSpecOverrides[id];
+  return merge(merge(getPlatform(id).spec, test || {}), overrides || {});
 }
