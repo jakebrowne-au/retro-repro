@@ -9,7 +9,8 @@ page title. `npm run audit -- harmful-park` reads this file.
 - Serial SLPS 00498: ASSUMED, check against the disc.
 
 ## Story
-- ASSUMED: example copy from the prototype.
+- Dr. Tequila sends the park's rides and machines berserk: Wikipedia, https://en.wikipedia.org/wiki/Harmful_Park
+- ASSUMED: the rest is example copy from the prototype.
 
 ## Getting started
 - ASSUMED: example copy from the prototype.
@@ -31,3 +32,7 @@ page title. `npm run audit -- harmful-park` reads this file.
 
 ## Screenshot captions
 - Source: captions paraphrase the Japanese back of box (SLPS 00498), which Jake scanned.
+
+## Park staff
+- English translation by Hilltop (HilltopWorks), released April 2022: https://retrorgb.com/harmful-park-english-translation-released.html
+- Sky Think System, Japan, 14 February 1997: Wikipedia, https://en.wikipedia.org/wiki/Harmful_Park
