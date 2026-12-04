@@ -37,7 +37,8 @@
     "menu": "",
     "chain": "100|200|400|800|1,600|3,200|6,400",
     "chainTitle": "Fruit chain – each one doubles",
-    "heartNote": "Heart"
+    "heartNote": "Heart",
+    "fpubBox": true
   },
   "manual": {
     "title": "The Adventure of Little Ralph",
@@ -209,6 +210,7 @@
     "discPub": "art/publisher-new-white.png",
     "fpubL": [
       "art/publisher-new.png"
-    ]
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment.png"
   }
 }

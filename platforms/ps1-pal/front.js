@@ -14,7 +14,8 @@ export function drawFront(c,k,b,prev){
   if(S.showTitle&&S.title){const mw=W*.62,sz=fitFont(c,S.title,800,SF(),15,6,mw,2);c.font=`800 ${sz}px ${SF()}`;
     const lines=wrap(c,S.title,mw);c.save();c.shadowColor='rgba(0,0,0,.75)';c.shadowBlur=2*k;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='alphabetic';
     lines.forEach((l,i)=>c.fillText(l,W*.05,(hasBand?band-5:H-12)-(lines.length-1-i)*sz*.95));c.restore()}
-  const cx=W*.845,cw=W*.13,cy=(hasBand?band:H)-cw-(hasBand?3:4.5);if(IMG.fpub)containC(c,IMG.fpub,cx,cy,cw,cw);else if(prev)dashed(c,cx,cy,cw,cw,'publisher');
+  // cover.fpubBox: a white plate behind the right-hand logo, as behind the Sony Computer Entertainment mark on PAL fronts.
+  const cx=W*.845,cw=W*.13,cy=(hasBand?band:H)-cw-(hasBand?3:4.5);if(IMG.fpub){if(S.fpubBox){const im=IMG.fpub,s2=Math.min(cw/im.width,cw/im.height),dw=im.width*s2,dh=im.height*s2,ox=cx+(cw-dw)/2,oy=cy+(cw-dh)/2;c.fillStyle='#fff';c.fillRect(ox-1,oy-1,dw+2,dh+2)}containC(c,IMG.fpub,cx,cy,cw,cw)}else if(prev)dashed(c,cx,cy,cw,cw,'publisher');
   const bx=W*P.front.logo.x,by=H*P.front.logo.y,bw=W*P.front.logo.w,bh=H*P.front.logo.h;
   // Developer and publisher logos stacked in the bottom-left corner above the band, as on PAL fronts (e.g. Crash Bandicoot 2).
   if(IMG.fpubL&&IMG.fpubL.length){let yb=(hasBand?band:H)-3.2;for(const im of [...IMG.fpubL].reverse()){const mw=W*.24,mh=12,s2=Math.min(mw/im.width,mh/im.height),dw=im.width*s2,dh=im.height*s2;if(S.fpubPlate!==false){c.fillStyle='#fff';c.fillRect(bx-.8,yb-dh-.8,dw+1.6,dh+1.6)}c.drawImage(im,bx,yb-dh,dw,dh);yb-=dh+3.8}}

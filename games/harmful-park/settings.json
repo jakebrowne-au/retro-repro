@@ -34,7 +34,8 @@
     "menu": "Potato\nIce\nPie\nJelly",
     "menuTitle": "Four weapons on the menu",
     "wmRight": 8,
-    "frontRepro": false
+    "frontRepro": false,
+    "fpubBox": true
   },
   "manual": {
     "title": "Harmful Park",
@@ -177,6 +178,7 @@
     "discPub": "art/publisher-sky-think-white.png",
     "fpubL": [
       "art/publisher-sky-think-lowres.png"
-    ]
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment.png"
   }
 }
