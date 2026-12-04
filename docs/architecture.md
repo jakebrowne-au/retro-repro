@@ -84,7 +84,24 @@ controls, entries and credits pages reuse the house layouts underneath. Extras p
 screenshots and adds a fruit-chain row from `cover.chain` (`|`-separated values), `chainTitle` and `heartNote`.
 
 Game art that is cut from scans is rebuilt by a script per game, such as `npm run prep:little-ralph`
-(`scripts/prep/little-ralph/`), so the untracked files can always be made again from the owner’s scans.
+or `npm run prep:linda-cube-again` (`scripts/prep/<slug>/`), so the untracked files can always be made again from the owner’s scans.
+
+## Ark theme (Linda Cube Again)
+`manual.theme: "ark"` (`src/render/manual/ark.js`) is drawn from the game's own screens: pale granite paper under a
+granite title bar, page titles on the game's green bevelled menu buttons, pictures in granite window frames, and a
+granite foot strip with the folio on a small button. The granite is a speckled tile generated with a fixed seed, so
+renders always match. Warning, contents, controls, entries and credits pages reuse the house layouts underneath.
+Extras per page:
+- `scene`: `seasons` (an eight-year bar of season cells ending at the meteor, from `years`, `seasons`, `yearsNote`),
+  `quota` (a granite panel per scenario with ♂ ♀ and its quota, from `quota: "Name:30|…"` and `quotaNote`) or
+  `battle` (the party in the middle of four blocks, from `blocks`, `party` and `blocksNote`).
+- `icons`: `paw`, `tent`, `meat`, `coin`, `plane`, `crate`, `mars`, `venus`, `ark`, `season`, or `img:<key>`.
+- `<id>:screen` with `screen` and `screenTitle`, and `<id>:p1` to `p3` with `printCaps`, as in the quest theme.
+  On entries pages, `footPrints` (mm) sets the prints at the foot and keeps the entries above them.
+
+`cover.backStyle: "ark"` on the PS1 PAL back puts the tagline on a green button, a 2 × 2 grid of granite-framed
+screenshots (`cover.arkShotW`, its share of the panel width) beside the character cut-out, and the blurb in a granite
+window with white text.
 
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
