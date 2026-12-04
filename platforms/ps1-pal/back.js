@@ -11,6 +11,7 @@ import { ean13 } from '../../src/render/barcode.js';
 import { featIcon, kindOf } from '../../src/render/icons.js';
 import { food } from '../../src/render/manual/picnic.js';
 import { dialogue, fruit } from '../../src/render/manual/quest.js';
+import { stone, button, sayText, framed } from '../../src/render/manual/ark.js';
 import { iconKind } from '../../src/render/manual/icons.js';
 import { palText } from './front.js';
 
@@ -112,6 +113,21 @@ function questBack(c,k,lx,lw,y,bottom,drawCh,prev){
     c.fillText(String(S.chainTitle||'Fruit chain').toUpperCase(),lx+pd,fy-.2);
     for(let i=0;i<n2;i++){const cx=lx+pd+cell*(i+.5),heart=i===n2-1;fruit(c,heart?'heart':i%7,cx,fy+s/2+.6,s);c.fillStyle=heart?'#ff8fb0':'#fff';c.font=`800 1.8px ${SMF()}`;c.textAlign='center';c.fillText(heart?(S.heartNote||'Heart'):vals[i],cx,fy+s+2.5)}}
 }
+/* Ark back (backStyle 'ark', on a picture or plain ground), from Linda Cube Again's own screens: the tagline on the
+   game's green menu button, four screenshots in granite frames, the character cut-out beside them, and the blurb in the
+   speckled granite window the game speaks in, white text with a drop shadow. */
+function arkBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  if(S.tag){c.save();const fs=2.5;c.font=`700 ${fs}px ${SMF()}`;const t=String(S.tag),tw=Math.min(lw*.7,c.measureText(t).width+7);button(c,lx,y,tw,5.4,t,fs);c.restore();y+=5.4+3.4}
+  const cw=lw*(+S.arkShotW||.62),g=2.6,sw=(cw-g)/2,sh=sw*.75,n=Math.min(4,Math.max(IMG.shots.length,prev?4:0));
+  for(let i=0;i<n;i++){const x=lx+1.1+(i%2)*(sw+g),yy=y+1.1+Math.floor(i/2)*(sh+g);if(IMG.shots[i])framed(c,IMG.shots[i],x,yy,sw,sh);else if(prev)dashed(c,x,yy,sw,sh,'screenshot')}
+  if(n)y+=Math.ceil(n/2)*(sh+g)+2.6;
+  drawCh();
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),bw=lw*.74,pd=3,tw=bw-2*pd,maxH=bottom-1.5-y;
+  let fs=2.3,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.32,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);stone(c,lx,y,bw,bh,{edge:.55});
+  let ty=y+pd;c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{sayText(c,l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+}
 export function drawBackPal(c,k,b,prev){
   const[W,H]=dim('back'),sp=num(S.sp,13),P0=sp,P1=W-sp,PW=P1-P0,RC=Math.min(P.back.rightColumn.max,PW*P.back.rightColumn.maxShare),MX=P1-RC;
   c.save();c.scale(k,k);c.translate(b,b);
@@ -128,14 +144,14 @@ export function drawBackPal(c,k,b,prev){
   const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
   if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
   else if(!IMG.panel){
-    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
-      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB)drawCh();
+    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB)drawCh();
     let y=3;const th=13;
     if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
     else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
       c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
     else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
-    y+=th+3;if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    y+=th+3;if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
     for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
     y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
     const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;

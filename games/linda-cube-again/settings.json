@@ -1,0 +1,230 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Linda³ Again",
+    "serial": "SCPS 10039"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "LINDA³ AGAIN",
+    "tag": "Psycho-thriller + hunting RPG",
+    "pub": "English fan translation edition",
+    "cat": "",
+    "feat": "1 Player\nMemory Card 2 Blocks",
+    "foot": "Fan-made reproduction",
+    "legal": "Linda³ Again © 1997 Sony Computer Entertainment Inc. under licence from Alfa System, MARS and NEC Home Electronics, Ltd. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by Cargodin and EsperKnight.",
+    "warn": "NOTICE\nThis game contains scenes of violence and grotesque imagery.",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "AMD 1999. In eight years a meteor two hundred kilometres across will strike the planet Neo Kenya, and nothing will survive. Then a being who calls itself a god sends an ark – and one instruction: bring aboard a male and a female of every animal species.\n\nRanger Ken Challenger and his childhood friend Linda take up the hunt. Track, fight and capture 120 kinds of beast through eight years of changing seasons, while the colony falls apart around you. Three scenarios, three very different Lindas.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "chS": 0.4,
+    "chX": 0.785,
+    "chY": 0.39,
+    "tlS": 0.85,
+    "arkShotW": 0.43,
+    "reproBadge": true,
+    "backStyle": "ark",
+    "menu": "",
+    "fpubPlate": false
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/shots/battle.png",
+      "art/shots/ark.png",
+      "art/shots/hq-scold.png",
+      "art/shots/family.png"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "story:p1": "art/hardia-sketch.png",
+        "who:0": "art/portrait-ken.png",
+        "who:1": "art/portrait-linda.png",
+        "getting-started:p1": "art/shots/title.png",
+        "getting-started:p2": "art/shots/scenario.png",
+        "ark:p1": "art/shots/ark.png",
+        "menu:screen": "art/shots/menu.png",
+        "notes-history:p1": "art/scans/jp-F.jpg",
+        "notes-history:p2": "art/inlay-collage.png",
+        "back:art": "art/scans/art-soul-rebel.jpg",
+        "back:title": "art/title-logo-white.png",
+        "hunting:p1": "art/shots/battle.png",
+        "seasons:p1": "art/shots/town.png",
+        "seasons:p2": "art/shots/flower.png",
+        "dogs:p1": "art/psxdc/ss14.jpg"
+      }
+    },
+    "ch": "art/character.png",
+    "tlogo": "art/title-logo.png",
+    "bg": "art/back-bg.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+  },
+  "manual": {
+    "title": "Linda³ Again",
+    "accent": "#c8261e",
+    "accent2": "#26244e",
+    "theme": "ark",
+    "serial": "SCPS 10039",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Linda³ Again",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Prologue",
+        "id": "story",
+        "body": "In AMD 1900 the Federation settled the planet Neo Kenya. Now the colony’s days are numbered: in the summer of AMD 1999 a meteor two hundred kilometres across – the Grim Reaper – will strike, and nothing on the planet will survive.\n\nThen a message arrives from a being called Anabis, who claims to be a god. It has sent an ark. Bring aboard one male and one female of every animal species, it says, and they will be saved.\n\nKen Challenger, fifteen years old and a member of the Ranger Corps, and his childhood friend Linda are chosen as the ark’s crew. They have eight years.",
+        "printCaps": "Hardia, 26 July AMD 1982"
+      },
+      {
+        "type": "entries",
+        "title": "Who’s who",
+        "id": "who",
+        "icons": "img:who:0|img:who:1|ark|",
+        "items": "Ken Challenger | Fifteen when the story begins, a member of the Ranger Corps in Hardia, and known to everyone as the king of turning up late.\nLinda | Ken’s childhood friend, fourteen, and half Beastian through her mother. Her surname – and a great deal more – changes from one scenario to the next.\nAnabis | The being who claims to be a god, and who sent the ark to Neo Kenya.\nBen MacDonald | Captain of the Ranger Corps, and Ken’s commanding officer."
+      },
+      {
+        "type": "entries",
+        "title": "Three scenarios",
+        "id": "scenarios",
+        "icons": "season|season|season|season",
+        "items": "A: Merry Xmas | The story of Nek, Ken’s twin brother, and of a disappearance in Minago that leaves Linda without her memory. Register 30 species. The south is closed to you.\nB: Happy Child | Linda’s parents are murdered, and a killer known as the Puppeteer is at large. Dr Emori and his daughter Sachiko are caught up in it all. Register 50 species. The west is closed to you.\nC: Astro Ark | The hunt and nothing but the hunt: all 120 species, every area open, seven years instead of eight, and a good many jokes at the expense of A and B. Register 100 species.\nD: Last Year | A secret scenario that opens when its conditions are met: a one-year time trial. You start with every ability, but no shop will serve you. Register 100 species."
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "id": "getting-started",
+        "body": "Insert the disc label side up, close the disc cover and switch the console on. Press any button at the title screen.\n\nStart a new game and choose one of the three scenarios. Each covers the same eight years on Neo Kenya, told very differently.\n\nLinda Cube Again also lets you choose a difficulty, something the PC Engine original never offered. Saving needs a memory card with 2 free blocks.",
+        "printCaps": "Press any button|Choose your scenario"
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "id": "controls",
+        "items": "D-pad | Move, and move the cursor\nCircle | Talk, check and confirm\nCross | Dash, and cancel\nSquare | NaviS, the navigation system\nR1 | The animal guide\nR2 | Tools\nL1 | Trans Cargo\nL2 | Equipment\nSelect | Pause and settings\nStart | Make camp",
+        "body": "In battle, the D-pad moves the cursor and turns the party, Circle confirms and Cross cancels or checks the lie of the land. L1 or L2 turns the party left, R1 or R2 turns it right. Dashing outside towns costs HP."
+      },
+      {
+        "type": "text",
+        "title": "Time and the seasons",
+        "id": "seasons",
+        "body": "Neo Kenya’s clock never stops for long. Each time you leave a town or break camp, the season moves on, and eight years go by in roughly twelve hours of play. Inside towns, time stands still.\n\nThe seasons change the land. Water levels rise and fall, travel gets faster or slower, and animals move from one region to another. Some items rot if you carry them too long.\n\nAs the years pass, people evacuate. In the final year most of the population is gone, and the shops have closed their doors.",
+        "scene": "seasons",
+        "years": "1991|1999",
+        "seasons": "Spring|Summer|Autumn|Winter",
+        "yearsNote": "Eight years to the Grim Reaper",
+        "printCaps": "Out and about in town|Everyone in town has something to say"
+      },
+      {
+        "type": "text",
+        "title": "Hunting",
+        "id": "hunting",
+        "body": "Touch a wild animal in the field and a battle begins. Your party is Ken, Linda and up to two hunting dogs, and beasts can stand in any of the four blocks around you.\n\nYou are not here to kill. Wear an animal down until it stops resisting and it goes into the Trans Cargo. Hit it too hard and it bursts: no capture, and no experience either.\n\nIf Ken falls, one male and one female are lost from the cargo, and you wake up back at Ranger HQ in Hardia.",
+        "scene": "battle",
+        "blocks": "Front|Right|Back|Left",
+        "party": "Ken|Linda|Dog|Dog",
+        "blocksNote": "Beasts take the four blocks around the party. Turn to face them with L1 or L2 and R1 or R2.",
+        "printCaps": "Face to face with a beast"
+      },
+      {
+        "type": "text",
+        "title": "The ark",
+        "id": "ark",
+        "body": "Every species needs one male and one female registered aboard the ark. Once a pair is registered the species is protected, and you can catch as many more as you like.\n\nRegistering is also how Ken and Linda grow stronger: a male strengthens Ken and a female strengthens Linda, and some animals teach new skills or awaken a beast form.\n\nEach scenario sets a quota of species. Meet it, see the story through, and the ark can launch, which ends the game.",
+        "scene": "quota",
+        "quota": "Merry Xmas:30|Happy Child:50|Astro Ark:100",
+        "quotaNote": "Species to register",
+        "printCaps": "Pairs aboard the ark"
+      },
+      {
+        "type": "entries",
+        "title": "Hunting dogs",
+        "id": "dogs",
+        "icons": "paw|paw|paw|paw",
+        "items": "Your first dog | A girl in Hardia gives you your first hunting dog.\nMore dogs | Buy them, or wear a wild dog down in battle and tame it. You can keep up to ten.\nIn battle | Two dogs fight alongside Ken and Linda. Dogs act on their own, and a frightened dog may run away.\nThe vet | A dog that is knocked out is brought round by a vet, for a fee.",
+        "footPrints": "26",
+        "printCaps": "Wild dogs can come in threes"
+      },
+      {
+        "type": "entries",
+        "title": "Camp, meat and money",
+        "id": "camp",
+        "icons": "tent|meat|coin|crate|plane",
+        "items": "Camp | Press Start in the field to make camp. Wild animals may attack in the night: set a guard, but only those who sleep get their strength back.\nMeat and gear | Captured animals can be turned into meat or equipment at the shops, or at camp once you are skilled enough. Meat can be eaten to recover.\nMoney | Animals can be sold. Auctions and proxy hunters are other ways to fill the cargo.\nTraps | A trap catches an animal without a fight.\nBird Line | Charter flights carry you across Neo Kenya, a service new to Linda Cube Again."
+      },
+      {
+        "type": "text",
+        "title": "The menu",
+        "id": "menu",
+        "body": "The menu has seven pages: Bag, Gear, Tech, Dogs, TCU, Info and NaviS. Press L or R to change page. Ken and Linda are shown side by side, with the year, the season and your funds along the top.",
+        "screen": "Year and season@.1,.17;Level, EXP, HP and BP@.3,.33;Menu pages@.5,.06;Funds@.9,.17",
+        "screenTitle": "Reading the menu"
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "id": "tips",
+        "body": "Go gently. An animal that bursts is gone for good: no capture and no experience.\n\nRegister early. A registered species is protected, and every registration makes Ken or Linda stronger.\n\nWatch the calendar. Animals move with the seasons, and in the last year the shops close.\n\nKeep a guard at camp. Sleep restores your strength, but only if someone is keeping watch.\n\nLook after your dogs. A knocked-out dog needs the vet, and the vet wants paying.",
+        "bullets": true
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "id": "notes-history",
+        "body": "Linda Cube began on the PC Engine CD in 1995: designed and written by Shoji Masuda, developed by Alfa System and MARS, and published by NEC Home Electronics. It had a hundred kinds of animal.\n\nLinda Cube Again followed on PlayStation on 25 September 1997. It redrew the graphics and the cast, animated the story scenes, added difficulty settings and the secret Scenario D, raised the animals to 120 and toned the violence down. The game never left Japan.\n\nIn 2024, translator Cargodin and hacker EsperKnight released an English patch after ten years of on-and-off work. This edition follows its names and terms.",
+        "printCaps": "The 1997 Japanese cover|The Japanese inlay"
+      },
+      {
+        "type": "credits",
+        "title": "Credits",
+        "id": "credits",
+        "body": "Director, scenario and game design: Shoji Masuda\nProducer: Tetsuya Sasaki\nCharacter design: CANNABIS\nMusic director: Ryoko Kihara\nSound composition: Takuya Yasuda\nMain programmer: Hiroshi Hasegawa\nBattle design: Katsuya Kira\nSCEI executive producer: Akira Satoh\nKen: Kazuki Yao\nLinda: Minami Takayama\nEnglish translation: Cargodin\nRomhacking: EsperKnight\nFont help: Blame\nProofreading: Mono\nPlaytesting: Gwendolyn, MatatabiMitsu, Radicaldreamerr"
+      },
+      {
+        "type": "back",
+        "title": "Linda³ Again",
+        "id": "back",
+        "body": "Linda³ Again © 1997 Sony Computer Entertainment Inc. under licence from Alfa System, MARS and NEC Home Electronics, Ltd. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by Cargodin and EsperKnight."
+      }
+    ]
+  }
+}
