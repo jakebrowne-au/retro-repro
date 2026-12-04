@@ -16,6 +16,8 @@ export function drawFront(c,k,b,prev){
     lines.forEach((l,i)=>c.fillText(l,W*.05,(hasBand?band-5:H-12)-(lines.length-1-i)*sz*.95));c.restore()}
   const cx=W*.845,cw=W*.13,cy=(hasBand?band:H)-cw-(hasBand?3:4.5);if(IMG.fpub)containC(c,IMG.fpub,cx,cy,cw,cw);else if(prev)dashed(c,cx,cy,cw,cw,'publisher');
   const bx=W*P.front.logo.x,by=H*P.front.logo.y,bw=W*P.front.logo.w,bh=H*P.front.logo.h;
+  // Developer and publisher logos stacked in the bottom-left corner above the band, as on PAL fronts (e.g. Crash Bandicoot 2).
+  if(IMG.fpubL&&IMG.fpubL.length){let yb=(hasBand?band:H)-3.2;for(const im of [...IMG.fpubL].reverse()){const mw=W*.24,mh=12,s2=Math.min(mw/im.width,mh/im.height),dw=im.width*s2,dh=im.height*s2;if(S.fpubPlate!==false){c.fillStyle='#fff';c.fillRect(bx-.8,yb-dh-.8,dw+1.6,dh+1.6)}c.drawImage(im,bx,yb-dh,dw,dh);yb-=dh+3.8}}
   logoCorner(c,P.front,P.logoMark,IMG.logo,IMG.mark,bx,by,bw,bh,H*P.front.palBar.y,H*P.front.palBar.h,SMF(),prev);
   if(hasBand){
   c.fillStyle='#000';c.fillRect(-b,band,W+2*b,H-band+b);

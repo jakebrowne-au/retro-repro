@@ -162,6 +162,9 @@
     "tlogo": "art/title-logo.png",
     "discArt": "art/disc-art.png",
     "pub": "art/publisher-sky-think-lowres.png",
-    "discPub": "art/publisher-sky-think-white.png"
+    "discPub": "art/publisher-sky-think-white.png",
+    "fpubL": [
+      "art/publisher-sky-think-lowres.png"
+    ]
   }
 }

@@ -52,3 +52,6 @@ page, all original artwork from generic shapes:
 Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
 `assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
 `cover.wmRight` (mm) overrides how far the front band wordmark sits from the right trim (spec default 3.8).
+`images.fpubL` (a list) stacks developer and publisher logos in the front's bottom-left corner above the band, on a
+white plate unless `cover.fpubPlate` is false, as on PAL fronts such as Crash Bandicoot 2. `images.fpub` stays the
+single logo on the right (for example the Sony Computer Entertainment mark).
