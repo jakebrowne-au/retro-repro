@@ -10,7 +10,7 @@ src/render/             shared drawing code: text, colour, patterns, barcode, im
   cover/  manual/       renderer state (bound before drawing) and shared pieces
   export/               png300 (pHYs), the A4 sheet, manual PDFs (jsPDF), layered PSD (ag-psd)
 src/schema/             defaults and migrate(): prototype exports (ps1-cover v1–2, manual) → schema 3
-src/ui/                 the cover and manual editors (Vite pages), downloads, AI client, game folders
+src/ui/                 the cover and manual editors and the gallery (Vite pages), downloads, AI client, game folders
 src/server/             Vite dev-server endpoints: /api/ai (Anthropic API, key from .env) and /api/games
 src/headless/           the same renderers without UI, driven by Playwright for the CLI
 scripts/                build-game, audit, lint-copy, new-platform, measure
@@ -85,3 +85,7 @@ screenshots and adds a fruit-chain row from `cover.chain` (`|`-separated values)
 
 Game art that is cut from scans is rebuilt by a script per game, such as `npm run prep:little-ralph`
 (`scripts/prep/little-ralph/`), so the untracked files can always be made again from the owner’s scans.
+
+## Gallery
+`npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
+`games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.

@@ -14,6 +14,7 @@ export default defineConfig(({ mode }) => {
           home: resolve(import.meta.dirname, 'index.html'),
           cover: resolve(import.meta.dirname, 'src/ui/cover/index.html'),
           manual: resolve(import.meta.dirname, 'src/ui/manual/index.html'),
+          gallery: resolve(import.meta.dirname, 'src/ui/gallery/index.html'),
           headlessCover: resolve(import.meta.dirname, 'src/headless/cover.html'),
           headlessManual: resolve(import.meta.dirname, 'src/headless/manual.html'),
         },
