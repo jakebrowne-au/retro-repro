@@ -6,6 +6,7 @@ import { ginghamCells } from '../patterns.js';
 import { cover, containC, rr, dot } from '../images.js';
 import { iconKind, icon } from './icons.js';
 import { pControls } from './controls.js';
+import { PICNIC, picnicFolio } from './picnic.js';
 
 export function strip(c,W,y1){if(B.trim)ginghamCells(c,ACC(),-BL.l,-BL.t,W+BL.r,y1);else{c.fillStyle=ACC();c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,y1+BL.t)}}
 export function tabHead(c,text,x,maxW){const a2=ACC2(),T=String(text||'').toUpperCase();if(!T)return;let sz=4.6;const setF=()=>{c.font=`800 ${sz}px ${SF}`;LS(c,(sz*.03)+'px')};setF();
@@ -92,7 +93,7 @@ export function pEntries(c,pg,W,H,k,prev,idx){const M=MG(idx,W);header(c,pg,W,M)
   return over}
 export const RENDER={cover:(...a)=>coverPage(...a),warning:pWarning,contents:pContents,text:pText,controls:pControls,entries:pEntries,credits:pCredits,notes:pNotes,back:pBack};
 export function drawPage(c,pg,idx,k,prev,ky){const[W,H]=dims();c.save();c.scale(k,ky||k);c.translate(BL.l,BL.t);c.fillStyle='#fff';c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,H+BL.t+BL.b);
-  let over=false;try{over=(RENDER[pg.type]||pText)(c,pg,W,H,k,prev,idx)}catch(e){console.error(e)}LS(c,'0px');
-  if(pg.type!=='cover'&&pg.type!=='back'){const x=idx%2===0?W-7:7,y=H-7;c.fillStyle=ACC();dot(c,x,y,2);c.fillStyle='#fff';c.font=`600 2.2px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText(String(idx+1),x,y+.12)}
+  const TH=B.theme==='picnic'?PICNIC:null;let over=false;try{over=((TH||RENDER)[pg.type]||(TH||RENDER).text)(c,pg,W,H,k,prev,idx)}catch(e){console.error(e)}LS(c,'0px');
+  if(TH&&pg.type!=='cover'&&pg.type!=='back')picnicFolio(c,idx,W,H);else if(pg.type!=='cover'&&pg.type!=='back'){const x=idx%2===0?W-7:7,y=H-7;c.fillStyle=ACC();dot(c,x,y,2);c.fillStyle='#fff';c.font=`600 2.2px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText(String(idx+1),x,y+.12)}
   c.restore();return over}
 export function paged(){const p=B.pages.slice();while(p.length%4){const at=p.length&&p[p.length-1].type==='back'?p.length-1:p.length;p.splice(at,0,{id:uid(),type:'notes',title:'Notes'})}return p}

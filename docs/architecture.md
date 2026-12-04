@@ -36,3 +36,14 @@ give the mm they produce.
 per machine and not committed), then drives the refactored editors through the same scenarios and compares every
 export pixel for pixel, plus the CLI build output. `npm run test:golden` rebuilds the goldens after a Chromium or
 font update.
+
+## Manual themes
+A booklet can set `manual.theme`. Without one, pages draw exactly as the prototype did (the visual tests check this).
+`"picnic"` (`src/render/manual/picnic.js`) gives cream pages with a striped awning, ticket-shaped page titles, a
+gingham blanket footer with plate folios, a park-map contents page, food doodles on plates, and optional extras per
+page, all original artwork from generic shapes:
+- `scene`: an illustrated strip at the foot (`skyline`, `fireworks`, `picnic`, `treats`, `teacups`, `balloons`,
+  `scoreboard`). It is shrunk or left out rather than ever pushing copy off the page.
+- `tickets` (`"Easy|Normal|Hard"`) with `ticketsTitle`; `sticker` (`"×16"`) with `stickerNote`; `board`
+  (`"5,000|each Special left;100|each gem"`) for the scoreboard scene; `cycle` (`"Potato|Ice|Pie|Jelly"`) on a
+  controls page. Their words are copy like any other: source them in `sources.md`.
