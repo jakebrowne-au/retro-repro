@@ -26,9 +26,10 @@ export function drawFront(c,k,b,prev){
   // Digits and repro mark: 1.8 mm, kept above the trim (baselines H-3.6 and H-5.5) and left of the wordmark area.
   const mx=hasBand?P.front.wordmark.left:W*.6,tx0=W*.03,tmw=mx-1-tx0,small=t=>{let f=1.8;c.font=`400 ${f}px ${SMF()}`;while(c.measureText(t).width>tmw&&f>1.2)c.font=`400 ${f-=.05}px ${SMF()}`};
   const dg=S.frontDigits===false?'':String(S.ean).replace(/\D/g,'');
-  if(!hasBand){small(S.repro);const w1=c.measureText(S.repro).width;small(dg);const w2=c.measureText(dg).width;c.fillStyle='rgba(0,0,0,.75)';c.fillRect(tx0-.8,H-7.3,Math.max(w1,w2)+1.6,4.4)}
+  const rp=S.frontRepro===false?'':S.repro;
+  if(!hasBand&&(rp||dg)){small(rp);const w1=c.measureText(rp).width;small(dg);const w2=c.measureText(dg).width;c.fillStyle='rgba(0,0,0,.75)';c.fillRect(tx0-.8,H-7.3,Math.max(w1,w2)+1.6,4.4)}
   c.fillStyle='#c8c8c8';c.textAlign='left';c.textBaseline='alphabetic';
-  if(dg){small(dg);c.fillText(dg,tx0,H-3.6)}small(S.repro);c.fillText(S.repro,tx0,H-5.5);
+  if(dg){small(dg);c.fillText(dg,tx0,H-3.6)}if(rp){small(rp);c.fillText(rp,tx0,H-5.5)}
   c.restore();
 }
 

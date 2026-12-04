@@ -33,7 +33,8 @@
     "backStyle": "menu",
     "menu": "Potato\nIce\nPie\nJelly",
     "menuTitle": "Four weapons on the menu",
-    "wmRight": 8
+    "wmRight": 8,
+    "frontRepro": false
   },
   "manual": {
     "title": "Harmful Park",
