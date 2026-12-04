@@ -28,3 +28,6 @@ page title. `npm run audit -- harmful-park` reads this file.
 
 ## Hints and tips
 - ASSUMED: example copy from the prototype.
+
+## Screenshot captions
+- Source: captions paraphrase the Japanese back of box (SLPS 00498), which Jake scanned.

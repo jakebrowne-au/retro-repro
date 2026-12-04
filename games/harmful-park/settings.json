@@ -58,7 +58,9 @@
         "type": "text",
         "title": "Story",
         "body": "Heartful Park was the happiest amusement park in the land, until a mad scientist moved in and turned every ride into a weapon.\n\nNow the park is a fortress crawling with wacky robots, and its visitors are being held hostage.\n\nTwo fearless girls on flying motorbikes are heading in to set things right, armed with nothing but a full-course menu of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
-        "id": "story"
+        "id": "story",
+        "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
+        "imgPos": "top"
       },
       {
         "type": "text",
@@ -89,7 +91,9 @@
         "type": "text",
         "title": "Scoring",
         "body": "Destroy several enemies with a single shot and every kill after the first raises your multiplier by one, up to ×16. The multiplier is applied to the enemy that finishes the chain, so save a big target for last.\n\nOnly one projectile builds a chain. The Potato Special counts as a single shot from start to finish, which makes it the best chain builder in the park.\n\nAt the end of each stage you earn a bonus for Specials in stock, gems collected and enemies destroyed, with a big reward for wiping out every enemy. An extra life is awarded every 500,000 points.",
-        "id": "scoring"
+        "id": "scoring",
+        "caption": "When giant weapons keep coming, let rip with a Special Attack",
+        "imgPos": "top"
       },
       {
         "type": "text",
@@ -127,7 +131,11 @@
       "cover": "art/front.png",
       "logo": "../../assets/logos/ps1-pal/console-logo.png",
       "mark": "../../assets/logos/ps1-pal/console-wordmark.png",
-      "pages": {}
+      "pages": {
+        "story": "art/shot-1.png",
+        "story:s1": "art/shot-2.png",
+        "scoring": "art/shot-3.png"
+      }
     },
     "ch": "art/character.png",
     "tlogo": "art/title-logo.png",
