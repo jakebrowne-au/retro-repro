@@ -32,7 +32,8 @@
     "reproBadge": true,
     "backStyle": "menu",
     "menu": "Potato\nIce\nPie\nJelly",
-    "menuTitle": "Four weapons on the menu"
+    "menuTitle": "Four weapons on the menu",
+    "wmRight": 8
   },
   "manual": {
     "title": "Harmful Park",
@@ -136,8 +137,8 @@
   },
   "images": {
     "art": "art/front.png",
-    "logo": "../../assets/logos/ps1-pal/console-logo.png",
-    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
     "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
     "shots": [
       "art/shot-1.png",
@@ -148,8 +149,8 @@
     "flags": [],
     "manual": {
       "cover": "art/front.png",
-      "logo": "../../assets/logos/ps1-pal/console-logo.png",
-      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
         "story": "art/shot-1.png",
         "story:s1": "art/shot-2.png",

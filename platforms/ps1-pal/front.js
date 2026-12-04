@@ -20,7 +20,7 @@ export function drawFront(c,k,b,prev){
   if(hasBand){
   c.fillStyle='#000';c.fillRect(-b,band,W+2*b,H-band+b);
   // Wordmark sits right-aligned in its band area (29.2 mm to 3.8 mm from the right trim), as on PAL fronts.
-  const mx=P.front.wordmark.left,mw2=W-P.front.wordmark.right-mx,my=band+(H-band)*.12,mh=(H-band)*.76;
+  const mx=P.front.wordmark.left,mw2=W-(S.wmRight!=null?+S.wmRight:P.front.wordmark.right)-mx,my=band+(H-band)*.12,mh=(H-band)*.76;
   if(IMG.mark){const s2=Math.min(mw2/IMG.mark.width,mh/IMG.mark.height),dw=IMG.mark.width*s2,dh=IMG.mark.height*s2;c.drawImage(IMG.mark,mx+mw2-dw,my+(mh-dh)/2,dw,dh)}else if(prev)dashed(c,mx,my,mw2,mh,'console wordmark');
   }
   // Digits and repro mark: 1.8 mm, kept above the trim (baselines H-3.6 and H-5.5) and left of the wordmark area.
