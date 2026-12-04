@@ -28,11 +28,13 @@ const out=await p.evaluate(async ({F,B})=>{
     for(let i=0;i<LW*LH;i++){im.data[i*4]=im.data[i*4+1]=im.data[i*4+2]=244;im.data[i*4+3]=Math.round(ring[i]*255)}x1.putImageData(im,0,0);
     const c2=canvas(LW,withEn?LH:JH+6),x2=c2.getContext('2d');x2.filter='blur(0.8px)';x2.drawImage(c1,0,0);x2.filter='none';
     const top=canvas(LW,LH),tx=top.getContext('2d');tx.drawImage(lc,0,0);const ti=tx.getImageData(0,0,LW,LH);
-    for(let y=0;y<LH;y++)for(let x=0;x<LW;x++){const i=(y*LW+x)*4;if(y>=JH){if(!withEn)ti.data[i+3]=0;else{ti.data[i]=246;ti.data[i+1]=236;ti.data[i+2]=214;ti.data[i+3]=Math.min(255,ti.data[i+3]*1.6)}}}
+    for(let y=0;y<LH;y++)for(let x=0;x<LW;x++){const i=(y*LW+x)*4;if(y>=JH){if(!withEn)ti.data[i+3]=0;else if(withEn==='dark'){ti.data[i]=58;ti.data[i+1]=40;ti.data[i+2]=30;ti.data[i+3]=Math.min(255,ti.data[i+3]*1.6)}else{ti.data[i]=246;ti.data[i+1]=236;ti.data[i+2]=214;ti.data[i+3]=Math.min(255,ti.data[i+3]*1.6)}}}
     tx.putImageData(ti,0,0);x2.drawImage(top,0,0);return c2.toDataURL('image/png')};
-  const full=mk(true),jp=mk(false);
-  return {full,jp};
+  const full=mk(true),jp=mk(false),dark=mk('dark');
+  return {full,jp,dark};
 },{F:rd('scans/jp-F.jpg'),B:rd('scans/jp-B.jpg')});
 fs.writeFileSync(A+'title-logo.png',Buffer.from(out.full.split(',')[1],'base64'));
+// title-logo-dark.png: the English line in dark brown, for light grounds (the Little Ralph back)
+fs.writeFileSync(A+'title-logo-dark.png',Buffer.from(out.dark.split(',')[1],'base64'));
 fs.writeFileSync(A+'title-logo-jp.png',Buffer.from(out.jp.split(',')[1],'base64'));
 await b.close();

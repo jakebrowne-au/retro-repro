@@ -4,15 +4,17 @@ import fs from 'fs';
 const A='games/little-ralph/art/';
 const crops=[
   // [source, output, x, y, w, h, scale, smooth]
-  ['character.png','portrait-ralph.png',58,250,140,140,1,false],
-  ['character.png','portrait-leticia.png',148,8,130,130,1,false],
+  // portraits as fractions of character.png (first cut 368 × 680 px), so a sharper cut-out keeps the same framing
+  ['character.png','portrait-ralph.png',52/368,226/680,140/368,140/368,1,false,true],
+  ['character.png','portrait-leticia.png',148/368,8/680,130/368,130/368,1,false,true],
   ['scans/jp-B.jpg','jp-back-duel.png',438,714,402,202,2,true],
   ['scans/jp-B.jpg','jp-back-pharaoh.png',952,500,408,220,2,true],
 ];
 for(const f of fs.readdirSync(A+'psxdc'))if(/^ss\d+\.jpg$/.test(f))crops.push(['psxdc/'+f,'psxdc/'+f.replace('.jpg','-4x.png'),0,0,320,240,4,false]);
 const b=await chromium.launch();const p=await b.newPage();
-for(const [src,out,x,y,w,h,sc,smooth] of crops){
+for(let [src,out,x,y,w,h,sc,smooth,frac] of crops){
   if(!fs.existsSync(A+src)){console.warn('skipped (no '+src+')');continue}
+  if(frac){const {execSync}=await import('child_process');const [iw,ih]=execSync(`sips -g pixelWidth -g pixelHeight '${A+src}'`).toString().match(/\d+$/gm).map(Number);x=Math.round(x*iw);y=Math.round(y*ih);w=Math.round(w*iw);h=Math.round(h*iw)}
   const mime=src.endsWith('.png')?'image/png':'image/jpeg';
   const r=await p.evaluate(async ({s,x,y,w,h,sc,smooth})=>{const i=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s});
     const c=document.createElement('canvas');c.width=w*sc;c.height=h*sc;const g=c.getContext('2d');g.imageSmoothingEnabled=smooth;g.imageSmoothingQuality='high';
