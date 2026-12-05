@@ -18,7 +18,7 @@ export async function prepareCover(slug, rawDoc) {
   const S = coverSettings(doc, EX);
   if (!Array.isArray(S.layers)) S.layers = [];
   const images = await loadGameImages(slug, doc, window.__rrGamesBase || '/games/');
-  const IMG = { ch: null, chK: null, tlK: null, cd: null, discArt: null, art: null, logo: null, mark: null, bg: null, tlogo: null, panel: null, pub: null, fpub: null, discPub: null, discFpub: null, vs: null, shots: [], badges: [], flags: [], fpubL: [], ...images.cover };
+  const IMG = { ch: null, chK: null, tlK: null, cd: null, discArt: null, art: null, logo: null, mark: null, bg: null, tlogo: null, panel: null, pub: null, fpub: null, discPub: null, discFpub: null, discCd: null, vs: null, shots: [], badges: [], flags: [], fpubL: [], ...images.cover };
   // As rekey() in the editor: background removal for the character art and the back title logo.
   IMG.chK = IMG.ch ? keyImage(IMG.ch, S.chKey, num(S.chTol, 14)) : null;
   IMG.tlK = IMG.tlogo ? keyImage(IMG.tlogo, S.tlKey, num(S.tlTol, 18)) : null;
@@ -27,18 +27,19 @@ export async function prepareCover(slug, rawDoc) {
   const spec = resolveSpec(doc.platform || 'ps1-pal', doc.specOverrides);
   const frames = getPlatform(doc.platform || 'ps1-pal').frames;
   const bind = () => bindCover({ S, IMG, LIMG, SEL: null, spec });
-  const DRAW = { front: (...a) => { bind(); return frames.front(...a); }, back: (...a) => { bind(); return frames.back(...a); }, disc: (...a) => { bind(); return frames.disc(...a); } };
+  const DRAW = { front: (...a) => { bind(); return frames.front(...a); }, back: (...a) => { bind(); return frames.back(...a); }, disc: (...a) => { bind(); return frames.disc(...a); }, inside: (...a) => { bind(); return frames.inside(...a); } };
   bind();
   return { doc, S, IMG, LIMG, spec, DRAW, bind };
 }
 
 window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
   await fontsReady();
-  const { S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
+  const { doc, S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
   const { piece, sheet } = createCoverExporters(DRAW);
   const out = {}, notes = [];
   const b = S.bleed ? 3 : 0;
-  for (const x of ['back', 'front', 'disc']) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
+  // cover.insideMap adds the inside of the front insert (platforms/ps1-pal/inside-park.js)
+  for (const x of ['back', 'front', 'disc', ...(S.insideMap && getPlatform(doc.platform || 'ps1-pal').frames.inside ? ['inside'] : [])]) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
   bind();
   const sh = sheet();
   out['cover-sheet-A4.png'] = b64(await png300(sh));

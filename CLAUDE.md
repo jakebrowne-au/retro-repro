@@ -12,6 +12,11 @@ Fan-made PAL-style reproduction packaging and manuals. Read `docs/architecture.m
 - Never edit `legacy/`.
 - Every gameplay claim is sourced in `games/<slug>/sources.md` or marked ASSUMED.
 
+## Design decisions
+Read `DECISIONS.md` before designing or restyling a cover, back or disc. It records Jake's rulings, and you add
+to it when he rules on something new.
+`docs/action-items.md` lists what is waiting on Jake (scans, captures, picks): add to it rather than asking twice.
+
 ## Style
 Copy follows `docs/style-sheet.md` (British/Australian spelling, curly quotes, spaced en dashes, ×, buttons as words,
 serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
@@ -25,7 +30,7 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 ## Commands
 `npm run dev`, `npm run build:game -- <slug>`, `npm run build:all`, `npm run audit -- <slug>`,
 `npm run lint:copy -- <slug> [--fix]`, `npm run new:platform -- <id>`, `npm run measure -- <scans> --width <mm>`,
-`npm test`, `npm run test:golden`.
+`npm test`, `npm run test:golden`, `npm run sheet -- <slug…|--all> [--no-build]` (re-render and make a contact sheet).
 
 ## Design house
 Subagents in `.claude/agents/`: `creative` (look and copy drafts), `editor` (house style and sources), `auditor`

@@ -56,7 +56,7 @@
       "logo": "../../assets/logos/ps1-pal/console-logo.svg",
       "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
-        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png",
         "story:p1": "art/hardia-sketch.png",
         "who:0": "art/portrait-ken.png",
         "who:1": "art/portrait-linda.png",
@@ -79,7 +79,7 @@
     "bg": "art/back-bg.png",
     "discArt": "art/disc-art.png",
     "fpubL": [],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png"
   },
   "manual": {
     "title": "Linda³ Again",

@@ -9,6 +9,7 @@ import { hexOk, rgbOf, lumOf } from '../../src/render/colour.js';
 import { palText } from './front.js';
 import { gingham } from '../../src/render/patterns.js';
 import { discRing } from '../../src/render/cover/pencil.js';
+import { discGround } from '../../src/render/cover/sweets.js';
 
 /* PAL-style legal arc: centred on the bottom edge (angle +pi/2), laid out counter-clockwise so it reads
    left to right with glyph tops toward the hub, kept within about 200 degrees; the font shrinks to fit, never below 1.2 mm, then truncates with an ellipsis. */
@@ -35,7 +36,7 @@ export function drawDisc(c,k,b,prev){
   const R=P.disc.d/2,RA=prev?R:60,r=num(S.hub,P.disc.hub)/2,st=S.disc_style;c.save();c.scale(k,k);c.translate(b,b);
   if(prev){const g=c.createConicGradient?c.createConicGradient(0,59,59):null;if(g){['#cfd3d6','#f4f5f6','#b7bcc0','#eef0f1','#c4c9cc','#cfd3d6'].forEach((col,i)=>g.addColorStop(i/5,col));c.fillStyle=g}else c.fillStyle='#d9dcde';c.beginPath();c.arc(59,59,R,0,7);c.fill()}
   c.save();c.beginPath();c.arc(59,59,RA,0,7);c.arc(59,59,r,0,7);c.clip('evenodd');
-  if(st==='art'){if(IMG.discArt)cover(c,IMG.discArt,-1,-1,120,120,1,0,0);else art(c,-1,-1,120,120)}else if(st==='black'){c.fillStyle='#0b0b0b';c.fillRect(-1,-1,120,120)}else if(st==='colour'){c.fillStyle=hexOk(S.discCol)?S.discCol:'#5b3a2c';c.fillRect(-1,-1,120,120)}else if(st==='gingham')gingham(c,-1,-1,120,120,S.discCol||S.ginCol);
+  if(st==='art'){if(IMG.discArt)cover(c,IMG.discArt,-1,-1,120,120,1,0,0);else art(c,-1,-1,120,120)}else if(st==='black'){c.fillStyle='#0b0b0b';c.fillRect(-1,-1,120,120)}else if(st==='colour'){c.fillStyle=hexOk(S.discCol)?S.discCol:'#5b3a2c';c.fillRect(-1,-1,120,120)}else if(st==='gingham')gingham(c,-1,-1,120,120,S.discCol||S.ginCol);else discGround(c,st);
   discRing(c,59,59,54.4); // cover.discTicks: a pencil scale round the top of the disc (under the logo)
   // cover.discLogo: the back's title logo (images.tlogo) set across the top of the disc, as on many Japanese discs;
   // cover.discLogoBox "x,y,w,h" (mm) moves or resizes it.
@@ -49,7 +50,7 @@ export function drawDisc(c,k,b,prev){
   c.fillStyle=ink;c.font=`700 1.8px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(String(S.serial).replace(/\s+/,'-')+' #',bx+bs/2,41.2);c.fillStyle='#000';c.fillRect(bx,by,bs,bs);logoBox(c,bx,by,bs,bs,prev);
   if(P.palMatch){const pb=P.front.palBar,st=pb.stroke??.3;c.fillStyle='#fff';c.fillRect(bx,63.5,bs,2.2);if(st){c.strokeStyle='#000';c.lineWidth=st;c.strokeRect(bx,63.5,bs,2.2)}palText(c,bx+bs/2,63.5+2.2*.545,2.2,pb.text||{},SMF());c.textAlign='center';c.textBaseline='middle'}
   else{c.fillStyle='#fff';c.fillRect(bx,63.5,bs,2.2);c.strokeStyle='#000';c.lineWidth=.25;c.strokeRect(bx,63.5,bs,2.2);c.fillStyle='#000';c.font=`700 1.6px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',bx+bs/2,64.7)}
-  if(IMG.cd)containC(c,IMG.cd,17.6,71.5,13,6.2);else if(prev)dashed(c,17.6,71.5,13,6.2,'disc logo');
+  const cdI=IMG.discCd||IMG.cd;if(cdI)containC(c,cdI,17.6,71.5,13,6.2);else if(prev)dashed(c,17.6,71.5,13,6.2,'disc logo');
   if((IMG.discPub||IMG.pub))containC(c,IMG.discPub||IMG.pub,78.5,44.2,17,4.8);else if(prev)dashed(c,78.5,44.2,17,4.8,'developer');
   // cover.discFpub false keeps the front's right-hand publisher logo off the disc, for discs whose own art fills that
   // corner (Gradius Gaiden's title logo); images.discPub (beside the hub) can carry the publisher instead.
