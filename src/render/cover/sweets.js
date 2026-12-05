@@ -111,6 +111,10 @@ export function parkIcon(c, kind, cx, cy, s, ink, lw = s * .06) {
     tower(-6.5, 2.4, -3); tower(6.5, 2.4, -3); tower(0, 3.2, -6.5); L([-4.1, 1], [-3.2, 1]); L([3.2, 1], [4.1, 1]); L([-9.5, 9], [9.5, 9]);
     c.beginPath(); c.moveTo(-1.6, 9); c.lineTo(-1.6, 5.5); c.arc(0, 5.5, 1.6, Math.PI, 0); c.lineTo(1.6, 9); c.stroke();
     L([0, -8], [0, -11.5]); c.beginPath(); c.moveTo(0, -11.5); c.lineTo(3, -10.6); c.lineTo(0, -9.7); c.closePath(); c.fill();
+  } else if (kind === 'tank') {
+    c.beginPath(); c.moveTo(-8, 3); c.lineTo(8, 3); c.arc(8, 5.5, 2.5, -Math.PI / 2, Math.PI / 2); c.lineTo(-8, 8); c.arc(-8, 5.5, 2.5, Math.PI / 2, Math.PI * 1.5); c.closePath(); c.stroke();
+    for (const x of [-7, -3.5, 0, 3.5, 7]) O(x, 5.5, 1.2);
+    L([-6, 3], [-5, -1], [5, -1], [6, 3]); c.beginPath(); c.arc(0, -1, 3.5, Math.PI, 0); c.stroke(); L([2.8, -3], [10, -5.5]);
   } else if (kind === 'dome') {
     c.beginPath(); c.arc(0, 6, 8.5, Math.PI, 0); c.closePath(); c.stroke(); L([-10, 6], [10, 6]); L([-1.2, -2.5], [-1.2, 6]); L([1.2, -2.5], [1.2, 6]);
     for (const [x, y, r] of [[-6, -7, 1.6], [6.5, -5, 1.2], [3, -10, 1], [-2, -11, .8]]) { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * .4 : r; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fill(); }
@@ -168,13 +172,13 @@ function bulbs(c, x, y, w, h, step, r) {
   const pts = [], nx = Math.max(1, Math.round(w / step)), ny = Math.max(1, Math.round(h / step));
   for (let i = 0; i < nx; i++) { pts.push([x + w * i / nx, y], [x + w - w * i / nx, y + h]); }
   for (let i = 0; i < ny; i++) { pts.push([x + w, y + h * i / ny], [x, y + h - h * i / ny]); }
-  for (const [px, py] of pts) {
-    const g = c.createRadialGradient(px, py, 0, px, py, r * 2.6); g.addColorStop(0, 'rgba(255,244,190,.75)'); g.addColorStop(1, 'rgba(255,200,80,0)');
+  pts.forEach(([px, py], i) => { const on = i % 3 !== 2;
+    const g = c.createRadialGradient(px, py, 0, px, py, r * 2.6); g.addColorStop(0, on ? 'rgba(255,244,190,.75)' : 'rgba(255,200,120,.12)'); g.addColorStop(1, 'rgba(255,200,80,0)');
     c.fillStyle = g; c.beginPath(); c.arc(px, py, r * 2.6, 0, 7); c.fill();
     c.fillStyle = '#6b4a10'; c.beginPath(); c.arc(px, py, r * 1.12, 0, 7); c.fill();
-    const b = c.createRadialGradient(px - r * .3, py - r * .3, 0, px, py, r); b.addColorStop(0, '#fffef4'); b.addColorStop(.55, '#ffe58a'); b.addColorStop(1, '#f2a51e');
+    const b = c.createRadialGradient(px - r * .3, py - r * .3, 0, px, py, r); b.addColorStop(0, on ? '#fffef4' : '#f3d9a0'); b.addColorStop(.55, on ? '#ffe58a' : '#d39a3c'); b.addColorStop(1, on ? '#f2a51e' : '#8a5416');
     c.fillStyle = b; c.beginPath(); c.arc(px, py, r, 0, 7); c.fill();
-  }
+  });
 }
 
 /** The front's art inside a ticket-booth marquee: a red frame with a gold rim and a ring of bulbs (cover.frontMarquee).
@@ -187,6 +191,11 @@ export function frontMarquee(c, k, b, W, band) {
   c.save(); c.strokeStyle = gold(c, 0, 0, W, band); c.lineWidth = 1; c.strokeRect(m - .5, m - .5, W - 2 * m + 1, band - 2 * m + 1);
   c.lineWidth = .25; c.strokeRect(.9, .9, W - 1.8, band - 1.8); c.restore();
   bulbs(c, m / 2 + .2, m / 2 + .2, W - m - .4, band - m - .4, 5.4, 1.05);
+  for (const [x, y] of [[m / 2 + .2, m / 2 + .2], [W - m / 2 - .2, m / 2 + .2], [m / 2 + .2, band - m / 2 - .2], [W - m / 2 - .2, band - m / 2 - .2]]) {
+    c.save(); c.shadowColor = 'rgba(0,0,0,.5)'; c.shadowBlur = .8; c.fillStyle = gold(c, x - 2.4, y - 2.4, x + 2.4, y + 2.4); c.beginPath();
+    for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8, rr = i % 2 ? 1.7 : 2.5; c.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr); } c.closePath(); c.fill(); c.restore();
+    c.fillStyle = '#a3121b'; c.beginPath(); c.arc(x, y, .9, 0, 7); c.fill(); c.fillStyle = gold(c, x - 1, y - 1, x + 1, y + 1); c.beginPath(); c.arc(x, y, .5, 0, 7); c.fill();
+  }
 }
 
 /** A sash across the front's top-right corner carrying a few words (cover.frontSash). */
@@ -225,6 +234,6 @@ export function discGround(c, st) {
   for (const a of [-Math.PI / 2, -Math.PI / 2 - .95, -Math.PI / 2 + .95]) say(a === -Math.PI / 2 ? 'ADMIT  ONE' : '★', a, 51.8, a === -Math.PI / 2 ? 3.6 : 3);
   const no = 'Nº ' + String(S.serial || '').replace(/\D/g, '').padStart(6, '0');
   c.save(); c.fillStyle = '#b81d25'; c.font = `700 3.2px "Courier New",monospace`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(no, 59, 91.6);
-  c.font = `800 1.9px ${SMF()}`; c.fillText('ONE DAY PASS · ALL SIX ATTRACTIONS', 59, 87.6); c.restore();
+  c.font = `800 1.9px ${SMF()}`; c.fillText(S.ticketLine || 'ONE DAY PASS · ALL SIX ATTRACTIONS', 59, 87.6); c.restore();
   return true;
 }

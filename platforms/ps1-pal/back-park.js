@@ -140,7 +140,7 @@ function board(c, x, y, w, h, title, body, { wood = true, fs = 1.9 } = {}) {
 export function parkBack(c, k, lx, lw, y, bottom, drawCh, prev) {
   const INK = '#3a2416', RED = '#c8202e', PAPER = '#f7efd9', cx0 = lx + lw / 2;
   // photo-spot prints along the top
-  const caps = bars(S.spots), n = 3, g = 2.6, fw = (lw - 2 * g - 1) / n, pad = 1, iw = fw - 2 * pad, ih = iw * .72, fh = ih + pad + 3, tilt = [-2.6, 1.6, -1.4];
+  const caps = bars(S.spots), n = 3, g = 2.6, fw = (lw - 2 * g - 1) / n, pad = 1, iw = fw - 2 * pad, ih = iw * num(S.spotRatio, .72), fh = ih + pad + 3, tilt = [-2.6, 1.6, -1.4];
   for (let i = 0; i < n; i++) {
     const cx = lx + .5 + i * (fw + g) + fw / 2, cy = y + fh / 2 + (i === 1 ? .6 : 0); c.save(); c.translate(cx, cy); c.rotate(tilt[i] * Math.PI / 180);
     c.save(); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 1.3; c.shadowOffsetY = .4; c.fillStyle = '#fff'; c.fillRect(-fw / 2, -fh / 2, fw, fh); c.restore();
@@ -161,7 +161,7 @@ export function parkBack(c, k, lx, lw, y, bottom, drawCh, prev) {
   const top = y + hh2, ah = mh - hh2, r = rng(23);
   c.save(); c.beginPath(); c.rect(mx, top, mw, ah); c.clip();
   c.fillStyle = '#cfe3a6'; for (let i = 0; i < 7; i++) { c.beginPath(); c.ellipse(mx + r() * mw, top + r() * ah, 6 + r() * 7, 3 + r() * 4, r() * 3, 0, 7); c.fill(); }
-  c.fillStyle = '#a9d3e6'; c.beginPath(); c.ellipse(cx0 - mw * .16, top + ah * .5, 9, 3.2, -.08, 0, 7); c.fill(); c.strokeStyle = '#7fb3cc'; c.lineWidth = .15; c.stroke(); c.restore();
+  if (!S.arcade) { c.fillStyle = '#a9d3e6'; c.beginPath(); c.ellipse(cx0 - mw * .16, top + ah * .5, 9, 3.2, -.08, 0, 7); c.fill(); c.strokeStyle = '#7fb3cc'; c.lineWidth = .15; c.stroke(); } c.restore();
   // stops: 1-3 left to right along the top, 4-6 right to left along the bottom, joined by a dashed path
   const stops = lines(S.stops).map(bars), colW = mw / 3, rowY = [top + 5.2, top + ah - 12.4], pos = stops.map((s, i) => [mx + colW * ((i < 3 ? i : 5 - i) + .5), rowY[i < 3 ? 0 : 1]]);
   if (pos.length) {
@@ -176,10 +176,34 @@ export function parkBack(c, k, lx, lw, y, bottom, drawCh, prev) {
     let ty = py + ir + .9; c.fillStyle = INK; c.font = `800 2px ${SF()}`; c.textBaseline = 'top'; c.fillText(String(stage).toUpperCase(), px, ty, colW - 1); ty += 2.3;
     c.font = `500 1.8px ${SMF()}`; c.fillStyle = '#5a3d28'; for (const l of wrap(c, gag || '', colW - 2).slice(0, 2)) { c.fillText(l, px, ty); ty += 2.05; }
   });
+  // the band between the two rows of stops
+  c.font = `500 1.8px ${SMF()}`; const g1 = Math.max(1, ...stops.slice(0, 3).map(s => Math.min(2, wrap(c, s[3] || '', colW - 2).length)));
+  const midT = rowY[0] + 3.6 + 3.2 + g1 * 2.05 + .5, midB = rowY[1] - 3.6 - 1.5, midC = (midT + midB) / 2;
+  // stickers: real close-ups of what waits at a stop (cover.watch "stop:shot|…", the shot an index into images.shots)
+  for (const w of String(S.watch || '').split('|').filter(Boolean)) {
+    const [si, ii] = w.split(':').map(Number), p = pos[si - 1], im = IMG.shots[ii]; if (!p || !im) continue;
+    const sr = 3.3, sx0 = p[0] + 3.6 + sr + .6, sy0 = p[1] - 1; c.save(); c.translate(sx0, sy0); c.rotate(.12);
+    c.save(); c.shadowColor = 'rgba(0,0,0,.4)'; c.shadowBlur = .9; c.shadowOffsetY = .3; c.fillStyle = '#fff'; c.beginPath(); c.arc(0, 0, sr + .55, 0, 7); c.fill(); c.restore();
+    c.save(); c.beginPath(); c.arc(0, 0, sr, 0, 7); c.clip(); cover(c, im, -sr, -sr, sr * 2, sr * 2, 1, 0, 0); c.restore();
+    const t = String(S.watchLabel || 'Look out!').toUpperCase(); c.font = `800 1.8px ${SMF()}`; const tw = c.measureText(t).width + 1.6;
+    c.fillStyle = RED; c.fillRect(-tw / 2, sr - 1.9, tw, 2.3); c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, 0, sr - .72); c.restore();
+  }
+  // the arcade kiosk: the two-player mini-games, with their own screens (cover.arcade "Title|line|Game:shot|Game:shot|Game")
+  const ar = bars(S.arcade);
+  if (ar[0]) {
+    const games = ar.slice(2).map(t => t.split(':')), kx = mx + 4.2, kh = midB - midT, aw = 1.9, sw0 = Math.min(9.4, (kh - aw - 3.1) / .75), kw = games.length * (sw0 + 1.2) + 1.2, sh0 = sw0 * .75, ky = midT;
+    c.save(); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = .8; c.fillStyle = '#fff6df'; c.fillRect(kx, ky, kw, kh); c.restore(); c.strokeStyle = INK; c.lineWidth = .2; c.strokeRect(kx, ky, kw, kh);
+    for (let i = 0, x = kx; x < kx + kw; x += 1.6, i++) { c.fillStyle = i % 2 ? '#fff' : RED; c.beginPath(); c.moveTo(x, ky); c.lineTo(Math.min(x + 1.6, kx + kw), ky); c.lineTo(Math.min(x + 1.6, kx + kw), ky + aw - .4); c.arc(Math.min(x + .8, kx + kw - .8), ky + aw - .4, .8, 0, Math.PI); c.closePath(); c.fill(); }
+    c.fillStyle = INK; c.font = `800 1.95px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(ar[0].toUpperCase(), kx + kw + 1.2, ky + 1.4);
+    c.font = `500 1.8px ${SMF()}`; c.fillStyle = '#5a3d28'; wrap(c, ar[1] || '', 16).forEach((l, j) => c.fillText(l, kx + kw + 1.2, ky + 3.6 + j * 2.05));
+    games.forEach(([nm, si], i) => { const sx1 = kx + 1.2 + i * (sw0 + 1.2), sy1 = ky + aw + .5; c.fillStyle = '#1a1a1a'; c.fillRect(sx1 - .3, sy1 - .3, sw0 + .6, sh0 + .6);
+      const im = si !== undefined ? IMG.shots[+si] : null; if (im) cover(c, im, sx1, sy1, sw0, sh0, 1, 0, 0); else { c.fillStyle = '#2a4a2a'; c.fillRect(sx1, sy1, sw0, sh0); parkIcon(c, 'tank', sx1 + sw0 / 2, sy1 + sh0 / 2, sh0 * .9, '#bfe6a0', .22); }
+      c.fillStyle = INK; c.font = `700 1.8px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'top'; c.fillText(nm, sx1 + sw0 / 2, sy1 + sh0 + .45, sw0 + 1.1); });
+  }
   // the Starlight Dome, closed: a hazard-taped sign in the middle
   const [dn, d1, d2] = bars(S.closed);
   if (dn) {
-    const sw = 25, sh2 = 8.6, sx = cx0 + mw * .12, sy = top + ah / 2 - sh2 / 2 + 1.2; parkIcon(c, 'dome', sx - 4.2, sy + sh2 / 2, 7, '#6a6a7a', .3);
+    const sw = 25, sh2 = 8.6, sx = mx + mw - sw - 3.4, sy = midC - sh2 / 2; parkIcon(c, 'dome', sx - 4.2, sy + sh2 / 2, 7, '#6a6a7a', .3);
     c.save(); c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = .8; c.fillStyle = '#fff'; c.fillRect(sx, sy, sw, sh2); c.restore();
     c.save(); c.beginPath(); c.rect(sx, sy, sw, 1.4); c.rect(sx, sy + sh2 - 1.4, sw, 1.4); c.clip(); c.fillStyle = '#f5c518'; c.fillRect(sx, sy, sw, sh2); c.fillStyle = '#1a1a1a';
     for (let x = sx - 3; x < sx + sw + 3; x += 2) { c.beginPath(); c.moveTo(x, sy + sh2); c.lineTo(x + 1, sy + sh2); c.lineTo(x + 1 + sh2, sy); c.lineTo(x + sh2, sy); c.closePath(); c.fill(); } c.restore();
@@ -192,8 +216,8 @@ export function parkBack(c, k, lx, lw, y, bottom, drawCh, prev) {
   y += mh + 2.2;
   // welcome sign (the blurb) and the ride-rules board
   const half = (lw - 2.2) / 2; c.font = `500 1.85px ${SMF()}`; const paras = String(S.blurb).split(/\n\s*\n/).map(s => s.replace(/\n/g, ' ').trim()).filter(Boolean);
-  board(c, lx, y, half, sh, S.welcomeTitle || 'Welcome', paras.flatMap(p => wrap(c, p, half - 3.6)).slice(0, Math.floor((sh - 4.6) / 2.3)), { wood: false, fs: 1.85 });
-  c.font = `500 1.85px ${SMF()}`; board(c, lx + half + 2.2, y, half, sh, S.rulesTitle || 'Ride rules', rules.flatMap(l => wrap(c, '• ' + l, half - 3.6)), { fs: 1.85 });
+  board(c, lx, y, half, sh, S.welcomeTitle || 'Welcome', paras.flatMap(p => wrap(c, p, half - 3.6)).slice(0, Math.floor((sh - 4.6) / 2.3)), { wood: false, fs: num(S.boardFs, 1.85) });
+  c.font = `500 1.85px ${SMF()}`; board(c, lx + half + 2.2, y, half, sh, S.rulesTitle || 'Ride rules', rules.flatMap(l => wrap(c, '• ' + l, half - 3.6)), { fs: num(S.boardFs, 1.85) });
   featBadge(c, lx, lw, bottom, {});
   drawCh();
 }
