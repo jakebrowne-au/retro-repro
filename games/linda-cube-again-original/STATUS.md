@@ -17,9 +17,11 @@ Next: Jake reviews it in the viewer. The manual waits for his scan of the Japane
 
 - His review.
 - 600 dpi scans of his copy: the manual above all (none online), then front, back, booklet pages, disc, spine and obi.
-- The strategy guide PDF he offered (6 December 2026), for the manual and the creative edition.
 
 ## Notes
+
+- Jake's scan of the official Hunters' Manual guide is in ../linda-cube-again/art/guide/ (see the research file). It is
+  not the game manual, so the booklet still waits for his manual scan.
 
 - The booklet here is only 4 pages (cover, I-1, I-2, back), so the A5 booklet PDF warns: Officeworks stitches 8 to 56.
   It grows into the full manual once the scans arrive.
