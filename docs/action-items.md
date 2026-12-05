@@ -17,8 +17,8 @@ items off when they land.
 - [ ] **600 dpi scans of your front and back covers**, for the largest, colour-true art.
 
 ## Gradius Gaiden
-- [ ] **Pick an edition:** Original, in English (recommended) or Four kits in one box; and a manual: Flight manual
-      (recommended), Assembly instructions or Into the Black Nebula. See `research/gradius-gaiden.md`, Second pass.
+- [x] **Pick an edition:** Original, in English, with the Flight manual (6 December 2026). Four kits in one box kept for later.
+- [ ] **Review the Original edition** (`games/gradius-gaiden-original`): front, back, disc and the 20-page Flight manual.
 - [ ] **600 dpi scans of your copy:** the manual (every page, none online), then front, back, both inlay pages, disc,
       spine and obi. Say where the neon ship-blueprint page sits in the case.
 - [ ] **Captures:** fighter select, barrier select and Gauge Edit screens, and one shot of each of the nine stages.

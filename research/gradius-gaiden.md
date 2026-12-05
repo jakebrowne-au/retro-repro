@@ -179,6 +179,9 @@ sourced in `games/gradius-gaiden/sources.md`. No model-kit maker’s marks appea
 
 ### Recommendation
 
+**Picked (6 December 2026):** Jake chose Original, with the Flight manual, and likes Four kits for later. Built as
+`games/gradius-gaiden-original` (`scripts/prep/gradius-gaiden/3-original.mjs`, `manual-flight.mjs`).
+
 Build **Original** first: it needs no new art (the key art, clear logo, disc rebuild and inlay all exist), and it is the
 pattern Jake set with Linda³ Again. “Four kits” is the creative alternative; “Blueprint” stays as a variant either way.
 
