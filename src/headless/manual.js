@@ -18,7 +18,7 @@ export async function prepareManual(slug, rawDoc) {
   const platform = getPlatform(doc.platform || 'ps1-pal');
   const bind = () => bindManual({ B, PIMG: images.manual, spec: resolveSpec(doc.platform || 'ps1-pal', doc.specOverrides), coverPage: platform.manual.coverPage });
   bind();
-  return { doc, B, bind, drawPage, paged };
+  return { doc, B, bind, drawPage, paged, images };
 }
 
 window.rrManual = async function build(slug, rawDoc, opts = {}) {

@@ -1,5 +1,6 @@
-// A canvas context wrapper that records every text and filled rectangle a renderer draws, in
-// millimetres (renderers are run at k = 1, so one canvas unit is one millimetre). Used by the audit.
+// A canvas context wrapper that records every text, filled rectangle and image a renderer draws, in
+// millimetres (renderers are run at k = 1, so one canvas unit is one millimetre). Used by the audit and the asset
+// viewer (each image's source pixels against its printed size gives its print resolution).
 const lum = c => {
   let r, g, b;
   const m = String(c).match(/^#([0-9a-f]{6})$/i), n = String(c).match(/rgba?\(([^)]+)\)/i);
@@ -11,7 +12,7 @@ const lum = c => {
 };
 
 export function recorder(ctx) {
-  const texts = [], rects = [];
+  const texts = [], rects = [], images = [];
   const corners = (x0, y0, x1, y1) => { const t = ctx.getTransform(); return [[x0, y0], [x1, y0], [x0, y1], [x1, y1]].map(([x, y]) => [t.a * x + t.c * y + t.e, t.b * x + t.d * y + t.f]); };
   const box = pts => ({ x0: Math.min(...pts.map(p => p[0])), y0: Math.min(...pts.map(p => p[1])), x1: Math.max(...pts.map(p => p[0])), y1: Math.max(...pts.map(p => p[1])), pts });
   const proxy = new Proxy(ctx, {
@@ -27,10 +28,18 @@ export function recorder(ctx) {
         }
         return v.call(t, text, x, y, ...rest);
       };
+      if (p === 'drawImage') return (img, ...a) => {
+        const nw = img.naturalWidth || img.videoWidth || img.width, nh = img.naturalHeight || img.videoHeight || img.height;
+        const [sx, sy, sw, sh, dx, dy, dw, dh] = a.length >= 8 ? a : a.length >= 4 ? [0, 0, nw, nh, ...a] : [0, 0, nw, nh, a[0], a[1], nw, nh];
+        const t2 = t.getTransform(), sc = Math.hypot(t2.a, t2.b), mmW = Math.abs(dw) * sc, mmH = Math.abs(dh) * Math.hypot(t2.c, t2.d);
+        if (mmW > 0.5 && mmH > 0.5) images.push({ img, sw: Math.abs(sw), sh: Math.abs(sh), mmW, mmH,
+          dpi: Math.round(Math.min(Math.abs(sw) / (mmW / 25.4), Math.abs(sh) / (mmH / 25.4))), ...box(corners(dx, dy, dx + dw, dy + dh)) });
+        return v.call(t, img, ...a);
+      };
       if (p === 'fillRect') return (x, y, w, h) => { rects.push({ fill: String(t.fillStyle), ...box(corners(x, y, x + w, y + h)) }); return v.call(t, x, y, w, h); };
       return typeof v === 'function' ? v.bind(t) : v;
     },
     set(t, p, val) { t[p] = val; return true; },
   });
-  return { ctx: proxy, texts, rects };
+  return { ctx: proxy, texts, rects, images };
 }
