@@ -3,6 +3,26 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
+- [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is
+      kept for later. Names follow each edition’s translation (Redeted patch, Gemini patch, US *Eternal Punishment*).
+- [ ] **Check the built set** (`npm run sheet -- persona persona-2-innocent-sin persona-2-eternal-punishment
+      persona-2-eternal-punishment-disc-2`): the English titles, the back copy (my translations, marked ASSUMED) and the
+      disc clean-ups.
+- [ ] **600 dpi scans of your copies:** front, back, disc, spine and obi of SLPS 00500, SLPS 02100 and SLPS 02825–6.
+      The *Innocent Sin* front matters most: only a 640 px copy exists online.
+- [ ] **Eternal Punishment disc 2** (*Sumaru TV Special Preview Disc*): built from a 600 px photo as
+      `games/persona-2-eternal-punishment-disc-2`; a flat scan would sharpen it. Keep it as a second disc in the box?
+- [ ] **The three manuals**, every page (none online), for a translated original or to borrow layouts from.
+- [ ] **Kaneko Persona art** for the manual plates: 13 per volume, slots named `kaneko:<id>` in
+      `scripts/prep/persona/manual-velvet-room.mjs` (`VOLS[slug].D`). Artbook scans or in-game captures, saved to
+      `games/<slug>/art/original/kaneko-<id>.png`.
+- [ ] **Controls:** the manual’s Controls pages are ASSUMED from memory; check them against each game.
+- [ ] **Captures:** title screen, a contact (demon talk), the Velvet Room, a fusion, a dungeon and the staff roll, from the
+      Redeted patch (Persona), Gemini’s patch (Innocent Sin) and the US disc (Eternal Punishment). They replace the
+      Japanese screenshots on the backs and fill the manual’s capture slots.
+- [ ] **Crediting the patch teams** (Redeted; Gemini) on the back and in the manual: happy to name them?
+
 ## Harmful Park
 - [ ] **Pick the box:** Picnic (`games/harmful-park`), Admit One (`games/harmful-park-admit-one`) or Be My Valentine
       (`games/harmful-park-valentine`). Compare with `npm run sheet -- harmful-park harmful-park-admit-one harmful-park-valentine`.

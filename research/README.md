@@ -39,6 +39,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Panzer Bandit](panzer-bandit.md) | “Two planes” | Depth, in layers | Cut-paper diorama | Stage cross-section | Stacked paper rings |
 | [Dragon Quest IV](dragon-warrior-iv.md) | “The Book of Chapters” | Chapters and a mini medal | Toriyama with ribbon bookmarks | Chapter index | Mini medal |
 | [Shin Megami Tensei](shin-megami-tensei.md) | “One new message” | The download that starts the game | Phosphor screen, art still loading | Program README | Download progress ring |
+| [Persona (set of three)](persona.md) | “Upright and reversed” | The other self | Tarot card, upright | The same card reversed: the shadow | Card back |
 
 ## The biggest gaps in the art
 
