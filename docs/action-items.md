@@ -3,6 +3,18 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
+- [ ] **Pick an edition and a manual** from `research/devil-summoner-soul-hackers.md`: Original, in English
+      (recommended) and a manual (GUMP operating manual recommended; Spookies printout; Welcome to Paradigm X).
+      “Closed beta” is kept for later.
+- [ ] **The 1995 Devil Summoner** was never on PlayStation (Saturn and PSP only). Leave it, or build it on another
+      platform later?
+- [ ] **Disc 3** (the *Persona 2: Innocent Sin* preview): no scan exists online. A 600 dpi scan of yours, or say if your
+      copy is a 2-disc reissue.
+- [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
+- [ ] **Back captures:** keep the Japanese screens (no English PlayStation script exists), or use 3DS English captures?
+- [ ] **Kaneko demon art** for the manual plates, once the manual is picked.
+
 ## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
 - [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is
       kept for later. Names follow each edition’s translation (Redeted patch, Gemini patch, US *Eternal Punishment*).
