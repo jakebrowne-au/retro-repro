@@ -50,6 +50,20 @@ window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
   if (psd) for (const id of ['back', 'front']) { bind(); out[`${id}.psd`] = b64(coverPsd(id, { draw: DRAW[id], dim, bleed: b, spec, S })); }
   return { files: out, notes };
 };
+/** Just the pieces as 300 dpi PNGs, with no sheet, PDF or PSD: what `npm run snap` and `npm run diff` compare.
+ *  Disc variants are included as disc-<n>.png, as the gallery shows them. */
+window.rrPieces = async function pieces(slug, rawDoc) {
+  await fontsReady();
+  const { doc, S, DRAW, bind } = await prepareCover(slug, rawDoc);
+  const { piece } = createCoverExporters(DRAW), out = {}, b = S.bleed ? 3 : 0;
+  for (const x of ['back', 'front', 'disc', ...(S.insideMap && getPlatform(doc.platform || 'ps1-pal').frames.inside ? ['inside'] : [])]) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
+  for (const [i, v] of (doc.cover.discVariants || []).entries()) {
+    const d2 = structuredClone(rawDoc); Object.assign(d2.cover, v.cover || {}); Object.assign(d2.images, v.images || {}); delete d2.cover.discVariants;
+    const p2 = await prepareCover(slug, d2); p2.bind();
+    out[`disc-${i + 1}.png`] = b64(await png300(createCoverExporters(p2.DRAW).piece('disc', 1)));
+  }
+  return out;
+};
 window.rrReady = true;
 
 /** Draws each piece at 1 unit = 1 mm with a recording context and returns what was drawn. */

@@ -42,7 +42,12 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 `npm run dev`, `npm run build:game -- <slug>`, `npm run build:all`, `npm run audit -- <slug>`,
 `npm run lint:copy -- <slug> [--fix]`, `npm run new:platform -- <id>`, `npm run measure -- <scans> --width <mm>`,
 `npm test`, `npm run test:golden`, `npm run sheet -- <slug…|--all> [--no-build]` (re-render and make a contact sheet),
-`npm run status [-- <slug…>] [--audit]` (status cards and facts for every game).
+`npm run status [-- <slug…>] [--audit]` (status cards and facts for every game),
+`npm run check -- <slug…|--all>` (audit, copy lint and diff in one report, out/<slug>/report.md),
+`npm run snap -- <slug…|--all>` (approve the current renders as the baseline), `npm run diff -- <slug…|--all>`.
+
+After any change to shared code (`platforms/`, `src/render/`), run `npm run diff -- --all` and look only at the pieces
+it lists, rather than re-rendering and viewing every game. Snap a game only when Jake has approved it.
 
 ## Design house
 Subagents in `.claude/agents/`: `creative` (look and copy drafts), `editor` (house style and sources), `auditor`
