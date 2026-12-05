@@ -48,6 +48,17 @@ page, all original artwork from generic shapes:
   (`"5,000|each Special left;100|each gem"`) for the scoreboard scene; `cycle` (`"Potato|Ice|Pie|Jelly"`) on a
   controls page. Their words are copy like any other: source them in `sources.md`.
 
+`"storybook"` (`src/render/manual/storybook.js`, shapes in `src/render/ornament.js`) gives parchment pages in a gold
+double frame, Cinzel titles between two small props, EB Garamond text with an illuminated drop cap, diamond folios, a
+hand-drawn island map for the contents, a scroll for credits and an "Adventure log" for notes pages. Extras per page:
+- `scene`: `castle`, `road`, `treasure`, `casino` or `night`, fitted to the room left like the picnic scenes.
+- `props` (`"map|scroll"`): the two header props (sword, shield, crown, potion, chest, castle, wagon, scroll, medal,
+  cards, quill, map, moon). `numerals: true` on an entries page sets roman-numeral medallions.
+
+The matching cover look is opt-in too: `backBg: "parchment"` with `backStyle: "tome"` gives a framed parchment back
+with three gold screenshot frames and the `menu` items as a row of numbered medallions. Dragon Quest IV uses it, with a front built by `npm run prep:dragon-warrior-iv` after the 2001 Japanese cover
+(the title logo over Toriyama's framed illustration on a silver ground).
+
 ## Logo files
 Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
 `assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
@@ -136,6 +147,17 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 `cover.backStyle: "raid"` on the PS1 PAL back (on `images.bg`, the nebula) sets the tagline in spaced capitals, four
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
+
+## Thunder theme (Raiden DX)
+`manual.theme: "thunder"` (`src/render/manual/thunder.js`) follows Raiden DX's own look: pale lavender pages under a
+deep violet band lettered faintly with RAIDEN DX, as on the Japanese box back, the page title in white condensed
+capitals (Anton, `fonts/themes.css`) over the yellow-to-red bar of the course select screen, a column of bomb marks down
+the outer edge, a dark plate at the foot, and the folio as a course select plate with the page number in green-yellow.
+`scene: "courses"` draws the three course plates with one lit, and `scene: "weapons"` the five power-up items in their
+colours. Entries pages take item icons (`icons`: vulcan, laser, plasma, nuclear, homing, bomb, cluster, medal,
+medal-blue, power, oneup). The box back (`cover.backStyle: "thunder"`, `platforms/ps1-pal/back.js`) puts the clear logo
+and the slogan over `images.bg` (the lavender ground made by `npm run prep:raiden-dx`), four framed screenshots, a dark
+violet blurb panel and the power-up items. Everything is drawn from shapes and type: no logos and no characters.
 
 ## System theme (Zanac × Zanac)
 `manual.theme: "system"` (`src/render/manual/system.js`) follows Zanac × Zanac's own look: pale steel pages with the
