@@ -53,7 +53,8 @@ export function drawDisc(c,k,b,prev){
   if((IMG.discPub||IMG.pub))containC(c,IMG.discPub||IMG.pub,78.5,44.2,17,4.8);else if(prev)dashed(c,78.5,44.2,17,4.8,'developer');
   // cover.discFpub false keeps the front's right-hand publisher logo off the disc, for discs whose own art fills that
   // corner (Gradius Gaiden's title logo); images.discPub (beside the hub) can carry the publisher instead.
-  if(IMG.fpub&&S.discFpub!==false){if(S.fpubBox){const im=IMG.fpub,s2=Math.min(12.5/im.width,16.5/im.height),dw=im.width*s2,dh=im.height*s2;c.fillStyle='#fff';c.fillRect(76+(12.5-dw)/2-.8,78.5+(16.5-dh)/2-.8,dw+1.6,dh+1.6)}containC(c,IMG.fpub,76,78.5,12.5,16.5)}else if(prev&&S.discFpub!==false)dashed(c,76,78.5,12.5,16.5,'publisher');
+  // images.discFpub gives the disc its own copy of that logo, and cover.discFpubBox "x,y,w,h" (mm) moves it.
+  const fpI=IMG.discFpub||IMG.fpub,[fbx,fby,fbw,fbh]=String(S.discFpubBox||'76,78.5,12.5,16.5').split(',').map(Number);if(fpI&&S.discFpub!==false){if(S.fpubBox){const im=fpI,s2=Math.min(fbw/im.width,fbh/im.height),dw=im.width*s2,dh=im.height*s2;c.fillStyle='#fff';c.fillRect(fbx+(fbw-dw)/2-.8,fby+(fbh-dh)/2-.8,dw+1.6,dh+1.6)}containC(c,fpI,fbx,fby,fbw,fbh)}else if(prev&&S.discFpub!==false)dashed(c,fbx,fby,fbw,fbh,'publisher');
   c.fillStyle=ink;c.font=`500 1.5px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(S.pub+' · '+S.repro,59,S.discFootY!=null?+S.discFootY:97.4); // cover.discFootY (mm) moves this line clear of art
   if(S.ring)ringText(c,String(S.legal).replace(/\s*\n\s*/g,' ')+'  '+S.repro,P.disc.ringTextR,1.35,SMF(),ink);
   c.restore();

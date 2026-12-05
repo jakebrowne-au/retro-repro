@@ -84,6 +84,7 @@ function stageRoute(c, x, y, w, h) {
 }
 
 export function eighteenBack(c, k, lx, lw, y, bottom, drawCh, prev) {
+  y += num(S.topGap, 0); // cover.topGap (mm): room for a larger title logo (cover.tlS above 1)
   // the faint pencil chart: its lines behind the characters, its numbers over them
   const ms = marks(S.hcBack), ys = ms.map(m => m.y), chart = (opt) => { if (!ms.length) return; c.save(); c.beginPath(); c.rect(lx, 0, lw + 2.6, bottom); c.clip(); c.globalAlpha = opt.alpha || num(S.hcBackAlpha, .55);
     heightChart(c, k, num(S.hcBackX, lx + lw * num(S.colShare, .66) + 2.2), Math.min(...ys) - 3, Math.max(...ys) + 30, ms, { ink: '#5a4a3c', halo: null, fs: 3.2, seed: 8, ...opt }); c.restore(); };

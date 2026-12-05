@@ -31,7 +31,7 @@
     "chS": 0.6,
     "chX": 0.865,
     "chY": 0.47,
-    "tlS": 0.92,
+    "tlS": 1.18,
     "reproBadge": true,
     "backStyle": "eighteen",
     "menu": "",
@@ -57,7 +57,9 @@
     "stagesEasy": 5,
     "hcBack": "16:18:r:34|49.5:8:r:22",
     "colShare": 0.72,
-    "shotW": 21.5
+    "shotW": 21.5,
+    "topGap": 3,
+    "discFpubBox": "95.5,50.5,12.5,16.5"
   },
   "manual": {
     "title": "The Adventure of Little Ralph",
@@ -233,6 +235,7 @@
     "fpubL": [
       "art/publisher-new-outline.png"
     ],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text.png",
+    "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }
