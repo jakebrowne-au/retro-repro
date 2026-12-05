@@ -247,3 +247,96 @@ VS panel use English text.
 
 Jake chose **Option A**, with the “Beat the developers” staff high-score panel from B on the back. B (“Hi-score!”)
 and C (“The lost 1991 game”) are kept as variants to explore later.
+
+---
+
+## Manual concepts (5 December 2026)
+
+Little Ralph is the pilot full edition. Jake's rulings for manuals: creative, not formulaic; the usual page types
+(warning, contents, controls, credits and so on) are a guide, not a rule; a poster is welcome but optional. These are
+three directions for the manual, each carrying the box's idea (“Eighteen, really”) in its own way. Nothing is rendered
+until he picks.
+
+**What we have to work with**
+- No scan of the original Japanese manual exists online (searched 5 December 2026). Jake's own copy, scanned at
+  600 dpi, would be the best single source, above all its staff page (see “Scans to make yourself”).
+- New Corporation's 1999 site (above) gives official profiles, all eight stages, ~70 enemies with points and joke
+  descriptions, the items, the move names, the “aesthetics of death” gallery and the contest results.
+  Its images are small web GIFs (100–300 px): fine for sprites enlarged with hard pixels, too small for painted art.
+  A 150 px sprite prints 12.7 mm wide at 300 dpi; the Assets page will flag anything softer.
+- The box art: the 2818 px front, the 3247 px back, the cut-out portraits of Ralph and Leticia, the townscape and the
+  duel screen (`vs-duel.png`).
+- The current manual (15 pages, quest theme) has good copy to reuse: prologue, controls, sword skills, items, the
+  fruit chain, boss battles, hints and the behind-the-scenes page. 15 pages cannot fold into a booklet, so every
+  concept below is 16 or 20.
+- In a saddle-stitched booklet only the **centre spread** prints as one continuous sheet (pages 8–9 of 16, 10–11 of
+  20). That is the place for anything that must run across the fold, like a map.
+
+### Concept 1 – “Two Ralphs” *(recommended)*
+
+**The idea:** the manual is written by two people. The official manual voice explains the game, politely, as a 1999
+manual would. Grown-up Ralph has got hold of it and scribbles in the margins in pencil: contrary, rude in a kid-safe
+way, “but maybe kind underneath”, exactly as his official profile describes him. The height gap from the box becomes
+a voice gap in the book.
+
+- **Look:** clean, warm cream pages with the light back's palette and townscape; the official text set neatly; the
+  pencil notes in the box's Caveat hand, always in the margins and never over art (Jake's rule from the front).
+- **Opening:** the inside cover is the door-frame height chart he turned down for the front, used where it belongs:
+  “RALPH – 18” at the top of the page, “RALPH – NOW” near the bottom, dated in pencil.
+- **Feature spread, “Then and now”:** little Ralph and grown Ralph side by side, an official-style profile for each
+  (height, age, weapon, temper), the boss-duel transformation explained as the game explains it, with the VS screen.
+- **Feature spread, “The aesthetics of death”:** the official site's gallery of Ralph's deaths as a mock-solemn museum
+  catalogue (“Statue of Ralph completed”), with Ralph's furious margin rebuttals.
+- **Bestiary:** the official joke descriptions, each with a one-line Ralph comeback. Bosses get a full page each.
+- **Page plan (16):** 1 cover · 2 inside cover height chart and warning · 3 contents · 4 prologue · 5 who's who ·
+  6 controls · 7 sword skills · 8–9 centre spread “Then and now” · 10 items and the fruit chain · 11 enemies ·
+  12 bosses · 13 “The aesthetics of death” · 14 hints, with Ralph's notes · 15 staff and behind the scenes ·
+  16 back. (At 20 pages the deaths and the bosses each get a full spread.)
+- **Poster (optional):** the front painting clean and uncropped, with grown Ralph's pencil height chart up one edge.
+- **Why it wins:** it is the box's idea, carried into words. It puts real personality on every page without a new
+  heavy theme, and the margin notes give a reason to read the manual, which is the Working Designs spirit Jake wants.
+
+### Concept 2 – “Score attack 1999”
+
+**The idea:** Little Ralph was launched as a score-attack game, with a demo-disc contest, an internet leaderboard and
+the staff on the table. The manual is the player's companion to that campaign: every page is about points.
+
+- **Look:** bright late-’90s PlayStation-magazine energy: bold colour blocks, point values in big numerals, sprite
+  art enlarged with hard pixels, score chains drawn as flow lines.
+- **Feature spread, “Beat the developers”:** the staff's real seed scores (15 February 1999) and the real launch
+  winners (源太郎 16,700,000), with ruled lines for the reader's own scores.
+- **Feature spread, the points bestiary:** all ~70 enemies from the official guide, each with sprite, name, points and
+  its joke line, set like a trading-card checklist.
+- **Back page inside:** a replica of the demo flyer's entry form, with the box for the nine-character code, marked as a
+  reproduction.
+- **Page plan (20):** cover · warning · contents · prologue · controls · sword skills and the Swing chain · items and
+  the fruit chain · 8–9 bestiary · 10–11 centre spread, a scoring map of all eight stages · 12–13 bestiary · bosses ·
+  hints for big scores · 16–17 “Beat the developers” · staff · entry form · back.
+- **Poster (optional):** the 1999 leaderboard as a wall chart, with the painting above it.
+- **Risk:** history and numbers over story, and it repeats the back's staff-score panel. Best kept as the companion to
+  box Option B if that variant is ever built.
+
+### Concept 3 – “A traveller's guide to Ralph's world”
+
+**The idea:** the manual is a little gazetteer of the world Ralph crosses, written like an old travel guide. Each
+stage is a destination, each boss a “local resident”, and the town of Casua is home.
+
+- **Look:** storybook travel guide: engraved-style borders, a compass rose, stage names in a classic serif like the
+  box's English subtitle, the townscape from the back as the home page.
+- **Centre spread:** a fold-across map of the whole route, Casua to Broaver Castle, with the eight stages marked. It
+  sits on the true centre sheet, so it prints in one piece.
+- **Destination pages:** one per stage: what to expect, local wildlife (enemies), where to eat (the fruit), the local
+  resident (boss), with a screenshot and the site's stage description.
+- **Page plan (20):** cover · warning · contents · prologue · controls and sword skills · items · Casua · aqueduct ·
+  Verde Desert · 10–11 centre spread map · Donan Highlands · Mount Etna · *Queen Desta II* · floating continent ·
+  Broaver Castle and the Corridor of Thirteen Deaths · versus mode · staff and behind the scenes · back.
+- **Poster (optional):** the route map, large.
+- **Risk:** the stage spreads need good captures of every stage; psxdatacenter's 320 × 240 shots cover only some of
+  them. And the travel-guide look sits further from the box's idea than Concept 1.
+
+### My recommendation
+
+**Concept 1, “Two Ralphs”**, borrowing the route map from Concept 3 as a half page near the back if Jake likes it.
+It carries the box's idea through every page, it gives the manual a voice no other game in the set has, and it needs
+no art we don't already have. Before building it would help to have: Jake's scan of the original manual's staff page,
+and a capture of the difficulty select (both already on the “Waiting on Jake” list).

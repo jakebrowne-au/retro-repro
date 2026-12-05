@@ -15,6 +15,12 @@ this file wins unless Jake says otherwise for that game.
 - **Extras must be true and sourced** (staff high scores, stage names, versus mode). Put each in `sources.md` or mark it
   ASSUMED (Little Ralph, 5 December 2026).
 - **Covers and discs first.** Manuals are on hold until he is happy with the covers (5 December 2026).
+- **Manuals: creative, not formulaic.** The fixed page types (cover, warning, contents, text, controls, entries,
+  credits, notes, back) are a guide, not a rule. Each manual gets its own idea from the game, like the boxes. The hold is
+  lifted for Little Ralph, the pilot, with the same steps: research, 2–3 manual concepts, then build his pick
+  (5 December 2026).
+- **Extras: a poster is good but optional.** No registration cards, stickers or reversible inlays for now
+  (5 December 2026).
 - **Logos may be traced to SVG from his own scans and files**, locally, never committed (5 December 2026).
 - **Save usage.** Prefer small local scripts for repeat jobs (re-rendering, batch tweaks, contact sheets) over doing
   them step by step (5 December 2026). See `npm run sheet`.
