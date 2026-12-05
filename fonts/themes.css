@@ -17,3 +17,7 @@
 @font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:700;font-display:block;src:url(./open/m-plus-rounded-1c-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:800;font-display:block;src:url(./open/m-plus-rounded-1c-latin-800-normal.woff2) format('woff2')}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:block;src:url(./open/caveat-latin-700-normal.woff2) format('woff2')}
+/* Shippori Mincho B1: Shin Megami Tensei, the English title set to match the brush kanji 真・女神転生, and the Devil
+   Analyze manual's headings. */
+@font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:600;font-display:block;src:url(./open/shippori-mincho-b1-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:800;font-display:block;src:url(./open/shippori-mincho-b1-latin-800-normal.woff2) format('woff2')}

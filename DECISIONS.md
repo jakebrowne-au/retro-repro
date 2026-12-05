@@ -19,6 +19,8 @@ this file wins unless Jake says otherwise for that game.
   credits, notes, back) are a guide, not a rule. Each manual gets its own idea from the game, like the boxes. The hold is
   lifted for Little Ralph, the pilot, with the same steps: research, 2–3 manual concepts, then build his pick
   (5 December 2026).
+- **Every manual cover carries the standard black PlayStation PAL panel along the bottom**, for consistency
+  (6 December 2026, passed on in the project chat).
 - **Extras: a poster is good but optional.** No registration cards, stickers or reversible inlays for now
   (5 December 2026).
 - **Logos may be traced to SVG from his own scans and files**, locally, never committed (5 December 2026).
