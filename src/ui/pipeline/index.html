@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Repro pipeline</title>
+<link rel="stylesheet" href="../../../fonts/cover.css">
+<link rel="stylesheet" href="../../../fonts/themes.css">
+<link rel="stylesheet" href="../gallery/viewer.css">
+<link rel="stylesheet" href="./pipeline.css">
+<body>
+<header class="top">
+  <h1>Pipeline</h1>
+  <input id="q" type="search" placeholder="Search title, Japanese name, serial, genre, tag…  ( / )" autocomplete="off" spellcheck="false">
+  <div class="tabs" role="tablist" aria-label="Which games">
+    <button data-scope="wanted" role="tab" title="Your lists, flagged and started games">Wanted</button>
+    <button data-scope="all" role="tab" title="Every release in the catalogue">Everything</button>
+  </div>
+  <label>Region <select id="region"><option value="">All</option><option value="jp">Japan</option><option value="us">North America</option></select></label>
+  <label>Category <select id="tag"><option value="">All</option></select></label>
+  <label><input id="showhidden" type="checkbox"> Not eligible</label>
+  <span id="count" class="muted"></span>
+  <a class="home" href="../gallery/index.html">Viewer</a>
+  <a href="../../../index.html">Studio home</a>
+</header>
+<div id="board" class="board"><p class="muted pad">Loading the catalogue…</p></div>
+<aside id="drawer" class="drawer" hidden aria-label="Game details"></aside>
+<script type="module" src="./pipeline.js"></script>

@@ -191,6 +191,20 @@ card, check report, approved baseline, last diff, built files).
 - The pieces come from the platform (`pieces` in `platforms/<id>/index.js`), so another console's pieces (a long box
   wrap, a spine card) show without changes to the viewer.
 
+## Pipeline board
+`npm run dev`, then `/src/ui/pipeline/index.html` (linked from the studio home page). Every catalogued release in its
+stage, from `/api/catalogue` (`src/server/catalogue.js`, which reads the library index and `catalogue/<system>.json`):
+backlog → collecting → ready → concept → building → review → done, plus parked, reference and excluded. A started
+game's column comes from its status card (research, concepts and picked are “concept”; approved and printed “done”).
+- **Wanted** shows Jake's lists, flagged and started games; **Everything** the whole catalogue. Reissues and
+  catalogue games with a PAL PS1 release are kept out of the way (the PAL check is a hint on the card for wanted games).
+- **Search** (`/`) covers every name the sources give a game (official, English, Japanese romanisations, LaunchBox
+  alternates, Redump), serials with or without the dash, genre, category, developer, publisher and stage, and always
+  searches everything. Words must start a word, so “tiny” finds Tiny Bullets and not Destiny.
+- Click a card for the details: PAL evidence and a ruling, flag, priority, state and note (saved to
+  `catalogue/<system>.json` through `/api/catalogue/set`), readiness and what is missing, the fetched art (served
+  read-only from the library at `/library/…`) or LaunchBox's, and the next command to run.
+
 ## Logos over art, discs and light backs
 - `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
   `cover.fpubBox` (off by default) instead puts a white plate behind the right-hand front logo and the disc's.
