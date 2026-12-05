@@ -137,6 +137,26 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
 
+## Parodius theme (Sexy Parodius)
+`manual.theme: "parodius"` (`src/render/manual/parodius.js`) follows Sexy Parodius's own look: pale peach pages over
+the clouds and stars of the Japanese box back (`manual.pages["theme:clouds"]`), a title band of the blue Art Nouveau
+scrollwork from the top of the front (`["theme:nouveau"]`, both made by `npm run prep:sexy-parodius`) with the page
+title in round red letters outlined in white over a dark red shadow (Fredoka, `fonts/themes.css`) and the subtitle
+(`sub`) on a pink pill, little hearts down the outer edge, the pink band of the PlayStation front at the foot,
+pictures tipped in green edges as on the box back, and the folio as the power-up meter, its lit cell moving page by
+page, with the number in a yellow bell. Extras per page:
+- `scene: "meter"` (a capsule lighting the meter, from `meterNote`, `meterSteps`, `meterLit` and `meterCap`) or
+  `scene: "bells"` (the bells in the order they change colour, from `bellNote` and `bellSteps`).
+- `icons`: `bell-yellow`, `bell-blue`, `bell-green`, `bell-white`, `bell-red`, `bell-purple`, `capsule`, `coin`,
+  `heart`, `star`, `mission`, `num:<n>` or `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and `footPrints` on
+  entries pages, as in the other themes.
+- The back page takes `line` and `back:art` (the title logo) over the clouds.
+
+`cover.backStyle: "parodius"` on the PS1 PAL back (on `images.bg`, the clouds) sets the tagline in the title
+lettering, four screenshots tipped in green edges with `shotCaps` on pink, the blurb on a cream panel edged in pink,
+the bells diagram (`cover.bellSteps`, `cover.bellNote`) and a row of `cover.callouts` pills in yellow and pink when
+there is room.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
