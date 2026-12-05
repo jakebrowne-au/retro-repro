@@ -205,6 +205,16 @@ game's column comes from its status card (research, concepts and picked are “c
   `catalogue/<system>.json` through `/api/catalogue/set`), readiness and what is missing, the fetched art (served
   read-only from the library at `/library/…`) or LaunchBox's, and the next command to run.
 
+## Asset viewer
+`/src/ui/assets/index.html` (studio home page). **By game**: every image in print with its slot, the pixels drawn,
+the printed size and the print dpi, measured by drawing each cover piece and manual page at 1 unit = 1 mm with the
+build's own code (`src/ui/assets/measure.js`, the recording context in `src/headless/record.js`), so crops and zooms
+count; the files under 300 dpi first; then every file in `art/` with its pixels, source (the folder's README table)
+and whether it is used. **Shared logos and marks**: `assets/logos/**` and every game's logo slots (console marks,
+publishers, developers, badges) with format (true vector, SVG with a bitmap inside, or bitmap), size, which games
+use each, and a missing or worth-replacing list; “Measure print dpi in every game” fills in the worst dpi per file.
+Data from `/api/assets/game/<slug>` and `/api/assets/shared` (`src/server/assets.js`).
+
 ## Logos over art, discs and light backs
 - `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
   `cover.fpubBox` (off by default) instead puts a white plate behind the right-hand front logo and the disc's.
