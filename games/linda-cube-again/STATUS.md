@@ -5,7 +5,7 @@ Platform: ps1-pal · SCPS 10039
 Direction: First pass: the ark theme (manual), `backStyle: "ark"`. The research brief “Ark registration, two of every kind” is a proposal, not yet picked.
 Brief: research/linda-cube-again.md
 PRs: PR 18 merged
-Next: Jake critiques it in the gallery, then picks or rejects the brief for a second pass.
+Next: Jake picks between the two editions proposed in research/linda-cube-again.md (“Original”, recommended, and “Registered pair”). The current box stays as the “Ark” variant.
 
 ## Decisions for this game
 
@@ -15,6 +15,7 @@ Next: Jake critiques it in the gallery, then picks or rejects the brief for a se
 
 - An Alfa System logo.
 - English captures: a dog battle, the camp and an ark registration.
+- His pick of edition, and 600 dpi scans of his copy: above all the manual (no scan exists online).
 
 ## Notes
 

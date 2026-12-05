@@ -108,3 +108,96 @@ makes the cute animals feel like evidence.
 
 **Assets needed:** the art-book images you have; one large clean character piece (scan the inlay); a meteor or sky
 texture from the game’s opening.
+
+---
+
+## Second pass: editions (6 December 2026)
+
+Concepts only; nothing is built until Jake picks. The PR 18 box stays as the **“Ark”** variant
+(`games/linda-cube-again`), as DECISIONS.md asks. Two new editions are proposed, both as editions of the one game
+(`game.parent: "linda-cube-again"`, as Little Ralph's editions do).
+
+### Edition 1 (lead) – “Original”: the Japanese release, localised for PAL
+
+`games/linda-cube-again-original` · edition name “Original, in English”
+
+**The idea:** the box, disc and booklet Sony Computer Entertainment Japan printed in 1997, as if SCEE had released it
+in Europe that winter with only the words changed. Same red, same handprints, same Tanaka collage. Nothing redesigned:
+every change is one a 1997 localiser would have made. It follows the Little Ralph “Original manual, in English”
+edition (PR 44): the original scan with its Japanese lifted and English set where the Japanese stood.
+
+**What the Japanese release looks like** (from `art/psxdc/`, read 6 December 2026)
+
+| Piece | Japanese original | PAL localisation |
+|---|---|---|
+| Front | Flat red ground; two white handprints side by side; “A G A I N” spaced across the fingertips; the black italic **Linda³** logo with ™; small katakana リンダキューブ (“Linda Cube”) over “Linda” and アゲイン (“Again”) over the ³; PlayStation logo top right; SCPS 10039 bottom left | Keep the red, the handprints, “A G A I N” and the logo. Replace the two katakana captions with **LINDA CUBE** and **AGAIN** in a small, light, widely spaced sans at the same size and place. Lift the corner PlayStation logo and the serial; the standard PAL band goes along the foot. No front repro line (`cover.frontRepro: false`). |
+| Back | Full-bleed Tanaka cast collage in dark reds and browns; three scenario panels, already in English: **Scenario A “Merry Xmas”**, **Scenario B “Happy Child”**, **Scenario C “Astro Ark”**; a vertical white tagline 今までにないRPGを求める人に。; a yellow 注意 caution box; 1 player and 2 memory-card blocks; Sony block, NTSC J, barcode | Keep the collage and the three panels as printed. Set the tagline in English, running vertically as the original does: **“For those who want an RPG like nothing before.”** The caution box becomes an English notice in the same yellow frame: **“This game contains scenes of violence and grotesque imagery.”** Player and memory-card icons with English labels (“1 Player”, “Memory Card: 2 blocks”). Legal lines in English (below). PAL bar, PAL barcode area, white Sony lettering. |
+| Disc | Red, “A G A I N” in an arc at upper left, silver **Linda³** at lower right; PlayStation logo and legal block left of the hub; Sony mark right | Keep everything. Swap NTSC J for PAL and “FOR JAPAN ONLY / MADE IN JAPAN / JASRAC” for the studio's standard PAL disc lines. Sony mark right of the hole in white lettering, as DECISIONS.md asks. The PR 18 disc already does most of this; the edition mostly reuses it. |
+| Booklet front pages (I-1, I-2) | I-1: red page, the pencil sketch of three figures at a house in a garden, captioned **AMD1982.7.26 HARDIA.**, a “GARAGE http://www.scei.co.jp/” banner at top, legal lines at foot. I-2: the black **Linda³** band over Tanaka's blue-haired Linda turned away, with the Again cast behind her and “ASTRO ARK” on the ark | I-1: keep the sketch and its caption (it is already in roman letters). Drop the GARAGE banner (a Japanese web service). I-2 is the inside or cover page of the front booklet (to verify against Jake's copy): replace the katakana captions as on the front. The small romanised Japanese written on the art (“WAREWAREWA ATARASHII SEKAIO MEZASU”) is part of the drawing and stays. |
+| Spine | No spine scan online | Standard PAL spine lettering, as always. |
+| Manual | **No scan online** (searched 6 December 2026) | Page for page in English over the original pages, with the patch's names and terms. Needs Jake's copy scanned (see below). |
+
+Legal block, in English: “© 1997 Sony Computer Entertainment Inc. Under licence from Alfa System, MARS and NEC Home
+Electronics, Ltd.” plus the standard PlayStation lines the other PAL backs use. This follows the Japanese wording on
+the back, inlay and disc. The Japanese print says “under license”; British spelling gives “licence”.
+
+**ASSUMED, to check:** the tagline and caution translations are mine (Claude, 6 December 2026) from the scan. Scenario
+names stay in the original's English, which the patch also uses. A real 1997 PAL release would have carried an ELSPA
+age badge; the studio has no such mark and should not draw one, so the caution box carries the warning instead.
+
+**Why it suits Jake:** it is the box people actually bought in 1997, and the red handprint front is already one of
+the strongest covers of the era. The craft is in the invisible work: clean lifts of the katakana from the red, the
+tagline set vertically in English, and a manual that reads as if it had always been English.
+
+### Edition 2 (creative) – “Registered pair”: the Ranger Corps file
+
+`games/linda-cube-again-registered` · builds on the PR 28 “Ark registration” brief above, sharpened with the
+original's own motif.
+
+**The idea:** the Japanese front's two handprints are a pair, just as the ark wants one male and one female of
+everything. In this edition they are **Ken's and Linda's prints on their own ark registration card**. The box is the
+Ranger Corps file on the pair who will save the animals: card stock, a manila specimen tag, rubber stamps, and a
+countdown to the meteor. Cute on first look, grim on second, which is the game in one.
+
+- **Front:** off-white card. The two handprints printed in faded red ink, as on a registration card, with small typed
+  labels under them: **KEN · ♂** and **LINDA · ♀** (on the card itself, not over the painting, so DECISIONS.md's “no
+  text on the art” rule holds). A manila specimen tag tied on with string carries the Linda³ logo. A red stamp at an
+  angle: **DAYS REMAINING 2,920** (eight years). PAL band along the foot.
+- **Back:** the registration form. A grid of specimen boxes holding English-patch screenshots, each with a species
+  tag; the three scenarios as three overlapping file cards (Merry Xmas, Happy Child, Astro Ark); a stamped notice
+  for the violence warning; Tanaka's art-book spread of Ken and Linda pinned like a field photo. Busy with real
+  game detail, the way Jake liked the Little Ralph back.
+- **Disc:** a round specimen label, ♂ on one half and ♀ on the other, the meteor seen through the hub, the countdown
+  printed round the rim at 2,920, 1,460, 730… down to 0. Sony mark right of the hole.
+- **Spine:** standard PAL.
+- **Manual idea (for later, if picked):** the **Ranger's handbook**: how to hunt, trap and register, written as Corps
+  issue, with the 120 animals as a field-guide centre spread and pencilled notes from Ken in the margins as the eight
+  years pass. Manuals wait until the covers are agreed.
+
+The idea every piece carries: **time running out.** No other box in the set has a countdown.
+
+### Recommendation
+
+Build **Original** first. It needs no new art beyond scans Jake can make, and it is the edition he asked for.
+“Registered pair” is the creative alternative; the current “Ark” box stays as a variant either way.
+
+### Missing scans and assets
+
+What exists now: psxdatacenter front (1,453 px), back (1,617 px), booklet pages I-1 and I-2 (~1,400 px) and disc
+(1,457 px), all about 300 dpi at print size; LaunchBox's 35 images; art-book spreads up to 2,000 px; a 1,000 × 400
+px clean logo; English-patch captures; the flyer at only 564 px.
+
+| Needed | For | Priority |
+|---|---|---|
+| **Japanese manual, every page, 600 dpi**, including both covers and any staff page | Original manual (blocking: none online) | High |
+| Front, back, both booklet pages and disc at 600 dpi from Jake's own copy | Original (the online scans are ~300 dpi and soft at the edges) | High |
+| Confirm which booklet page I-2 is (front booklet cover, inside page or separate sheet) | Original page order | High |
+| Spine of the Japanese case and the obi, both sides | Reference for the PAL spine; obi copy may hold a better tagline | Medium |
+| Alfa System logo (still outstanding from PR 18) | Back credits on both editions | Medium |
+| Compact Disc mark as SVG (still outstanding) | Back and disc on both editions | Medium |
+| English-patch captures: a dog battle, the camp, an ark registration (outstanding from PR 18) | Registered pair back grid | Medium (creative only) |
+| A bigger flyer (564 px online) | Extra Tanaka art | Low |
+| A strategy guide's character and animal pages | Registered pair field guide; more Tanaka art | Low |
+| In-game check: the patch's spelling of the scenario names and the staff the game shows | Both editions | Low |
+
+Trademark logos and all scans stay in the gitignored `art/` folder; nothing copyrighted is committed.
