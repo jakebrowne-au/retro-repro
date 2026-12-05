@@ -36,15 +36,9 @@ const page = (n, title, blocks, type = 'layout') => ({ id: `p${String(n).padStar
 const print = (src, x, y, w, h, cap, o = {}) => [img(src, x, y, w, h, { frame: ['#dfe4ff', .6], shadow: true, ...o }), ...(cap ? [mono(x, y + h + 1.2, w, cap.toUpperCase(), { s: 1.6, c: SOFT })] : [])];
 
 const P = [];
-// 0 cover: the Original front, and a navy band in place of the PAL band
-P.push(page(0, 'Cover', [
-  box(-4, -4, W + 8, W + 8, { fill: DEEP }),
-  img('gg:front', 0, -4, 119, 100.1),
-  box(-4, 96.1, W + 8, 26.9, { fill: NAVY }), line(-4, 96.1, W + 4, 96.1, YEL, .6),
-  T(9, 103.6, 70, 'PILOT’S FLIGHT MANUAL', { f: COND, wt: 800, s: 6, c: YEL, ls: .5, lh: 1 }),
-  mono(9, 110.8, 75, 'HYPERSPACE FIGHTERS · VIC VIPER · LORD BRITISH · JADE KNIGHT · FALCHION β', { s: 1.5, c: SOFT }),
-  mono(80, 105.2, 30, 'SLPM 86042', { s: 2, c: INK, a: 'right' }),
-], 'cover'));
+// 0 cover: the Original front over the standard PAL manual band (logo box, PAL bar, console wordmark), as on every
+// PAL manual (Jake, 6 December 2026: “for consistency”)
+P.push({ id: 'p00', type: 'cover', title: 'Cover', palCover: true, blocks: [] });
 
 // 1 pre-flight safety
 P.push(page(1, 'Pre-flight safety', [
@@ -210,6 +204,6 @@ const pageImages = {
 };
 const doc = JSON.parse(fs.readFileSync(OUT, 'utf8'));
 doc.manual = { title: 'Gradius Gaiden', serial: 'SLPM 86042', theme: 'localised', pw: '119', ph: '119', trim: true, accent: YEL, accent2: NAVY, pages: P };
-doc.images = { ...doc.images, manual: { pages: pageImages } };
+doc.images = { ...doc.images, manual: { cover: A + 'original/front.png', logo: '../../assets/logos/ps1-pal/console-logo.svg', mark: '../../assets/logos/ps1-pal/console-wordmark-white.svg', pages: pageImages } };
 fs.writeFileSync(OUT, JSON.stringify(doc, null, 2) + '\n');
 console.log(`${OUT}: ${P.length} pages`);
