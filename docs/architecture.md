@@ -56,7 +56,8 @@ hand-drawn island map for the contents, a scroll for credits and an "Adventure l
   cards, quill, map, moon). `numerals: true` on an entries page sets roman-numeral medallions.
 
 The matching cover look is opt-in too: `backBg: "parchment"` with `backStyle: "tome"` gives a framed parchment back
-with three gold screenshot frames and the `menu` items as a row of numbered medallions.
+with three gold screenshot frames and the `menu` items as a row of numbered medallions. Dragon Quest IV uses it, with a front built by `npm run prep:dragon-warrior-iv` after the 2001 Japanese cover
+(the title logo over Toriyama's framed illustration on a silver ground).
 
 ## Logo files
 Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at

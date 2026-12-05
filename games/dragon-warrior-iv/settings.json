@@ -3,41 +3,76 @@
   "platform": "ps1-pal",
   "specOverrides": {},
   "game": {
-    "title": "Dragon Warrior IV",
+    "title": "Dragon Quest IV",
     "serial": "SLPM 86916"
   },
   "cover": {
     "layers": [],
-    "spine": "DRAGON WARRIOR IV",
+    "spine": "DRAGON QUEST IV",
     "tag": "The tale of the Chosen, in six chapters",
-    "pub": "English fan translation edition",
+    "pub": "Enix",
     "cat": "",
     "feat": "1 Player\nMemory Card 1 Block\nVibration Function Compatible",
     "foot": "Fan-made reproduction",
-    "legal": "Dragon Quest IV © its rights holders; original PlayStation release published by Enix, 2001. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation patch by RadMageIRL.",
+    "legal": "Dragon Quest IV © 1990, 2001 Armor Project, Bird Studio, Heartbeat, ArtePiazza, Enix. Original PlayStation release published in Japan by Enix, 2001. English translation patch by RadMageIRL. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder.",
     "warn": "",
     "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
     "cdScale": 1.4,
-    "disc_style": "colour",
-    "discCol": "#18213d",
-    "discInk": "light",
-    "discTitle": true,
+    "disc_style": "art",
+    "discInk": "dark",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
     "backBg": "parchment",
-    "backStyle": "tome",
-    "blurb": "Monsters led by Psaro the Manslayer fall upon the Hero’s home, and the Chosen who could stop them are scattered across the world. A royal soldier, a princess, a merchant and two sisters each take up the tale in a chapter of their own, until the Hero brings them together.\n\nThis PlayStation remake adds a prologue and a sixth chapter in which Psaro joins your party, and lets you talk to your companions at any time.",
-    "menu": "Ragnar\nAlena\nTaloon\nThe sisters\nThe Hero\nPsaro",
-    "menuTitle": "Six chapters",
-    "sf": "Cinzel",
-    "showTitle": true,
-    "zoom": 1,
-    "ax": 0,
-    "ay": 0,
+    "blurb": "Estark, the Ruler of Evil, has been awakened, and monsters led by Psaro the Manslayer fall upon the Hero’s home. The Chosen who could stop them are scattered across the world: a royal soldier, a princess, a merchant and two sisters each take up the tale in a chapter of their own, until the Hero brings them together.\n\nThis PlayStation remake adds a prologue and a sixth chapter in which Psaro joins your party, and lets you talk to your companions at any time.",
     "chKey": "none",
     "tlKey": "none",
-    "reproBadge": true
+    "showTitle": false,
+    "tlS": 1.5,
+    "reproBadge": true,
+    "backStyle": "tome",
+    "menu": "Ragnar\nAlena\nTaloon\nMara and Nara\nThe Hero\nPsaro",
+    "fpubPlate": false,
+    "sf": "Cinzel",
+    "menuTitle": "Six chapters"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss3.jpg",
+      "art/psxdc/ss6.jpg",
+      "art/psxdc/ss15.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "story": "art/psxdc/ss3.jpg",
+        "story:s1": "art/psxdc/ss16.jpg",
+        "getting-started": "art/psxdc/ss6.jpg",
+        "world": "art/psxdc/ss4.jpg",
+        "world:s1": "art/psxdc/ss7.jpg",
+        "party": "art/psxdc/ss13.jpg",
+        "towns": "art/psxdc/ss15.jpg",
+        "chapter-five": "art/psxdc/ss12.jpg",
+        "chapter-five:s1": "art/psxdc/ss9.jpg",
+        "back:art": "art/logo.png"
+      }
+    },
+    "tlogo": "art/logo.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": []
   },
   "manual": {
-    "title": "Dragon Warrior IV",
+    "title": "Dragon Quest IV",
     "accent": "#1f3c88",
     "accent2": "#18213d",
     "theme": "storybook",
@@ -49,7 +84,7 @@
     "pages": [
       {
         "type": "cover",
-        "title": "Dragon Warrior IV",
+        "title": "Dragon Quest IV",
         "id": "cover"
       },
       {
@@ -65,19 +100,26 @@
       },
       {
         "type": "text",
-        "title": "Getting started",
-        "id": "getting-started",
-        "scene": "road",
-        "props": "map|scroll",
-        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1. Dragon Warrior IV is for one player, and saving your adventure takes 1 block on a memory card in slot 1.\n\nThis edition is played with the English fan translation by RadMageIRL, a patch applied to your own copy of the Japanese disc (SLPM 86916). Every line has been translated from the Japanese, from the prologue to the sixth chapter."
+        "title": "Story",
+        "id": "story",
+        "props": "sword|shield",
+        "caption": "The king’s castle|Down into the dark",
+        "body": "Estark, the Ruler of Evil, has been awakened, and monsters roam the land.\n\nWord spreads of the Chosen, a band of heroes fated to stand against the darkness, though none of them yet knows the others. Their stories begin far apart: in a castle, on a princess’s travels, behind a merchant’s counter and on the road with two sisters.\n\nThen monsters led by Psaro the Manslayer attack the Hero’s home, and the Hero sets out to find the Chosen and bring their tales together."
       },
       {
         "type": "text",
-        "title": "Story",
-        "id": "story",
-        "scene": "castle",
-        "props": "sword|shield",
-        "body": "Estark, the Ruler of Evil, has been awakened, and monsters roam the land.\n\nWord spreads of the Chosen, a band of heroes fated to stand against the darkness, though none of them yet knows the others. Their stories begin far apart: in a castle, on a princess’s travels, behind a merchant’s counter and on the road with two sisters.\n\nThen monsters led by Psaro the Manslayer attack the Hero’s home, and the Hero sets out to find the Chosen and bring their tales together."
+        "title": "Getting started",
+        "id": "getting-started",
+        "props": "map|scroll",
+        "caption": "A village at the start of the road",
+        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1. Dragon Quest IV is for one player, and saving your adventure takes 1 block on a memory card in slot 1.\n\nThis edition is played with the English fan translation by RadMageIRL, a patch applied to your own copy of the Japanese disc (SLPM 86916). Every line has been translated from the Japanese, from the prologue to the sixth chapter."
+      },
+      {
+        "type": "entries",
+        "title": "Controls",
+        "id": "controls",
+        "props": "sword|potion",
+        "items": "Circle | Choose a command, talk and read; open the command window.\nCross | Cancel, or close a window.\nSelect | Change the game’s settings.\nL1 and R1 | Turn the view round in towns, castles and caves.\nSquare | Zoom the view in and out."
       },
       {
         "type": "entries",
@@ -85,61 +127,76 @@
         "id": "chapters",
         "numerals": true,
         "props": "crown|scroll",
-        "items": "Prologue | New to the PlayStation: the tale opens with a prologue before the first chapter.\nRagnar | The Royal Soldiers. A soldier sworn to his king takes up the tale.\nAlena | Alena’s Adventure. A princess sets out on a journey of her own.\nTaloon | A merchant tells his part of the story.\nThe sisters | Two sisters begin a journey together.\nThe Hero | The Hero’s home is attacked, and the Chosen begin to gather.\nPsaro | New to the PlayStation: a sixth chapter in which Psaro joins your party."
+        "items": "Prologue | New to the PlayStation: the tale opens with a prologue before the first chapter.\nRagnar | The Royal Soldiers. A soldier sworn to his king searches for the children missing from a nearby town.\nAlena | Alena’s Adventure. A princess sets out to prove her strength, and enters a fighting tournament in Endor.\nTaloon | A merchant in a weapon shop dreams of a shop of his own, and of being the greatest merchant in the world.\nMara and Nara | A dancer and a fortune teller seek the man who murdered their father.\nThe Hero | The Hero’s home is attacked, and the Chosen begin to gather.\nPsaro | New to the PlayStation: a sixth chapter in which Psaro joins your party."
+      },
+      {
+        "type": "text",
+        "title": "The Hero’s chapter",
+        "id": "chapter-five",
+        "props": "shield|castle",
+        "caption": "Every road leads to Endor|Into the caves",
+        "body": "The fifth chapter follows the Hero. It begins with the Hero’s hometown attacked by monsters led by Psaro the Manslayer. The Hero escapes, and one by one the heroes of the first four chapters join the party.\n\nTogether they gather the pieces of the Zenithian armour, which only the hero fated to save the world can wear, and learn what Psaro is planning."
       },
       {
         "type": "text",
         "title": "Your party",
         "id": "party",
-        "scene": "treasure",
         "props": "shield|potion",
         "bullets": true,
-        "body": "Talk to your companions at any time and they will tell you what they think of the place you are in and the people you meet.\n\nIn battle your companions can act on their own using Tactics, or you can switch the AI off and give every order yourself.\n\nAs the party grows, the wagon carries the companions who are not in the fight, ready to swap in when you need them."
+        "caption": "Inside the inn",
+        "body": "Talk to your companions at any time and they will tell you what they think of the place you are in and the people you meet.\n\nIn battle your companions act on their own using Tactics, which you can set for each of them, or you can switch the AI off and give every order yourself.\n\nThe wagon lets you choose who fights: the companions in it wait their turn."
+      },
+      {
+        "type": "text",
+        "title": "On the road",
+        "id": "world",
+        "props": "map|chest",
+        "bullets": true,
+        "caption": "The world map|Rivers and caves",
+        "body": "Day turns to night as you travel, and some people and places are found only after dark.\n\nLater you can sail a ship and fly a hot-air balloon.\n\nTravel doors carry you a long way across the world map in a few steps.\n\nThere are three kinds of key: Thief, Magic and Ultimate."
+      },
+      {
+        "type": "text",
+        "title": "Towns and treasure",
+        "id": "towns",
+        "props": "chest|medal",
+        "bullets": true,
+        "caption": "A market town",
+        "body": "Search drawers and look inside jars: there are things to find in every house.\n\nSave your adventure at a church or House of Healing.\n\nMini medals are hidden around the world. They have nothing to do with finishing the game, but a secluded king will trade unique items for them.\n\nKeep your gold safe at the vault."
       },
       {
         "type": "entries",
         "title": "Around the world",
-        "id": "world",
-        "scene": "casino",
+        "id": "extras",
         "props": "medal|cards",
-        "items": "Casino | Try the slots and poker, or bet on a fight between monsters.\nMini medals | Small medals hidden around the world. Collect them on your travels.\nImmigrant Town | A town that grows as new people come to live there.\nDay and night | The world turns from day to night, and some places change with it."
+        "items": "Casino | Play the slots and poker, or bet on a fight between monsters, with tokens you trade for special items.\nMini medals | Collect them on your travels and trade them with the king who wants them.\nImmigrant Town | New to the PlayStation: a town that grows as new people come to live there.\nDay and night | The world turns from day to night, and some places change with it."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "id": "history",
+        "props": "quill|scroll",
+        "body": "Dragon Quest IV first came out on the Famicom in Japan on 11 February 1990, and in North America on the NES as Dragon Warrior IV in 1992. It was the first game to break the story into chapters, each with its own heroes, and introduced the wagon, Tactics, the casino and mini medals.\n\nHeartbeat remade it for the PlayStation on Dragon Quest VII’s engine, and Enix released it in Japan on 22 November 2001. It sold over a million copies there by the end of the year. An English release was planned for 2002 but cancelled.\n\nAs ever, Akira Toriyama drew the characters and the cover."
       },
       {
         "type": "credits",
         "title": "The company",
         "id": "credits",
-        "scene": "night",
         "props": "quill|crown",
-        "body": "Original game: Enix, 2001\nDevelopment: Heartbeat\nEnglish translation: RadMageIRL, 2026\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities"
+        "body": "Original game: Enix, 2001\nDevelopment: Heartbeat\nCharacter design: Akira Toriyama\nEnglish translation: RadMageIRL, 2026\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities"
+      },
+      {
+        "type": "notes",
+        "title": "Adventure log",
+        "id": "notes"
       },
       {
         "type": "back",
-        "title": "Dragon Warrior IV",
+        "title": "Dragon Quest IV",
         "id": "back",
-        "body": "Dragon Quest IV © its rights holders. This is a fan-made reproduction manual created for personal display. Not an official release and not for resale."
+        "line": "The tale of the Chosen, in six chapters",
+        "body": "Dragon Quest IV © 1990, 2001 Armor Project, Bird Studio, Heartbeat, ArtePiazza, Enix. Original PlayStation release published in Japan by Enix, 2001. English translation patch by RadMageIRL. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder."
       }
     ]
-  },
-  "images": {
-    "art": "art/key-art-crop.jpg",
-    "logo": "../../assets/logos/ps1-pal/console-logo.png",
-    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
-    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
-    "shots": [
-      "art/shot-1.png",
-      "art/shot-2.png",
-      "art/shot-3.png"
-    ],
-    "badges": [],
-    "flags": [],
-    "manual": {
-      "cover": "art/key-art-crop.jpg",
-      "logo": "../../assets/logos/ps1-pal/console-logo.png",
-      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
-      "pages": {}
-    },
-    "ch": "art/character.png",
-    "tlogo": "art/title-logo.png",
-    "discArt": "art/disc-art.png"
   }
 }

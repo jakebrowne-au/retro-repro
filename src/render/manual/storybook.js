@@ -85,7 +85,7 @@ function fitScene(c, name, M, H, y) { const S = SCENES[name], h = SCENE_H[name];
   const cx = (M.x + M.x1) / 2, b = BASE(H); c.save(); c.translate(cx, b); c.scale(f, f); c.translate(-cx, -b); S(c, cx - (M.w / 2) / f, cx + (M.w / 2) / f, b); c.restore(); }
 
 // ---------- pages ----------
-function framedShots(c, pg, ims, x, y0, y1) { const fw = 33, fh = 24.75; let y = y0; const caps = String(pg.caption || '').split('|').map(s => s.trim());
+function framedShots(c, pg, ims, x, y0, y1) { const fw = 33, fh = 24.75; let y = y0; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; const caps = String(pg.caption || '').split('|').map(s => s.trim());
   ims.forEach((im, i) => { if (y + fh + 2 > y1) return; c.fillStyle = GOLD; c.fillRect(x - 1, y - 1, fw + 2, fh + 2); cover(c, im, x, y, fw, fh); c.strokeStyle = INKB; c.lineWidth = .2; c.strokeRect(x, y, fw, fh); y += fh + 1.5;
     if (caps[i]) { c.font = GA(2.3, true); c.fillStyle = INKB; for (const l of wrap(c, caps[i], fw).slice(0, 2)) { c.fillText(l, x, y + 2); y += 2.7; } } y += 3; }); }
 function pText(c, pg, W, H, k, prev, idx) { const M = MG(idx, W); paper(c, W, H, idx); header(c, pg, W, idx);

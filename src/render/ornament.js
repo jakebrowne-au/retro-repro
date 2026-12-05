@@ -2,7 +2,7 @@
 // from generic shapes (rules, diamonds, ribbons, stars, simple fantasy props): no logos, no game characters.
 export const PARCH = '#f2e4c4', PARCH_D = '#e2cc9c', GOLD = '#b8892e', GOLD_L = '#e0be6a', INKB = '#2a1d14', CRIMSON = '#9b2c2c', FOREST = '#3d6b45', ROYAL = '#1f3c88';
 const P = Math.PI;
-export const roman = n => ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'][n] || String(n);
+export const roman = n => { if (!(n > 0 && n < 40)) return String(n); let o = 'X'.repeat(Math.floor(n / 10)); return o + ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX'][n % 10]; };
 
 /** Aged paper: a flat parchment with a soft darker rim and a few faint blotches (seeded, so renders repeat). */
 export function parchment(c, x, y, w, h, seed = 7) {

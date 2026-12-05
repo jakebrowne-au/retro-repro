@@ -1,12 +1,21 @@
-# Dragon Warrior IV art
+# Dragon Quest IV art
 
-Put your own image files here (they are gitignored). settings.json looks for:
+Your own image files go here (they are gitignored). `npm run prep:dragon-warrior-iv` rebuilds the cut files.
+settings.json looks for:
 
-- `key-art.jpg`: the key art as supplied; `key-art-crop.jpg` is the same art with the white border cropped off (macOS: `sips -c 375 515 --cropOffset 48 40 key-art.jpg --out key-art-crop.jpg`), used for the front and the manual cover. The current file is 640 × 480 px, which prints at only
-  about 130 dpi on the 123 mm front; a scan of 1500 px or more across will print crisply.
-- `shot-1.png`, `shot-2.png`, `shot-3.png`: screenshots for the back (4:3)
-- `character.png`: a cut-out on a transparent background for the back, if you want one
-- `title-logo.png`: a title wordmark, transparent (otherwise the title is set in Cinzel)
-- `disc-art.png`: optional 120 mm disc artwork; the disc is otherwise navy with the title set in type
+- `front.png`: the window above the PAL band, laid out as the 2001 Japanese front: a pale silver ground, the English
+  title logo across the top and Toriyama’s framed illustration below, running off the foot
+- `logo.png`: the English logo, DRAGON QUEST IV Chapters of the Chosen, lifted off white and outlined in white; the box
+  back and the manual’s back page
+- `disc-art.png`: the 2001 disc (`psxdc/D.jpg`), silver with the logo and dragon in red, made round, with its console
+  logo, region box, small print and Compact Disc logo rebuilt from the silver
+- `launchbox/`: from the LaunchBox Games Database (95500 and the remake’s 6502, 162019): `front.jpg` (740 px),
+  `back.jpg`, `disc.png`, `spine.jpg`, `clear-logo.png`, `clear-logo-2.png`, `title.png`, `poster.jpg`,
+  `toriyama-frame.jpg` (2637 × 1484, the 2001 cover illustration on white), `toriyama-party.jpg` (5420 × 3049, the
+  cast on white), `logo-chosen.jpg` (7560 × 5500, the English logo on white), `logo-eu.png`, `ds-front-uk.jpg`,
+  `ds-back-uk.jpg` (the PAL DS cover, for reference)
+- `psxdc/`: screenshots ss1–16 of SLPM-86916, the 500 px front (`F-500.jpg`) and the back and disc scans (`B.jpg`,
+  `D.jpg`) from psxdatacenter
 
-Logos come from `assets/logos/ps1-pal/`. Missing files are simply left out.
+`key-art.jpg` and `key-art-crop.jpg` are the earlier 640 px key art, no longer used. Any file that is missing is simply
+left out. Logos come from `assets/logos/ps1-pal/`.
