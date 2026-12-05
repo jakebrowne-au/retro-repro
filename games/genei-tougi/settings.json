@@ -1,0 +1,230 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Genei Tougi: Shadow Struggle",
+    "serial": "SLPS 00491"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "GENEI TOUGI",
+    "tag": "Who will seize the glory?",
+    "pub": "Banpresto",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block\nAnalog Controller Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "Genei Tougi: Shadow Struggle © 1996 Banpresto, Banpresto Kikaku. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Genei Tougi was released only in Japan: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "The Phillips Foundation’s fighting tournament, Power of Solid, offers ten million dollars to the winner. Eight fighters have answered the call: some for the money, some for the name of the strongest, some for reasons of their own. Behind it all waits POS, an organisation wrapped in darkness.\n\nEight fighters drawn by Ryōji Minagawa, the artist of Spriggan, and brought to life with motion capture at 60 frames a second. Trade blows to fill the Shadow Skill gauge, then let it loose. Win in the Arena, buy other fighters’ special moves and build a fighter of your own to take on a friend.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Eight fighters, one ten-million-dollar prize|Buy new moves in the Arena|The organiser waits at the end",
+    "reproBadge": true,
+    "backStyle": "shadow",
+    "menu": "",
+    "fpubPlate": false,
+    "portraitStrip": true,
+    "gaugeSteps": "Trade blows|It flashes|Cross: Shadow Skill",
+    "gaugeNote": "Shadow Skill gauge",
+    "callouts": "8 fighters|60 frames a second|Arena Game|Memory card versus"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/portraits.png",
+      "art/psxdc/ss9.jpg",
+      "art/psxdc/ss17.jpg",
+      "art/psxdc/ss13.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "theme:sky": "art/sky.png",
+        "theme:lineup": "art/lineup.png",
+        "cover:fpub": "art/banpresto.png",
+        "story:p1": "art/psxdc/ss14.jpg",
+        "getting-started:p1": "art/launchbox/title.png",
+        "screen:p1": "art/psxdc/ss3.jpg",
+        "shadow-skill:p1": "art/psxdc/ss16.jpg",
+        "secret:p1": "art/psxdc/ss12.jpg",
+        "secret:p2": "art/psxdc/ss13.jpg",
+        "tips:p1": "art/psxdc/ss11.jpg",
+        "history:p1": "art/psxdc/F-ALL.jpg",
+        "history:p2": "art/psxdc/D-ALL.jpg",
+        "back:art": "art/title-logo.png",
+        "face:kei": "art/face-kei.png",
+        "face:bobby": "art/face-bobby.png",
+        "face:chiaki": "art/face-chiaki.png",
+        "face:han": "art/face-han.png",
+        "face:harry": "art/face-harry.png",
+        "face:mark": "art/face-mark.png",
+        "face:reymond": "art/face-reymond.png",
+        "face:neil": "art/face-neil.png"
+      }
+    },
+    "tlogo": "art/title-logo.png",
+    "bg": "art/sky.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "art/banpresto.png",
+    "pub": "art/banpresto.png",
+    "discPub": "art/banpresto.png"
+  },
+  "manual": {
+    "title": "Genei Tougi",
+    "accent": "#2c3fd0",
+    "accent2": "#0b1240",
+    "theme": "shadow",
+    "serial": "SLPS 00491",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Genei Tougi",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "Power of Solid",
+        "id": "story",
+        "dropcap": false,
+        "body": "The Phillips Foundation is holding a fighting tournament. Its name is Power of Solid, and the prize is ten million dollars.\n\nThe fighters’ fists meet. Some have come for the vast prize money. Some for the name of the strongest. Some to carry out purposes of their own.\n\nBehind the tournament stands POS, an organisation wrapped in darkness. Eight fighters have risen to tear away its secrets. The fight is about to be settled, and each of them keeps their own thoughts locked in their heart.\n\nWho will seize the glory at Power of Solid? You? Him? Or a challenger no one knows?",
+        "printCaps": "Kei Iwase, in the game’s story scenes"
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Modes",
+        "id": "getting-started",
+        "body": "Insert the disc, close the disc cover and switch the console on. At the title screen, choose a mode.\n\nNormal Game is the arcade game for one player: fight your way through the tournament to the end.\n\nVS Game is for two players, each with a controller.\n\nArena Game is a mode of its own. Fight to win credits, spend them on new moves and build a fighter of your own (see page 9).\n\nConfiguration sets up the game and the controls.\n\nThe game saves to a memory card in slot 1, and needs one free block.",
+        "printCaps": "The title screen"
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "One stick, four buttons",
+        "id": "controls",
+        "items": "D-pad | Move (or the left stick)\nTriangle | Punch\nCircle | Kick\nSquare | Skill: special moves\nCross | Shadow Skill\nStart | Pause",
+        "body": "Hold away from your opponent to guard. Fights stay on one line: there is no stepping to the side.\n\nPunch and kick change with the direction you hold. Special moves are Square with a motion of the D-pad, such as forward, forward and Square, or down, forward and Square. Jump attacks and throws make up the rest, and some fighters have throws of their own."
+      },
+      {
+        "type": "text",
+        "title": "The fight screen",
+        "sub": "Life, time, gauge",
+        "id": "screen",
+        "scene": "hud",
+        "hudNames": "Chiaki|Bobby",
+        "hudNotes": "Life|Time|Shadow Skill gauge",
+        "body": "Each fighter’s life bar runs along the top of the screen, with the round timer between them. Knock your opponent’s bar empty to win the round.\n\nUnder each fighter is their Shadow Skill gauge. It fills as the two of you trade blows.",
+        "printCaps": "Chiaki against Bobby"
+      },
+      {
+        "type": "text",
+        "title": "Shadow Skill",
+        "sub": "Turn the fight",
+        "id": "shadow-skill",
+        "scene": "gauge",
+        "gaugeNote": "Shadow Skill gauge",
+        "gaugeSteps": "Trade blows|It flashes|Cross: Shadow Skill",
+        "body": "The Shadow Skill gauge fills as blows are traded, those you land and those you take. When it is full it starts to flash.\n\nPress Cross while it flashes to set off your Shadow Skill. For as long as the gauge lasts, you move faster and hit harder: a short burst that can turn a losing fight around."
+      },
+      {
+        "type": "entries",
+        "title": "Arena Game",
+        "sub": "Build your fighter",
+        "id": "arena",
+        "icons": "punch|cr|skill|num:1|num:2",
+        "items": "Fight | Choose a fighter and fight in the Arena. Every win earns credits (CR).\nShop | Spend your credits on special moves, other fighters’ included. Each move costs credits, and the shop says how many more you need.\nCommands | Each move is bought for one Square command, such as forward, forward and Square. A fighter has six, Type A to Type F.\nSave | Your fighter is saved to the memory card, ready for Normal Game and VS Game.\nVersus | Bring your memory cards and pit your own fighters against each other."
+      },
+      {
+        "type": "entries",
+        "title": "Fighters",
+        "sub": "Power of Solid",
+        "id": "fighters-1",
+        "icons": "img:face:kei|img:face:bobby|img:face:chiaki|img:face:han",
+        "items": "Kei Iwase | The hero. A pupil of the fighter Hagane Ichinomiya, he enters to rescue his master, kidnapped by the Foundation, and to test himself. An all-rounder with rushing and anti-air moves, and Shin, strong alone or after a normal move.\nBobby Loggins | Grew up a street brawler in an American slum, and fights to pay for his sick sister’s operation. A kicker; his rushing Killer Gyro works in the air too.\nChiaki Ichinomiya | Hagane’s daughter, schooled in fighting from childhood and sick of it: she wants the prize to live alone in style. Fast, with many combinations; Tenshin Tōshō steps off the line with a backhand.\nHan Fei Lan | An old kung fu master who killed a pupil in a training accident long ago, and enters to find a worthy new one. Tricky and hard to read; fine normal moves, but only two special moves."
+      },
+      {
+        "type": "entries",
+        "title": "Fighters",
+        "sub": "Power of Solid",
+        "id": "fighters-2",
+        "icons": "img:face:harry|img:face:mark|img:face:reymond|img:face:neil",
+        "items": "Harry Hopkins | A freelance reporter and born troublemaker, after the money and a scoop. A wilder kicker than Bobby; her Lunatic Heel comes out fast.\nMark Stanford | Heir to the Stanford fortune, fond of cars, women and flower arranging, with a grudge against the organiser, Marie Phillips. Kicks like a ballet dancer; Gale Edge leaps high.\nReymond Norman | An army instructor and secret agent, out to shake up a flagging army and to pay for a statue of himself at his base. A power fighter with command throws, even in the air; Earth Breaker shakes the ground.\nNeil McDonnell | A wandering karateka who wants a dojo of his own but spends every penny. Three head-butt special moves, and Vertical Throw, which carries a damage bonus."
+      },
+      {
+        "type": "text",
+        "title": "Hidden fighters",
+        "sub": "Beyond the eight",
+        "id": "secret",
+        "printCaps": "Berserker|Marry P.",
+        "body": "Beyond the eight are three more. Berserker and Marry P. wait at the end of the tournament, and Hagane is hidden.\n\nTo play as Hagane, beat Normal Game on Hard without using a continue. Then, at the player select screen, move past Kei or Neil.\n\nTo play as Berserker and Marry P., beat Normal Game on Hard with Hagane, again without a continue."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Fight smart",
+        "id": "tips",
+        "bullets": true,
+        "body": "To guard, hold away from your opponent. You cannot step to the side, so learn to block and punish.\n\nKei’s Shin hits hard and lunges well, used alone or straight after a normal move.\n\nHan Fei Lan has only two special moves of his own, and neither is easy. Take him to the Arena and buy him more.\n\nNeil’s Vertical Throw carries a damage bonus: plan which special move to follow it with.\n\nReymond’s command throws are his alone: no other fighter can buy them.\n\nSave the Shadow Skill for when it counts. Its burst of speed and power can turn a round."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The Japanese cover|The Japanese disc",
+        "body": "Genei Tougi was made by Racdym and published by Banpresto, and came out in Japan on 20 September 1996.\n\nIts fighters were designed by Ryōji Minagawa, the manga artist best known for Spriggan. Their movements were made with motion capture, and the game runs at 60 frames a second. Banpresto showed it at the Tokyo Game Show ’96.\n\nThe Arena Game, where new moves are bought with prize money, was its own idea, though reviewers compared it with Virtua Fighter 2’s learning mode. Famitsu gave it 26 out of 40.\n\nIt never left Japan. A sequel, Critical Blow, followed, and many of the fighters came back for it."
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "Genei Tougi. 幻影闘技, gen’ei tōgi: ‘phantom’ or ‘shadow’ and ‘fighting arts’. The box gives its own English title, Shadow Struggle.\n\nNames. The fighters’ names are spelt as the game spells them on screen: Reymond, not Raymond, and Marry P. for the final opponent. The organiser is written Marie Phillips here, from the Japanese マリー.\n\nKei’s moves. 震 Shin ‘quake’, 零 Rei ‘zero’, 霞 Kasumi ‘mist’ and 朧 Oboro ‘haze’.\n\nChiaki’s move. 転身倒掌, Tenshin Tōshō: ‘turning body, felling palm’.\n\nPower of Solid. パワーオブソリッド in the Japanese text, the tournament’s English name, kept as it is."
+      },
+      {
+        "type": "back",
+        "title": "Genei Tougi",
+        "id": "back",
+        "line": "Who will seize the glory?",
+        "body": "Genei Tougi: Shadow Struggle © 1996 Banpresto, Banpresto Kikaku. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Genei Tougi was released only in Japan: this is an imagined PAL edition."
+      }
+    ]
+  }
+}

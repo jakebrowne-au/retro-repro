@@ -14,6 +14,7 @@ import { dialogue, fruit } from '../../src/render/manual/quest.js';
 import { stone, button, sayText, framed } from '../../src/render/manual/ark.js';
 import { blackGrid, neonText, meterCell, NEON, MONO, up, framed as neonFramed } from '../../src/render/manual/blueprint.js';
 import { RAID, glowText as raidGlow, spaced as raidSpaced, hudFrame, waveScene } from '../../src/render/manual/raid.js';
+import { SHADOW, fightText, greenText, menuWindow, winFrame, gaugeScene } from '../../src/render/manual/shadow.js';
 import { iconKind } from '../../src/render/manual/icons.js';
 import { palText } from './front.js';
 
@@ -186,6 +187,33 @@ function raidBack(c,k,lx,lw,y,bottom,drawCh,prev){
     let x=lx+Math.max(0,(lw-tot)/2);chips.forEach((t,i)=>{if(x+ws[i]>lx+lw+.01)return;c.fillStyle='rgba(12,4,12,.7)';c.fillRect(x,cy,ws[i],h);c.strokeStyle=i%2?RAID.red:RAID.cyan;c.lineWidth=.25;c.strokeRect(x+.12,cy+.12,ws[i]-.24,h-.24);
       raidGlow(c,t.toUpperCase(),x+ws[i]/2,cy+h/2+.65,i%2?RAID.red:RAID.cyan,1.85,{font:MONO,align:'center',glow:.5});x+=ws[i]+gap})}
 }
+/* Shadow back (backStyle 'shadow', on a picture ground such as the Genei Tougi sky), from the game's own look: the
+   tagline in the title's lettering (white, outlined in blue over a purple shadow), the Japanese back's strip of
+   fighters' portraits across the panel when S.portraitStrip is set (it is then the first of the shots), three
+   screenshots in the game's blue menu windows with captions (S.shotCaps, split by |), the blurb in a menu window, the
+   Shadow Skill gauge diagram from the manual (S.gaugeSteps, S.gaugeNote) and a row of short callouts (S.callouts,
+   split by |) in green when there is room. */
+function shadowBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  let shots=IMG.shots;
+  if(S.portraitStrip){const im=shots[0];shots=shots.slice(1);if(im){const h=lw*im.height/im.width;c.fillStyle=SHADOW.deep;c.fillRect(lx-.5,y-.5,lw+1,h+1);c.drawImage(im,lx,y,lw,h);c.strokeStyle='#fff';c.lineWidth=.25;c.strokeRect(lx-.5,y-.5,lw+1,h+1);y+=h+2.6}else if(prev){dashed(c,lx,y,lw,lw*.22,'portraits');y+=lw*.22+2.6}}
+  if(S.tag){fightText(c,S.tag,lx+lw/2,y+4.6,4.4,{align:'center',maxW:lw-4});y+=8}
+  const n=3,g=3.4,sw=(lw-2.6*2-g*(n-1))/n,sh=sw*.75,caps=String(S.shotCaps||'').split('|').map(s=>s.trim());
+  for(let i=0;i<n;i++){const x=lx+2.6+i*(sw+g);if(shots[i])winFrame(c,shots[i],x,y+1.3,sw,sh);else if(prev)dashed(c,x,y+1.3,sw,sh,'screenshot');
+    if(caps[i]){c.fillStyle='#fff';c.font=`600 1.85px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';wrap(c,caps[i],sw+2).slice(0,2).forEach((l,j)=>c.fillText(l,x+sw/2,y+sh+5.4+j*2.2))}}
+  y+=sh+(caps.some(Boolean)?9.4:4.4);
+  drawCh();
+  const chips=String(S.callouts||'').split('|').map(s=>s.trim()).filter(Boolean),chH=chips.length?6:0;
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),bw=lw,pd=3.2,tw=bw-2*pd,maxH=bottom-1.5-y-chH;
+  let fs=2.35,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.32,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);menuWindow(c,lx,y,bw,bh,.92);
+  let ty=y+pd;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{c.fillText(l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+  y+=bh;
+  const wh=Math.min(26,bottom-1.5-y-2.4);let showChips=true;
+  if(S.gaugeSteps&&wh>=18){const both=wh-chH>=18,h=both?Math.min(26,wh-chH):wh;gaugeScene(c,{gaugeNote:S.gaugeNote,gaugeSteps:S.gaugeSteps,gaugeH:h},{x:lx,w:lw,x1:lx+lw},y+2.4+h);y+=2.4+h;showChips=both}
+  if(showChips&&chips.length&&bottom-1.5-y>=chH-.5){const cy=y+4.4;c.font=`400 2.2px "Racing Sans One",sans-serif`;if('letterSpacing' in c)c.letterSpacing=`${2.2*.06}px`;const gap=4.2,ws=chips.map(t=>c.measureText(t.toUpperCase()).width);if('letterSpacing' in c)c.letterSpacing='0px';const tot=ws.reduce((a,b)=>a+b,0)+gap*(chips.length-1);
+    let x=lx+Math.max(0,(lw-tot)/2);chips.forEach((t,i)=>{if(x+ws[i]>lx+lw+.01)return;greenText(c,t,x,cy,2.2);if(i<chips.length-1){c.fillStyle=SHADOW.cyan;c.beginPath();c.arc(x+ws[i]+gap/2,cy-.75,.35,0,Math.PI*2);c.fill()}x+=ws[i]+gap})}
+}
 export function drawBackPal(c,k,b,prev){
   const[W,H]=dim('back'),sp=num(S.sp,13),P0=sp,P1=W-sp,PW=P1-P0,RC=Math.min(P.back.rightColumn.max,PW*P.back.rightColumn.maxShare),MX=P1-RC;
   c.save();c.scale(k,k);c.translate(b,b);
@@ -202,14 +230,14 @@ export function drawBackPal(c,k,b,prev){
   const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
   if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
   else if(!IMG.panel){
-    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',BP=!GH&&S.backStyle==='blueprint',RB=!GH&&S.backStyle==='raid',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
-      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB&&!BP&&!RB)drawCh();
+    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',BP=!GH&&S.backStyle==='blueprint',RB=!GH&&S.backStyle==='raid',SB=!GH&&S.backStyle==='shadow',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB&&!BP&&!RB&&!SB)drawCh();
     let y=3;const th=13;
     if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
     else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
       c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
     else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
-    y+=th+3;if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(BP)blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(RB)raidBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    y+=th+3;if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(BP)blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(RB)raidBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(SB)shadowBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
     for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
     y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
     const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;
