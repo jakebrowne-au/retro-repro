@@ -25,6 +25,9 @@ this file wins unless Jake says otherwise for that game.
 - **Save usage.** Prefer small local scripts for repeat jobs (re-rendering, batch tweaks, contact sheets) over doing
   them step by step (5 December 2026). See `npm run sheet`.
 
+- **Harmful Park: Admit One is the main box** (6 December 2026). Picnic and Be My Valentine stay as variants. The
+  manual becomes the park guidebook to match (plan in `research/harmful-park.md`).
+
 ## Front
 - **Sharp logos only.** Re-key a logo from the largest scan, and never leave a printed title softened by a fill
   (Little Ralph: “The Adventure” was blurred by the logo-removal fill, 5 December 2026).

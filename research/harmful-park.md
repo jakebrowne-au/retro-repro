@@ -220,3 +220,32 @@ gift-shop item you bought on the day Dr. Tequila took over.
 Keep the map, ticket and poster consistent, as if one park’s print shop made them all.
 
 **Assets needed:** a big clean copy of the heroines (your front scan), boss sprites for the map, the clear logo.
+
+## Manual plan: the park guidebook (Admit One, picked 6 December 2026)
+
+The manual is the guidebook you'd be handed at the gate with the Admit One ticket, made by the same print shop as the
+map, ticket and back. A new manual theme, `park`, built from the Admit One pieces (`src/render/cover/sweets.js`):
+map-cream pages with a faint fold, the red map header strip carrying the page title, ride icons and numbered stop
+discs, round photo spots and “Look out!” stickers cut from screenshots, and the folio as a torn ticket stub with the
+page number. Copy and facts carry over from the Picnic manual (already sourced); only the framing changes.
+
+| Page | Guidebook framing | Content (sources already in `games/harmful-park/sources.md`) |
+|---|---|---|
+| Cover | Admit One front | marquee front art |
+| Before you play | Park safety notice | standard warning text |
+| Contents | Park directory | map-style list with stop numbers |
+| Getting started | At the gate | modes, difficulty tickets, Score Attack, mini-games |
+| Controls | Flight controls | buttons, weapon cycle |
+| Weapons | Food stalls | Potato, Ice, Pie, Jelly as stall signs with their Specials |
+| Items | Lost property | gems, snowmen 50,000, Power Up, Special |
+| Stops 1–6 | One page per attraction | stop disc, photo spot, gags (HG101), “Look out!” boss card |
+| Starlight Dome | Closed for maintenance | Score Attack stage |
+| Arcade | Arcade | Punch Ball, Sky Circuit, Tank Battle with screens |
+| Scoring | Ride rules | ×16 chains, stage-end bonus, extra life every 500,000 |
+| Hints and tips | Staff tips | existing tips |
+| Behind the scenes | Park history | release on Valentine’s Day, 500,000 visitors line, Hilltop patch |
+| Park staff | Park staff | credits |
+| Back | Back cover | ticket stub and fan-made line |
+
+Stops 3–6 need screenshots (in `docs/action-items.md`); until then their pages use the drawn ride icon large, with the
+gag text. The Picnic manual stays as the variant's manual.
