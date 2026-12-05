@@ -68,7 +68,11 @@
           "discLogo": true
         }
       }
-    ]
+    ],
+    "featFs2": 1.85,
+    "discFpubBox": "95.5,50.5,12.5,16.5",
+    "fpubPlate": false,
+    "badge": "Score Attack|in the Starlight Dome"
   },
   "manual": {
     "title": "Harmful Park",
@@ -250,7 +254,7 @@
     "pub": "art/publisher-sky-think-lowres.png",
     "discPub": "art/publisher-sky-think-white.png",
     "fpubL": [
-      "art/publisher-sky-think-lowres.png"
+      "art/publisher-sky-think-outline.png"
     ],
     "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }

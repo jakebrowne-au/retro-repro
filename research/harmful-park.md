@@ -175,6 +175,18 @@ chocolate box**.
 - **Disc:** a **dinner plate**, rim pattern and crumbs, close to the disc he loves.
 - *Why:* safest, and it keeps everything he already likes. *Risk:* the least new.
 
+### Built (5 December 2026)
+Jake picked Concepts 1 and 2, and a polish of the Picnic box. Each concept is its own game folder so the three can be
+compared side by side (`npm run sheet -- harmful-park harmful-park-valentine harmful-park-admit-one`):
+- `games/harmful-park-valentine`: ribbon and gift tag on the front (`cover.frontRibbon`, `ribbonTag`), the chocolate
+  key-card back (`backStyle: "valentine"`), the gold-foil disc (`disc_style: "foil"`).
+- `games/harmful-park-admit-one`: the marquee front (`frontMarquee`, `frontSash`), the park-map back
+  (`backStyle: "park"`), the admission-ticket disc (`disc_style: "ticket"`).
+- Picnic (`games/harmful-park`): Sony mark right of the hole on the disc, the publisher logo outlined instead of on a
+  white plate, a “Score Attack in the Starlight Dome” badge in the feature row, roomier feature text.
+There are screenshots only for stages 1 and 2, so stages 3–6 are drawn as ride icons (`parkIcon` in
+`src/render/cover/sweets.js`) rather than photos.
+
 ### My recommendation
 **Concept 1, “Be My Valentine”.** It does for Harmful Park what the height gap did for Little Ralph: one true fact
 (the Valentine’s Day release) that ties the photograph, the dessert weapons and the chocolate lettering together.
