@@ -15,3 +15,10 @@ items off when they land.
 - [ ] **The bonus illustrations** (clear every enemy in a stage, or open them from the Test Mode: the button code is on
       [TCRF](https://tcrf.net/Harmful_Park)). They are the only other official art and would suit the inside map or a manual.
 - [ ] **600 dpi scans of your front and back covers**, for the largest, colour-true art.
+
+## Gradius Gaiden
+- [x] **Pick an edition:** Original, in English, with the Flight manual (6 December 2026). Four kits in one box kept for later.
+- [ ] **Review the Original edition** (`games/gradius-gaiden-original`): front, back, disc and the 20-page Flight manual.
+- [ ] **600 dpi scans of your copy:** the manual (every page, none online), then front, back, both inlay pages, disc,
+      spine and obi. Say where the neon ship-blueprint page sits in the case.
+- [ ] **Captures:** fighter select, barrier select and Gauge Edit screens, and one shot of each of the nine stages.

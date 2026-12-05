@@ -50,7 +50,8 @@ this file wins unless Jake says otherwise for that game.
 - He loved the Harmful Park gingham back and the Little Ralph light, Japanese-style back with its townscape.
 
 - **“Original” editions keep the front and disc faithful, but a weak original back is redesigned** in the front's
-  look rather than copied (Linda³ Again, 6 December 2026).
+  look rather than copied (Linda³ Again, 6 December 2026). A strong original back, busy with game content, is kept and
+  only localised (Gradius Gaiden, 6 December 2026: Jake picked the Original edition from the brief that kept it).
 
 ## Spine
 - **Standard PAL spine lettering, always.** No themed spine fonts (Dragon Quest IV, 4 December 2026).
