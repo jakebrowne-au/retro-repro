@@ -1,0 +1,72 @@
+{
+  "platform": "ps1",
+  "games": {
+    "SCPS-10039": {
+      "title": "Linda Cube Again",
+      "state": "started",
+      "slug": "linda-cube-again",
+      "translation": "https://github.com/Eight-Mansions/linda-cubed-again"
+    },
+    "SLPM-86009": {
+      "title": "Sexy Parodius",
+      "state": "started",
+      "slug": "sexy-parodius"
+    },
+    "SLPM-86042": {
+      "title": "Gradius Gaiden",
+      "state": "started",
+      "slug": "gradius-gaiden"
+    },
+    "SLPM-86916": {
+      "title": "Dragon Quest IV: Michibikareshi Mono Tachi",
+      "state": "started",
+      "slug": "dragon-warrior-iv",
+      "translation": "English fan translation by RadMageIRL"
+    },
+    "SLPM-87048": {
+      "title": "Night Raid",
+      "state": "started",
+      "slug": "night-raid"
+    },
+    "SLPS-00491": {
+      "title": "Genei Tougi: Shadow Struggle",
+      "state": "started",
+      "slug": "genei-tougi"
+    },
+    "SLPS-00498": {
+      "title": "Harmful Park",
+      "state": "started",
+      "slug": "harmful-park"
+    },
+    "SLPS-00728": {
+      "title": "Raiden DX",
+      "state": "started",
+      "slug": "raiden-dx"
+    },
+    "SLPS-00899": {
+      "title": "Panzer Bandit",
+      "state": "started",
+      "slug": "panzer-bandit"
+    },
+    "SLPS-01449": {
+      "title": "Silhouette Mirage",
+      "state": "started",
+      "slug": "silhouette-mirage"
+    },
+    "SLPS-01853": {
+      "title": "The Adventure of Little Ralph [The Adventure of Little Ralph]",
+      "state": "started",
+      "slug": "little-ralph"
+    },
+    "SLPS-03354": {
+      "title": "Zanac X Zanac",
+      "state": "started",
+      "slug": "zanac-x-zanac"
+    },
+    "SCPS-10130": {
+      "title": "Tiny Bullets",
+      "flag": true,
+      "note": "On the December 2026 asset survey: only weak art online"
+    }
+  }
+}
