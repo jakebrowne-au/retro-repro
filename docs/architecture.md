@@ -137,6 +137,24 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
 
+## Shadow theme (Genei Tougi)
+`manual.theme: "shadow"` (`src/render/manual/shadow.js`) follows Genei Tougi's own look: pale cool pages flecked like
+the disc, a title band of the deep blue sky from the Japanese inlay (`manual.pages["theme:sky"]`, made by
+`npm run prep:genei-tougi`) with the page title lettered as the front sets its title (white, outlined in blue over a
+purple shadow, in Racing Sans One from `fonts/themes.css`) over a green subtitle (`sub`) like SHADOW STRUGGLE, the
+Shadow Skill gauge down the outer edge (filling as the book goes on, flashing on the last page), pictures in the game's
+blue menu windows, and the folio as the fight screen's round timer with a life bar that runs down. Extras per page:
+- `scene: "gauge"` (the Shadow Skill gauge filling, flashing and set off, from `gaugeNote`, `gaugeSteps` and `gaugeH`)
+  or `scene: "hud"` (life bars, names, timer and gauges labelled, from `hudNames` and `hudNotes`).
+- `icons`: `punch`, `kick`, `skill`, `shadow`, `guard`, `gauge`, `cr`, `num:<n>` or `img:<key>` (a picture, such as a
+  fighter's face, in a white frame). `<id>:p1` to `p3` with `printCaps`, and `footPrints`, as in the other themes.
+- The back page takes `line` and `back:art` (the title logo) over `theme:lineup` (the sky with the silhouettes).
+
+`cover.backStyle: "shadow"` on the PS1 PAL back (on `images.bg`, the sky) sets, with `cover.portraitStrip`, the first
+shot as a strip of portraits across the panel, then the tagline in the title lettering, three screenshots in menu
+windows with `shotCaps`, the blurb in a menu window, the Shadow Skill diagram (`cover.gaugeSteps`, `cover.gaugeNote`)
+when there is room and a row of `cover.callouts` in green.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
