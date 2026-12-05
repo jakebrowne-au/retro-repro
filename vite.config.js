@@ -20,6 +20,7 @@ export default defineConfig(({ mode }) => {
           gallery: resolve(import.meta.dirname, 'src/ui/gallery/index.html'),
           pipeline: resolve(import.meta.dirname, 'src/ui/pipeline/index.html'),
           assets: resolve(import.meta.dirname, 'src/ui/assets/index.html'),
+          book: resolve(import.meta.dirname, 'src/ui/book/index.html'),
           headlessCover: resolve(import.meta.dirname, 'src/headless/cover.html'),
           headlessManual: resolve(import.meta.dirname, 'src/headless/manual.html'),
         },
