@@ -4,7 +4,7 @@ Status: review
 Platform: ps1-pal · SLPS 02826
 Direction: Disc only: the Sumaru TV Special Preview Disc of the Original, in English edition (parent: persona-2-eternal-punishment).
 Brief: research/persona.md
-PRs: 56 (build)
+PR: 55 (brief and build, open)
 Next: Jake reviews the disc with the rest of Eternal Punishment.
 
 ## Waiting on Jake
