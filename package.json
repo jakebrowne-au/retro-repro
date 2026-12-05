@@ -9,6 +9,7 @@
     "build": "vite build",
     "build:game": "node scripts/build-game.js",
     "sheet": "node scripts/sheet.mjs",
+    "status": "node scripts/status.mjs",
     "build:all": "node scripts/build-game.js --all",
     "audit": "node scripts/audit.js",
     "lint:copy": "node scripts/lint-copy.js",

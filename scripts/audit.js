@@ -12,6 +12,11 @@
 //   - every gameplay page of the manual sourced in games/<slug>/sources.md (or marked ASSUMED)
 //   - the platform spec has no TODO measurements left
 // Exit code 1 when anything fails. Warnings don't fail the audit.
+//
+// Accepted findings: a failure the owner has ruled on prints as "ok*" (accepted) and doesn't fail the audit.
+//   - cover.frontRepro: false accepts the front's missing fan-made marking (he marks pieces with stickers; DECISIONS.md).
+//   - settings "audit": { "accept": [{ "piece": "front", "check": "fan-made marking", "why": "…" }] } accepts others;
+//     piece and check must match the finding exactly, and "why" says which ruling it rests on.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -150,11 +155,19 @@ if (manual) {
   if (!fan) add('error', 'manual', 'fan-made marking', 'neither the manual cover nor its back page is marked as a fan-made reproduction');
 }
 
+const accepts = [...(doc.audit?.accept || [])];
+if (doc.cover?.frontRepro === false) accepts.push({ piece: 'front', check: 'fan-made marking', why: 'cover.frontRepro is off: the owner marks pieces with stickers (DECISIONS.md)' });
+for (const f of findings) {
+  const a = f.level === 'error' && accepts.find(a => a.piece === f.piece && a.check === f.check);
+  if (a) { f.level = 'accepted'; f.why = a.why || ''; }
+}
+const accepted = findings.filter(f => f.level === 'accepted');
 const errors = findings.filter(f => f.level === 'error'), warnings = findings.filter(f => f.level === 'warning');
-if (asJson) console.log(JSON.stringify({ slug, platform, errors: errors.length, warnings: warnings.length, findings }, null, 2));
+if (asJson) console.log(JSON.stringify({ slug, platform, errors: errors.length, warnings: warnings.length, accepted: accepted.length, findings }, null, 2));
 else {
   console.log(`Packaging audit: ${slug} (${platform})\n`);
   for (const f of [...errors, ...warnings]) console.log(`${f.level === 'error' ? 'FAIL' : 'warn'}  ${f.piece.padEnd(7)} ${f.check.padEnd(17)} ${f.message}`);
-  console.log(`\n${errors.length} failed, ${warnings.length} warning${warnings.length === 1 ? '' : 's'}.`);
+  for (const f of accepted) console.log(`ok*   ${f.piece.padEnd(7)} ${f.check.padEnd(17)} ${f.message} (accepted: ${f.why})`);
+  console.log(`\n${errors.length} failed, ${warnings.length} warning${warnings.length === 1 ? '' : 's'}${accepted.length ? `, ${accepted.length} accepted` : ''}.`);
 }
 process.exit(errors.length ? 1 : 0);
