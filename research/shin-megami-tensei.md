@@ -209,8 +209,13 @@ Serials and dates from the catalogue (psxdatacenter and LaunchBox). Nothing fetc
 - Manuals: the chosen concept carries across. Devil Analyze in particular becomes one database in three volumes,
   each adding the demons new to that game, with the moon folio in all three.
 
-II and if… each get a short dossier and their own Original back check once I is picked; II and if… story details
-above are to verify before any copy is written.
+**Built (6 December 2026):** II and if… follow I's Original, in English treatment. Each keeps its own Japanese
+cover, back and disc, with the English title in the same red Shippori Mincho lettering over its kanji, and the back's
+copy translated in place (headlines “At twilight, God falls.” and “The peace of school, shattered.”). Their manuals are
+Devil Analyze vol. 2 and vol. 3: the same 24-page book and moon folio, with each game's demons (from the ore-game.com
+SMT II and if… demon search tools), story, and for if…, which has no alignment, a Guardians page and cards without the
+alignment bar. Built by `scripts/prep/shin-megami-tensei/2-series.mjs`, `manual-vol2.mjs` and `manual-vol3.mjs`. The
+if… scans print SLPM 87153, which the box uses until Jake's copy confirms it.
 
 ## Missing scans and assets
 

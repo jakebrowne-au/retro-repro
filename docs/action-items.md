@@ -33,3 +33,14 @@ items off when they land.
 - [ ] **Check in the game:** controls, the hero’s six statistics, the moon phases and the Jakyou Manor (marked ASSUMED).
 - [ ] **English-patch captures** (v1.1): title, the email and program scene, a negotiation, the demon list, a fusion,
       a dungeon, the map, a moon-phase readout, and the staff roll.
+
+## Shin Megami Tensei II and if…
+- [ ] **Review both** (`games/shin-megami-tensei-ii`, `games/shin-megami-tensei-if`): front, back, disc and the
+      24-page Devil Analyze vol. 2 and vol. 3.
+- [ ] **if… serial:** the scans print SLPM 87153 (the 50th Anniversary Pack in the catalogue); the standard release is
+      SLPM 87154. Which is your copy?
+- [ ] **Kaneko demon art**, saved as `games/<slug>/art/manual/kaneko/<name>.png`. II: satan, metatron, amaterasu,
+      freyja, lakshmi, garuda, arda, vairocana, thor, barong, genbu, byakko, unicorn. if…: michael, gabriel, uriel,
+      amaterasu, tsukuyomi, houou, norn, parvati, kalki, barong, pabilsag, apis, phoenix.
+- [ ] **600 dpi scans** of front, back and disc for both (the discs are rebuilt from 1,200 px scans and print soft).
+- [ ] **Check in the game:** controls, statistics, the moon, the Jakyou Manor; for if…, guardians (marked ASSUMED).
