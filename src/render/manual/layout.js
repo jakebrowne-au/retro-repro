@@ -243,6 +243,9 @@ export function drawBlocks(c, blocks, head) {
 
 // ---------- the "localised" theme: the original manual's pages, set in English ----------
 function scanPage(c, pg, W, H, k, prev, idx) {
+  // pal: true on a cover draws the platform's standard manual cover first (images.manual.cover over the black PAL panel
+  // with the console wordmark), with the page's blocks on top (Jake, 6 December 2026: manual covers keep the PAL panel)
+  if (pg.type === 'cover' && pg.pal && coverPage) { coverPage(c, pg, W, H, k, prev); return drawBlocks(c, pg.blocks, headLocalised); }
   const im = PIMG[`${pg.id}:bg`];
   if (im) {
     // The scan at its own 300 dpi, held against the spine (so pictures that run across a spread meet at the fold) and

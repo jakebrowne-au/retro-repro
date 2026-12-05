@@ -158,6 +158,9 @@ piece has a plus side and a minus side.
 
 ### Recommendation
 
+**Picked (6 December 2026):** Jake chose Original, with The Thermo manual. Built as `games/night-raid-original`
+(`scripts/prep/night-raid/3-original.mjs`, `manual-thermo.mjs`).
+
 Build **Original** first: it needs no new art (front cut, clear logo, disc rebuild, Takumi mark and inlay all exist),
 and it is the pattern Jake set with Linda³ Again and Gradius Gaiden. Near Zero is the creative alternative; Raid stays
 as a variant either way.
