@@ -341,7 +341,10 @@
       "listTitle": "Shin Megami Tensei II (PS1 remake)",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "flag": true,
+      "state": "started",
+      "slug": "shin-megami-tensei-ii"
     },
     "SLPM-87040": {
       "title": "Shin Megami Tensei: Devil Children: Black Book/Red Book",
@@ -379,7 +382,10 @@
       "listTitle": "Shin Megami Tensei if... (PS1 remake)",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "flag": true,
+      "state": "started",
+      "slug": "shin-megami-tensei-if"
     },
     "SLPM-87228": {
       "title": "Gekioh: Shooting King",
@@ -1379,7 +1385,10 @@
       "listTitle": "Shin Megami Tensei (PS1 remake)",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "flag": true,
+      "state": "started",
+      "slug": "shin-megami-tensei"
     },
     "SLPS-03177": {
       "title": "Tear Ring Saga",
