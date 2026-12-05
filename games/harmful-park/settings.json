@@ -244,7 +244,7 @@
         "residents:0": "art/bestiary/seahorse.png",
         "residents:1": "art/bestiary/oldman.png",
         "behind": "art/psxdc/ss1-4x.png",
-        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png",
         "cover:pub": "art/publisher-sky-think-lowres.png"
       }
     },
@@ -256,6 +256,6 @@
     "fpubL": [
       "art/publisher-sky-think-outline.png"
     ],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png"
   }
 }
