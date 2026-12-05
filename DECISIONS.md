@@ -23,7 +23,9 @@ this file wins unless Jake says otherwise for that game.
   (Little Ralph: “The Adventure” was blurred by the logo-removal fill, 5 December 2026).
 - **Use the largest art available**, colour-matched to the owner's own scan (Little Ralph, 2818 px front).
 - **Sony Computer Entertainment mark: white lettering** on dark art (`scripts/white-text-logo.mjs`), never blue
-  (Little Ralph, 5 December 2026).
+  (Little Ralph, 5 December 2026). **No blue lettering on light art either:** use white lettering with a dark
+  outline (`sony-computer-entertainment-white-text-dark-outline.png`, made with `scripts/outline-logo.mjs … 0 '#3a2410'`)
+  (Harmful Park Admit One, 5 December 2026).
 - **No white plates behind logos.** Outline them instead (4 December 2026).
 - **Keep added text off the painting.** He turned down the pencil “RALPH – 18 / RALPH – NOW” height chart on the front
   (“it looks nicer” without), so no hand-written labels over cover art. Small graphic touches are fine on the back
