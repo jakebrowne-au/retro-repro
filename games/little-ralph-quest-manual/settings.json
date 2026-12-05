@@ -4,7 +4,8 @@
   "game": {
     "title": "The Adventure of Little Ralph",
     "serial": "SLPS 01853",
-    "edition": "Quest manual (first draft)"
+    "edition": "Quest manual (first draft)",
+    "parent": "little-ralph"
   },
   "manual": {
     "title": "The Adventure of Little Ralph",
