@@ -106,6 +106,22 @@ await runIn(A, { a: 'page-22.png', b: 'page-23.png' }, async ({ a, b }, H) => {
     }
     for (let y = 0; y < Hh; y++) for (let X = 0; X < W; X++) { const j = (Math.min(h - 1, (y / q) | 0) * w + Math.min(w - 1, (X / q) | 0)) * 3, i = (y * W + X) * 4;
       d[i] -= corr[j]; d[i + 1] -= corr[j + 1]; d[i + 2] -= corr[j + 2]; }
+    // The edges: a pale band of light along each side, 40–200 px in, and the dark shadow of the paper's edge outside it.
+    // Each column near an edge is shifted, per channel, to the ground of the columns further in (art masked out); the
+    // outermost columns repeat the first clean one.
+    { const band = 260, ref = [band, band + 300], ground = (X0, X1) => { let r = 0, g = 0, b = 0, n = 0;
+        for (let X = X0; X < X1; X++) for (let y = 40; y < Hh - 40; y += 2) { const i = (y * W + X) * 4; if (d[i + 2] - d[i] < 45 || d[i] > 110) continue; r += d[i]; g += d[i + 1]; b += d[i + 2]; n++; }
+        return [r / n, g / n, b / n]; };
+      for (const side of [1, -1]) {
+        const col = k => side > 0 ? W - 1 - k : k, R = ground(...(side > 0 ? [W - ref[1], W - ref[0]] : ref));
+        let edge = 0; for (let k = 0; k < 40; k++) { const g0 = ground(col(k), col(k) + 1); if (g0[2] > R[2] * .85) { edge = k; break; } }
+        for (let k = band; k >= 0; k--) {
+          const X = col(k), src = k < edge ? col(edge) : X, G = ground(src, src + 1), t = Math.min(1, (band - k) / 40);
+          for (let y = 0; y < Hh; y++) { const i = (y * W + X) * 4, j = (y * W + src) * 4;
+            for (let c2 = 0; c2 < 3; c2++) d[i + c2] = d[j + c2] - (G[c2] - R[c2]) * t; }
+        }
+      }
+      x.putImageData(img, 0, 0); }
     // The stray white line at the foot (a crease in the scan).
     { const x0 = 330, y0 = 1330, cw = 80, ch = Hh - y0, sub = x.getImageData(x0, y0, cw, ch); x.putImageData(img, 0, 0);
       const sub2 = x.getImageData(x0, y0, cw, ch), dd = sub2.data, mk = new Uint8Array(cw * ch);
