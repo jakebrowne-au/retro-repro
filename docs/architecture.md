@@ -48,6 +48,17 @@ page, all original artwork from generic shapes:
   (`"5,000|each Special left;100|each gem"`) for the scoreboard scene; `cycle` (`"Potato|Ice|Pie|Jelly"`) on a
   controls page. Their words are copy like any other: source them in `sources.md`.
 
+`"storybook"` (`src/render/manual/storybook.js`, shapes in `src/render/ornament.js`) gives parchment pages in a gold
+double frame, Cinzel titles between two small props, EB Garamond text with an illuminated drop cap, diamond folios, a
+hand-drawn island map for the contents, a scroll for credits and an "Adventure log" for notes pages. Extras per page:
+- `scene`: `castle`, `road`, `treasure`, `casino` or `night`, fitted to the room left like the picnic scenes.
+- `props` (`"map|scroll"`): the two header props (sword, shield, crown, potion, chest, castle, wagon, scroll, medal,
+  cards, quill, map, moon). `numerals: true` on an entries page sets roman-numeral medallions.
+
+The matching cover look is opt-in too: `backBg: "parchment"` with `backStyle: "tome"` gives a framed parchment back
+with three gold screenshot frames and the `menu` items as a row of numbered medallions. Dragon Quest IV uses it, with a front built by `npm run prep:dragon-warrior-iv` after the 2001 Japanese cover
+(the title logo over Toriyama's framed illustration on a silver ground).
+
 ## Logo files
 Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
 `assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
