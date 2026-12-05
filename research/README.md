@@ -38,6 +38,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Zanac × Zanac](zanac-x-zanac.md) | “×: two eras crossed” | The × is literal | 1986 and 2001 crossed | Timeline | Anniversary pressing |
 | [Panzer Bandit](panzer-bandit.md) | “Two planes” | Depth, in layers | Cut-paper diorama | Stage cross-section | Stacked paper rings |
 | [Dragon Quest IV](dragon-warrior-iv.md) | “The Book of Chapters” | Chapters and a mini medal | Toriyama with ribbon bookmarks | Chapter index | Mini medal |
+| [Persona (set of three)](persona.md) | “Upright and reversed” | The other self | Tarot card, upright | The same card reversed: the shadow | Card back |
 
 ## The biggest gaps in the art
 

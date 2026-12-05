@@ -3,6 +3,20 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
+- [ ] **Pick an edition and a manual** from `research/persona.md`: Original, in English (recommended) or “Upright and
+      reversed”; manual The Velvet Room register (recommended), Sumaru press or Be your true mind.
+- [ ] **Names:** Japanese names as in the fan patches (default), or the 1996 US *Revelations: Persona* names (Mark and
+      so on) for the first game?
+- [ ] **600 dpi scans of your copies:** front, back, disc, spine and obi of SLPS 00500, SLPS 02100 and SLPS 02825–6.
+      The *Innocent Sin* front matters most: only a 640 px copy exists online.
+- [ ] **Eternal Punishment disc 2** (*Sumaru TV Special Preview Disc*): a scan, and whether the box should carry it.
+- [ ] **The three manuals**, every page (none online), for a translated original or to borrow layouts from.
+- [ ] **Kaneko Persona art** for the manual plates (artbook scans or in-game captures), once a manual is picked.
+- [ ] **Captures:** title screen, a contact (demon talk), the Velvet Room, a fusion, a dungeon and the staff roll, from the
+      Redeted patch (Persona), Gemini’s patch (Innocent Sin) and the US disc (Eternal Punishment).
+- [ ] **Crediting the patch teams** (Redeted; Gemini) on the back and in the manual: happy to name them?
+
 ## Harmful Park
 - [ ] **Pick the box:** Picnic (`games/harmful-park`), Admit One (`games/harmful-park-admit-one`) or Be My Valentine
       (`games/harmful-park-valentine`). Compare with `npm run sheet -- harmful-park harmful-park-admit-one harmful-park-valentine`.

@@ -543,7 +543,8 @@
       "listTitle": "Megami Ibunroku Persona",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "flag": true
     },
     "SLPS-00548": {
       "title": "DonPachi",
@@ -1146,6 +1147,10 @@
         "Fighting Games"
       ]
     },
+    "SLPS-02100": {
+      "title": "Persona 2: Innocent Sin",
+      "flag": true
+    },
     "SLPS-02107": {
       "title": "Germs",
       "intake": "ps1-discovery",
@@ -1298,6 +1303,10 @@
       "tags": [
         "Tactical RPGs and Strategy"
       ]
+    },
+    "SLPS-02825": {
+      "title": "Persona 2: Eternal Punishment",
+      "flag": true
     },
     "SLPS-02850": {
       "title": "Twilight Syndrome: Saikai",
