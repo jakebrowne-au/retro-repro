@@ -22,3 +22,11 @@ items off when they land.
 - [ ] **600 dpi scans of your copy:** the manual (every page, none online), then front, back, both inlay pages, disc,
       spine and obi. Say where the neon ship-blueprint page sits in the case.
 - [ ] **Captures:** fighter select, barrier select and Gauge Edit screens, and one shot of each of the nine stages.
+
+## Shin Megami Tensei
+- [ ] **Pick an edition and a manual** from `research/shin-megami-tensei.md`: Original, in English (recommended) or One
+      new message; Devil Analyze (recommended), Three roads or Steven’s report.
+- [ ] **600 dpi scans of your copy:** the manual (every page, none online), then front, back, disc, spine and obi.
+- [ ] **Kaneko demon art:** scans from your *Kazuma Kaneko Works* artbooks, for the manual.
+- [ ] **English-patch captures** (v1.1): title, the email and program scene, a negotiation, the demon list, a fusion,
+      a dungeon, the map, a moon-phase readout, and the staff roll.
