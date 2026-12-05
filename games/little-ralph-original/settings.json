@@ -1,0 +1,3963 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "game": {
+    "title": "The Adventure of Little Ralph",
+    "serial": "SLPS 01853",
+    "edition": "Original manual, in English"
+  },
+  "manual": {
+    "title": "The Adventure of Little Ralph",
+    "serial": "SLPS 01853",
+    "theme": "localised",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "accent": "#d4402a",
+    "accent2": "#1f3d78",
+    "pages": [
+      {
+        "id": "p00",
+        "type": "cover",
+        "title": "Cover",
+        "blocks": []
+      },
+      {
+        "id": "p01",
+        "type": "layout",
+        "title": "Introduction",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 13.31,
+            "y": 12.88,
+            "w": 91.98,
+            "h": 5.85,
+            "text": "INTRODUCTION",
+            "s": 3.3,
+            "c": "#ffffff",
+            "wt": 800,
+            "a": "center",
+            "ls": 0.9
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                18.47,
+                21.83
+              ],
+              [
+                101.52,
+                21.83
+              ]
+            ],
+            "c": "rgba(255,255,255,.35)",
+            "lw": 0.2
+          },
+          {
+            "t": "text",
+            "x": 14.52,
+            "y": 24.92,
+            "w": 89.41,
+            "h": 23.38,
+            "text": "Thank you for buying **The Adventure of Little Ralph** for the PlayStation.\n\nBefore you play, please read this manual so that you can enjoy the game to the full, and keep it somewhere safe.",
+            "s": 2.6,
+            "c": "#ffffff",
+            "lh": 1.6,
+            "wt": 500,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "pill",
+            "x": 4.2,
+            "y": 109.56,
+            "w": 15.13,
+            "h": 4.47,
+            "r": 0.8,
+            "text": "1 Player",
+            "fill": "rgba(255,255,255,.92)",
+            "c": "#3a3f7a",
+            "s": 2.1
+          },
+          {
+            "t": "pill",
+            "x": 20.36,
+            "y": 109.56,
+            "w": 22.01,
+            "h": 4.47,
+            "r": 0.8,
+            "text": "Memory Card · 1 block",
+            "fill": "rgba(255,255,255,.92)",
+            "c": "#3a3f7a",
+            "s": 2.1
+          },
+          {
+            "t": "pill",
+            "x": 43.4,
+            "y": 109.56,
+            "w": 25.79,
+            "h": 4.47,
+            "r": 0.8,
+            "text": "Analog Controller · vibration",
+            "fill": "rgba(255,255,255,.92)",
+            "c": "#3a3f7a",
+            "s": 2.1
+          },
+          {
+            "t": "text",
+            "x": 4.2,
+            "y": 114.72,
+            "w": 40,
+            "text": "SLPS 01853",
+            "s": 1.9,
+            "c": "#ffffff",
+            "wt": 700
+          }
+        ]
+      },
+      {
+        "id": "p02",
+        "type": "layout",
+        "title": "Contents",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 26.59,
+            "w": 40,
+            "text": "Introduction",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 26.59,
+            "w": 5.16,
+            "text": "1",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 31.9,
+            "w": 40,
+            "text": "The adventure begins",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 31.9,
+            "w": 5.16,
+            "text": "3",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 37.21,
+            "w": 40,
+            "text": "The world",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 37.21,
+            "w": 5.16,
+            "text": "4",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 42.51,
+            "w": 40,
+            "text": "The characters",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 42.51,
+            "w": 5.16,
+            "text": "5",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 47.82,
+            "w": 40,
+            "text": "Starting the game",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 47.82,
+            "w": 5.16,
+            "text": "7",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 53.129999999999995,
+            "w": 40,
+            "text": "The screen",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 53.129999999999995,
+            "w": 5.16,
+            "text": "8",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 58.43,
+            "w": 40,
+            "text": "The Data Note",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 58.43,
+            "w": 5.16,
+            "text": "9",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 63.74,
+            "w": 40,
+            "text": "Options",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 63.74,
+            "w": 5.16,
+            "text": "10",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 69.05000000000001,
+            "w": 40,
+            "text": "Controls",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 69.05000000000001,
+            "w": 5.16,
+            "text": "11",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 74.35000000000001,
+            "w": 40,
+            "text": "Versus mode",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 74.35000000000001,
+            "w": 5.16,
+            "text": "13",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 79.66000000000001,
+            "w": 40,
+            "text": "Items",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 79.66000000000001,
+            "w": 5.16,
+            "text": "15",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 84.97,
+            "w": 40,
+            "text": "Hints for each stage",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 84.97,
+            "w": 5.16,
+            "text": "17",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 90.27000000000001,
+            "w": 40,
+            "text": "One-point techniques",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 90.27000000000001,
+            "w": 5.16,
+            "text": "19",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 49.83,
+            "y": 95.58000000000001,
+            "w": 40,
+            "text": "Customer support",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700
+          },
+          {
+            "t": "text",
+            "x": 95.39,
+            "y": 95.58000000000001,
+            "w": 5.16,
+            "text": "21",
+            "s": 2.55,
+            "c": "#ffffff",
+            "wt": 700,
+            "a": "right"
+          }
+        ]
+      },
+      {
+        "id": "p03",
+        "type": "layout",
+        "title": "The adventure begins",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -3,
+            "y": -3,
+            "w": 125,
+            "h": 106,
+            "grad": {
+              "stops": [
+                [
+                  0,
+                  "rgba(232,220,206,.86)"
+                ],
+                [
+                  0.8,
+                  "rgba(232,220,206,.74)"
+                ],
+                [
+                  1,
+                  "rgba(232,220,206,0)"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 4.28,
+            "w": 46.78,
+            "h": 6.19,
+            "text": "● The adventure begins ●",
+            "s": 4.3,
+            "c": "#d4402a",
+            "wt": 800,
+            "halo": [
+              "#fff",
+              0.8
+            ]
+          },
+          {
+            "t": "text",
+            "x": 5.58,
+            "y": 12.2,
+            "w": 109.92,
+            "h": 90.78,
+            "text": "For as long as anyone could remember, the world had known peace. Then, without warning, the demons – the dwellers of the dark – began their invasion. People fought back with all their strength, but little by little they were driven back.\n\nIn time, they began to put their hopes in the legendary holy sword.\n\nThe sword, it was said, had a will of its own, and would appear whenever the world was in danger. And in those days there was one boy who fought the demons.\n\nHis name was Ralph.\n\nOrphaned when he was small, he lived with Leticia, who had lost her parents too, the two of them looking after each other in Casua, a town in the mountains.\n\nAs the demons attacked and the townspeople prayed for the holy sword to appear, he fought on alone to protect the town he grew up in, and Leticia.\n\nThen, one night of rolling thunder, Valgo, a general of the demons, appeared in Casua. He had heard the stories about Ralph, and had come to settle things himself.",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 700,
+            "bwt": 800,
+            "halo": [
+              "rgba(255,255,255,.85)",
+              0.55
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p04",
+        "type": "layout",
+        "title": "The world",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 4.78,
+            "y": 4.28,
+            "w": 39.89,
+            "h": 6.19,
+            "text": "● The world ●",
+            "s": 4.3,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 4.78,
+            "y": 11.51,
+            "w": 110.72,
+            "h": 30.26,
+            "text": "The world of the adventure is divided into two.\n\nOne is the ordinary world, where Ralph and his friends live, and which the demons are trying to conquer. Here stands Casua, where the adventure begins, with a vast desert beyond it.\n\nThe other is a lost continent. Long ago a civilisation that had mastered magic and science flourished there, but it perished, leaving only a few ruins behind. The barrier raised in those days still stands, and no ordinary person can come or go. The demons have made this land their stronghold.",
+            "s": 2.4,
+            "c": "#2b2522",
+            "lh": 1.36,
+            "wt": 500,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p05",
+        "type": "layout",
+        "title": "The characters",
+        "blocks": [
+          {
+            "t": "head",
+            "x": 6.95,
+            "y": 7.38,
+            "text": "The Characters",
+            "s": 7,
+            "w": 62
+          },
+          {
+            "t": "text",
+            "x": 34.12,
+            "y": 16.32,
+            "w": 46.25,
+            "h": 2.75,
+            "text": "Ralph",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 34.12,
+            "y": 19.42,
+            "w": 42.3,
+            "h": 29.23,
+            "text": "He is really 18, but Valgo’s magic has turned him into a boy of about 8. An orphan, he grew up with Leticia, another orphan. Foul-mouthed and contrary – but maybe kind underneath? In the game he fights as a boy, but meeting an enemy with strong magic returns him to his true form for a while.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 35.32,
+            "y": 49.01,
+            "w": 20.12,
+            "h": 2.75,
+            "text": "Leticia",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 35.32,
+            "y": 52.1,
+            "w": 20.12,
+            "h": 38.86,
+            "text": "Seventeen. She lost her parents when she was small. She was born able to use magic, though even she does not know why. Some people fear that power, so she keeps it hidden. In the opening, Valgo carries her off.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 59.22,
+            "y": 102.68,
+            "w": 16.85,
+            "h": 2.75,
+            "text": "Feirio",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 54.75,
+            "y": 106.12,
+            "w": 60.75,
+            "h": 8.6,
+            "text": "A creature of a mysterious kind. It has followed Ralph ever since he found it when he was little, and in the game it backs up his attacks with covering fire.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p06",
+        "type": "layout",
+        "title": "The characters",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 3.25,
+            "w": 27.51,
+            "h": 2.75,
+            "text": "Obarle",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 6.35,
+            "w": 27.17,
+            "h": 17.54,
+            "text": "Keeper of the Casua Waterworks. Knows more than anyone in town, and loves machines. A bit of a meanie, but a little lonely.",
+            "s": 2.1,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 60.31,
+            "y": 3.25,
+            "w": 18.74,
+            "h": 2.75,
+            "text": "Wiki",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 60.31,
+            "y": 6.35,
+            "w": 17.02,
+            "h": 24.41,
+            "text": "Thought to be 3,000 years old, and calls himself the prince of the demons. Grown up on the outside, a child inside – he has no idea what the other demons are really up to.",
+            "s": 2.1,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.2,
+            "y": 75.67,
+            "w": 17.54,
+            "h": 2.75,
+            "text": "Travant",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.2,
+            "y": 78.77,
+            "w": 17.54,
+            "h": 17.71,
+            "text": "Born of a sudden mutation in a reptile. His strength is said to outdo even Valgo’s.",
+            "s": 2.1,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 97.11,
+            "y": 73.95,
+            "w": 18.39,
+            "h": 2.75,
+            "text": "Valgo",
+            "s": 2.7,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 97.11,
+            "y": 77.05,
+            "w": 18.39,
+            "h": 38.45,
+            "text": "Number one in the world of the demons, leading the invasion of the human world. He is also hunting for the Lost Clan, descendants of the ancient civilisation – nobody knows why. His look is the result of pursuing the ultimate art of killing and the perfect body.",
+            "s": 2.1,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 500,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p07",
+        "type": "layout",
+        "title": "Starting the game",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                15.81
+              ],
+              [
+                111.32,
+                15.81
+              ]
+            ],
+            "c": "#5bb0e0",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 5.92,
+            "y": 6.35,
+            "text": "Starting the Game",
+            "s": 6.6,
+            "w": 52
+          },
+          {
+            "t": "text",
+            "x": 47.87,
+            "y": 16.67,
+            "w": 64.65,
+            "h": 31.64,
+            "text": "Put the **Little Ralph** disc in your PlayStation and switch the power on. After the company logo, the opening demo begins. Press the START button now and the screen on the left appears.\n\nThe menu has three choices at first, but more appear as you get further into the game. The first time you play, choose GAME START to begin.",
+            "s": 2.3,
+            "c": "#2b2522",
+            "lh": 1.38,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 4.72,
+            "y": 57.09,
+            "w": 31.29,
+            "h": 4.64,
+            "text": "Title menu",
+            "s": 2.9,
+            "c": "#e8562e",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 65.52,
+            "w": 29.23,
+            "h": 3.09,
+            "text": "GAME START",
+            "s": 2.45,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 33.09,
+            "y": 65.52,
+            "w": 79.43,
+            "h": 3.09,
+            "text": "Plays the game from the beginning.",
+            "s": 2.4,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 73.26,
+            "w": 29.23,
+            "h": 3.09,
+            "text": "DATA NOTE",
+            "s": 2.45,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 33.09,
+            "y": 73.26,
+            "w": 79.43,
+            "h": 3.09,
+            "text": "Looks back over the records of your play so far.",
+            "s": 2.4,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 80.66,
+            "w": 29.23,
+            "h": 3.09,
+            "text": "OPTION",
+            "s": 2.45,
+            "c": "#d4402a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 33.09,
+            "y": 80.66,
+            "w": 79.43,
+            "h": 3.09,
+            "text": "Changes the game’s settings.",
+            "s": 2.4,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 500,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p08",
+        "type": "layout",
+        "title": "The screen",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                7.7,
+                15.81
+              ],
+              [
+                117.74,
+                15.81
+              ]
+            ],
+            "c": "#5bb0e0",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 9.59,
+            "y": 6.69,
+            "text": "The Screen",
+            "s": 6.6
+          },
+          {
+            "t": "box",
+            "x": 7.87,
+            "y": 17.87,
+            "w": 64.3,
+            "h": 3.78,
+            "r": 1.89,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 7.7,
+            "y": 17.7,
+            "w": 64.65,
+            "h": 4.13,
+            "text": "Hearts collected / hearts needed for a 1UP",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 7.01,
+            "y": 24.75,
+            "w": 26.48,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 6.84,
+            "y": 24.58,
+            "w": 26.82,
+            "h": 4.64,
+            "text": "Ralph’s lives left",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 81.63,
+            "y": 24.75,
+            "w": 32.67,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 81.46,
+            "y": 24.58,
+            "w": 33.01,
+            "h": 4.64,
+            "text": "Current score",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 65.3,
+            "y": 33.87,
+            "w": 27.51,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 65.13,
+            "y": 33.7,
+            "w": 27.85,
+            "h": 4.47,
+            "text": "Stage – area",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 5.98,
+            "y": 39.03,
+            "w": 16.33,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 5.81,
+            "y": 38.86,
+            "w": 16.68,
+            "h": 4.64,
+            "text": "High score",
+            "s": 2.1,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 93.67,
+            "y": 43.33,
+            "w": 15.47,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 93.5,
+            "y": 43.16,
+            "w": 15.82,
+            "h": 4.64,
+            "text": "Time left",
+            "s": 2.1,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 5.98,
+            "y": 55.2,
+            "w": 16.33,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 5.81,
+            "y": 55.03,
+            "w": 16.68,
+            "h": 4.64,
+            "text": "Player",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 34.01,
+            "y": 62.6,
+            "w": 33.01,
+            "h": 5.85,
+            "text": "Press SELECT during play to swap the high score for the stage and time.",
+            "s": 1.65,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 7.7,
+            "y": 71.03,
+            "w": 54.16,
+            "h": 3.78,
+            "r": 1.89,
+            "fill": "#7d72b0"
+          },
+          {
+            "t": "text",
+            "x": 7.53,
+            "y": 70.85,
+            "w": 54.5,
+            "h": 4.13,
+            "text": "Some boss battles turn into a one-on-one fight",
+            "s": 2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 55.33,
+            "y": 88.4,
+            "w": 21.15,
+            "h": 3.95,
+            "r": 1.975,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 55.16,
+            "y": 88.23,
+            "w": 21.49,
+            "h": 4.3,
+            "text": "Boss’s name",
+            "s": 2.1,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 69.6,
+            "y": 97.69,
+            "w": 20.63,
+            "h": 3.95,
+            "r": 1.975,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 69.43,
+            "y": 97.52,
+            "w": 20.98,
+            "h": 4.3,
+            "text": "Boss’s health",
+            "s": 2.1,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 27.48,
+            "y": 102.68,
+            "w": 28.88,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 27.3,
+            "y": 102.5,
+            "w": 29.23,
+            "h": 4.47,
+            "text": "Player’s health",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 11.14,
+            "y": 109.21,
+            "w": 25.79,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#b8401f"
+          },
+          {
+            "t": "text",
+            "x": 10.97,
+            "y": 109.04,
+            "w": 26.13,
+            "h": 4.47,
+            "text": "Player’s name",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 77.34,
+            "y": 110.25,
+            "w": 38.16,
+            "h": 3.78,
+            "text": "* The score is the total of the points you have won.",
+            "s": 1.6,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 700,
+            "bwt": 800,
+            "a": "right"
+          }
+        ]
+      },
+      {
+        "id": "p09",
+        "type": "layout",
+        "title": "The Data Note",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                8.16,
+                16.15
+              ],
+              [
+                113.04,
+                16.15
+              ]
+            ],
+            "c": "#3fae5a",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 8.16,
+            "y": 7.38,
+            "text": "The Data Note",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 9.7,
+            "y": 17.87,
+            "w": 103.85,
+            "h": 5.5,
+            "text": "Choose DATA NOTE on the main menu to use these features.",
+            "s": 2.45,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "box",
+            "x": 11.08,
+            "y": 25.27,
+            "w": 101.78,
+            "h": 4.81,
+            "fill": "#7cc083"
+          },
+          {
+            "t": "text",
+            "x": 12.45,
+            "y": 25.27,
+            "w": 101.78,
+            "h": 4.81,
+            "text": "Best 20 ranking (the rankings saved so far)",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 42.54,
+            "y": 30.77,
+            "w": 71.01,
+            "h": 20.12,
+            "text": "Two kinds of ranking can be saved on a Memory Card. LOCAL data ranks your own scores only. GLOBAL data can combine rankings, so it holds your friends’ rankings and others alongside your own.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.36,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 11.08,
+            "y": 53.31,
+            "w": 101.78,
+            "h": 5.16,
+            "fill": "#7cc083"
+          },
+          {
+            "t": "text",
+            "x": 12.45,
+            "y": 53.31,
+            "w": 101.78,
+            "h": 5.16,
+            "text": "Player data (a detailed record of your play)",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 42.54,
+            "y": 59.16,
+            "w": 71.01,
+            "h": 19.26,
+            "text": "Player data lists the results of all your play in an easy-to-read table. Use it to find your weak spots and your strong points. The password for your high score is shown on this screen too.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.36,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 11.08,
+            "y": 80.49,
+            "w": 101.78,
+            "h": 5.16,
+            "fill": "#7cc083"
+          },
+          {
+            "t": "text",
+            "x": 12.45,
+            "y": 80.49,
+            "w": 101.78,
+            "h": 5.16,
+            "text": "Combine record (merging ranking data)",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 42.54,
+            "y": 86.68,
+            "w": 71.01,
+            "h": 23.55,
+            "text": "You can merge your own ranking with a friend’s, or with a national ranking, into your GLOBAL data. Combine record merges the GLOBAL data on the Memory Cards in slots 1 and 2, and saves the result to either card’s GLOBAL data (you choose which).",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.36,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 24.49,
+            "y": 110.07,
+            "w": 70.84,
+            "h": 3.95,
+            "text": "* Rankings are not shown without a Memory Card.",
+            "s": 2.1,
+            "c": "#3c9a4a",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center",
+            "va": "middle"
+          }
+        ]
+      },
+      {
+        "id": "p10",
+        "type": "layout",
+        "title": "Options",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                12,
+                16.15
+              ],
+              [
+                117.74,
+                16.15
+              ]
+            ],
+            "c": "#3fb4e4",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 12.34,
+            "y": 7.38,
+            "text": "Options",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 18.04,
+            "w": 102.12,
+            "h": 5.85,
+            "text": "Choose OPTION on the main menu to change these settings.",
+            "s": 2.45,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 26.3,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● KEY CONFIG ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 29.74,
+            "w": 100.06,
+            "h": 7.57,
+            "text": "Changes the buttons. Choose a TYPE with left and right on the directional buttons, or move to the individual setting to change each button on its own.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 38.51,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● SOUND ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 41.95,
+            "w": 100.06,
+            "h": 7.57,
+            "text": "Changes the sound options. Choose with up and down, and change with left and right. PSG mode, one of this game’s special features, is set here too.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 50.73,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● RANK ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 54.17,
+            "w": 100.06,
+            "h": 7.57,
+            "text": "Sets the difficulty: EASY or NORMAL. On EASY the game ends after stage 5 of the 8, with an ending for EASY only.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 62.77,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● AUTO SAVE ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 66.21,
+            "w": 100.06,
+            "h": 7.57,
+            "text": "Saves your play to the Memory Card automatically. Set it ON and it saves whenever you return to the title screen.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 74.98,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● SAVE ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 78.42,
+            "w": 100.06,
+            "h": 3.44,
+            "text": "Saves to the Memory Card.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 83.58,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● LOAD ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 87.02,
+            "w": 100.06,
+            "h": 3.44,
+            "text": "Loads from the Memory Card.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 91.84,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● CLEAR LOCAL RANKING ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 95.28,
+            "w": 100.06,
+            "h": 7.57,
+            "text": "Clears your own LOCAL RANKING. * The ranking goes back to its starting scores.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 13.38,
+            "y": 104.05,
+            "w": 102.12,
+            "h": 3.09,
+            "text": "● CLEAR PLAYER DATA ●",
+            "s": 2.75,
+            "c": "#e5522d",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 107.49,
+            "w": 100.06,
+            "h": 3.44,
+            "text": "Clears the detailed PLAYER DATA.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p11",
+        "type": "layout",
+        "title": "Controls",
+        "blocks": [
+          {
+            "t": "box",
+            "x": 105.47,
+            "y": 18.9,
+            "w": 26.82,
+            "h": 4.81,
+            "r": 2.405,
+            "fill": "#3b753d"
+          },
+          {
+            "t": "text",
+            "x": 105.3,
+            "y": 18.73,
+            "w": 27.17,
+            "h": 5.16,
+            "text": "Controller",
+            "s": 3.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 104.44,
+            "y": 74.64,
+            "w": 28.71,
+            "h": 2.75,
+            "r": 1.375,
+            "fill": "#317036"
+          },
+          {
+            "t": "text",
+            "x": 104.27,
+            "y": 74.47,
+            "w": 29.06,
+            "h": 3.09,
+            "text": "Analog Controller",
+            "s": 2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 91.2,
+            "y": 107.15,
+            "w": 55.71,
+            "h": 5.85,
+            "fill": "#64123a"
+          },
+          {
+            "t": "text",
+            "x": 91.03,
+            "y": 106.98,
+            "w": 56.05,
+            "h": 6.19,
+            "text": "The Analog Controller works like the standard controller,\nbut its analog sticks are not used.",
+            "s": 1.85,
+            "c": "#ffffff",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                15.81
+              ],
+              [
+                79.51,
+                15.81
+              ]
+            ],
+            "c": "#3fae5a",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 6.44,
+            "y": 7.38,
+            "text": "Controls",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 3,
+            "y": 18.39,
+            "w": 81.15,
+            "h": 3.78,
+            "text": "* Up is not used, except in versus mode, where it jumps.",
+            "s": 2,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 5.58,
+            "y": 32.49,
+            "w": 71.7,
+            "h": 4.64,
+            "text": "Steer your landing, even in mid-air",
+            "s": 2.6,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center",
+            "va": "middle",
+            "halo": [
+              "#fff",
+              0.7
+            ]
+          },
+          {
+            "t": "text",
+            "x": 14.69,
+            "y": 53.48,
+            "w": 53.99,
+            "h": 4.81,
+            "text": "Left and right move Ralph",
+            "s": 2.6,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center",
+            "va": "middle",
+            "halo": [
+              "#fff",
+              0.7
+            ]
+          },
+          {
+            "t": "text",
+            "x": 25.01,
+            "y": 61.91,
+            "w": 33.36,
+            "h": 4.47,
+            "text": "Down to crouch",
+            "s": 2.6,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center",
+            "va": "middle",
+            "halo": [
+              "#fff",
+              0.7
+            ]
+          },
+          {
+            "t": "box",
+            "x": 67.13,
+            "y": 76.01,
+            "w": 26.48,
+            "h": 3.95,
+            "r": 1.975,
+            "fill": "#b03a25"
+          },
+          {
+            "t": "text",
+            "x": 66.96,
+            "y": 75.84,
+            "w": 26.82,
+            "h": 4.3,
+            "text": "SELECT button",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 3,
+            "y": 80.66,
+            "w": 84.59,
+            "h": 3.78,
+            "text": "Swaps the high score at the top of the screen for the stage number and time left.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "box",
+            "x": 52.52,
+            "y": 92.36,
+            "w": 41.09,
+            "h": 3.95,
+            "r": 1.975,
+            "fill": "#b03a25"
+          },
+          {
+            "t": "text",
+            "x": 52.34,
+            "y": 92.18,
+            "w": 41.44,
+            "h": 4.3,
+            "text": "ANALOG mode switch",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 3,
+            "y": 97.69,
+            "w": 85.45,
+            "h": 6.53,
+            "text": "Turn vibration on or off with the vibration setting on the Options screen. Always play with the LED under the ANALOG mode switch off.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p12",
+        "type": "layout",
+        "title": "Controls",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -13.62,
+            "y": 18.9,
+            "w": 26.82,
+            "h": 4.81,
+            "r": 2.405,
+            "fill": "#3b753d"
+          },
+          {
+            "t": "text",
+            "x": -13.79,
+            "y": 18.73,
+            "w": 27.17,
+            "h": 5.16,
+            "text": "Controller",
+            "s": 3.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": -14.65,
+            "y": 74.64,
+            "w": 28.71,
+            "h": 2.75,
+            "r": 1.375,
+            "fill": "#317036"
+          },
+          {
+            "t": "text",
+            "x": -14.82,
+            "y": 74.47,
+            "w": 29.06,
+            "h": 3.09,
+            "text": "Analog Controller",
+            "s": 2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": -27.89,
+            "y": 107.15,
+            "w": 55.71,
+            "h": 5.85,
+            "fill": "#64123a"
+          },
+          {
+            "t": "text",
+            "x": -28.06,
+            "y": 106.98,
+            "w": 56.05,
+            "h": 6.19,
+            "text": "The Analog Controller works like the standard controller,\nbut its analog sticks are not used.",
+            "s": 1.85,
+            "c": "#ffffff",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 22.83,
+            "y": 5.31,
+            "w": 92.67,
+            "h": 3.09,
+            "r": 1.545,
+            "fill": "#0b4f66"
+          },
+          {
+            "t": "text",
+            "x": 22.66,
+            "y": 5.14,
+            "w": 93.02,
+            "h": 3.44,
+            "text": "* These are the default buttons. You can change them on the Options screen.",
+            "s": 1.75,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 39.17,
+            "y": 14.95,
+            "w": 22.18,
+            "h": 3.78,
+            "r": 1.89,
+            "fill": "#aa301d"
+          },
+          {
+            "t": "text",
+            "x": 38.99,
+            "y": 14.78,
+            "w": 22.52,
+            "h": 4.13,
+            "text": "Attack button",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 41.23,
+            "y": 19.94,
+            "w": 62.24,
+            "h": 3.95,
+            "text": "Swing your sword. Add a direction for more attacks.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 24.58,
+            "w": 58.46,
+            "h": 2.75,
+            "text": "Jump attack",
+            "s": 2.5,
+            "c": "#3c9a4a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 27.68,
+            "w": 58.46,
+            "h": 7.91,
+            "text": "Attack while jumping. Press a direction before the attack button to choose which way you strike.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 39.55,
+            "w": 59.32,
+            "h": 2.75,
+            "text": "Crouch attack",
+            "s": 2.5,
+            "c": "#3c9a4a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 42.64,
+            "w": 59.32,
+            "h": 10.83,
+            "text": "Hold down and press attack. It reaches further than a normal attack, so it is very handy once you have the knack.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 54.68,
+            "w": 59.32,
+            "h": 2.75,
+            "text": "Swing attack",
+            "s": 2.5,
+            "c": "#3c9a4a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 89.37,
+            "y": 55.03,
+            "w": 20.98,
+            "h": 2.41,
+            "text": "(see page 19)",
+            "s": 1.8,
+            "c": "#2b2522",
+            "wt": 700,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 57.78,
+            "w": 59.32,
+            "h": 10.32,
+            "text": "After a normal attack, keep holding attack and Ralph raises his sword. Let go for a Swing attack with twice the power.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 70.17,
+            "w": 59.32,
+            "h": 2.75,
+            "text": "Helmet-splitter",
+            "s": 2.5,
+            "c": "#3c9a4a",
+            "wt": 800
+          },
+          {
+            "t": "text",
+            "x": 51.03,
+            "y": 73.26,
+            "w": 59.32,
+            "h": 10.32,
+            "text": "In mid-air, press down and attack for a helmet-splitter with three times the power – just the thing for enemies below.",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 39.17,
+            "y": 88.05,
+            "w": 26.48,
+            "h": 3.78,
+            "r": 1.89,
+            "fill": "#aa301d"
+          },
+          {
+            "t": "text",
+            "x": 38.99,
+            "y": 87.88,
+            "w": 26.82,
+            "h": 4.13,
+            "text": "Jump button",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 41.23,
+            "y": 92.36,
+            "w": 56.22,
+            "h": 4.13,
+            "text": "Jump over enemies and clear big holes.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "box",
+            "x": 39.17,
+            "y": 98.89,
+            "w": 28.2,
+            "h": 3.78,
+            "r": 1.89,
+            "fill": "#aa301d"
+          },
+          {
+            "t": "text",
+            "x": 38.99,
+            "y": 98.72,
+            "w": 28.54,
+            "h": 4.13,
+            "text": "START button",
+            "s": 2.35,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 41.23,
+            "y": 103.54,
+            "w": 55.36,
+            "h": 4.13,
+            "text": "Pauses the game. Take a break whenever you like.",
+            "s": 2.05,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 37.45,
+            "y": 109.9,
+            "w": 71.18,
+            "h": 4.13,
+            "text": "* Some attacks also change with the direction you press, area by area.",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          }
+        ]
+      },
+      {
+        "id": "p13",
+        "type": "layout",
+        "title": "Versus mode",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                16.15
+              ],
+              [
+                79.51,
+                16.15
+              ]
+            ],
+            "c": "#e05a2a",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 5.58,
+            "y": 8.07,
+            "text": "Versus Mode",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 6.95,
+            "y": 17.53,
+            "w": 74.62,
+            "h": 4.64,
+            "text": "Some boss battles become a one-on-one fight.",
+            "s": 2.4,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 26.21,
+            "y": 32.32,
+            "w": 17.19,
+            "h": 3.27,
+            "text": "Straight jump",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 10.74,
+            "y": 36.11,
+            "w": 15.47,
+            "h": 3.27,
+            "text": "Back jump",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 42.03,
+            "y": 36.11,
+            "w": 15.99,
+            "h": 3.27,
+            "text": "Forward jump",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 25.87,
+            "y": 44.71,
+            "w": 17.19,
+            "h": 3.44,
+            "text": "Jumps",
+            "s": 1.75,
+            "c": "#3c9a4a",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 7.64,
+            "y": 50.04,
+            "w": 13.07,
+            "h": 6.71,
+            "text": "Back off /\nstand guard",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 24.83,
+            "y": 55.03,
+            "w": 18.22,
+            "h": 3.44,
+            "text": "Crouches",
+            "s": 1.75,
+            "c": "#3c9a4a",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 48.56,
+            "y": 50.04,
+            "w": 9.46,
+            "h": 3.27,
+            "text": "Forward",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 61.22,
+            "w": 10.83,
+            "h": 3.44,
+            "text": "Guard",
+            "s": 1.75,
+            "c": "#3c9a4a",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center",
+            "rot": -90
+          },
+          {
+            "t": "text",
+            "x": 9.02,
+            "y": 62.42,
+            "w": 17.19,
+            "h": 6.88,
+            "text": "Low guard\n(crouching)",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 27.24,
+            "y": 66.72,
+            "w": 13.41,
+            "h": 3.44,
+            "text": "Crouch",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 41.68,
+            "y": 63.28,
+            "w": 11.69,
+            "h": 3.44,
+            "text": "Crouch",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.1,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 102.03,
+            "y": 37.65,
+            "w": 11,
+            "h": 4.47,
+            "r": 2.235,
+            "fill": "#e8663e"
+          },
+          {
+            "t": "text",
+            "x": 101.86,
+            "y": 37.48,
+            "w": 11.35,
+            "h": 4.81,
+            "text": "Weak",
+            "s": 2.3,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 102.03,
+            "y": 47.63,
+            "w": 11,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#e8663e"
+          },
+          {
+            "t": "text",
+            "x": 101.86,
+            "y": 47.46,
+            "w": 11.35,
+            "h": 4.64,
+            "text": "Strong",
+            "s": 2.3,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 87.76,
+            "y": 57.44,
+            "w": 25.27,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#e2603c"
+          },
+          {
+            "t": "text",
+            "x": 87.59,
+            "y": 57.26,
+            "w": 25.62,
+            "h": 4.64,
+            "text": "Square + Cross: Special attack",
+            "s": 1.9,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 71.08,
+            "y": 65.52,
+            "w": 19.08,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#4f7fc0"
+          },
+          {
+            "t": "text",
+            "x": 70.91,
+            "y": 65.35,
+            "w": 19.43,
+            "h": 4.47,
+            "text": "Pause",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 15.38,
+            "y": 80.83,
+            "w": 87.86,
+            "h": 4.3,
+            "fill": "#5a3d8c"
+          },
+          {
+            "t": "text",
+            "x": 15.38,
+            "y": 80.83,
+            "w": 87.86,
+            "h": 4.3,
+            "text": "Ralph’s command moves",
+            "s": 2.6,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "table",
+            "x": 15.38,
+            "y": 85.3,
+            "w": 87.86,
+            "h": 0,
+            "cols": [
+              33,
+              67
+            ],
+            "rh": 3.37,
+            "s": 1.9,
+            "head": true,
+            "hf": "#c8b6dc",
+            "hc": "#3a2a5a",
+            "fills": [
+              "#f6e7df",
+              "#efd7cb"
+            ],
+            "line": "rgba(90,61,140,.25)",
+            "rows": [
+              [
+                "Move",
+                "How to do it"
+              ],
+              [
+                "Super Jump",
+                "↓ (hold about half a second), then ↑"
+              ],
+              [
+                "Spinning Attack",
+                "↓ ↙ ← + weak"
+              ],
+              [
+                "Fire Sword",
+                "↓ ↘ → + weak (or strong)"
+              ],
+              [
+                "Lightning Sword",
+                "↓ ↙ ← + strong"
+              ],
+              [
+                "Rising Slash",
+                "→ ↓ ↘ + weak (or strong)"
+              ]
+            ]
+          },
+          {
+            "t": "box",
+            "x": 12.97,
+            "y": 107.66,
+            "w": 92.67,
+            "h": 3.95,
+            "r": 1.975,
+            "fill": "#1f6b78"
+          },
+          {
+            "t": "text",
+            "x": 12.8,
+            "y": 107.49,
+            "w": 93.02,
+            "h": 4.3,
+            "text": "* These are the default buttons. You can change them on the Options screen.",
+            "s": 1.85,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p14",
+        "type": "layout",
+        "title": "Versus mode",
+        "blocks": [
+          {
+            "t": "box",
+            "x": 5.3,
+            "y": 9.27,
+            "w": 43.16,
+            "h": 6.36,
+            "r": 1.2,
+            "fill": "#7a4a86"
+          },
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 9.1,
+            "w": 43.5,
+            "h": 6.71,
+            "text": "The basics of versus mode",
+            "s": 2.7,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 17.5,
+            "y": 18.9,
+            "w": 16.85,
+            "h": 3.78,
+            "fill": "#ef7f4f"
+          },
+          {
+            "t": "text",
+            "x": 18.19,
+            "y": 18.9,
+            "w": 16.85,
+            "h": 3.78,
+            "text": "Attack",
+            "s": 2.5,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "box",
+            "x": 17.5,
+            "y": 42.13,
+            "w": 16.85,
+            "h": 3.78,
+            "fill": "#ef7f4f"
+          },
+          {
+            "t": "text",
+            "x": 18.19,
+            "y": 42.13,
+            "w": 16.85,
+            "h": 3.78,
+            "text": "Guard",
+            "s": 2.5,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "box",
+            "x": 17.5,
+            "y": 66.21,
+            "w": 16.85,
+            "h": 3.78,
+            "fill": "#ef7f4f"
+          },
+          {
+            "t": "text",
+            "x": 18.19,
+            "y": 66.21,
+            "w": 16.85,
+            "h": 3.78,
+            "text": "Throw",
+            "s": 2.5,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "box",
+            "x": 17.5,
+            "y": 88.57,
+            "w": 16.85,
+            "h": 4.13,
+            "fill": "#ef7f4f"
+          },
+          {
+            "t": "text",
+            "x": 18.19,
+            "y": 88.57,
+            "w": 16.85,
+            "h": 4.13,
+            "text": "Jump",
+            "s": 2.5,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 50.69,
+            "y": 23.89,
+            "w": 64.81,
+            "h": 11.52,
+            "text": "As well as weak and strong attacks, press weak and strong together for a special attack. There are also special moves made with command inputs.",
+            "s": 1.95,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 50.69,
+            "y": 47.46,
+            "w": 64.81,
+            "h": 14.61,
+            "text": "Press away from your opponent to guard against their attacks. There are standing and crouching guards, and you must use the right one. Guarding a special move still costs a little health.",
+            "s": 1.95,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 50.69,
+            "y": 71.2,
+            "w": 64.81,
+            "h": 11.52,
+            "text": "Up close, press left or right with the strong attack button to grab your opponent and throw them. Some characters can even throw in mid-air.",
+            "s": 1.95,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 50.69,
+            "y": 93.56,
+            "w": 64.81,
+            "h": 12.38,
+            "text": "Leap over your opponent, or over what they throw. The Super Jump command is a lifesaver when you are cornered.",
+            "s": 1.95,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 800,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p15",
+        "type": "layout",
+        "title": "Items",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                15.81
+              ],
+              [
+                58.02,
+                15.81
+              ]
+            ],
+            "c": "#e05a2a",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 5.58,
+            "y": 7.72,
+            "text": "Items",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 9.02,
+            "y": 17.53,
+            "w": 74.28,
+            "h": 4.13,
+            "text": "Here are the main items.",
+            "s": 2.45,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "box",
+            "x": 6.95,
+            "y": 26.99,
+            "w": 29.06,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#f58244"
+          },
+          {
+            "t": "text",
+            "x": 6.78,
+            "y": 26.82,
+            "w": 29.4,
+            "h": 4.64,
+            "text": "Blue Sword",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 62.83,
+            "y": 26.99,
+            "w": 22.18,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#f58244"
+          },
+          {
+            "t": "text",
+            "x": 62.66,
+            "y": 26.82,
+            "w": 22.52,
+            "h": 4.64,
+            "text": "Shield",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 6.95,
+            "y": 73.09,
+            "w": 29.06,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#f58244"
+          },
+          {
+            "t": "text",
+            "x": 6.78,
+            "y": 72.92,
+            "w": 29.4,
+            "h": 4.47,
+            "text": "Red Sword",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 62.83,
+            "y": 73.09,
+            "w": 24.76,
+            "h": 4.13,
+            "r": 2.065,
+            "fill": "#f58244"
+          },
+          {
+            "t": "text",
+            "x": 62.66,
+            "y": 72.92,
+            "w": 25.1,
+            "h": 4.47,
+            "text": "Feirio",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 8.16,
+            "y": 54,
+            "w": 50.2,
+            "h": 13.24,
+            "text": "Your sword sends out a blue shock wave, so Ralph’s attacks reach a little further.",
+            "s": 2.25,
+            "c": "#2b2522",
+            "lh": 1.38,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 64.89,
+            "y": 54,
+            "w": 50.2,
+            "h": 13.24,
+            "text": "Saves you from one mistake. It is no help if you fall down a hole or into water.",
+            "s": 2.25,
+            "c": "#2b2522",
+            "lh": 1.38,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 8.16,
+            "y": 98.72,
+            "w": 50.2,
+            "h": 13.24,
+            "text": "Your sword throws balls of fire that hit enemies from afar, but they vanish when they hit a wall.",
+            "s": 2.25,
+            "c": "#2b2522",
+            "lh": 1.38,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 64.89,
+            "y": 98.72,
+            "w": 50.2,
+            "h": 9.8,
+            "text": "Follows close behind Ralph and gives him covering fire.",
+            "s": 2.25,
+            "c": "#2b2522",
+            "lh": 1.38,
+            "wt": 500,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p16",
+        "type": "layout",
+        "title": "Items",
+        "blocks": [
+          {
+            "t": "box",
+            "x": 5.3,
+            "y": 9.79,
+            "w": 38,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#f08448"
+          },
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 9.61,
+            "w": 38.34,
+            "h": 4.64,
+            "text": "Other items",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 28.33,
+            "y": 18.73,
+            "w": 30.43,
+            "h": 10.66,
+            "text": "Only appear on EASY. The ice castle floors are slippery, but not in these boots.",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 75.62,
+            "y": 18.73,
+            "w": 29.57,
+            "h": 14.1,
+            "text": "Adds 30 seconds to the time left. When time runs out, stars fall, and if one hits you, you lose a life.",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 28.33,
+            "y": 40.23,
+            "w": 30.43,
+            "h": 7.22,
+            "text": "Gives Ralph one more life.",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 75.62,
+            "y": 40.23,
+            "w": 29.57,
+            "h": 14.96,
+            "text": "Raises the time bonus multiplier when you clear the stage.",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.28,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 15.1,
+            "y": 31.12,
+            "w": 13.58,
+            "h": 4.3,
+            "text": "200 pts",
+            "s": 2.6,
+            "c": "#e5522d",
+            "wt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 61.52,
+            "y": 31.12,
+            "w": 13.58,
+            "h": 4.3,
+            "text": "200 pts",
+            "s": 2.6,
+            "c": "#e5522d",
+            "wt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 15.44,
+            "y": 53.82,
+            "w": 13.07,
+            "h": 3.95,
+            "text": "0 pts",
+            "s": 2.6,
+            "c": "#e5522d",
+            "wt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 60.14,
+            "y": 52.96,
+            "w": 16.33,
+            "h": 4.47,
+            "text": "2001 pts",
+            "s": 2.6,
+            "c": "#e5522d",
+            "wt": 800,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 5.3,
+            "y": 61.91,
+            "w": 33.7,
+            "h": 4.3,
+            "r": 2.15,
+            "fill": "#f08448"
+          },
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 61.74,
+            "w": 34.04,
+            "h": 4.64,
+            "text": "Hearts",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 28.85,
+            "y": 68.96,
+            "w": 76.34,
+            "h": 11.18,
+            "text": "Collect a set number of these and Ralph gets an extra life. See The screen (page 8) and the fruit bonus in One-point techniques (page 20).",
+            "s": 1.85,
+            "c": "#2b2522",
+            "lh": 1.3,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 5.3,
+            "y": 85.82,
+            "w": 29.4,
+            "h": 4.47,
+            "r": 2.235,
+            "fill": "#f08448"
+          },
+          {
+            "t": "text",
+            "x": 5.12,
+            "y": 85.65,
+            "w": 29.74,
+            "h": 4.81,
+            "text": "Score items",
+            "s": 2.8,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 9.42,
+            "y": 105.26,
+            "w": 36.97,
+            "h": 6.71,
+            "text": "Fruit\n100–6,400 pts",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 50.69,
+            "y": 105.26,
+            "w": 15.47,
+            "h": 6.71,
+            "text": "Gold coin\n500 pts",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 66.16,
+            "y": 105.26,
+            "w": 16.33,
+            "h": 6.71,
+            "text": "Gold ring\n1,000 pts",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 82.49,
+            "y": 105.26,
+            "w": 16.33,
+            "h": 6.71,
+            "text": "Gold jug\n5,000 pts",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 98.83,
+            "y": 105.26,
+            "w": 16.67,
+            "h": 6.71,
+            "text": "Gold crown\n10,000 pts",
+            "s": 1.75,
+            "c": "#2b2522",
+            "lh": 1.25,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p17",
+        "type": "layout",
+        "title": "Hints",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                15.29
+              ],
+              [
+                46.84,
+                15.29
+              ]
+            ],
+            "c": "#c8a020",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 5.58,
+            "y": 8.07,
+            "text": "Hints",
+            "s": 6.6
+          },
+          {
+            "t": "text",
+            "x": 8.16,
+            "y": 19.08,
+            "w": 97.49,
+            "h": 5.16,
+            "text": "A look at each stage, with a few hints.",
+            "s": 2.5,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 42.03,
+            "y": 27.33,
+            "w": 67.23,
+            "h": 4.64,
+            "text": "Stage 1: The town of Casua",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 40.82,
+            "y": 32.67,
+            "w": 73.42,
+            "h": 13.07,
+            "text": "Waved off by the parent and child who helped the shrunken Ralph, he sets out! Clear the town of monsters and head straight for Obarle’s room. Watch out for the security robots, and the hermit crabs that ordinary attacks can’t beat.",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 55.09,
+            "y": 47.46,
+            "w": 21.32,
+            "h": 3.27,
+            "r": 1.635,
+            "fill": "#ae4326"
+          },
+          {
+            "t": "text",
+            "x": 54.92,
+            "y": 47.29,
+            "w": 21.66,
+            "h": 3.61,
+            "text": "Boss hint",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 54.58,
+            "y": 51.42,
+            "w": 59.66,
+            "h": 11.52,
+            "text": "Attack Obarle and enemies drop from the gate at the top of the screen! Break the gate first and Obarle will be much easier.",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 68.44,
+            "w": 73.08,
+            "h": 4.47,
+            "text": "Stage 2: The Casua aqueduct",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 73.61,
+            "w": 73.78,
+            "h": 10.83,
+            "text": "Clear stage 1 and you learn of the aqueduct, a short cut to the desert. Long out of use, it is broken in places – take care! Once you are on it, it crumbles away behind you, so don’t stop!",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 2.65,
+            "y": 88.74,
+            "w": 22.18,
+            "h": 3.27,
+            "r": 1.635,
+            "fill": "#ae4326"
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 88.57,
+            "w": 21.5,
+            "h": 3.61,
+            "text": "Boss hint",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 92.7,
+            "w": 61.74,
+            "h": 10.66,
+            "text": "At the far end of the ruined aqueduct lives Wiki, a demon. Wiki attacks in three stages: find the way to beat each one!",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p18",
+        "type": "layout",
+        "title": "Hints",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 6.33,
+            "y": 4.28,
+            "w": 72.38,
+            "h": 4.3,
+            "text": "Stage 3: The Verde Desert",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 5.98,
+            "y": 9.27,
+            "w": 73.42,
+            "h": 11.52,
+            "text": "The Verde Desert, from which they say no one returns alive. Past man-eating antlion pits and sandworms, Ralph enters the pyramid and its unsolved mysteries. Inside, traps built in ancient times still seem to work.",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 6.5,
+            "y": 23.38,
+            "w": 21.32,
+            "h": 3.61,
+            "r": 1.805,
+            "fill": "#ae4326"
+          },
+          {
+            "t": "text",
+            "x": 6.33,
+            "y": 23.2,
+            "w": 21.66,
+            "h": 3.95,
+            "text": "Boss hint",
+            "s": 2.2,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 5.98,
+            "y": 27.68,
+            "w": 61.38,
+            "h": 11.18,
+            "text": "Sufio guards the pyramid, breathing fire, firing lasers from his eyes and fireballs from the cobra on his head. But a Swing attack knocks the lasers and fireballs back!",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 16.82,
+            "y": 41.95,
+            "w": 90.09,
+            "h": 3.78,
+            "text": "* The bosses of stages 4 and 5 are fought in versus mode, so there are no hints for them.",
+            "s": 1.85,
+            "c": "#e5522d",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center",
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 44.67,
+            "y": 48.15,
+            "w": 68.43,
+            "h": 4.3,
+            "text": "Stage 4: The Donan Highlands",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 44.32,
+            "y": 52.79,
+            "w": 71.18,
+            "h": 7.57,
+            "text": "Sufio sends Ralph to a lost continent full of strange creatures. Through the jungle and the caves beneath it,",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 62.38,
+            "y": 60.36,
+            "w": 53.12,
+            "h": 15.3,
+            "text": "a versus-mode boss awaits. Travant, the lizard monster, is fast and breathes fire too! Dodge his attacks and hit back with special moves!",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 6.33,
+            "y": 82.21,
+            "w": 72.38,
+            "h": 4.3,
+            "text": "Stage 5: Mount Etna",
+            "s": 2.75,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "text",
+            "x": 5.98,
+            "y": 87.02,
+            "w": 73.42,
+            "h": 7.91,
+            "text": "Beat Travant and it is night outside. Mount Etna, the world’s highest mountain, was thought to be only a legend.",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 5.98,
+            "y": 94.94,
+            "w": 55.36,
+            "h": 17.88,
+            "text": "Strange creatures block Ralph’s way here too. Then on to the ice castle at the summit, and Valgo, the last boss on EASY! His attacks go beyond the limits of the body, but if you have come this far, you can beat him!",
+            "s": 1.9,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 700,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p19",
+        "type": "layout",
+        "title": "One-point techniques",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3,
+                15.81
+              ],
+              [
+                76.07,
+                15.81
+              ]
+            ],
+            "c": "#3a9ad8",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 4.72,
+            "y": 7.38,
+            "text": "One-point Techniques",
+            "s": 6.4,
+            "w": 72
+          },
+          {
+            "t": "text",
+            "x": 6.44,
+            "y": 18.56,
+            "w": 68.26,
+            "h": 4.81,
+            "text": "A few key techniques.",
+            "s": 2.5,
+            "c": "#2b2522",
+            "lh": 1.42,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle"
+          },
+          {
+            "t": "box",
+            "x": 2.83,
+            "y": 25.27,
+            "w": 23.38,
+            "h": 3.95,
+            "fill": "#2f6299"
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 25.27,
+            "w": 23.38,
+            "h": 3.95,
+            "text": "Swing attack",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 50.73,
+            "w": 110.74,
+            "h": 18.22,
+            "text": "The Swing attack reaches further than a normal attack and has twice the power. It also knocks enemies and their shots flying, and anything knocked flying beats every enemy in its path. Each of those scores its own points plus a bonus (100 to 6,400 points).",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.4,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 2.83,
+            "y": 71.89,
+            "w": 36.11,
+            "h": 4.3,
+            "fill": "#2f6299"
+          },
+          {
+            "t": "text",
+            "x": 3.86,
+            "y": 71.89,
+            "w": 36.11,
+            "h": 4.3,
+            "text": "Turnaround swing",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 3.5,
+            "y": 98.03,
+            "w": 110.74,
+            "h": 13.07,
+            "text": "Swing and wind up too close to an enemy and you beat it before you can knock it flying. Then turn round for a moment and swing, face forward again and Swing: even an enemy right beside you goes flying.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.4,
+            "wt": 700,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p20",
+        "type": "layout",
+        "title": "One-point techniques",
+        "blocks": [
+          {
+            "t": "box",
+            "x": 6.84,
+            "y": 18.04,
+            "w": 26.48,
+            "h": 3.95,
+            "fill": "#3b69a1"
+          },
+          {
+            "t": "text",
+            "x": 7.87,
+            "y": 18.04,
+            "w": 26.48,
+            "h": 3.95,
+            "text": "Mid-air Swing charge",
+            "s": 2.3,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 5.64,
+            "y": 44.88,
+            "w": 109.86,
+            "h": 12.9,
+            "text": "Attack in mid-air and keep the attack button held as you land. Ralph lands already wound up, so you can Swing the moment you touch down.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.4,
+            "wt": 700,
+            "bwt": 800
+          },
+          {
+            "t": "box",
+            "x": 6.84,
+            "y": 64.83,
+            "w": 26.48,
+            "h": 3.95,
+            "fill": "#3b69a1"
+          },
+          {
+            "t": "text",
+            "x": 7.87,
+            "y": 64.83,
+            "w": 26.48,
+            "h": 3.95,
+            "text": "Fruit bonus",
+            "s": 2.4,
+            "c": "#ffffff",
+            "lh": 1.2,
+            "wt": 800,
+            "bwt": 800,
+            "va": "middle",
+            "a": "left",
+            "pad": 0
+          },
+          {
+            "t": "text",
+            "x": 5.64,
+            "y": 91.84,
+            "w": 109.86,
+            "h": 13.24,
+            "text": "Fruit are score items that appear when Ralph passes certain spots, several at a time. Keep them coming and the eighth becomes a heart. But only one heart can be on the screen at a time, so take care.",
+            "s": 2.15,
+            "c": "#2b2522",
+            "lh": 1.4,
+            "wt": 700,
+            "bwt": 800
+          }
+        ]
+      },
+      {
+        "id": "p21",
+        "type": "layout",
+        "title": "Customer support",
+        "blocks": [
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.86,
+                16.32
+              ],
+              [
+                70.91,
+                16.32
+              ]
+            ],
+            "c": "#e05a2a",
+            "lw": 0.55
+          },
+          {
+            "t": "head",
+            "x": 5.58,
+            "y": 8.75,
+            "text": "Customer Support",
+            "s": 6.4,
+            "w": 66
+          },
+          {
+            "t": "text",
+            "x": 7.3,
+            "y": 23.03,
+            "w": 106.08,
+            "h": 21.84,
+            "text": "We take every care over the making of our products. If you do find a fault, please contact our user support. We are sorry, but we cannot answer questions about how to play or about secrets.",
+            "s": 2.55,
+            "c": "#2b2522",
+            "lh": 1.55,
+            "wt": 800,
+            "bwt": 800
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                57.16,
+                53.82
+              ],
+              [
+                101.17,
+                96.14
+              ],
+              [
+                15.38,
+                110.07
+              ]
+            ],
+            "fill": "#f3bb9f"
+          },
+          {
+            "t": "text",
+            "x": 17.61,
+            "y": 61.39,
+            "w": 75.99,
+            "h": 7.91,
+            "text": "This English edition is a fan-made translation and reproduction of the 1999 manual. It is not an official release, and it is not for sale.",
+            "s": 1.95,
+            "c": "#2b2522",
+            "lh": 1.32,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 26.21,
+            "y": 72.4,
+            "w": 60.18,
+            "h": 18.91,
+            "text": "The Adventure of Little Ralph\n© 1999 New Corporation\n\nTranslated from the Japanese manual, page for page.",
+            "s": 2,
+            "c": "#2b2522",
+            "lh": 1.35,
+            "wt": 800,
+            "bwt": 800,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p22",
+        "type": "layout",
+        "title": "Precautions",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 6.5,
+            "y": 6,
+            "w": 40,
+            "text": "Using your disc",
+            "s": 2.7,
+            "c": "#ffffff",
+            "wt": 800
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                6.5,
+                10.82
+              ],
+              [
+                30.91,
+                10.82
+              ]
+            ],
+            "c": "#ffffff",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 6.5,
+            "y": 12.2,
+            "w": 109,
+            "h": 77.89,
+            "text": "This disc is for the PlayStation only. Never use it with any other machine: it could damage the machine, or your ears.\n\nThis disc works only on a PlayStation of the matching region. Read this manual and the PlayStation’s own instruction manual before you play.\n\nPut the disc in label side up, and press the centre gently so that it sits firmly. When you have finished, press the open button and wait for the disc to stop spinning before you take it out. Never touch a spinning disc.\n\nKeep both sides of the disc free of fingerprints, dirt and scratches, and never stick labels on it or write on it. Clean it with a soft cloth, wiping outwards from the centre, never with record cleaners or solvents. Never use a cracked, warped or repaired disc.\n\nKeep the disc out of direct sunlight, away from heaters and damp, and never put heavy things on it. Put it back in its case after play, out of the reach of small children.",
+            "s": 1.72,
+            "c": "#eeeeee",
+            "lh": 1.34,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 6.5,
+            "y": 90.98,
+            "w": 40,
+            "text": "Your health",
+            "s": 2.7,
+            "c": "#ffffff",
+            "wt": 800
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                6.5,
+                95.45
+              ],
+              [
+                27.48,
+                95.45
+              ]
+            ],
+            "c": "#ffffff",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 6.5,
+            "y": 96.48,
+            "w": 109,
+            "h": 17.88,
+            "text": "Take a break of about 15 minutes every hour, and don’t play when you are tired or short of sleep. Play in a well-lit room, as far from the screen as you can. A very small number of people may have seizures or lose consciousness when they see flashing lights or patterns. If this has ever happened to you, see a doctor before you play, and if it happens while you play, stop at once and see a doctor.",
+            "s": 1.72,
+            "c": "#eeeeee",
+            "lh": 1.34,
+            "wt": 500,
+            "bwt": 800
+          },
+          {
+            "t": "text",
+            "x": 6.5,
+            "y": 115.41,
+            "w": 100,
+            "text": "Do not connect the PlayStation to a projection TV: the picture can burn into the screen.",
+            "s": 1.5,
+            "c": "#bbbbbb",
+            "wt": 500
+          }
+        ]
+      },
+      {
+        "id": "p23",
+        "type": "back",
+        "title": "Back cover",
+        "blocks": [
+          {
+            "t": "text",
+            "x": 8,
+            "y": 98,
+            "w": 60,
+            "text": "Fan-made English reproduction. Not for resale.",
+            "s": 1.8,
+            "c": "#ffffff",
+            "wt": 700
+          }
+        ]
+      }
+    ]
+  },
+  "images": {
+    "manual": {
+      "pages": {
+        "p00:bg": "../little-ralph/art/manual-1999/page-00.png",
+        "p01:bg": "../little-ralph/art/manual-1999/page-01.png",
+        "p02:bg": "../little-ralph/art/manual-1999/page-02.png",
+        "p03:bg": "../little-ralph/art/manual-1999/page-03.png",
+        "p04:bg": "../little-ralph/art/manual-1999/page-04.png",
+        "p05:bg": "../little-ralph/art/manual-1999/page-05.png",
+        "p06:bg": "../little-ralph/art/manual-1999/page-06.png",
+        "p07:bg": "../little-ralph/art/manual-1999/page-07.png",
+        "p08:bg": "../little-ralph/art/manual-1999/page-08.png",
+        "p09:bg": "../little-ralph/art/manual-1999/page-09.png",
+        "p10:bg": "../little-ralph/art/manual-1999/page-10.png",
+        "p11:bg": "../little-ralph/art/manual-1999/page-11.png",
+        "p12:bg": "../little-ralph/art/manual-1999/page-12.png",
+        "p13:bg": "../little-ralph/art/manual-1999/page-13.png",
+        "p14:bg": "../little-ralph/art/manual-1999/page-14.png",
+        "p15:bg": "../little-ralph/art/manual-1999/page-15.png",
+        "p16:bg": "../little-ralph/art/manual-1999/page-16.png",
+        "p17:bg": "../little-ralph/art/manual-1999/page-17.png",
+        "p18:bg": "../little-ralph/art/manual-1999/page-18.png",
+        "p19:bg": "../little-ralph/art/manual-1999/page-19.png",
+        "p20:bg": "../little-ralph/art/manual-1999/page-20.png",
+        "p21:bg": "../little-ralph/art/manual-1999/page-21.png",
+        "p22:bg": "../little-ralph/art/manual-1999/page-22.png",
+        "p23:bg": "../little-ralph/art/manual-1999/page-23.png"
+      }
+    }
+  }
+}

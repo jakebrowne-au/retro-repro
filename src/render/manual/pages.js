@@ -14,6 +14,7 @@ import { RAIDTHEME, raidFolio } from './raid.js';
 import { STORYBOOK, storybookFolio } from './storybook.js';
 import { THUNDERTHEME, thunderFolio } from './thunder.js';
 import { SYSTEMTHEME, systemFolio } from './system.js';
+import { LOCALISED, localisedFolio, TWORALPHS, tworalphsFolio, drawBlocks } from './layout.js';
 
 export function strip(c,W,y1){if(B.trim)ginghamCells(c,ACC(),-BL.l,-BL.t,W+BL.r,y1);else{c.fillStyle=ACC();c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,y1+BL.t)}}
 export function tabHead(c,text,x,maxW){const a2=ACC2(),T=String(text||'').toUpperCase();if(!T)return;let sz=4.6;const setF=()=>{c.font=`800 ${sz}px ${SF}`;LS(c,(sz*.03)+'px')};setF();
@@ -98,9 +99,9 @@ export function pEntries(c,pg,W,H,k,prev,idx){const M=MG(idx,W);header(c,pg,W,M)
     let dy=y+d0;for(const ln of L[i]){drawRich(c,ln,tx,dy+size*.8,size);dy+=lh}
     y+=hs[i]+gap;if(i<its.length-1){c.strokeStyle='#e4d8d1';c.lineWidth=.2;c.beginPath();c.moveTo(M.x,y-gap/2);c.lineTo(M.x1,y-gap/2);c.stroke()}});
   return over}
-export const RENDER={cover:(...a)=>coverPage(...a),warning:pWarning,contents:pContents,text:pText,controls:pControls,entries:pEntries,credits:pCredits,notes:pNotes,back:pBack};
+export const RENDER={cover:(...a)=>coverPage(...a),warning:pWarning,contents:pContents,text:pText,controls:pControls,entries:pEntries,credits:pCredits,notes:pNotes,back:pBack,layout:(c,pg)=>drawBlocks(c,pg.blocks,()=>false)};
 export function drawPage(c,pg,idx,k,prev,ky){const[W,H]=dims();c.save();c.scale(k,ky||k);c.translate(BL.l,BL.t);c.fillStyle='#fff';c.fillRect(-BL.l,-BL.t,W+BL.l+BL.r,H+BL.t+BL.b);
-  const TH=B.theme==='picnic'?PICNIC:B.theme==='quest'?QUEST:B.theme==='ark'?ARK:B.theme==='blueprint'?BLUEPRINT:B.theme==='raid'?RAIDTHEME:B.theme==='storybook'?STORYBOOK:B.theme==='thunder'?THUNDERTHEME:B.theme==='system'?SYSTEMTHEME:null;let over=false;try{over=((TH||RENDER)[pg.type]||(TH||RENDER).text)(c,pg,W,H,k,prev,idx)}catch(e){console.error(e)}LS(c,'0px');
-  if(TH&&pg.type!=='cover'&&pg.type!=='back')(TH===QUEST?questFolio:TH===ARK?arkFolio:TH===BLUEPRINT?blueprintFolio:TH===RAIDTHEME?raidFolio:TH===STORYBOOK?storybookFolio:TH===THUNDERTHEME?thunderFolio:TH===SYSTEMTHEME?systemFolio:picnicFolio)(c,idx,W,H);else if(pg.type!=='cover'&&pg.type!=='back'){const x=idx%2===0?W-7:7,y=H-7;c.fillStyle=ACC();dot(c,x,y,2);c.fillStyle='#fff';c.font=`600 2.2px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText(String(idx+1),x,y+.12)}
+  const TH=B.theme==='picnic'?PICNIC:B.theme==='quest'?QUEST:B.theme==='ark'?ARK:B.theme==='blueprint'?BLUEPRINT:B.theme==='raid'?RAIDTHEME:B.theme==='storybook'?STORYBOOK:B.theme==='thunder'?THUNDERTHEME:B.theme==='system'?SYSTEMTHEME:B.theme==='localised'?LOCALISED:B.theme==='tworalphs'?TWORALPHS:null;let over=false;try{over=((TH||RENDER)[pg.type]||(TH||RENDER).text)(c,pg,W,H,k,prev,idx)}catch(e){console.error(e)}LS(c,'0px');
+  if(TH&&pg.type!=='cover'&&pg.type!=='back')(TH===QUEST?questFolio:TH===ARK?arkFolio:TH===BLUEPRINT?blueprintFolio:TH===RAIDTHEME?raidFolio:TH===STORYBOOK?storybookFolio:TH===THUNDERTHEME?thunderFolio:TH===SYSTEMTHEME?systemFolio:TH===LOCALISED?localisedFolio:TH===TWORALPHS?(pg.folio===false?localisedFolio:tworalphsFolio):picnicFolio)(c,idx,W,H);else if(pg.type!=='cover'&&pg.type!=='back'){const x=idx%2===0?W-7:7,y=H-7;c.fillStyle=ACC();dot(c,x,y,2);c.fillStyle='#fff';c.font=`600 2.2px ${SMF}`;c.textAlign='center';c.textBaseline='middle';c.fillText(String(idx+1),x,y+.12)}
   c.restore();return over}
 export function paged(){const p=B.pages.slice();while(p.length%4){const at=p.length&&p[p.length-1].type==='back'?p.length-1:p.length;p.splice(at,0,{id:uid(),type:'notes',title:'Notes'})}return p}

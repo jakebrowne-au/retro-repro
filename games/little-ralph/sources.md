@@ -25,53 +25,62 @@ Main sources:
 - “Easy ends here” after stage 5: psxdatacenter (Easy plays the first five stages).
 - VS panel picture: the boss-duel screenshot printed on the Japanese back (cut from the owner’s scan). The boss is labelled “BOSS”: ASSUMED unconfirmed which boss it is (the ice palace suggests Valgo at Mount Etna).
 
-## Prologue
-- Demons invade, Ralph stands up to them, Valgo’s spell turns him into a child, Leticia protects him with magic and is abducted, the Holy Sword appears and tasks him with saving the world, the chase to a lost continent: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
-- Screenshot captions describe the pictures (town, rooftops). ASSUMED that both are from the first stage.
+## The manual (Two Ralphs)
+The manual is “Two Ralphs” (Jake's pick, 5 December 2026): the official voice, with grown-up Ralph's pencil notes. The
+notes are Ralph's opinions, not claims. Its facts and every picture come from the 1999 Japanese manual, scans at
+https://retro-type.com/scans/adventure-of-little-ralph/ (cleaned in art/manual-1999/, never in git; the same translation as ../little-ralph-original), and from New
+Corporation's 1999 site as noted. The sections below are named as the manual's pages.
 
-## Who’s who
-- Ralph, Leticia, Valgo and the Holy Sword as described: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
-- The Holy Sword “can send enemies flying”: Wikipedia.
-- Portraits are cut from the character art on the Japanese back cover.
-- Destarroza and Broaver Castle are left out on purpose, to keep the late story a surprise.
-- The figure at the foot of the page is the Ralph and Leticia art from the Japanese back cover.
+## Before you play
+- Generic PAL-era health and disc-care lines, following the Japanese manual's own precautions (page 22 of the scans).
 
-## Getting started
-- Easy plays the first five stages and starts each life with a shield; Normal plays all eight and shows the true ending: https://psxdatacenter.com/games/J/C/SLPS-01853.html
-- Wikipedia agrees Easy ends early (after the Ice Stronghold) with a different ending, and that clearing the game unlocks a versus mode with Ralph or any boss.
-- Console set-up lines are generic.
-- Reading the screen: the status line shows the stage and time (or the high score), lives with hearts collected, and the score, as seen in the psxdatacenter screenshots. ASSUMED: that the small figure beside the lives counts hearts towards the next extra life (it reads “2/5”, “3/5”).
+## Contents
+- Page list only.
+
+## The story
+- The prologue, translated from page 3 of the Japanese manual: https://retro-type.com/scans/adventure-of-little-ralph/
+
+## The world
+- The two worlds and the barrier: page 4 of the Japanese manual; the painted map is cut from the same page.
+
+## Friends
+- Leticia and Feirio: page 5 of the Japanese manual; Leticia's age and her hidden magic also on the 1999 character pages, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/chara/chara_ralph01.html
+
+## The other lot
+- Obarle, Wiki, Travant and Valgo: page 6 of the Japanese manual. Sufio, Juggler and Ferica: the 1999 site's character pages (research/little-ralph.md, “The bosses”).
+
+## Starting the game
+- Title menu and options (key config, sound and PSG mode, Easy ends after stage 5, auto save, save and load, clear): pages 7 and 10 of the Japanese manual.
+
+## The screen
+- The status line and the duel screen: page 8 of the Japanese manual. The Data Note: page 9.
+
+## Then and now
+- Ralph is 18, turned into a boy of about 8 by Valgo's magic, and grows back for a while against enemies with strong magic; “foul-mouthed and contrary, but maybe kind underneath”: the 1999 character page, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/chara/chara_ralph01.html
+- The picture of both Ralphs is cut from page 5 of the Japanese manual.
+
+## One fight, full size
+- Attack, guard, throw and jump in a duel: page 14 of the Japanese manual, with its screenshots.
 
 ## Controls
-- D-pad move, Square attack, Triangle “Attack 2”, Cross jump, Start pause: psxdatacenter “Basic controls”.
-- ASSUMED: what the Triangle attack does; the line keeps psxdatacenter’s wording.
-- Running, jumping, climbing ropes and ladders: Wikipedia.
-- Hold and release for the Swing: psxdatacenter.
-- Pet on some stages controlled by player 2 with Select: psxdatacenter “Misc codes”. ASSUMED that it is controller 2.
+- Default buttons, the Analog Controller and the four sword skills (jump, crouch, Swing at double power, helmet-splitter at triple): pages 11 and 12 of the Japanese manual.
 
-## Sword skills
-- Normal slash, downward thrust, Swing (double damage, reflects projectiles, sends small enemies flying into a row): psxdatacenter.
-- ASSUMED: the down thrust is done from a jump. Wikipedia says only “a downward strike”.
-- Power-ups extend reach or give projectile attacks; a life lost costs all power-ups: Wikipedia.
+## Versus mode
+- The pad in a duel and Ralph's command moves: page 13 of the Japanese manual. Versus mode for two after clearing the game, as Ralph or the bosses: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
 
 ## Items
-- Fruit 100 doubling to 6,400; the eighth fruit becomes a heart, and hearts earn extra lives: https://psxdatacenter.com/games/J/C/SLPS-01853.html
-- Ralph icons give extra lives; hidden paths hold fruit and treasure: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
-- One-hit shield: psxdatacenter (“a shield which protects you once”) and Wikipedia.
+- Blue and Red Sword, Shield, Feirio, Boots (Easy only), Hourglass, 1UP, Lamp and Heart, with their points: pages 15 and 16 of the Japanese manual.
 
-## The fruit chain
-- Group of fruit at certain points, doubling values to 6,400, the reset when no fruit is in play (expiry or collecting all), the experts’ “all but one” tactic, the eighth fruit as a heart: https://psxdatacenter.com/games/J/C/SLPS-01853.html
+## Points and the fruit chain
+- Score items, the doubling fruit chain to 6,400, the eighth fruit as a heart, one heart on screen at a time, Swing bonuses: pages 16 and 20 of the Japanese manual; also https://psxdatacenter.com/games/J/C/SLPS-01853.html
 
-## Boss battles
-- Ralph returns to adult size; controls switch to a Street Fighter II-style fighting game with block, high jump, evasive dash and special attacks using motion inputs: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
-- Health bars: Time Extension.
-- The two prints are screenshots cut from the Japanese back cover (the duel in front of the aurora, and a giant pharaoh head breathing fire). ASSUMED that the pharaoh head is a boss.
-- Bosses playable in versus mode after clearing the game: Wikipedia.
+## The eight stages
+- Stages 1–5 and their bosses: pages 17 and 18 of the Japanese manual.
+- Stages 6–8 (the airship Queen Desta II, the floating continent, Broaver Castle and the Corridor of Thirteen Deaths): the 1999 stage pages, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/stage/ralph_stage02.html . Romanisations are mine.
+- Time running out, unlimited continues, Game Over resets the score: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
 
-## Hints and tips
-- Every hidden route has a graphical clue (an exit in plain view, a camouflaged foothold); the Swing reflects shots and bowls small enemies into a row: https://psxdatacenter.com/games/J/C/SLPS-01853.html
-- Running out of time costs a life and all power-ups; unlimited continues; Game Over resets the score: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
-- Print captions describe the pictures (a Swing hitting a monster, a rope beside a torch-lit passage).
+## Techniques
+- The Swing, the turnaround Swing and the mid-air charge: pages 19 and 20 of the Japanese manual.
 
 ## Behind the scenes
 - Development began in 1991 for the X68000 before moving to PlayStation; New Corporation was an arcade game-centre operator from Kashiwazaki, Niigata; influences Wonder Boy, Rastan and Quartet: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph
