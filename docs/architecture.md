@@ -137,6 +137,22 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
 
+## Bandit theme (Panzer Bandit)
+`manual.theme: "bandit"` (`src/render/manual/bandit.js`) follows Panzer Bandit's own look: parchment pages (the Japanese
+back's ground), a red band (the front's frame) riveted to a steel strip with the page title in Lilita One in the logo's
+colours (red to orange, edged in yellow and navy), a line of rivets down the outer edge, and the folio as a riveted
+porthole with the page number. Extras per page:
+- `scene: "crew"` (the playable characters as porthole medallions with initials, from `crewNote`, `crewSteps`,
+  `crewCols`, `crewH`), `scene: "planes"` (front and back planes and the jump between them, from `planesNote`,
+  `planesSteps`, `planesH`) or `scene: "combo"` (the yellow HIT counter climbing, from `comboNote`, `comboSteps`, `comboH`).
+- `icons`: `rivet`, `cog`, `porthole`, `hit:<n>`, `num:<n>` or `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and
+  `footPrints` on entries pages, as in the other themes.
+- The back page takes `line`, set under a great porthole holding `back:art` (the clear logo).
+
+`cover.backStyle: "bandit"` on the PS1 PAL back (on `images.bg`, the parchment made by `npm run prep:panzer-bandit`)
+sets the tagline in the logo's colours, four screenshots in riveted frames with `shotCaps`, the blurb in a navy window
+under a steel strip, the crew (`cover.crewSteps`, `cover.crewNote`) and a row of `cover.callouts` when there is room.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.

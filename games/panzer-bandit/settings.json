@@ -1,0 +1,227 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Panzer Bandit",
+    "serial": "SLPS 00899"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "PANZER BANDIT",
+    "tag": "The Arc’s secret is mine to guard!",
+    "pub": "Banpresto",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block\nMultitap 1–4 Players\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "Panzer Bandit © 1997 Fill-in-Cafe, Banpresto. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "In Kanadyne, a world where magic and machines live side by side, the ruins of a long-dead civilisation hide a secret, and it lies with the Arc. The evil Professor Farado means to seize its power and rule the world. Only a band of bandits can get there first.\n\nPick one of four heroes and fight through eight stages, taking on the first four in any order you like. Dash, double jump, throw enemies into each other and jump between the front and back of each stage. Story mode is for one or two players, and Versus lets up to four fight it out.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Fighting through the desert|On the pier|Inside the temple|Over the rooftops",
+    "reproBadge": true,
+    "backStyle": "bandit",
+    "menu": "",
+    "fpubPlate": false,
+    "callouts": "Four heroes|Eight stages|Up to four players|Hidden characters",
+    "crewSteps": "Kou: fireballs and a floating robot partner|Kasumi: a ninja with robot help at her side|Miu: a little girl in a giant mecha|Ein: a robot full of guns, lasers and bombs",
+    "crewNote": "Choose your bandit"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss15.jpg",
+      "art/psxdc/ss13.jpg",
+      "art/psxdc/ss11.jpg",
+      "art/psxdc/ss7.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "cover:fpub": "art/banpresto.png",
+        "story:p1": "art/psxdc/ss1.jpg",
+        "story:p2": "art/psxdc/ss2.jpg",
+        "getting-started:p1": "art/psxdc/ss4.jpg",
+        "moves:p1": "art/psxdc/ss14.jpg",
+        "power:p1": "art/psxdc/ss3.jpg",
+        "versus:p1": "art/psxdc/ss9.jpg",
+        "secrets:p1": "art/psxdc/ss10.jpg",
+        "tips:p1": "art/psxdc/ss16.jpg",
+        "tips:p2": "art/psxdc/ss12.jpg",
+        "history:p1": "art/psxdc/F-500.jpg",
+        "history:p2": "art/psxdc/B.jpg",
+        "back:art": "art/launchbox/clear-logo.png"
+      }
+    },
+    "tlogo": "art/launchbox/clear-logo.png",
+    "bg": "art/parchment.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "art/banpresto.png",
+    "pub": "art/banpresto.png",
+    "discPub": "art/banpresto.png"
+  },
+  "manual": {
+    "title": "Panzer Bandit",
+    "accent": "#d9261c",
+    "accent2": "#14215c",
+    "theme": "bandit",
+    "serial": "SLPS 00899",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Panzer Bandit",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "The world of Kanadyne",
+        "id": "story",
+        "printCaps": "Kou|Kasumi",
+        "body": "Kanadyne is a world where magic and science live side by side, scattered with the ruins of a civilisation that died out long ago. Their secrets are said to be held in the Arc, and there are legends of a being called Think, who may be a god or a demon.\n\nNow energy is running short. The evil Professor Farado means to take the energy that has been stored away and, with it, rule the world.\n\nOnly a band of bandits stands in his way. They must reach the stored energy before Farado does, and then destroy whatever is left of his plans."
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Story and Versus",
+        "id": "getting-started",
+        "printCaps": "Stage select: your orders",
+        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen and choose a mode.\n\nIn Story mode, one or two players fight through eight stages. Your team leader gives you your orders, and you can take on the first four stages in any order you like. Halfway through, the leader is kidnapped, and from then on the stages come one after another.\n\nIn Versus mode, fight one on one, two on two, or a battle royale of up to four players or computer opponents. Four players need a multitap.\n\nRecords save to a memory card (1 block)."
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Weak and strong",
+        "id": "controls",
+        "items": "D-pad | Move\nCross | Weak attack\nSquare or L2 | Heavy attack\nCircle or R2 | Special attack\nTriangle | Attack on both sides\nL1 or R1 | Switch between front and back\nStart | Pause",
+        "body": "Press up to jump and up twice to double jump. Press a direction twice to dash; add Cross or Square for a dashing attack. Press the D-pad and Square together to grab and throw."
+      },
+      {
+        "type": "text",
+        "title": "The bandits",
+        "sub": "Choose your hero",
+        "id": "bandits",
+        "scene": "crew",
+        "crewNote": "Choose your bandit",
+        "crewH": 34,
+        "crewSteps": "Kou: fireballs and a floating robot partner|Kasumi: a ninja with robot help at her side|Miu: a little girl in a giant mecha|Ein: a robot full of guns, lasers and bombs",
+        "body": "Kou is a hero who can throw fireballs, with a floating robot partner to help him out.\n\nKasumi is a ninja who fights with a robot partner at her side.\n\nMiu is a little girl who rides on top of a gigantic mecha, and is better at piloting it than she looks.\n\nEin is a robot packed with guns, lasers and bombs.\n\nBeyond these four, eight more fighters wait to be unlocked: the bosses you face along the way."
+      },
+      {
+        "type": "text",
+        "title": "Moves",
+        "sub": "Front and back",
+        "id": "moves",
+        "scene": "planes",
+        "planesNote": "Two planes",
+        "planesH": 26,
+        "printCaps": "Taking on a mecha on the pier",
+        "planesSteps": "Front: where the fight starts|Back: the far side of the stage|L1 or R1: jump from one to the other",
+        "body": "Even the heaviest bandits are quick on their feet: dash, jump, double jump and fly almost anywhere on the screen.\n\nStand still and you guard by yourself. You can also knock enemy attacks away, so keep pressing forward.\n\nGrab an enemy and throw them into the others to bowl them over. Each stage has a front and a back: use L1 or R1 to leap between them."
+      },
+      {
+        "type": "text",
+        "title": "Power and specials",
+        "sub": "Fill the gauge",
+        "id": "power",
+        "printCaps": "A boss bursts in",
+        "body": "Every bandit has special moves, worked with simple command motions like those of fighting games: flying flips, fireballs and more. If you would rather not, most of them are on the spare buttons too: Circle or R2.\n\nYour power gauge fills as you fight. When it is charged up enough, let loose a super attack, and your robot partner joins in.\n\nThere is also a guided elemental attack that sends an enemy flying."
+      },
+      {
+        "type": "text",
+        "title": "Chains",
+        "sub": "Keep them flying",
+        "id": "hits",
+        "scene": "combo",
+        "comboNote": "The HIT counter",
+        "comboH": 24,
+        "comboSteps": "2 HIT: the counter appears|6 HIT: keep them off the ground|12 HIT: throw them into the crowd",
+        "body": "Land blow after blow and a HIT counter appears at the top of the screen, counting how many hits you have chained together.\n\nKeep enemies in the air and you can juggle them for as long as you keep hitting. Throw one into another to hit them both at once."
+      },
+      {
+        "type": "text",
+        "title": "Versus",
+        "sub": "Up to four",
+        "id": "versus",
+        "printCaps": "Four fighters at once",
+        "body": "Fight one on one, two on two, or all at once in a battle royale of up to four players or computer opponents. For three or four players, plug in a multitap.\n\nEvery character you have unlocked can be chosen. To fight in another colour, hold L1, L2 or R2 as you pick your character."
+      },
+      {
+        "type": "text",
+        "title": "Secrets",
+        "sub": "For bandits only",
+        "id": "secrets",
+        "bullets": true,
+        "printCaps": "Before a boss fight",
+        "body": "Every boss can become playable in both Story and Versus. Unlock them by playing through again and again, or with the code below.\n\nAll bosses: in Story mode, go into the options, hold Select and press Up, Down, Right, Left, Square, Cross, Triangle, Circle.\n\nFarado’s Mini Mecha: when you pick Professor Farado, hold Start as you press Circle. He takes his small, nimble mecha in place of the big one, with its own moves.\n\nVibration: from the main menu go to Story mode, then Records. Hold Start and press Left, Right, Circle, Square. An explosion tells you it worked.\n\nBeat the final boss on Normal or harder and see what the ending says."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Bandit wisdom",
+        "id": "tips",
+        "bullets": true,
+        "printCaps": "A walking fortress|Into the castle",
+        "body": "Do nothing and you guard. When the screen gets busy, let go of the D-pad.\n\nThrow enemies into each other: it clears a crowd faster than fists.\n\nSave a full power gauge for a boss.\n\nSwitch planes to slip out of a tight spot, then jump back in behind them.\n\nThe first four stages can come in any order. Start with the one you like the look of.\n\nPlaying with a friend? Story mode takes two at once."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The 1997 Japanese PlayStation cover|And its back",
+        "body": "Fill-in-Cafe made Panzer Bandit on the engine of its earlier Mad Stalker: Full Metal Force. Its programmer, Masatoshi Imaizumi, had worked on Mad Stalker, and the game is often called a truer follow-up to Treasure’s Guardian Heroes than that game’s own sequel. The characters were designed by Yoshitsune Izuna and the music composed by Kenta Watanabe.\n\nBanpresto published it in Japan on 7 August 1997. Consoles+ compared it with Final Fight and liked its action and humour. It came to PlayStation Network in Japan in 2011, and was never released in Europe."
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "パンツァーバンディット. Panzer Bandit: from the German Panzer, armour, and bandit.\n\nThe slogan. アークの秘密はオレが守る!: the Arc’s secret is mine to guard!\n\nThe heroes. コウ Kou, カスミ Kasumi, ミウ Miu and アイン Ein, as the game writes them.\n\nThe box back promises countless command moves, play for up to four at once, and appealing characters designed by いづなよしつね, Yoshitsune Izuna."
+      },
+      {
+        "type": "back",
+        "title": "Panzer Bandit",
+        "id": "back",
+        "line": "The Arc’s secret is mine to guard!",
+        "body": "Panzer Bandit © 1997 Fill-in-Cafe, Banpresto. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition."
+      }
+    ]
+  }
+}
