@@ -56,8 +56,8 @@ export function saveChoices(pid, c) {
 }
 
 /** Every game with Jake's choices and the fetched files' facts merged in. */
-export function catalogue(pid) {
-  const idx = loadIndex(pid), choices = loadChoices(pid).games, P = platform(pid);
+export function catalogue(pid, idx = loadIndex(pid)) {
+  const choices = loadChoices(pid).games, P = platform(pid);
   return idx.games.map(g => {
     const c = choices[g.serial] || {};
     const files = readJson(path.join(gameDir(pid, g.serial), 'sources.json'), null);

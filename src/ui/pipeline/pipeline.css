@@ -1,0 +1,51 @@
+/* The pipeline board. Colours and controls come from ../gallery/viewer.css. */
+body{overflow:hidden}
+.top{flex-wrap:nowrap;white-space:nowrap}
+.top select{max-width:170px}
+.top input[type=search]{flex:1 1 260px;min-width:160px;max-width:520px;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:6px 10px;color:var(--ink);font:inherit}
+.top input[type=search]:focus{outline:2px solid var(--acc)}
+.top .home{margin-left:auto}
+.pad{padding:18px}
+.board{display:flex;gap:12px;overflow:auto;height:calc(100vh - 56px);padding:12px 14px;align-items:flex-start}
+.col{flex:0 0 250px;background:var(--panel);border:1px solid var(--line);border-radius:10px;max-height:100%;display:flex;flex-direction:column}
+.col>header{padding:10px 12px 8px;border-bottom:1px solid var(--line)}
+.col>header b{font:800 20px/1 "Barlow Condensed",sans-serif;text-transform:capitalize}
+.col>header .n{float:right;color:var(--muted);font-size:13px}
+.col>header p{margin:4px 0 0;color:var(--muted);font-size:12px;line-height:1.3}
+.col .cards{overflow:auto;padding:8px;display:grid;gap:8px}
+.col.empty{flex-basis:150px;opacity:.6}
+.card{display:grid;grid-template-columns:44px 1fr;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:6px;cursor:pointer;text-align:left}
+.card:hover,.card.on{border-color:var(--acc)}
+.card.on{outline:1px solid var(--acc)}
+.card .th{width:44px;height:44px;border-radius:3px;background:#0d1512;display:grid;place-items:center;color:var(--muted);font-size:10px;overflow:hidden}
+.card .th img{width:100%;height:100%;object-fit:cover}
+.card .t{font-weight:600;line-height:1.2;font-size:14px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.card .s{font-size:12px;color:var(--muted);display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:2px}
+.more{margin:4px 8px 10px}
+.pill.eligible{background:#1f6b45;color:#dff5e8}
+.pill.verify{background:#6b5a1f;color:#fbf1d0}
+.pill.ineligible{background:#8a1f2b;color:#fff}
+.pill.flag{background:var(--acc);color:#fff}
+mark{background:rgba(230,0,126,.35);color:inherit;border-radius:2px}
+
+.drawer[hidden]{display:none}
+.drawer{position:fixed;top:56px;right:0;bottom:0;width:min(560px,100vw);background:#0f1c18;border-left:1px solid var(--line);overflow:auto;padding:16px 20px 60px;z-index:5;box-shadow:-10px 0 30px rgba(0,0,0,.4)}
+.drawer h2{font:800 30px/1.05 "Barlow Condensed",sans-serif;margin:0 30px 4px 0}
+.drawer .x{position:absolute;top:12px;right:14px}
+.drawer h3{margin:20px 0 8px}
+.drawer dl{display:grid;grid-template-columns:110px 1fr;gap:3px 10px;margin:0;font-size:14px}
+.drawer dt{color:var(--muted)}
+.drawer dd{margin:0}
+.drawer ul{margin:4px 0;padding-left:18px;font-size:14px}
+.drawer .ev li{margin:3px 0}
+.drawer .acts{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.drawer input[type=text],.drawer textarea{background:var(--paper);border:1px solid var(--line);border-radius:6px;color:var(--ink);font:inherit;padding:4px 8px;width:100%}
+.drawer .shots{display:flex;gap:8px;flex-wrap:wrap}
+.drawer .shots a{display:block;line-height:0}
+.drawer .shots img{height:120px;width:auto;border-radius:3px;background:#222;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.drawer .shots figure{cursor:default;gap:2px}
+.drawer .shots figcaption{font-size:11px;max-width:160px}
+.drawer .bar{height:8px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden}
+.drawer .bar i{display:block;height:100%;background:var(--acc)}
+.drawer pre{background:rgba(255,255,255,.06);padding:6px 8px;border-radius:6px;font-size:12.5px;white-space:pre-wrap;user-select:all;margin:4px 0}
+.drawer .err{color:#ff9aa8}
