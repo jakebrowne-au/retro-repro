@@ -49,6 +49,9 @@
     "badges": [],
     "flags": [],
     "manual": {
+      "cover": "../gradius-gaiden/art/original/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
         "gg:front": "../gradius-gaiden/art/original/front.png",
         "inlay": "../gradius-gaiden/art/psxdc/I-2.jpg",
@@ -94,91 +97,8 @@
         "id": "p00",
         "type": "cover",
         "title": "Cover",
-        "blocks": [
-          {
-            "t": "box",
-            "x": -4,
-            "y": -4,
-            "w": 127,
-            "h": 127,
-            "fill": "#060a1f"
-          },
-          {
-            "t": "img",
-            "src": "gg:front",
-            "x": 0,
-            "y": -4,
-            "w": 119,
-            "h": 100.1,
-            "fit": "cover"
-          },
-          {
-            "t": "box",
-            "x": -4,
-            "y": 96.1,
-            "w": 127,
-            "h": 26.9,
-            "fill": "#0b1030"
-          },
-          {
-            "t": "line",
-            "pts": [
-              [
-                -4,
-                96.1
-              ],
-              [
-                123,
-                96.1
-              ]
-            ],
-            "c": "#ffe61e",
-            "lw": 0.6
-          },
-          {
-            "t": "text",
-            "x": 9,
-            "y": 103.6,
-            "w": 70,
-            "text": "PILOT’S FLIGHT MANUAL",
-            "s": 6,
-            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
-            "c": "#ffe61e",
-            "lh": 1,
-            "wt": 800,
-            "bc": "#ffe61e",
-            "ls": 0.5
-          },
-          {
-            "t": "text",
-            "x": 9,
-            "y": 110.8,
-            "w": 75,
-            "text": "HYPERSPACE FIGHTERS · VIC VIPER · LORD BRITISH · JADE KNIGHT · FALCHION β",
-            "s": 1.5,
-            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
-            "c": "#9aa3d0",
-            "lh": 1.42,
-            "wt": 400,
-            "bc": "#ffe61e",
-            "ls": 0.12
-          },
-          {
-            "t": "text",
-            "x": 80,
-            "y": 105.2,
-            "w": 30,
-            "text": "SLPM 86042",
-            "s": 2,
-            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
-            "c": "#eef0fb",
-            "lh": 1.42,
-            "wt": 400,
-            "bc": "#ffe61e",
-            "ls": 0.12,
-            "a": "right"
-          }
-        ]
+        "palCover": true,
+        "blocks": []
       },
       {
         "id": "p01",
