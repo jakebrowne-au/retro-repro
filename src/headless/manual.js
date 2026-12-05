@@ -35,6 +35,21 @@ window.rrManual = async function build(slug, rawDoc, opts = {}) {
   if (opts.booklet) { bind(); const b = bookletPages(); booklet = { ...b, pages: b.pages.map(p => ({ right: p.right, png: p.png.split(',')[1] })) }; }
   return { files: out, notes, booklet };
 };
+/** Every page (with notes pages added, as printed) as a 300 dpi PNG: what `npm run snap` and `npm run diff` compare. */
+window.rrManualPages = async function pages(slug, rawDoc) {
+  await fontsReady();
+  const { dims } = await import('../render/manual/state.js');
+  const { bind } = await prepareManual(slug, rawDoc);
+  bind();
+  const [W, H] = dims(), K = 300 / 25.4, out = {};
+  for (const [i, pg] of paged().entries()) {
+    bind();
+    const cv = document.createElement('canvas'); cv.width = Math.round(W * K); cv.height = Math.round(H * K);
+    drawPage(cv.getContext('2d'), pg, i, K, false);
+    out[`manual-${String(i + 1).padStart(2, '0')}.png`] = await new Promise(r => cv.toBlob(bl => { const f = new FileReader(); f.onload = () => r(f.result.split(',')[1]); f.readAsDataURL(bl); }, 'image/png'));
+  }
+  return out;
+};
 window.rrReady = true;
 
 /** Draws every page (with notes pages added, as printed) with a recording context. */
