@@ -5,7 +5,7 @@
 // tables, with the zero line through the staples. After it the manual flips: white on black over the inlay's nebula
 // turned cold, for the minus side of the game. The back page reads −100.
 // The cover is the platform's standard manual cover (the Original front over the black PAL panel; Jake, 6 December
-// 2026), so it sets pal: true.
+// 2026), so it sets palCover: true.
 // Copy: from ../night-raid's manual (every claim sourced in its sources.md). Art: the edition's cut files
 // (art/original/), psxdatacenter's screenshots and scans, the LaunchBox title screen.
 // Run: node scripts/prep/night-raid/manual-thermo.mjs
@@ -64,7 +64,7 @@ const page = (n, title, blocks, type = 'layout', extra = {}) => { const dx = n =
 
 const P = [];
 // 0 cover: the standard PAL manual cover
-P.push(page(0, 'Cover', [], 'cover', { pal: true }));
+P.push(page(0, 'Cover', [], 'cover', { palCover: true }));
 
 // 1 before you play
 P.push(page(1, 'Before you play', [

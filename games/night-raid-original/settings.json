@@ -92,7 +92,7 @@
         "id": "p00",
         "type": "cover",
         "title": "Cover",
-        "pal": true,
+        "palCover": true,
         "blocks": []
       },
       {

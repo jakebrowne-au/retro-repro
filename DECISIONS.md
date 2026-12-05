@@ -55,7 +55,7 @@ this file wins unless Jake says otherwise for that game.
 
 ## Manual
 - **Manual covers keep the standard black PlayStation PAL panel** along the bottom, like the other manuals, even
-  when the inside pages are free layout (Gradius Gaiden, 6 December 2026). In the localised theme set `pal: true` on the
+  when the inside pages are free layout (Gradius Gaiden, 6 December 2026). In the localised theme set `palCover: true` on the
   cover page.
 
 ## Spine
