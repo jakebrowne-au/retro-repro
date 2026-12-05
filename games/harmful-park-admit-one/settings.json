@@ -71,7 +71,7 @@
     "art": "../harmful-park/art/front.png",
     "logo": "../../assets/logos/ps1-pal/console-logo.svg",
     "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
-    "cd": "../../assets/logos/ps1-pal/compact-disc-black.png",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
     "shots": [
       "../harmful-park/art/psxdc/ss5-4x.png",
       "../harmful-park/art/psxdc/ss9-4x.png",
@@ -96,6 +96,7 @@
       "../harmful-park/art/publisher-sky-think-outline.png"
     ],
     "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
-    "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png"
+    "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png",
+    "discCd": "../../assets/logos/ps1-pal/compact-disc-black.png"
   }
 }
