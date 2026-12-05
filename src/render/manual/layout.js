@@ -255,7 +255,9 @@ function scanPage(c, pg, W, H, k, prev, idx) {
   }
   return drawBlocks(c, pg.blocks, headLocalised);
 }
-export const LOCALISED = new Proxy({}, { get: () => scanPage });
+// pg.palCover: the platform's own cover page (art, PlayStation logo box, PAL bar and black band), as on every PAL manual
+// cover, for localised manuals whose cover is new rather than a scan (Gradius Gaiden Original, Jake, 6 December 2026).
+export const LOCALISED = new Proxy({}, { get: (t, type) => (type === 'cover' ? (c, pg, ...a) => (pg.palCover ? coverPage(c, pg, ...a) : scanPage(c, pg, ...a)) : scanPage) });
 export function localisedFolio() {}
 
 // ---------- the "tworalphs" theme ----------
