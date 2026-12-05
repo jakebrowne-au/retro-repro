@@ -49,6 +49,9 @@ this file wins unless Jake says otherwise for that game.
 - **Feature boxes must not look squashed.** Two-line feature text uses `cover.featFs2` (Little Ralph: 1.85).
 - He loved the Harmful Park gingham back and the Little Ralph light, Japanese-style back with its townscape.
 
+- **“Original” editions keep the front and disc faithful, but a weak original back is redesigned** in the front's
+  look rather than copied (Linda³ Again, 6 December 2026).
+
 ## Spine
 - **Standard PAL spine lettering, always.** No themed spine fonts (Dragon Quest IV, 4 December 2026).
 

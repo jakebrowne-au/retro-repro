@@ -201,3 +201,20 @@ px clean logo; English-patch captures; the flyer at only 564 px.
 | In-game check: the patch's spelling of the scenario names and the staff the game shows | Both editions | Low |
 
 Trademark logos and all scans stay in the gitignored `art/` folder; nothing copyrighted is committed.
+
+### Jake's strategy guide (6 December 2026)
+
+Jake supplied a scan of the official Famitsu guide, *Linda Cube Again Kōshiki Hunters' Manual* (リンダキューブ アゲイン
+公式ハンターズ・マニュアル, ASCII, 1997; supervised by Shoji Masuda): 62 PDF pages, mostly spreads, at about 600 dpi
+(page images up to 6,996 × 4,896 px). It sits in `games/linda-cube-again/art/guide/hunters-manual-1997.pdf`, with
+reference renders of the key pages in `art/guide/pages/` (gitignored, never committed).
+
+It is not the game's own manual, so the Original edition's booklet still needs Jake's manual scan. What it gives:
+
+- **Tanaka art at print size:** the cover (Linda in a white dress, full height, p. 1), the sepia Ken and Linda photo
+  (p. 6), the “world of Linda Cube Again” character spread (p. 8), the character files for Scenarios A, B and C
+  (pp. 15, 21, 27), Linda full length (p. 60), the Scenario D spread (p. 61) and Ken and Linda in sepia on the colophon
+  (p. 62).
+- **All 120 animals** with their renders, numbers and areas in the Beast Guide (pp. 32–54), and area maps (pp. 10–29):
+  the field-guide material the Registered pair edition and a future manual would need.
+- **Item tables** (pp. 55–59) and the full index (p. 60), useful for checking names against the English patch.

@@ -5,7 +5,7 @@ Platform: ps1-pal · SCPS 10039
 Direction: First pass: the ark theme (manual), `backStyle: "ark"`. The research brief “Ark registration, two of every kind” is a proposal, not yet picked.
 Brief: research/linda-cube-again.md
 PRs: PR 18 merged
-Next: Jake picks between the two editions proposed in research/linda-cube-again.md (“Original”, recommended, and “Registered pair”). The current box stays as the “Ark” variant.
+Next: Jake picked the “Original” edition (games/linda-cube-again-original, 6 December 2026); this box stays as the “Ark” variant. “Registered pair” is kept as a future variant.
 
 ## Decisions for this game
 
