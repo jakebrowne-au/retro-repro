@@ -55,6 +55,11 @@ this file wins unless Jake says otherwise for that game.
   look rather than copied (Linda³ Again, 6 December 2026). A strong original back, busy with game content, is kept and
   only localised (Gradius Gaiden, 6 December 2026: Jake picked the Original edition from the brief that kept it).
 
+## Manual
+- **Manual covers keep the standard black PlayStation PAL panel** along the bottom, like the other manuals, even
+  when the inside pages are free layout (Gradius Gaiden, 6 December 2026). In the localised theme set `palCover: true` on the
+  cover page.
+
 ## Spine
 - **Standard PAL spine lettering, always.** No themed spine fonts (Dragon Quest IV, 4 December 2026).
 

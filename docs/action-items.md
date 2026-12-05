@@ -44,3 +44,11 @@ items off when they land.
       amaterasu, tsukuyomi, houou, norn, parvati, kalki, barong, pabilsag, apis, phoenix.
 - [ ] **600 dpi scans** of front, back and disc for both (the discs are rebuilt from 1,200 px scans and print soft).
 - [ ] **Check in the game:** controls, statistics, the moon, the Jakyou Manor; for if…, guardians (marked ASSUMED).
+
+## Night Raid
+- [x] **Pick an edition:** Original, in English, with The Thermo manual (6 December 2026). Near Zero kept for later.
+- [ ] **Review the Original edition** (`games/night-raid-original`): front, new back, disc and the 20-page Thermo manual.
+- [ ] **600 dpi scans of your copy:** the manual (every page, none online; it may hold the staff list), then front, back,
+      spine card, story inlay and disc. Say where the story page sits in the case.
+- [ ] **Check the obi translation** (緊急司令 and its order), which heads the new back.
+- [ ] **Captures:** the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.
