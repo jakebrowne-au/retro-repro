@@ -15,6 +15,7 @@ this file wins unless Jake says otherwise for that game.
 - **Extras must be true and sourced** (staff high scores, stage names, versus mode). Put each in `sources.md` or mark it
   ASSUMED (Little Ralph, 5 December 2026).
 - **Covers and discs first.** Manuals are on hold until he is happy with the covers (5 December 2026).
+- **Logos may be traced to SVG from his own scans and files**, locally, never committed (5 December 2026).
 - **Save usage.** Prefer small local scripts for repeat jobs (re-rendering, batch tweaks, contact sheets) over doing
   them step by step (5 December 2026). See `npm run sheet`.
 
