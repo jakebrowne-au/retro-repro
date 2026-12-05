@@ -22,6 +22,8 @@ export const PLATFORMS = {
     launchbox: 'Sony Playstation',
     lists: { jp: 'https://psxdatacenter.com/jlist.html', us: 'https://psxdatacenter.com/ulist.html', eu: 'https://psxdatacenter.com/plist.html' },
     infoBase: 'https://psxdatacenter.com/',
+    // Redump's disc list with serials: the PAL check's main evidence (scripts/catalogue/pal.mjs).
+    redump: 'http://redump.org/datfile/psx/serial,version',
     // Print sizes in mm of what each image becomes, for the 300 dpi readiness check (PS1 PAL case; JP jewel back).
     print: { front: 123, back: 151, disc: 118 },
     housePlatform: 'ps1-pal',
@@ -60,6 +62,8 @@ export function catalogue(pid) {
     const c = choices[g.serial] || {};
     const files = readJson(path.join(gameDir(pid, g.serial), 'sources.json'), null);
     const game = { ...g, ...c, flagged: !!c.flag, state: c.state || (files ? 'collecting' : 'backlog') };
+    // Jake's ruling on PAL eligibility ("pal": "eligible", with "palNote") beats the computed one.
+    game.pal = c.pal ? { verdict: c.pal, evidence: [`Ruled by Jake${c.palChecked ? ` on ${c.palChecked}` : ''}${c.palNote ? `: ${c.palNote}` : ''}`], checked: c.palChecked || null, ruled: true, computed: g.pal } : g.pal;
     game.readiness = files ? readiness(files, game, P) : null;
     if (game.readiness?.score >= 70 && game.state === 'collecting') game.state = 'ready';
     return game;

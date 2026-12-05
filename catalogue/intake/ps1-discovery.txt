@@ -1,0 +1,219 @@
+# PS1 discovery list (Jake, 5 December 2026)
+#
+# One game per line under a numbered category heading. `npm run catalogue -- intake ps1` resolves each line to a
+# release in the catalogue, tags it with its category and runs the PAL check; catalogue/intake/ps1-discovery.md is
+# the report. A line can carry fields after a bar:
+#   Title | serial: SLPS-01234          pin the release when the title is ambiguous or doesn't match
+#   Title | contains: A; B; C           the games on a compilation
+#   Title | note: free text
+# The last two sections are special: "Reference only" games are kept as design references, never candidates, and
+# "Excluded" lines are recorded with the reason and never added.
+#
+# Rules (from the list): a game qualifies only if that specific PS1 release never had an official PAL PS1 release.
+# Japanese and North American releases can qualify; PAL releases on other systems don't count; no PS2 games.
+# Uncertain games are kept for checking, never dropped.
+
+
+## 1. Tactical RPGs and Strategy
+Front Mission 2 | serial: SLPS-01000
+Front Mission Alternative
+Tobal 2
+Black/Matrix 00
+Black/Matrix Cross
+Super Robot Wars Alpha
+Super Robot Wars Alpha Gaiden
+Super Robot Wars F
+Super Robot Wars F Final
+SD Gundam G Generation
+Gunparade March
+TearRing Saga
+Summon Night
+Summon Night 2
+Langrisser IV | serial: SLPS-01818 | note: on PS1 only as the two-disc Langrisser IV & V
+Langrisser V | serial: SLPS-01818 | note: on PS1 only as the two-disc Langrisser IV & V
+Seireiki Rayblade
+Backgainer | serial: SLPS-01217 | note: two parts: Kakusei-hen (SLPS-01217) and Hishou-hen (SLPS-01446)
+Ningyo no Rakuin
+Brigandine: Grand Edition
+Growlanser
+Spectral Force
+Spectral Force 2
+Spectral Tower II
+Shin Megami Tensei (PS1 remake)
+Shin Megami Tensei II (PS1 remake)
+Shin Megami Tensei if... (PS1 remake)
+Megami Ibunroku Persona
+Devil Children: Black Book | serial: SLPM-87040 | note: one release with both books
+Devil Children: Red Book | serial: SLPM-87040 | note: one release with both books
+Atelier Marie Plus
+Atelier Elie
+Little Princess: Marl Oukoku no Ningyou Hime 2 | serial: SLPS-02376
+Popolocrois Monogatari II
+PoPoRogue
+Ore no Shikabane o Koete Yuke
+Wizardry: New Age of Llylgamyn
+Wizardry: Dimguil
+Gensō Suikogaiden Vol. 1 | serial: SLPM-86637
+Gensō Suikogaiden Vol. 2 | serial: SLPM-86663
+Racing Lagoon
+
+## 2. Run-and-Gun, Mech Action and Beat-'em-Ups
+Metal Slug: Super Vehicle-001
+Wolf Fang: Kuuga 2001
+Panzer Bandit
+Nekketsu Oyako
+Rapid Angel
+The Firemen 2: Pete & Danny | serial: SLPS-00148
+70's Robot Anime: Geppy-X | serial: SLPS-01995
+Ganbare Goemon: Uchuu Kaizoku Akogingu
+Ganbare Goemon: Kuru Nara Koi! Ayashige Ikka no Kuroi Kage
+Ganbare Goemon: Ooedo Daikaiten
+Mad Panic Coaster
+Gekisou Tomarunner
+Gekitotsu Toma L'Arc | serial: SCPS-10134
+Kahen Soukou Gunbike
+Hakai Ou: King of Crusher
+Crisis Beat
+Tenchi o Kurau II: Sekiheki no Tatakai
+Time Bokan Series: Bokan to Ippatsu! Doronboo
+
+## 3. Shoot-'em-Ups and Arcade Shooters
+Mad Stalker: Full Metal Force
+DoDonPachi
+DonPachi
+Darius Gaiden
+G-Darius
+Soukyugurentai: Oubushutsugeki | serial: SLPS-01172
+Zanac X Zanac
+Image Fight & X-Multiply (Arcade Gears)
+Salamander Deluxe Pack Plus | contains: Salamander; Life Force (Japanese version); Salamander 2 | note: Salamander 2 is documented as one of the featured games
+Night Striker
+Gamera 2000
+Airgrave
+Stahlfeder: Tekkou Hikuudan
+Kyuiin
+GaiaSeed: Project Trap
+Gunbare! Game Tengoku 2
+Detana!! TwinBee Yahho! Deluxe Pack
+Cotton Original | serial: SLPS-02034
+Pu-Li-Ru-La
+Gussun Oyoyo
+Gekioh: Shooting King
+Paro Wars
+Space Adventure Cobra: The Shooting
+Space Invaders 2000
+
+## 4. Platformers and Colourful Arcade Games
+Hermie Hopperhead: Scrap Panic
+Umihara Kawase Shun
+Robbit Mon Dieu
+Pepsiman
+Community Pom
+Planet Dob
+Rung Rung: The Wonderful Wizard of Oz
+Makeruna! Makendō 2
+Lode Runner Extra
+Lode Runner 2
+Mr. Driller G
+TwinBee RPG
+Pop'n Tanks
+Mad Panic Coaster
+Snowboard Kids Plus
+
+## 5. Fighting Games
+Tobal 2
+Asuka 120% Burning Fest. Final
+Advanced V.G. 2
+Fighting Layer | note: arcade only as far as the sources know: no PS1 release found
+Cyberbots: Full Metal Madness
+Real Bout Garou Densetsu Special: Dominated Mind
+Gouketsuji Ichizoku 2: Chottodake Saikyou Densetsu
+Suiko Enbu
+Lightning Legend: Daigo no Daibouken
+Gundam: The Battle Master 2
+Gundam: Char's Counterattack
+Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2
+Bakumatsu Roman: Gekka no Kenshi
+Samurai Spirits: Amakusa Kourin Special
+Tatsunoko Fight
+
+## 6. Racing, Sports and Unusual Simulations
+Racing Lagoon
+Shutokou Battle R
+Shutokou Battle Gaiden: Super Technic Challenge
+Touge Max G
+Side by Side Special 2000
+Rally de Europe
+Rally de Africa
+Running High
+LiberoGrande 2
+Waku Waku Volley
+Stakes Winner 2 | serial: SLPS-00850
+K-1 World Grand Prix 2001
+Ore no Ryouri
+Jet de Go! Let's Go By Airliner
+Kisha de Go!
+Densha de Go! 2
+A.IV Evolution
+
+## 7. Horror, Mystery and Experimental Games
+LSD: Dream Emulator
+Mizzurna Falls
+Kowloon's Gate
+Twilight Syndrome: Saikai
+Twilight Syndrome: Kyūmei-hen | serial: SLPS-00405
+Germs: Nerawareta Machi
+Echo Night 2: The Lord of Nightmares
+Silver Case | serial: SLPS-02320 | note: The Silver Case, catalogued as Silver Jiken
+Moon: Remix RPG Adventure
+Machi | serial: SLPS-01845 | note: Sound Novel Evolution 3
+Otogirisou Sosei-Hen | serial: SLPS-01645 | note: Sound Novel Evolution 1
+Kamaitachi no Yoru: Tokubetsu-Hen
+Suzuki Bakuhatsu
+U.F.O.: A Day in the Life
+Tokyo Wakusei Planetokio
+Forget Me Not: Palette
+ParanoiaScape
+Segare Ijiri
+Groove Jigoku V | serial: SLPS-01205
+R?MJ: The Mystery Hospital
+
+## 8. Anime, Manga and Licensed Games
+Yu-Gi-Oh! Monster Capsule: Breed and Battle
+Dr. Slump
+Gunnm: Kasei no Kioku
+70's Robot Anime: Geppy-X | serial: SLPS-01995
+Space Battleship Yamato | serial: SLPS-01900 | note: Harukanaru Hoshi Iscandar (1999), the first PS1 Yamato game
+Space Battleship Yamato: Eiyuu no Kiseki | serial: SLPS-02952
+Gundam: The Battle Master 2
+Gundam 0079: The War for Earth
+Gear Senshi Dendoh
+Soukou Kihei Votoms: Lightning Slash
+Blue Knight Berserga Story | serial: SLPS-00982
+Rurouni Kenshin: Ishin Gekitōhen | serial: SCPS-10030
+Rurouni Kenshin: Juuyuushi Inbou Hen
+Shaman King: Spirit of Shamans
+Groove Adventure Rave: Mikan no Hiseki
+TwinBee RPG
+Slayers Royal
+Slayers Royal 2
+Silent Möbius: Genei no Datenshi
+Macross VF-X2
+Cosmo Warrior Zero
+GeGeGe no Kitarō
+Medarot R
+Initial D
+Bakusō Kyōdai Let's & Go!! Eternal Wings
+Kamen Rider Kuuga
+Kamen Rider Ryuki
+Hyakujuu Sentai Gaoranger
+
+## Reference only
+Gunner's Heaven / Rapid Reload | note: PAL PS1 release as Rapid Reload; a gameplay and design reference
+In the Hunt | note: PAL PS1 release; a gameplay and design reference
+
+## Excluded
+Chulip | note: PS2, not PS1
+Tales of Destiny II | note: Jake's list: a regional naming trap, the North American name of Tales of Eternia, said to have a PAL release
+Yu-Gi-Oh! Shin Duel Monsters 2 | note: not a PS1 title
+Yu-Gi-Oh! Shin Duel Monsters 3 | note: not a PS1 title

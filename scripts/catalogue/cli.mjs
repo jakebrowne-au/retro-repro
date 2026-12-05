@@ -1,7 +1,9 @@
 // npm run catalogue -- <command> <system> …
 //
-//   import <system> [--refresh]            build the catalogue from psxdatacenter and LaunchBox (text only)
+//   import <system> [--refresh]            build the catalogue from psxdatacenter, LaunchBox and Redump (text only)
+//   intake <system> [file]                 load a wanted list (catalogue/intake/<system>-discovery.txt) into the catalogue
 //   list <system> [filters]                a table of games. Filters: --jp-only --flagged --started --ready --reissues
+//                                          --pal=eligible|verify|ineligible --region=jp|us
 //                                          --state=<s> --search=<text> --genre=<text> --sort=score|title|rating|year
 //                                          --limit=<n> (default 40) --all
 //   show <system> <serial|search>          everything known about one game
@@ -10,9 +12,12 @@
 //   set <system> <serial> key=value…       translation=<patch URL or "none">, state=<backlog|collecting|ready|started|
 //                                          parked>, priority=<n>, note=<text>, launchbox=<id> (fix a wrong match)
 //   ready <system>                         flagged and fetched games ranked by readiness, with what each is missing
+//   pal <system> [serial|search…]          the PAL check: a summary, or the verdict and evidence for some games
+//                                          (rule on one with: set <system> <serial> pal=eligible palNote="…")
 //
 // Jake's choices go in catalogue/<system>.json (tracked). See catalogue/README.md.
 import { importSystem } from './import.mjs';
+import { runIntake } from './intake.mjs';
 import { platform, catalogue, loadChoices, saveChoices, loadIndex, norm } from './lib.mjs';
 
 const [cmd, pid, ...rest] = process.argv.slice(2);
@@ -23,6 +28,14 @@ platform(pid);
 
 const cut = (s, n) => { s = String(s ?? ''); return s.length > n ? s.slice(0, n - 1) + '…' : s.padEnd(n); };
 const year = g => (g.launchbox?.released || '').slice(0, 4);
+const PALWORD = { eligible: 'eligible', verify: 'verify', ineligible: 'not elig.' };
+function palReport(g) {
+  console.log(`${g.serial}  ${g.title}  (${g.region.toUpperCase()})\n  ${g.pal.ruled ? 'Ruled' : 'Computed'}: ${g.pal.verdict}, checked ${g.pal.checked || '–'}`);
+  for (const e of g.pal.evidence) console.log(`  · ${e}`);
+  if (!g.pal.evidence.length) console.log('  · no PAL release found in Redump, psxdatacenter\'s PAL list or LaunchBox');
+  for (const e of g.pal.hints || []) console.log(`  ~ ${e}`);
+  if (g.pal.ruled) console.log(`  (computed: ${g.pal.computed.verdict})`);
+}
 
 /** Finds games by serial (SLPS-00498, SLPS 00498 or slps00498) or by words in the title. */
 function find(games, q) {
@@ -41,8 +54,8 @@ function pickOne(games, q) {
 }
 
 function table(list) {
-  console.log(`${cut('Serial', 11)} ${cut('Title', 38)} ${cut('Year', 4)} ${cut('Genre', 14)} ${cut('JP only', 7)} ${cut('State', 10)} ${cut('Ready', 5)} ${cut('LB', 3)}`);
-  for (const g of list) console.log(`${cut(g.serial, 11)} ${cut((g.flagged ? '★ ' : '') + g.title, 38)} ${cut(year(g), 4)} ${cut(g.launchbox?.genres?.split(';')[0], 14)} ${cut(g.jpOnly ? 'yes' : 'no', 7)} ${cut(g.state, 10)} ${cut(g.readiness ? g.readiness.score : '–', 5)} ${cut(g.launchbox ? g.launchbox.images.length : '–', 3)}`);
+  console.log(`${cut('Serial', 11)} ${cut('Title', 38)} ${cut('Year', 4)} ${cut('Genre', 14)} ${cut('Reg', 3)} ${cut('PAL check', 10)} ${cut('State', 10)} ${cut('Ready', 5)} ${cut('LB', 3)}`);
+  for (const g of list) console.log(`${cut(g.serial, 11)} ${cut((g.flagged ? '★ ' : '') + g.title, 38)} ${cut(year(g), 4)} ${cut(g.launchbox?.genres?.split(';')[0], 14)} ${cut(g.region.toUpperCase(), 3)} ${cut(PALWORD[g.pal.verdict] + (g.pal.ruled ? '*' : ''), 10)} ${cut(g.state, 10)} ${cut(g.readiness ? g.readiness.score : '–', 5)} ${cut(g.launchbox ? g.launchbox.images.length : '–', 3)}`);
 }
 
 if (cmd === 'import') await importSystem(pid, { refresh: !!opt.refresh });
@@ -56,6 +69,8 @@ else if (cmd === 'list') {
   if (opt.started) list = list.filter(g => g.state === 'started');
   if (opt.ready) list = list.filter(g => g.readiness);
   if (opt.state) list = list.filter(g => g.state === opt.state);
+  if (opt.pal) list = list.filter(g => g.pal.verdict === opt.pal);
+  if (opt.region) list = list.filter(g => g.region === opt.region);
   if (opt.search) list = find(list, opt.search);
   if (opt.genre) list = list.filter(g => norm(g.launchbox?.genres).includes(norm(opt.genre)));
   const sort = opt.sort || (opt.ready ? 'score' : 'title');
@@ -71,7 +86,8 @@ else if (cmd === 'show') {
   const lb = g.launchbox;
   console.log(`${g.title}  (${g.serials.join(', ')})\n`);
   console.log(`Official title: ${g.official}`);
-  console.log(`Japan only: ${g.jpOnly ? 'likely' : `no (${g.western.join(', ')})`}   Languages: ${g.languages || '–'}   Discs: ${g.discs}`);
+  console.log(`Region: ${g.region === 'jp' ? 'Japan' : 'North America'}${g.region === 'jp' ? ` · Japan only: ${g.jpOnly ? 'likely' : `no (${g.western.join(', ')})`}` : ''}   Languages: ${g.languages || '–'}   Discs: ${g.discs}`);
+  console.log(`PAL check: ${g.pal.verdict}${g.pal.ruled ? ' (Jake\'s ruling)' : ''}, checked ${g.pal.checked || '–'}${g.pal.evidence[0] ? ` · ${g.pal.evidence[0]}` : ''}${g.pal.evidence.length > 1 ? ` (+${g.pal.evidence.length - 1} more: catalogue -- pal ${pid} ${g.serial})` : ''}`);
   if (lb) console.log(`LaunchBox ${lb.id} (${lb.match}): ${lb.developer || '?'} / ${lb.publisher || '?'}, ${lb.released || '?'}, ${lb.genres || '?'}, ${lb.players || '?'} players, rated ${lb.rating ?? '–'}\n  https://gamesdb.launchbox-app.com/games/details/${lb.id}`);
   else console.log('LaunchBox: no match (fix with: npm run catalogue -- set ' + pid + ' ' + g.serial + ' launchbox=<id>)');
   if (g.info) console.log(`psxdatacenter: ${g.info}`);
@@ -103,8 +119,10 @@ else if (cmd === 'set') {
   const e = c.games[g.serial] ||= { title: g.title };
   for (const kv of words.slice(1)) {
     const [k, ...v] = kv.split('='), val = v.join('=');
-    if (!['translation', 'state', 'priority', 'note', 'launchbox', 'slug', 'title'].includes(k)) { console.error(`Unknown field "${k}".`); process.exit(1); }
-    if (k === 'state' && !['backlog', 'collecting', 'ready', 'started', 'parked'].includes(val)) { console.error('state is one of backlog, collecting, ready, started, parked'); process.exit(1); }
+    if (k === 'pal' && val && !['eligible', 'verify', 'ineligible'].includes(val)) { console.error('pal is one of eligible, verify, ineligible (empty to clear)'); process.exit(1); }
+    if (k === 'pal') { if (val) e.palChecked = new Date().toISOString().slice(0, 10); else { delete e.palChecked; delete e.palNote; } }
+    if (!['translation', 'state', 'priority', 'note', 'launchbox', 'slug', 'title', 'pal', 'palNote'].includes(k)) { console.error(`Unknown field "${k}".`); process.exit(1); }
+    if (k === 'state' && !['backlog', 'collecting', 'ready', 'started', 'parked', 'reference', 'excluded'].includes(val)) { console.error('state is one of backlog, collecting, ready, started, parked, reference, excluded'); process.exit(1); }
     if (val === '') delete e[k]; else e[k] = ['priority', 'launchbox'].includes(k) ? +val : val;
   }
   saveChoices(pid, c);
@@ -116,6 +134,24 @@ else if (cmd === 'ready') {
   const list = catalogue(pid).filter(g => g.readiness).sort((a, b) => b.readiness.score - a.readiness.score);
   if (!list.length) { console.log(`Nothing fetched yet. Flag games, then: npm run fetch -- ${pid} --flagged`); process.exit(0); }
   for (const g of list) console.log(`${String(g.readiness.score).padStart(3)}  ${cut(g.serial, 11)} ${cut(g.title, 36)} ${g.readiness.missing.length ? 'missing: ' + g.readiness.missing.join('; ') : 'ready to start'}`);
+}
+
+else if (cmd === 'intake') {
+  const rs = runIntake(pid, words[0]);
+  const c = rs.filter(r => r.kind === 'candidate'), by = h => c.filter(r => r.how === h).length;
+  console.log(`${c.length} lines: ${by('exact') + by('serial')} matched, ${by('close')} close, ${by('ambiguous')} ambiguous, ${by('none')} not found.`);
+  console.log(`Report: catalogue/intake/${pid}-discovery.md · choices: catalogue/${pid}.json`);
+}
+
+else if (cmd === 'pal') {
+  const games = catalogue(pid);
+  if (words.length) { for (const w of words) for (const g of find(games, w)) { palReport(g); console.log(''); } }
+  else {
+    const base = games.filter(g => !g.edition), n = (r, v) => base.filter(g => g.region === r && g.pal.verdict === v).length;
+    console.log(`PAL check (originals, reissues left out), checked ${base[0]?.pal.checked}:`);
+    for (const r of ['jp', 'us']) console.log(`  ${r === 'jp' ? 'Japanese' : 'American'}: ${n(r, 'eligible')} eligible, ${n(r, 'verify')} to verify, ${n(r, 'ineligible')} not eligible`);
+    console.log(`  Jake's rulings: ${games.filter(g => g.pal.ruled).length}\n\nTo verify: npm run catalogue -- list ${pid} --pal=verify --all\nOne game:  npm run catalogue -- pal ${pid} <serial|search>`);
+  }
 }
 
 else { console.error(`Unknown command "${cmd}".`); process.exit(1); }

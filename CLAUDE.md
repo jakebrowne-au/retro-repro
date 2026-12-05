@@ -46,9 +46,10 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 `npm run check -- <slug…|--all>` (audit, copy lint and diff in one report, out/<slug>/report.md),
 `npm run snap -- <slug…|--all>` (approve the current renders as the baseline), `npm run diff -- <slug…|--all>`.
 
-Catalogue (see `catalogue/README.md`): `npm run catalogue -- <import|list|show|flag|set|ready> ps1 …`,
+Catalogue (see `catalogue/README.md`): `npm run catalogue -- <import|list|show|flag|set|ready|pal|intake> ps1 …`,
 `npm run fetch -- ps1 --flagged`, `npm run start-game -- ps1 <serial>`. Use these to find, collect and size art
-instead of downloading and measuring by hand.
+instead of downloading and measuring by hand. Check PAL eligibility with `npm run catalogue -- pal ps1 <serial>`
+rather than by web search: the evidence and date are already there, and only “verify” games need a person.
 
 After any change to shared code (`platforms/`, `src/render/`), run `npm run diff -- --all` and look only at the pieces
 it lists, rather than re-rendering and viewing every game. Snap a game only when Jake has approved it.
