@@ -151,6 +151,9 @@ box at all, it is a screen.
 
 ### Recommendation
 
+**Picked (6 December 2026):** Jake chose Original, in English, with the Devil Analyze manual, and wants II and if…
+afterwards as a matching set. Built as `games/shin-megami-tensei` (`npm run prep:shin-megami-tensei`).
+
 Build **Original, in English** first: the front and back are strong, the back needs only English and English captures,
 and it is the pattern Jake set with Linda³ Again and Gradius Gaiden. “One new message” is the creative alternative.
 

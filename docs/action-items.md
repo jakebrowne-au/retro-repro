@@ -24,9 +24,12 @@ items off when they land.
 - [ ] **Captures:** fighter select, barrier select and Gauge Edit screens, and one shot of each of the nine stages.
 
 ## Shin Megami Tensei
-- [ ] **Pick an edition and a manual** from `research/shin-megami-tensei.md`: Original, in English (recommended) or One
-      new message; Devil Analyze (recommended), Three roads or Steven’s report.
+- [x] **Pick an edition and a manual:** Original, in English, with Devil Analyze (6 December 2026).
+- [ ] **Review the Original edition** (`games/shin-megami-tensei`): front, back, disc and the 24-page Devil Analyze manual.
 - [ ] **600 dpi scans of your copy:** the manual (every page, none online), then front, back, disc, spine and obi.
-- [ ] **Kaneko demon art:** scans from your *Kazuma Kaneko Works* artbooks, for the manual.
+- [ ] **Kaneko demon art:** scans from your *Kazuma Kaneko Works* artbooks for the 21 card plates, saved as
+      `games/shin-megami-tensei/art/manual/kaneko/<name>.png` (odin, loki, lakshmi, sarasvati, kushinada, shiva, yama, agni,
+      bishamonten, mikazuchi, gabriel, raphael, uriel, power, archangel, angel, ananta, vritra, garuda, yatagarasu, phoenix).
+- [ ] **Check in the game:** controls, the hero’s six statistics, the moon phases and the Jakyou Manor (marked ASSUMED).
 - [ ] **English-patch captures** (v1.1): title, the email and program scene, a negotiation, the demon list, a fusion,
       a dungeon, the map, a moon-phase readout, and the staff roll.
