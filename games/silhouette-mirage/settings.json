@@ -1,0 +1,219 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Silhouette Mirage",
+    "serial": "SLPS 01449"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "SILHOUETTE MIRAGE",
+    "tag": "Two attributes, and never a moment’s rest",
+    "pub": "Treasure",
+    "cat": "",
+    "feat": "1 Player\nMemory Card 1 Block\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "Silhouette Mirage © 1997, 1998 Treasure, ESP. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version, Silhouette Mirage: Reprogrammed Hope, was never released in Europe: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "2XXX. The system called Edo has run wild, and every living thing on Earth has become a Silhouette or a Mirage. Now a girl called Shyna wakes from a long sleep: half of each, left behind by the old world to put it back as it was. The folk of the new world call her the Messenger of Destruction.\n\nShe takes one attribute facing one way and the other facing the other, and only the opposite attribute does harm. Grab, throw and slide to get round your enemies, beat the coins out of them and buy living weapons called parasites. Seven stages from Treasure, the makers of Gunstar Heroes, with more than one ending.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Get on the right side, then fire|The rabbit sells parasites|Delilah’s ultimate hotpot|Bosses that fill the screen",
+    "reproBadge": true,
+    "backStyle": "mirage",
+    "menu": "",
+    "fpubPlate": false,
+    "attrSteps": "Facing right: Silhouette|Facing left: Mirage|Only the opposite attribute does harm",
+    "attrNote": "Two attributes",
+    "callouts": "Treasure|Seven stages|Multiple endings|Memory card save"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss3.jpg",
+      "art/psxdc/ss9.jpg",
+      "art/psxdc/ss15.jpg",
+      "art/psxdc/ss16.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "theme:blue": "art/pattern-blue.png",
+        "theme:pink": "art/pattern-pink.png",
+        "cover:fpub": "art/treasure.png",
+        "story:p1": "art/psxdc/ss1.jpg",
+        "getting-started:p1": "art/psxdc/ss6.jpg",
+        "attributes:p1": "art/psxdc/ss5.jpg",
+        "gauges:p1": "art/psxdc/ss7.jpg",
+        "tips:p1": "art/psxdc/ss12.jpg",
+        "history:p1": "art/launchbox/saturn-front.jpg",
+        "history:p2": "art/launchbox/ps-front.jpg",
+        "back:art": "art/launchbox/clear-logo.png"
+      }
+    },
+    "tlogo": "art/launchbox/clear-logo.png",
+    "bg": "art/split.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "art/treasure.png",
+    "pub": "art/treasure.png",
+    "discPub": "art/treasure.png"
+  },
+  "manual": {
+    "title": "Silhouette Mirage",
+    "accent": "#3b40a8",
+    "accent2": "#d4579a",
+    "theme": "mirage",
+    "serial": "SLPS 01449",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Silhouette Mirage",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "The year 2XXX",
+        "id": "story",
+        "dropcap": false,
+        "printCaps": "Shyna",
+        "body": "The year 2XXX. Without warning, disaster came to the Earth. A system called Edo ran out of control, and every living thing in the world was changed into a strange new being with one of two attributes: Silhouette or Mirage.\n\nIn the changed world the two peoples quarrelled, and still built orders and societies of their own. Then one day a girl named Shyna woke from her sleep. Half Silhouette and half Mirage, she is the great legacy the old world left behind, to put the world back as it was.\n\nShyna sets out for Edo as the Messenger of Justice. But the people of the new world remember nothing of the old one. To them she is the Messenger of Destruction, come to wreck their world, and they stand in her way.\n\nCan Shyna make the divided world whole again?"
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Seven stages",
+        "id": "getting-started",
+        "printCaps": "Shyna meets the folk of the new world",
+        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen.\n\nThe journey is seven stages long, with bosses all along the way; from the sixth stage on, it is nothing but boss fights. What you choose and how you play decide which bosses you meet and how the story ends.\n\nShyna has one life. When it runs out you can continue, up to nine times.\n\nThis PlayStation version can save your progress to a memory card, using one block."
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Right and left",
+        "id": "controls",
+        "items": "D-pad | Move (or the left stick)\nCross | Jump\nSquare | Fire your parasite\nCircle | Reflector; grab an enemy\nTriangle | Swap attributes\nL2 / R2 | Parasite bomb\nStart | Pause",
+        "body": "Grab an enemy with Circle, then tap Circle again and again to beat the coins out of it: the Cash Bash. Turn the right stick of an analog controller round clockwise for a parasite bomb."
+      },
+      {
+        "type": "text",
+        "title": "Silhouette and Mirage",
+        "sub": "Attributes",
+        "id": "attributes",
+        "scene": "attribute",
+        "attrNote": "Two attributes",
+        "attrSteps": "Facing right: Silhouette|Facing left: Mirage|Only the opposite attribute does harm",
+        "body": "Everyone in this world is a Silhouette or a Mirage. A blow of the opposite attribute takes away health; a blow of the same attribute takes away attack power instead. Silhouette attacks show purple and Mirage attacks pink.\n\nShyna is both, and which one she is depends on the way she faces: normally Silhouette facing right and Mirage facing left. To hurt a Mirage, get round to its left.\n\nMachines and some others have no attribute. Neither Silhouette nor Mirage attacks can touch them, and their green attacks hurt everyone."
+      },
+      {
+        "type": "text",
+        "title": "Health and attack power",
+        "sub": "The two gauges",
+        "id": "gauges",
+        "scene": "gauges",
+        "gaugeNotes": "Health|Attack power",
+        "gaugeNote": "Top left of the screen",
+        "body": "The upper gauge is Shyna’s health. Attacks of the opposite attribute wear it down.\n\nThe lower gauge is her attack power, or spirit, and it decides how much harm her parasite does. Attacks of her own attribute wear it down.\n\nIf her attack power reaches zero, the parasite she has equipped is lost and a third of her attack power comes back. If she only has one parasite, it drops back to level 1."
+      },
+      {
+        "type": "entries",
+        "title": "Moves",
+        "sub": "Get round them",
+        "id": "moves",
+        "icons": "reflect|grab|coin|jump|shot",
+        "items": "Reflector | Throws back attacks of your own attribute, or of none, coming from in front. A reflected attack has no attribute, the only way to hurt enemies with none. The higher your attack power, the bigger the reflector.\nGrab and throw | Seize a small enemy to swap places with it or throw it. Grabs and throws do no harm, but they put enemies on the right side.\nCash Bash | Beat a grabbed enemy for its coins. Defeated enemies drop a few coins; a Cash Bash gets far more.\nJumps | Shyna can jump three times in the air, slide, and crawl.\nDash | Dash and crawl to run up walls and along ceilings, out of harm’s way or to places that look out of reach."
+      },
+      {
+        "type": "text",
+        "title": "Parasites",
+        "sub": "Living weapons",
+        "id": "parasites",
+        "bullets": true,
+        "body": "Shyna fights with parasites, living weapons bought from the rabbit shopkeeper of the Alpha Company. She can carry three, switch between them, or spend a third of her attack power to fire them all at once. The higher a parasite’s level, the wider and harder it hits.\n\nSurosa: gun shot, the standard shot.\n\nPridy: a boomerang.\n\nEnvia: a wing, a field shaped like a wing.\n\nGrattoni: a laser.\n\nRasty: gas, a cloud that hangs ahead of you and keeps doing harm inside it.\n\nCavitas: homing. Hold the button to lock on to enemies in the sight, then let go to fire homing lasers.\n\nAngara: a bomb that falls in an arc and bursts. Set it at your feet to go off a moment later."
+      },
+      {
+        "type": "entries",
+        "title": "Characters",
+        "sub": "Friend and foe",
+        "id": "characters",
+        "icons": "half|neutral|half|silhouette|mirage|mirage",
+        "items": "Shyna | The heroine, half Silhouette and half Mirage: the Messenger of Justice.\nGehenna | The support program built into Shyna, who gives her advice.\nZohar | Shyna’s rival, half and half like her, in two forms: MT, a Silhouette man, and SP, a Mirage woman.\nMegido | Ruler of the Silhouettes. A gentleman to look at, rough underneath, and bored with the world as it is.\nHar | Ruler of the Mirages, proud as all Mirages are. He wants the world left as it is, and stands in Shyna’s way.\nMoses | A Mirage who can summon all kinds of things. He fights Shyna, falls for her strength, then helps her on her way."
+      },
+      {
+        "type": "entries",
+        "title": "Guardian Angels",
+        "sub": "Har’s creations",
+        "id": "angels",
+        "icons": "half|half|half|half|half|half",
+        "items": "Dunamis 06 | A huge fish with a girl’s head and three arms of each attribute. Asks you to buy her flowers.\nMalakim 05 | Like a chameleon; the face on the tip of its tongue hurls insults.\nPrincedom 07 | A dragon with a sheep’s and a goat’s head: the biggest, and the weakest.\nGalgalin 03 | Takes its attribute from the little folk it eats, and its wings change colour to match.\nSera 01 | Har’s favourite and the strongest, a butterfly with a lady’s head.\nKerub 02 | In this PlayStation version only, the final boss when certain conditions are met."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Face the right way",
+        "id": "tips",
+        "bullets": true,
+        "printCaps": "Find the way round",
+        "body": "Damage needs the opposite attribute, so the first job is getting on the right side. Grab, throw, slide and jump to put the enemy where you want it.\n\nAgainst an enemy with no attribute, the reflector is your only weapon: send its attacks back.\n\nKeep an eye on attack power. Blows of your own attribute drain it, and at zero you lose the parasite you have equipped.\n\nA Cash Bash pays far better than a kill. Grab first, then beat the coins out.\n\nRun up walls and along ceilings to dodge, and to find places that look out of reach.\n\nThe game is made to be played through in one sitting."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The Japanese Saturn cover|The Japanese PlayStation cover",
+        "body": "Silhouette Mirage was made by Treasure, the studio behind Gunstar Heroes, and came out for the Sega Saturn in Japan on 11 September 1997, published by ESP. Director Masaki Ukyo began with the idea of two attributes; grabbing, throwing and the Cash Bash came later.\n\nTreasure ported it to the PlayStation itself, with a small team, as Silhouette Mirage: Reprogrammed Hope, out in Japan on 23 July 1998. This version adds the bosses Zacharias and Kerub, more dialogue, a new battleground and another ending, and can save to a memory card.\n\nWorking Designs released a harder, much changed English version in North America in 2000. Europe never had it. Treasure came back to the idea of two attributes in Ikaruga."
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "Shyna. シャイナ=ネラ=シャイナ, Shaina Nera Shaina, written Sinna Neutlarva Sinner in some Japanese sources; the American release calls her Shyna Nera Shyna, the name kept here.\n\nParasites. Each is named after one of the seven deadly sins: Surosa sloth, Pridy pride, Envia envy, Grattoni gluttony, Rasty lust, Cavitas greed and Angara anger.\n\nGuardian Angels. G・A in the Japanese. Each is named after a rank of angels: Sera the Seraphim, Kerub the Cherubim, Galgalin the Thrones, Malakim the Virtues, Dunamis the Powers and Princedom the Principalities.\n\nThe Messenger of Justice and the Messenger of Destruction. 正義の使者 and 破壊の使者, seishi no shisha and hakai no shisha."
+      },
+      {
+        "type": "back",
+        "title": "Silhouette Mirage",
+        "id": "back",
+        "line": "Can Shyna make the divided world whole again?",
+        "body": "Silhouette Mirage © 1997, 1998 Treasure, ESP. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version, Silhouette Mirage: Reprogrammed Hope, was never released in Europe: this is an imagined PAL edition."
+      }
+    ]
+  }
+}

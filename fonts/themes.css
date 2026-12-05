@@ -1,5 +1,8 @@
 /* Display fonts for the manual and cover themes (SIL OFL, from Fontsource). Kept apart from manual.css and cover.css,
    whose weights match the prototypes for the pixel tests; nothing here is used unless a theme asks for it.
-   Share Tech Mono and Share Tech: the blueprint theme (Gradius Gaiden), after the lettering on the game's inlay. */
+   Share Tech Mono and Share Tech: the blueprint theme (Gradius Gaiden), after the lettering on the game's inlay.
+   Cinzel: the mirage theme (Silhouette Mirage), after the cover's flared serif title. */
 @font-face{font-family:'Share Tech Mono';font-style:normal;font-weight:400;font-display:block;src:url(./open/share-tech-mono-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Share Tech';font-style:normal;font-weight:400;font-display:block;src:url(./open/share-tech-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:block;src:url(./open/cinzel-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:900;font-display:block;src:url(./open/cinzel-latin-900-normal.woff2) format('woff2')}

@@ -18,7 +18,8 @@
     "prep:little-ralph": "node scripts/prep/little-ralph/index.mjs",
     "prep:linda-cube-again": "node scripts/prep/linda-cube-again/index.mjs",
     "prep:gradius-gaiden": "node scripts/prep/gradius-gaiden/index.mjs",
-    "prep:night-raid": "node scripts/prep/night-raid/index.mjs"
+    "prep:night-raid": "node scripts/prep/night-raid/index.mjs",
+    "prep:silhouette-mirage": "node scripts/prep/silhouette-mirage/index.mjs"
   },
   "devDependencies": {
     "jpeg-js": "^0.4.4",
