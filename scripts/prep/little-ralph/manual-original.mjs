@@ -326,7 +326,7 @@ const bg = Object.fromEntries(pages.map((p, n) => [`${p.id}:bg`, `../little-ralp
 const doc = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
 Object.assign(doc, {
   schema: 3, platform: 'ps1-pal',
-  game: { title: 'The Adventure of Little Ralph', serial: 'SLPS 01853', edition: 'Original manual, in English' },
+  game: { title: 'The Adventure of Little Ralph', serial: 'SLPS 01853', edition: 'Original manual, in English', parent: 'little-ralph' },
   manual: { title: 'The Adventure of Little Ralph', serial: 'SLPS 01853', theme: 'localised', pw: '119', ph: '119', trim: true, accent: '#d4402a', accent2: '#1f3d78', pages },
   images: { ...(doc.images || {}), manual: { pages: bg } },
 });

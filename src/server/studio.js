@@ -20,8 +20,10 @@ export function studioInfo() {
     const card = read(path.join(gamesDir, slug, 'STATUS.md')) || '';
     const head = {};
     for (const line of card.split('\n')) { const m = line.match(/^([A-Z][A-Za-z ]+):\s*(.*)$/); if (m && !(m[1].toLowerCase() in head)) head[m[1].toLowerCase()] = m[2].trim(); }
-    // A game whose images all come from another game's art/ is an edition of that game (e.g. a concept box).
-    const parent = Object.values(doc.images || {}).flat().map(String).map(p => (p.match(/^\.\.\/([a-z0-9-]+)\/art\//) || [])[1]).find(Boolean) || null;
+    // An edition of another game: named in game.parent, or found because its images come from that game's art/
+    // (e.g. a concept box). Image paths are looked for at any depth (manual page pictures sit two levels down).
+    const strs = v => typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(strs) : [];
+    const parent = doc.game?.parent || strs(doc.images).map(p => (p.match(/^\.\.\/([a-z0-9-]+)\/art\//) || [])[1]).find(Boolean) || null;
     return {
       slug, parent,
       title: (card.match(/^# (.+)$/m) || [])[1] || doc.game?.title || slug,

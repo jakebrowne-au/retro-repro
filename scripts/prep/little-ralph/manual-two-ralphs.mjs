@@ -271,7 +271,7 @@ if (doc.manual?.theme === 'quest' && !fs.existsSync('games/little-ralph-quest-ma
   const fix = v => (typeof v === 'string' && !v.startsWith('../') ? `../little-ralph/${v}` : v);
   const im = Object.fromEntries(Object.entries(doc.images.manual || {}).map(([k, v]) => [k, k === 'pages' ? Object.fromEntries(Object.entries(v).map(([a, b]) => [a, fix(b)])) : fix(v)]));
   fs.mkdirSync('games/little-ralph-quest-manual', { recursive: true });
-  fs.writeFileSync('games/little-ralph-quest-manual/settings.json', JSON.stringify({ schema: 3, platform: 'ps1-pal', game: { ...doc.game, edition: 'Quest manual (first draft)' }, manual: doc.manual, images: { manual: im } }, null, 2) + '\n');
+  fs.writeFileSync('games/little-ralph-quest-manual/settings.json', JSON.stringify({ schema: 3, platform: 'ps1-pal', game: { ...doc.game, edition: 'Quest manual (first draft)', parent: 'little-ralph' }, manual: doc.manual, images: { manual: im } }, null, 2) + '\n');
   console.log('kept the quest manual as games/little-ralph-quest-manual');
 }
 doc.manual = { title: 'The Adventure of Little Ralph', serial: 'SLPS 01853', theme: 'tworalphs', pw: '119', ph: '119', trim: true, accent: ORANGE, accent2: NAVY, notes: '', pages };

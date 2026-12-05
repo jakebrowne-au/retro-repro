@@ -118,7 +118,14 @@ const p = new URLSearchParams(location.hash.slice(1));
 Object.assign(st, { game: p.get('game'), view: p.get('view') || 'book', size: p.get('size') || 'fit', at: +p.get('at') || 0 });
 const studio = (await (await fetch('/api/studio')).json());
 games = (await Promise.all(studio.map(async g => ((await loadDoc(g.slug))?.manual?.pages?.length ? g : null)))).filter(Boolean);
-$('#game').innerHTML = games.map(g => `<option value="${esc(g.slug)}">${esc(g.title)}${g.parent ? ' (edition)' : ''}</option>`).join('');
+// A game and its editions are listed together, the game first, as variants of one manual.
+{
+  const has = new Set(games.map(g => g.slug)), kids = s => games.filter(g => g.parent === s);
+  const label = g => esc(g.title.replace(/^.*?\s[–:]\s/, '') || g.slug);
+  $('#game').innerHTML = games.filter(g => !g.parent || !has.has(g.parent)).map(g => kids(g.slug).length
+    ? `<optgroup label="${esc(g.title)}"><option value="${esc(g.slug)}">${esc(g.title)} (main manual)</option>${kids(g.slug).map(k => `<option value="${esc(k.slug)}">${label(k)}</option>`).join('')}</optgroup>`
+    : `<option value="${esc(g.slug)}">${esc(g.title)}</option>`).join('');
+}
 if (!games.some(g => g.slug === st.game)) st.game = games[0]?.slug;
 $('#game').value = st.game;
 if (st.game) load(st.game); else $('#stage').innerHTML = '<p class="muted">No game has a manual yet.</p>';

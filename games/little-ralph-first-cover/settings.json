@@ -1,0 +1,70 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "The Adventure of Little Ralph",
+    "serial": "SLPS 01853",
+    "edition": "First cover (before Option A)",
+    "parent": "little-ralph"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "THE ADVENTURE OF LITTLE RALPH",
+    "tag": "The classic jump-action adventure PlayStation was waiting for",
+    "pub": "English fan translation edition",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "The Adventure of Little Ralph © 1999 New Corporation. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "Demons have invaded the human world, and when young Ralph stood up to them, their leader Valgo shrank him into a child! Armed with the Holy Sword, Little Ralph must chase the demons to a lost continent and rescue his friend Leticia.\n\nSlash and thrust through eight stages of traps, hidden routes and peculiar monsters – then grow back to full size for head-to-head boss duels.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "chS": 0.62,
+    "chX": 0.81,
+    "chY": 0.47,
+    "tlS": 0.92,
+    "reproBadge": true,
+    "backStyle": "quest",
+    "menu": "",
+    "chain": "100|200|400|800|1,600|3,200|6,400",
+    "chainTitle": "Fruit chain – each one doubles",
+    "heartNote": "Heart",
+    "backLight": true,
+    "fpubPlate": false
+  },
+  "images": {
+    "art": "../little-ralph/art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "../little-ralph/art/psxdc/ss2-4x.png",
+      "../little-ralph/art/psxdc/ss10-4x.png",
+      "../little-ralph/art/psxdc/ss16-4x.png",
+      "../little-ralph/art/psxdc/ss20-4x.png"
+    ],
+    "badges": [],
+    "flags": [],
+    "ch": "../little-ralph/art/character.png",
+    "tlogo": "../little-ralph/art/title-logo-dark.png",
+    "bg": "../little-ralph/art/back-bg.png",
+    "discArt": "../little-ralph/art/disc-art.png",
+    "pub": "../little-ralph/art/publisher-new.png",
+    "discPub": "../little-ralph/art/publisher-new-white.png",
+    "fpubL": [
+      "../little-ralph/art/publisher-new-outline.png"
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text.png"
+  }
+}
