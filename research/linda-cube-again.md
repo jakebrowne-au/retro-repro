@@ -218,3 +218,25 @@ It is not the game's own manual, so the Original edition's booklet still needs J
 - **All 120 animals** with their renders, numbers and areas in the Beast Guide (pp. 32–54), and area maps (pp. 10–29):
   the field-guide material the Registered pair edition and a future manual would need.
 - **Item tables** (pp. 55–59) and the full index (p. 60), useful for checking names against the English patch.
+
+## Manual concepts for the Original edition (6 December 2026)
+
+The Japanese manual is not online and Jake's copy is not scanned, so the Original edition's booklet will be a new
+manual in the look of its deep-red front, back and disc rather than a translation. Art comes from Jake's Hunters'
+Manual scan (`art/guide/`): Tanaka's character files, the three scenarios, the Beast Guide renders and the area maps.
+Size 119 × 119 mm, as the other PAL manuals. Per DECISIONS.md, nothing is built until Jake picks.
+
+1. **Ranger Corps field manual (recommended, 20 pages).** The booklet is the handbook issued to a new Ranger: plain
+   deep-red card cover with one white handprint and the logo, then typed Corps pages on off-white stock with red rules
+   and rubber stamps. Controls as “Equipment issue”, hunting and trapping as “Field procedure”, the ark as “Registration
+   procedure”, the three scenarios as three case files, each opening on Tanaka's character art from the guide. The
+   centre spread (pages 10–11) is a field-guide plate of animals from the Beast Guide with ♂/♀ marks. **The one idea:**
+   the eight-year timeline from the back runs along the foot of every page as the folio, so turning pages moves from
+   Year 1 towards IMPACT, and the back page is the impact. Closing pages: staff, translators' notes on the English
+   patch, and the fan-made notice.
+2. **Two hands (16 pages).** A story-led manual in two voices: Ken's notes on the left pages in red, Linda's on the
+   right in white, the handprint pair split across every spread. Rules and controls are written as what each of them
+   would tell you. More atmosphere, less reference.
+3. **The ark's register (20 pages).** The manual as the ark's ledger: every rule explained as part of registering a
+   species, and a full 120-species register with ♂/♀ boxes for the player to tick. Best kept for the Registered pair
+   edition, which shares its idea.
