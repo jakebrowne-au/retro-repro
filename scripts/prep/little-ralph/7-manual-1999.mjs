@@ -68,3 +68,50 @@ await runIn(A, { s: 'page-07.png' }, async ({ s }, H) => {
   return { 'town.png': c.toDataURL('image/png') };
 });
 console.log('  town');
+
+// Scanner sheen: the glossy dark pages caught the light (grey glare down page 22, pale patches on the blue back). Page
+// 22 has no print left once its text is lifted, so it becomes a flat black with grain. The back keeps its print and
+// loses the light: the ground's slow changes in brightness (found with the art and lettering masked out, then blurred
+// wide) are taken out, leaving the paper's fine mottle.
+await runIn(A, { a: 'page-22.png', b: 'page-23.png' }, async ({ a, b }, H) => {
+  const out = {};
+  { const W = a.width, Hh = a.height, c = H.canvas(W, Hh), x = c.getContext('2d'), im = x.createImageData(W, Hh), d = im.data;
+    let s = 11; const rnd = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+    for (let i = 0; i < W * Hh; i++) { const n = (rnd() - .5) * 5; d[i * 4] = 17 + n; d[i * 4 + 1] = 13 + n; d[i * 4 + 2] = 15 + n; d[i * 4 + 3] = 255; }
+    x.putImageData(im, 0, 0); out['page-22.png'] = c.toDataURL('image/png'); }
+  { const W = b.width, Hh = b.height, c = H.canvas(W, Hh), x = c.getContext('2d'); x.drawImage(b, 0, 0);
+    const img = x.getImageData(0, 0, W, Hh), d = img.data;
+    // Work on a quarter-size copy for the lighting.
+    const q = 4, w = Math.ceil(W / q), h = Math.ceil(Hh / q), sc = H.canvas(w, h), sx = sc.getContext('2d'); sx.drawImage(b, 0, 0, w, h);
+    const sd = sx.getImageData(0, 0, w, h), g = sd.data, mask = new Uint8Array(w * h);
+    // The ground is the blue: anything much lighter, warmer or greyer than it (art, lettering, the stray white line) is masked.
+    for (let i = 0; i < w * h; i++) { const r = g[i * 4], gg = g[i * 4 + 1], bb = g[i * 4 + 2]; if (bb - r < 45 || r > 110 || gg > 120) mask[i] = 1; }
+    const m2 = H.dil(mask, w, h, 3); H.fill(g, w, h, m2, { grain: 0, soft: 0 }); sx.putImageData(sd, 0, 0);
+    // Two passes, wide then narrow (the narrow one catches the bright strips along the edges). The blur reads the ground
+    // mirrored past the border, so the edges are not pulled dark.
+    const blur = (src, r) => { const p = r * 3, bc = H.canvas(w + 2 * p, h + 2 * p), bx = bc.getContext('2d');
+      bx.drawImage(src, p, p); for (const [sx0, sy0, sw, sh, dx, dy, fx, fy] of [[0, 0, p, h, p, p, -1, 1], [w - p, 0, p, h, w + p, p, -1, 1], [0, 0, w, p, p, p, 1, -1], [0, h - p, w, p, p, h + p, 1, -1]]) {
+        bx.save(); bx.translate(dx, dy); bx.scale(fx, fy); bx.drawImage(src, sx0, sy0, sw, sh, 0, 0, sw, sh); bx.restore(); }
+      const o = H.canvas(w + 2 * p, h + 2 * p), ox = o.getContext('2d'); ox.filter = `blur(${r}px)`; ox.drawImage(bc, 0, 0);
+      return ox.getImageData(p, p, w, h).data; };
+    const corr = new Float32Array(w * h * 3);
+    for (const [r, k] of [[40, .9], [8, .75]]) {
+      const L = blur(sc, r); let mr = 0, mg = 0, mb = 0, n = 0;
+      for (let i = 0; i < w * h; i++) if (!m2[i]) { mr += L[i * 4]; mg += L[i * 4 + 1]; mb += L[i * 4 + 2]; n++; }
+      mr /= n; mg /= n; mb /= n;
+      const gd = sx.getImageData(0, 0, w, h);
+      for (let i = 0; i < w * h; i++) { const dr = (L[i * 4] - mr) * k, dg = (L[i * 4 + 1] - mg) * k, db = (L[i * 4 + 2] - mb) * k;
+        corr[i * 3] += dr; corr[i * 3 + 1] += dg; corr[i * 3 + 2] += db; gd.data[i * 4] -= dr; gd.data[i * 4 + 1] -= dg; gd.data[i * 4 + 2] -= db; }
+      sx.putImageData(gd, 0, 0);
+    }
+    for (let y = 0; y < Hh; y++) for (let X = 0; X < W; X++) { const j = (Math.min(h - 1, (y / q) | 0) * w + Math.min(w - 1, (X / q) | 0)) * 3, i = (y * W + X) * 4;
+      d[i] -= corr[j]; d[i + 1] -= corr[j + 1]; d[i + 2] -= corr[j + 2]; }
+    // The stray white line at the foot (a crease in the scan).
+    { const x0 = 330, y0 = 1330, cw = 80, ch = Hh - y0, sub = x.getImageData(x0, y0, cw, ch); x.putImageData(img, 0, 0);
+      const sub2 = x.getImageData(x0, y0, cw, ch), dd = sub2.data, mk = new Uint8Array(cw * ch);
+      for (let i = 0; i < cw * ch; i++) if (dd[i * 4] > 90 && dd[i * 4 + 2] - dd[i * 4] < 60) mk[i] = 1;
+      H.fill(dd, cw, ch, H.dil(mk, cw, ch, 2), { grain: 5, soft: 1 }); x.putImageData(sub2, x0, y0); }
+    out['page-23.png'] = c.toDataURL('image/png'); }
+  return out;
+});
+console.log('  sheen');
