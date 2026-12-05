@@ -8,3 +8,5 @@
 /* Orbitron: the system theme (Zanac x Zanac), after the squared, chrome lettering of the game's logo and HUD. */
 @font-face{font-family:'Orbitron';font-style:normal;font-weight:700;font-display:block;src:url(./open/orbitron-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Orbitron';font-style:normal;font-weight:900;font-display:block;src:url(./open/orbitron-latin-900-normal.woff2) format('woff2')}
+/* Caveat: the pencil height chart on The Adventure of Little Ralph (cover.heightChart). */
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:block;src:url(./open/caveat-latin-500-normal.woff2) format('woff2')}

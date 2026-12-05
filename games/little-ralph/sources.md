@@ -18,6 +18,11 @@ Main sources:
 - Fruit values 100 doubling to 6,400; the eighth fruit is a heart: psxdatacenter.
 - 1–2 Players: psxdatacenter lists 1 or 2 players, and Wikipedia describes the two-player versus mode. The Japanese back prints 1 player.
 - Memory Card 1 Block, vibration compatible: psxdatacenter, and the Japanese back (アナログコントローラ対応 振動のみ).
+- Option A back and front (the height chart): Ralph is really 18, Valgo’s magic made him about 8, and he briefly returns to his true form against an enemy with strong magic – hence the “RALPH – 18 / NOW” marks, the 8 and 18 ticks on the disc and the VS caption: the 1999 official character page, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/chara/chara_ralph01.html
+- “Beat the developers” scores (NARUSIMA 700,000, FURUKAWA 650,000, SHICHIJO 600,000, KAWABATA 550,000, MAEKAWA 500,000, TSUCHIYA 450,000, KURONUMA 400,000, all entered on 15 February 1999) and “the 1999 internet ranking”: the official ranking table, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/ranking_2.htm . ASSUMED that these are the staff; the research notes match NARUSIMA, FURUKAWA, MAEKAWA, TSUCHIYA and KURONUMA to staff names, SHICHIJO and KAWABATA are not yet matched.
+- Stage route (Casua, Aqueduct, Verde Desert, Donan Highlands, Mount Etna, Queen Desta II, Floating continent, Broaver Castle): the official stage pages, https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/stage/ralph_stage01.html and https://web.archive.org/web/2004/http://www.new.co.jp/discography/ralph/stage/ralph_stage02.html . The romanisations are mine; ASSUMED until checked against the English patch.
+- “Easy ends here” after stage 5: psxdatacenter (Easy plays the first five stages).
+- VS panel picture: the boss-duel screenshot printed on the Japanese back (cut from the owner’s scan). The boss is labelled “BOSS”: ASSUMED unconfirmed which boss it is (the ice palace suggests Valgo at Mount Etna).
 
 ## Prologue
 - Demons invade, Ralph stands up to them, Valgo’s spell turns him into a child, Leticia protects him with magic and is abducted, the Holy Sword appears and tasks him with saving the world, the chase to a lost continent: https://en.wikipedia.org/wiki/The_Adventure_of_Little_Ralph

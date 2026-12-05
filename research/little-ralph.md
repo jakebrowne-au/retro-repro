@@ -242,3 +242,8 @@ the back a detail nobody else has.
 **Before rendering, it would help to have:** a capture of a boss duel with both health bars (Ralph vs Valgo if
 possible) – psxdatacenter’s shots include duels but at 320 × 240; your own capture from the English patch would let the
 VS panel use English text.
+
+### Decision (5 December 2026)
+
+Jake chose **Option A**, with the “Beat the developers” staff high-score panel from B on the back. B (“Hi-score!”)
+and C (“The lost 1991 game”) are kept as variants to explore later.
