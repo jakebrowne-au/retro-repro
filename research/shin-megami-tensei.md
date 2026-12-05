@@ -178,6 +178,37 @@ the cover. **Kaneko’s demon art** is the asset in all three; it comes from Jak
    Dry, a little unsettling, and helpful in a way that makes you wonder why. Pairs naturally with “One new message”.
    **The one idea:** you are being recruited, and the manual is the recruiter’s letter.
 
+## The series: I, II and if… as a matching set (6 December 2026)
+
+Jake asked whether *Shin Megami Tensei II* and *if…* belong in this thread too. Yes: Atlus remade all three for
+PlayStation as one run in 2001–02, so they are designed here as a set, with I first.
+
+| Game | Serial | Released | Notes |
+|---|---|---|---|
+| *Shin Megami Tensei* | SLPS 03170 | 31 May 2001 | This brief |
+| *Shin Megami Tensei II* | SLPM 86924 | 20 March 2002 | Fan translation of the PS1 version on GitHub ([Roman215](https://github.com/Roman215/smt2-psx-translation/releases)); to verify how complete |
+| *Shin Megami Tensei if…* | SLPM 87154 | 26 December 2002 | Also SLPM 87153, the Karukozaka High School 50th Anniversary Pack; English fan translation exists ([RPG Site](https://www.rpgsite.net/news/7905-shin-megami-tensei-if-receives-an-english-fan-translation)) |
+
+Serials and dates from the catalogue (psxdatacenter and LaunchBox). Nothing fetched for II or if… yet.
+
+**What the set shares**, whichever edition Jake picks for I:
+
+- The same PAL frame and spine, with a **series number on the spine** (I, II, if…) in the standard spine font, so the
+  three line up on a shelf.
+- The same English title treatment: the red brush lettering set once for I and reused, with each game’s own kanji
+  small underneath.
+- For **Original** editions, each box keeps its own Japanese art (Atlus gave each remake its own cover), so the set
+  holds together through type, layout and the PAL frame, not through a forced common picture.
+- For **One new message**, each game gets its own screen and sender: I is Steven’s email, II a broadcast in the
+  Millennium-era Tokyo of its story, and if… a message on a school terminal, the school having been swallowed into
+  the demon world. Same phosphor glass, same progress-ring disc, a different colour of phosphor each (green, amber,
+  white).
+- Manuals: the chosen concept carries across. Devil Analyze in particular becomes one database in three volumes,
+  each adding the demons new to that game, with the moon folio in all three.
+
+II and if… each get a short dossier and their own Original back check once I is picked; II and if… story details
+above are to verify before any copy is written.
+
 ## Missing scans and assets
 
 | Needed | For | Priority |
