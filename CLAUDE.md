@@ -16,6 +16,17 @@ Fan-made PAL-style reproduction packaging and manuals. Read `docs/architecture.m
 Read `DECISIONS.md` before designing or restyling a cover, back or disc. It records Jake's rulings, and you add
 to it when he rules on something new.
 `docs/action-items.md` lists what is waiting on Jake (scans, captures, picks): add to it rather than asking twice.
+The front repro line is off by Jake's choice (`cover.frontRepro: false`, he marks pieces with stickers); the back, disc
+and manual stay marked. The audit lists the front as accepted, not failed.
+
+## Resuming a game
+Each game has a status card, `games/<slug>/STATUS.md` (template in `docs/templates/STATUS.md`). Start with
+`/game <slug>` or `npm run status -- <slug>`, and read only what the card points to. **Update the card before you end
+a thread**: Status, PRs, Next, new rulings and what is waiting on Jake. `npm run status` shows every game at once.
+
+## Working alongside other threads
+Several threads may work in this repo at once. Work in your own `git worktree` off `origin/main`, never by switching
+branches in the shared checkout. Art, logos and `node_modules` are untracked, so link them in from the main checkout.
 
 ## Style
 Copy follows `docs/style-sheet.md` (British/Australian spelling, curly quotes, spaced en dashes, ×, buttons as words,
@@ -30,7 +41,8 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 ## Commands
 `npm run dev`, `npm run build:game -- <slug>`, `npm run build:all`, `npm run audit -- <slug>`,
 `npm run lint:copy -- <slug> [--fix]`, `npm run new:platform -- <id>`, `npm run measure -- <scans> --width <mm>`,
-`npm test`, `npm run test:golden`, `npm run sheet -- <slug…|--all> [--no-build]` (re-render and make a contact sheet).
+`npm test`, `npm run test:golden`, `npm run sheet -- <slug…|--all> [--no-build]` (re-render and make a contact sheet),
+`npm run status [-- <slug…>] [--audit]` (status cards and facts for every game).
 
 ## Design house
 Subagents in `.claude/agents/`: `creative` (look and copy drafts), `editor` (house style and sources), `auditor`
