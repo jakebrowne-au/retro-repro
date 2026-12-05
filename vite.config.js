@@ -2,12 +2,13 @@ import { defineConfig, loadEnv } from 'vite';
 import { resolve } from 'node:path';
 import { aiPlugin } from './src/server/ai.js';
 import { gamesPlugin } from './src/server/games.js';
+import { studioPlugin } from './src/server/studio.js';
 
 export default defineConfig(({ mode }) => {
   // Make .env available to the optional AI endpoint (ANTHROPIC_API_KEY, AI_ENABLED, ANTHROPIC_MODEL).
   Object.assign(process.env, loadEnv(mode, process.cwd(), ''));
   return {
-    plugins: [aiPlugin(), gamesPlugin()],
+    plugins: [aiPlugin(), gamesPlugin(), studioPlugin()],
     build: {
       rollupOptions: {
         input: {
