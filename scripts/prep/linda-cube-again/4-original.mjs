@@ -21,6 +21,11 @@ await run({ JF: 'scans/jp-F.jpg', F: 'front.png', B: 'scans/jp-B.jpg', D: 'scans
     if (grow) m = H.dil(m, W, Ht, grow);
     H.fill(d, W, Ht, m, { grain, soft }); x.putImageData(id, 0, 0);
   };
+  // Jake (6 December 2026): the front's red deepened to the disc's. Red ground (232, 73, 51) moves to (210, 43, 35),
+  // in proportion to how red each pixel is, so the white handprints and the black logo stay as they are.
+  const deepen = (x, W, Ht) => { const id = x.getImageData(0, 0, W, Ht), d = id.data;
+    for (let i = 0; i < W * Ht; i++) { const r = d[i * 4], g = d[i * 4 + 1], b = d[i * 4 + 2], t = Math.max(0, Math.min(1.15, (r - Math.max(g, b)) / 165));
+      d[i * 4] = r - 22 * t; d[i * 4 + 1] = g - 30 * t; d[i * 4 + 2] = b - 16 * t; } x.putImageData(id, 0, 0); };
   const dark = (r, g, b) => (r + g + b) / 3 < 115, white = min => (r, g, b) => Math.min(r, g, b) > min && Math.max(r, g, b) - Math.min(r, g, b) < 48;
   const spaced = (x, t, cx, y, ls) => { const ws = [...t].map(ch => x.measureText(ch).width), tot = ws.reduce((a, b) => a + b, 0) + ls * (t.length - 1); let px = cx - tot / 2; [...t].forEach((ch, i) => { x.fillText(ch, px, y); px += ws[i] + ls; }); };
 
@@ -29,7 +34,7 @@ await run({ JF: 'scans/jp-F.jpg', F: 'front.png', B: 'scans/jp-B.jpg', D: 'scans
     lift(x, W, Ht, [[530, 614, 800, 676], [918, 614, 1104, 676]], dark, { grow: 3 });
     x.fillStyle = '#211d22'; x.font = `500 32px ${SANS}`; x.textBaseline = 'alphabetic';
     spaced(x, 'LINDA CUBE', 676, 662, 8); spaced(x, 'AGAIN', 1012, 662, 8);
-    FE = c; R['original/front.png'] = c.toDataURL('image/png');
+    deepen(x, W, Ht); FE = c; R['original/front.png'] = c.toDataURL('image/png');
   }
 
   { // the booklet's own cover page: the whole Japanese front, captions in English, the serial lifted (the logo stays, as
@@ -38,7 +43,7 @@ await run({ JF: 'scans/jp-F.jpg', F: 'front.png', B: 'scans/jp-B.jpg', D: 'scans
     lift(x, W, Ht, [[530, 734, 800, 796], [918, 734, 1104, 796], [14, 1400, 270, 1468]], dark, { grow: 3 });
     x.fillStyle = '#211d22'; x.font = `500 32px ${SANS}`; x.textBaseline = 'alphabetic';
     spaced(x, 'LINDA CUBE', 676, 782, 8); spaced(x, 'AGAIN', 1012, 782, 8);
-    R['original/booklet-cover.png'] = c.toDataURL('image/png');
+    deepen(x, W, Ht); R['original/booklet-cover.png'] = c.toDataURL('image/png');
   }
 
   { // back: 1227 x 1453 of the scan (x 37-1264) is the 103 x 122 mm trim; 36 px of edge are added top and bottom for bleed

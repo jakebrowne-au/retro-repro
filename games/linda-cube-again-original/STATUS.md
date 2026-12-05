@@ -7,11 +7,15 @@ released them in PAL with only the words changed (`npm run prep:linda-cube-again
 `scripts/prep/linda-cube-again/4-original.mjs`).
 Brief: research/linda-cube-again.md (Second pass, Edition 1)
 PRs: (this PR)
-Next: Jake reviews it in the viewer. The manual waits for his scan of the Japanese manual.
+Next: Jake reviews the new back (and the deeper red) in the viewer. The manual waits for his scan of the Japanese manual.
 
 ## Decisions for this game
 
 - Jake picked this edition on 6 December 2026 (“I love the recommended”).
+- He loves the simple front and disc; the front's red is deepened to the disc's (6 December 2026).
+- He turned down the copied Japanese back (“looked terrible”). The back is now its own design in the front's red: logo,
+  tagline, three scenario prints, blurb and an eight-year timeline (`5-original-back.mjs`). The old panel is kept as
+  art/original/back-panel.png.
 
 ## Waiting on Jake
 
@@ -25,6 +29,4 @@ Next: Jake reviews it in the viewer. The manual waits for his scan of the Japane
 
 - The booklet here is only 4 pages (cover, I-1, I-2, back), so the A5 booklet PDF warns: Officeworks stitches 8 to 56.
   It grows into the full manual once the scans arrive.
-- The back panel is the Japanese back left of its legal strip; the standard PAL right column replaces the strip.
-  The caution box is re-set in English 2.6 mm higher than the original so the PAL feature row fits under it.
-- Translations of the back's tagline, captions and caution are ASSUMED (Claude, from the scans).
+- The tagline translation is ASSUMED (Claude, from the scan).

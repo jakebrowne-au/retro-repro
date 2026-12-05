@@ -17,7 +17,7 @@
     "feat": "1 Player\nMemory Card 2 Blocks",
     "foot": "Fan-made reproduction",
     "legal": "Linda³ Again © 1997 Sony Computer Entertainment Inc. Under licence from Alfa System, MARS and NEC Home Electronics, Ltd. Fan-made reproduction of the 1997 Japanese release, localised into English. Not an official release and not affiliated with the original publisher or platform holder. Game translation by Cargodin and EsperKnight.",
-    "warn": "",
+    "warn": "NOTICE\nThis game contains scenes of violence and grotesque imagery.",
     "frontDigits": false,
     "frontRepro": false,
     "wmRight": 8,
@@ -56,7 +56,7 @@
     "discArt": "../linda-cube-again/art/original/disc-art.png",
     "fpubL": [],
     "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png",
-    "panel": "../linda-cube-again/art/original/back-panel.png",
+    "panel": "../linda-cube-again/art/original/back-hands.png",
     "manual": {
       "pages": {
         "p00:bg": "../linda-cube-again/art/original/booklet-cover.png",
