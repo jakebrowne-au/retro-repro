@@ -58,7 +58,10 @@ if (!fs.existsSync(A + 'launchbox/box-front-japan.jpg') || !fs.existsSync(A + 's
     const up = H.canvas(W, Hh), ux = up.getContext('2d'); ux.imageSmoothingQuality = 'high'; ux.drawImage(I.clean, 0, 0, W, Hh);
     const mu = H.canvas(W, Hh), mx = mu.getContext('2d'); mx.imageSmoothingQuality = 'high'; mx.filter = 'blur(9px)'; mx.drawImage(I.mask, 0, 0, W, Hh); mx.filter = 'none';
     const fi = fx.getImageData(0, 0, W, Hh), fd = fi.data, ud = ux.getImageData(0, 0, W, Hh).data, md = mx.getImageData(0, 0, W, Hh).data;
-    // the small scan is softer and a touch different in colour: fit big ≈ a × small + b per channel where nothing was filled
+    // the small front's fill fades out over the English line (y 766–880): there the big scan is sharp and needs nothing
+    // taken off, so keep the fill above the old logo's foot only (feathered over 10 px), right of the PAL-box corner
+    for (let y = 760; y < Hh; y++) { const f = Math.max(0, Math.min(1, (772 - y) / 10)); if (f >= 1) continue;
+      for (let x = 540; x < W; x++) { const i = (y * W + x) * 4 + 3; md[i] = Math.round(md[i] * f); } }
     // the big scan runs redder and more saturated than the owner's scan the fill was made from: bring it to the small
     // scan's colour with a least-squares 3 × 4 colour matrix (fitted on a softened copy, where nothing was filled)
     const bl = H.canvas(W, Hh), bx = bl.getContext('2d'); bx.filter = 'blur(2px)'; bx.drawImage(fc, 0, 0); const bd = bx.getImageData(0, 0, W, Hh).data;
