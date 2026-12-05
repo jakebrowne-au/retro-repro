@@ -34,8 +34,11 @@ else targets = words.map(w => {
 if (!targets.length) { console.log('No games to fetch. Flag some first: npm run catalogue -- flag ps1 <serial>'); process.exit(0); }
 
 const WEST = /North America|United States|Canada|Europe|United Kingdom|Germany|France|Spain|Italy|Australia|Netherlands|Sweden|Oceania|Finland|Norway|Greece|Brazil|Korea|China|Russia/;
-function lbRole(img) {
-  if (img.region && WEST.test(img.region)) return 'other'; // keep western art, but don't score it as the Japanese box
+const NA = /North America|United States|Canada/;
+function lbRole(img, g) {
+  // Keep other regions' art, but score only the release's own box: Japanese for a Japanese release, American for an
+  // American one.
+  if (img.region && (g.region === 'us' ? !NA.test(img.region) : WEST.test(img.region))) return 'other';
   if (/^Box - Front( - Reconstructed)?$/.test(img.type)) return 'front';
   if (img.type === 'Box - Back' || img.type === 'Box - Back - Reconstructed') return 'back';
   if (img.type === 'Disc') return 'disc';
@@ -51,7 +54,7 @@ async function plan(g) {
   for (const img of g.launchbox?.images || []) {
     const base = `${slugify(img.type)}${img.region ? '-' + slugify(img.region) : ''}`;
     const n = counts[base] = (counts[base] || 0) + 1;
-    items.push({ source: 'launchbox', type: img.type, region: img.region, role: lbRole(img), url: `https://images.launchbox-app.com/${encodeURIComponent(img.file)}`, path: `launchbox/${base}${n > 1 ? '-' + n : ''}${path.extname(img.file)}` });
+    items.push({ source: 'launchbox', type: img.type, region: img.region, role: lbRole(img, g), url: `https://images.launchbox-app.com/${encodeURIComponent(img.file)}`, path: `launchbox/${base}${n > 1 ? '-' + n : ''}${path.extname(img.file)}` });
   }
   let info = null;
   if (g.info) {

@@ -1,21 +1,333 @@
 {
   "platform": "ps1",
   "games": {
+    "SCPS-10006": {
+      "title": "Rapid Reload",
+      "intake": "ps1-discovery",
+      "listTitle": "Gunner's Heaven / Rapid Reload",
+      "tags": [
+        "Reference only"
+      ],
+      "intakeNote": "PAL PS1 release as Rapid Reload; a gameplay and design reference",
+      "state": "reference"
+    },
+    "SCPS-10012": {
+      "title": "Hermie Hopperhead: Scrap Panic",
+      "intake": "ps1-discovery",
+      "listTitle": "Hermie Hopperhead: Scrap Panic",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SCPS-10030": {
+      "title": "Rurouni Kenshin - Meiji Kenkyaku Romantan - Ishin Gekitouhen",
+      "intake": "ps1-discovery",
+      "listTitle": "Rurouni Kenshin: Ishin Gekitōhen",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
     "SCPS-10039": {
       "title": "Linda Cube Again",
       "state": "started",
       "slug": "linda-cube-again",
       "translation": "https://github.com/Eight-Mansions/linda-cubed-again"
     },
+    "SCPS-10048": {
+      "title": "Rurouni Kenshin - Meiji Kenkyaku Romantan - Juuyuushi Inbou Hen",
+      "intake": "ps1-discovery",
+      "listTitle": "Rurouni Kenshin: Juuyuushi Inbou Hen",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SCPS-10050": {
+      "title": "PoPoRoGue",
+      "intake": "ps1-discovery",
+      "listTitle": "PoPoRogue",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SCPS-10074": {
+      "title": "Ore no Shikabane wo Koete Yuke",
+      "intake": "ps1-discovery",
+      "listTitle": "Ore no Shikabane o Koete Yuke",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SCPS-10087": {
+      "title": "Gekisou Tomarunner",
+      "intake": "ps1-discovery",
+      "listTitle": "Gekisou Tomarunner",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SCPS-10099": {
+      "title": "Ore no Ryori - We Cooking",
+      "intake": "ps1-discovery",
+      "listTitle": "Ore no Ryouri",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SCPS-10103": {
+      "title": "Robbit mon Dieu",
+      "intake": "ps1-discovery",
+      "listTitle": "Robbit Mon Dieu",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SCPS-10112": {
+      "title": "Popolocrois II",
+      "intake": "ps1-discovery",
+      "listTitle": "Popolocrois Monogatari II",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SCPS-10130": {
+      "title": "Tiny Bullets",
+      "flag": true,
+      "note": "On the December 2026 asset survey: only weak art online"
+    },
+    "SCPS-10134": {
+      "title": "Gekitotsu Toma L'Arc - L'Arc En Ciel Vs. Tomarunner",
+      "intake": "ps1-discovery",
+      "listTitle": "Gekitotsu Toma L'Arc",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SCPS-10136": {
+      "title": "Gunparade March",
+      "intake": "ps1-discovery",
+      "listTitle": "Gunparade March",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
     "SLPM-86009": {
       "title": "Sexy Parodius",
       "state": "started",
       "slug": "sexy-parodius"
     },
+    "SLPM-86015": {
+      "title": "Lightning Legend",
+      "intake": "ps1-discovery",
+      "listTitle": "Lightning Legend: Daigo no Daibouken",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPM-86016": {
+      "title": "Paro Wars",
+      "intake": "ps1-discovery",
+      "listTitle": "Paro Wars",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPM-86033": {
+      "title": "Tobal 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Tobal 2",
+      "tags": [
+        "Tactical RPGs and Strategy",
+        "Fighting Games"
+      ]
+    },
+    "SLPM-86037": {
+      "title": "Salamander Deluxe Pack",
+      "intake": "ps1-discovery",
+      "listTitle": "Salamander Deluxe Pack Plus",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ],
+      "contains": [
+        "Salamander",
+        "Life Force (Japanese version)",
+        "Salamander 2"
+      ],
+      "intakeNote": "Salamander 2 is documented as one of the featured games"
+    },
     "SLPM-86042": {
       "title": "Gradius Gaiden",
       "state": "started",
       "slug": "gradius-gaiden"
+    },
+    "SLPM-86077": {
+      "title": "TwinBee-RPG",
+      "intake": "ps1-discovery",
+      "listTitle": "TwinBee RPG",
+      "tags": [
+        "Platformers and Colourful Arcade Games",
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPM-86085": {
+      "title": "Real Bout Garou Densetsu Special: Dominated Mind",
+      "intake": "ps1-discovery",
+      "listTitle": "Real Bout Garou Densetsu Special: Dominated Mind",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPM-86096": {
+      "title": "Yu-Gi-Oh! Monster Capsule: Breed and Battle",
+      "intake": "ps1-discovery",
+      "listTitle": "Yu-Gi-Oh! Monster Capsule: Breed and Battle",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPM-86118": {
+      "title": "Bakumatsu Roman - Gekka no Kenshin (the Last Blade)",
+      "intake": "ps1-discovery",
+      "listTitle": "Bakumatsu Roman: Gekka no Kenshi",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPM-86142": {
+      "title": "Densha de Go! 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Densha de Go! 2",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPM-86146": {
+      "title": "Pop'n Tanks!",
+      "intake": "ps1-discovery",
+      "listTitle": "Pop'n Tanks",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPM-86153": {
+      "title": "Space Invaders 2000",
+      "intake": "ps1-discovery",
+      "listTitle": "Space Invaders 2000",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPM-86155": {
+      "title": "Ganbare Goemon: Kurunara Koi! Ayashige Ikka No Kuroi Kage",
+      "intake": "ps1-discovery",
+      "listTitle": "Ganbare Goemon: Kuru Nara Koi! Ayashige Ikka no Kuroi Kage",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPM-86230": {
+      "title": "Segare Ijiri",
+      "intake": "ps1-discovery",
+      "listTitle": "Segare Ijiri",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPM-86323": {
+      "title": "Jet de Go! Let's Go by Airliner",
+      "intake": "ps1-discovery",
+      "listTitle": "Jet de Go! Let's Go By Airliner",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPM-86344": {
+      "title": "Side by Side Special 2000",
+      "intake": "ps1-discovery",
+      "listTitle": "Side by Side Special 2000",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPM-86449": {
+      "title": "Kisha de Go!",
+      "intake": "ps1-discovery",
+      "listTitle": "Kisha de Go!",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPM-86460": {
+      "title": "SuperLite 1500 Series: Lode Runner 2 [Superlite 1500 Series]",
+      "intake": "ps1-discovery",
+      "listTitle": "Lode Runner 2",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPM-86484": {
+      "title": "Cosmowarrior Rei Zero",
+      "intake": "ps1-discovery",
+      "listTitle": "Cosmo Warrior Zero",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPM-86513": {
+      "title": "Suzuki Bakuhatsu",
+      "intake": "ps1-discovery",
+      "listTitle": "Suzuki Bakuhatsu",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPM-86637": {
+      "title": "Genso Suiko Gaiden Vol. 1: Harmonia no Kenshi",
+      "intake": "ps1-discovery",
+      "listTitle": "Gensō Suikogaiden Vol. 1",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPM-86663": {
+      "title": "Genso Suiko Gaiden Vol.2 - Crystal Vallet no Kettou",
+      "intake": "ps1-discovery",
+      "listTitle": "Gensō Suikogaiden Vol. 2",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPM-86746": {
+      "title": "Gundam Battle Assault",
+      "intake": "ps1-discovery",
+      "listTitle": "Gundam: The Battle Master 2",
+      "tags": [
+        "Fighting Games",
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPM-86750": {
+      "title": "Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPM-86763": {
+      "title": "K-1 World Grand Prix 2001 - Kaimakuban By Xing",
+      "intake": "ps1-discovery",
+      "listTitle": "K-1 World Grand Prix 2001",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPM-86774": {
+      "title": "Ganbare Goemon: Ooedo Daikaiten",
+      "intake": "ps1-discovery",
+      "listTitle": "Ganbare Goemon: Ooedo Daikaiten",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
     },
     "SLPM-86916": {
       "title": "Dragon Quest IV: Michibikareshi Mono Tachi",
@@ -23,10 +335,197 @@
       "slug": "dragon-warrior-iv",
       "translation": "English fan translation by RadMageIRL"
     },
+    "SLPM-86924": {
+      "title": "Shin Megami Tensei II",
+      "intake": "ps1-discovery",
+      "listTitle": "Shin Megami Tensei II (PS1 remake)",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPM-87040": {
+      "title": "Shin Megami Tensei: Devil Children: Black Book/Red Book",
+      "intake": "ps1-discovery",
+      "listTitle": "Devil Children: Red Book",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ],
+      "intakeNote": "one release with both books"
+    },
     "SLPM-87048": {
       "title": "Night Raid",
       "state": "started",
       "slug": "night-raid"
+    },
+    "SLPM-87138": {
+      "title": "Groove Adventure Rave: Mikan no Hiseki",
+      "intake": "ps1-discovery",
+      "listTitle": "Groove Adventure Rave: Mikan no Hiseki",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPM-87145": {
+      "title": "Suiko Enbu: Outlaws of the Lost Dynasty",
+      "intake": "ps1-discovery",
+      "listTitle": "Suiko Enbu",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPM-87154": {
+      "title": "Shin Megami Tensei if...",
+      "intake": "ps1-discovery",
+      "listTitle": "Shin Megami Tensei if... (PS1 remake)",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPM-87228": {
+      "title": "Gekioh: Shooting King",
+      "intake": "ps1-discovery",
+      "listTitle": "Gekioh: Shooting King",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPM-87270": {
+      "title": "Arcade Hits: Wolf Fang",
+      "intake": "ps1-discovery",
+      "listTitle": "Wolf Fang: Kuuga 2001",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPM-87398": {
+      "title": "Front Mission Alternative",
+      "intake": "ps1-discovery",
+      "listTitle": "Front Mission Alternative",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-00004": {
+      "title": "A Ressha de Ikou 4: Evolution",
+      "intake": "ps1-discovery",
+      "listTitle": "A.IV Evolution",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-00006": {
+      "title": "Nekketsu Oyako",
+      "intake": "ps1-discovery",
+      "listTitle": "Nekketsu Oyako",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00041": {
+      "title": "Gussun Oyoyo",
+      "intake": "ps1-discovery",
+      "listTitle": "Gussun Oyoyo",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00050": {
+      "title": "Night Striker",
+      "intake": "ps1-discovery",
+      "listTitle": "Night Striker",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00086": {
+      "title": "In the Hunt",
+      "intake": "ps1-discovery",
+      "listTitle": "In the Hunt",
+      "tags": [
+        "Reference only"
+      ],
+      "intakeNote": "PAL PS1 release; a gameplay and design reference",
+      "state": "reference"
+    },
+    "SLPS-00100": {
+      "title": "Detana TwinBee Yahoo! Deluxe Pack",
+      "intake": "ps1-discovery",
+      "listTitle": "Detana!! TwinBee Yahho! Deluxe Pack",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00104": {
+      "title": "Gouketsuji Ichizoku 2: Chottodake Saikyou Densetsu",
+      "intake": "ps1-discovery",
+      "listTitle": "Gouketsuji Ichizoku 2: Chottodake Saikyou Densetsu",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-00128": {
+      "title": "Makeruna! Makendo 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Makeruna! Makendō 2",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-00148": {
+      "title": "The Firemen 2: Pete & Danny",
+      "intake": "ps1-discovery",
+      "listTitle": "The Firemen 2: Pete & Danny",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00162": {
+      "title": "Stahlfeder",
+      "intake": "ps1-discovery",
+      "listTitle": "Stahlfeder: Tekkou Hikuudan",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00203": {
+      "title": "Tenchi Wo Kurau II - Sekiheki no Tatakai",
+      "intake": "ps1-discovery",
+      "listTitle": "Tenchi o Kurau II: Sekiheki no Tatakai",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00214": {
+      "title": "Kyuiin",
+      "intake": "ps1-discovery",
+      "listTitle": "Kyuiin",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00217": {
+      "title": "Ganbare Goemon - Uchuu Kaizoku Akoginzu",
+      "intake": "ps1-discovery",
+      "listTitle": "Ganbare Goemon: Uchuu Kaizoku Akogingu",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00312": {
+      "title": "Space Adventure Cobra: The Shooting",
+      "intake": "ps1-discovery",
+      "listTitle": "Space Adventure Cobra: The Shooting",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00405": {
+      "title": "Twilight Syndrome: Kyuumeihen",
+      "intake": "ps1-discovery",
+      "listTitle": "Twilight Syndrome: Kyūmei-hen",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
     },
     "SLPS-00491": {
       "title": "Genei Tougi: Shadow Struggle",
@@ -38,35 +537,931 @@
       "state": "started",
       "slug": "harmful-park"
     },
+    "SLPS-00500": {
+      "title": "Revelations: Persona",
+      "intake": "ps1-discovery",
+      "listTitle": "Megami Ibunroku Persona",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-00548": {
+      "title": "DonPachi",
+      "intake": "ps1-discovery",
+      "listTitle": "DonPachi",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00559": {
+      "title": "Airgrave",
+      "intake": "ps1-discovery",
+      "listTitle": "Airgrave",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00573": {
+      "title": "Shutokou Battle Gaiden: Super Technic Challenge",
+      "intake": "ps1-discovery",
+      "listTitle": "Shutokou Battle Gaiden: Super Technic Challenge",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-00574": {
+      "title": "Darius Gaiden",
+      "intake": "ps1-discovery",
+      "listTitle": "Darius Gaiden",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00609": {
+      "title": "Time Bokan Series: Bokan to Ippatsu! Doronbo",
+      "intake": "ps1-discovery",
+      "listTitle": "Time Bokan Series: Bokan to Ippatsu! Doronboo",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00624": {
+      "title": "Gaia Seed: Project Seed Trap",
+      "intake": "ps1-discovery",
+      "listTitle": "GaiaSeed: Project Trap",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00641": {
+      "title": "Lode Runner Extra",
+      "intake": "ps1-discovery",
+      "listTitle": "Lode Runner Extra",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-00643": {
+      "title": "Umihara Kawase Shun",
+      "intake": "ps1-discovery",
+      "listTitle": "Umihara Kawase Shun",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-00644": {
+      "title": "GeGeGe no Kitarou: Noroi no Nikuto Katachi Tachi",
+      "intake": "ps1-discovery",
+      "listTitle": "GeGeGe no Kitarō",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-00706": {
+      "title": "Kowloon's Gate",
+      "intake": "ps1-discovery",
+      "listTitle": "Kowloon's Gate",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
     "SLPS-00728": {
       "title": "Raiden DX",
       "state": "started",
       "slug": "raiden-dx"
     },
+    "SLPS-00734": {
+      "title": "Mad Stalker: Full Metal Force",
+      "intake": "ps1-discovery",
+      "listTitle": "Mad Stalker: Full Metal Force",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00751": {
+      "title": "Running High",
+      "intake": "ps1-discovery",
+      "listTitle": "Running High",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-00815": {
+      "title": "Gundam 0079: The War for Earth",
+      "intake": "ps1-discovery",
+      "listTitle": "Gundam 0079: The War for Earth",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-00817": {
+      "title": "Community Pom",
+      "intake": "ps1-discovery",
+      "listTitle": "Community Pom",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-00828": {
+      "title": "Shutokou Battle R",
+      "intake": "ps1-discovery",
+      "listTitle": "Shutokou Battle R",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-00833": {
+      "title": "Gamera 2000",
+      "intake": "ps1-discovery",
+      "listTitle": "Gamera 2000",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00850": {
+      "title": "Stakes Winner 2: Saikyou Uma Densetsu",
+      "intake": "ps1-discovery",
+      "listTitle": "Stakes Winner 2",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-00880": {
+      "title": "Mad Panic Coaster",
+      "intake": "ps1-discovery",
+      "listTitle": "Mad Panic Coaster",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups",
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
     "SLPS-00899": {
       "title": "Panzer Bandit",
       "state": "started",
-      "slug": "panzer-bandit"
+      "slug": "panzer-bandit",
+      "intake": "ps1-discovery",
+      "listTitle": "Panzer Bandit",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00928": {
+      "title": "Pu-Li-Ru-La: Arcade Gears",
+      "intake": "ps1-discovery",
+      "listTitle": "Pu-Li-Ru-La",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-00950": {
+      "title": "Metal Slug: Super Vehicle-001",
+      "intake": "ps1-discovery",
+      "listTitle": "Metal Slug: Super Vehicle-001",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-00982": {
+      "title": "Soukou Kihei Votoms Gaiden - Blue Knight Bersaga Story",
+      "intake": "ps1-discovery",
+      "listTitle": "Blue Knight Berserga Story",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01000": {
+      "title": "Front Mission 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Front Mission 2",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01011": {
+      "title": "Cyberbots: Fullmetal Madness",
+      "intake": "ps1-discovery",
+      "listTitle": "Cyberbots: Full Metal Madness",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-01031": {
+      "title": "Moon: Remix RPG Adventure",
+      "intake": "ps1-discovery",
+      "listTitle": "Moon: Remix RPG Adventure",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01056": {
+      "title": "Spectral Force",
+      "intake": "ps1-discovery",
+      "listTitle": "Spectral Force",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01066": {
+      "title": "Speed Power Gunbike",
+      "intake": "ps1-discovery",
+      "listTitle": "Kahen Soukou Gunbike",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-01087": {
+      "title": "R?MJ: The Mystery Hospital",
+      "intake": "ps1-discovery",
+      "listTitle": "R?MJ: The Mystery Hospital",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01171": {
+      "title": "Samurai Spirits: Amakusa Kourin Special",
+      "intake": "ps1-discovery",
+      "listTitle": "Samurai Spirits: Amakusa Kourin Special",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-01172": {
+      "title": "Soukyuu-Gurentai Oubushutugeki",
+      "intake": "ps1-discovery",
+      "listTitle": "Soukyugurentai: Oubushutsugeki",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-01179": {
+      "title": "Spectral Tower II",
+      "intake": "ps1-discovery",
+      "listTitle": "Spectral Tower II",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01205": {
+      "title": "Groove Jigoku V - Sweepstation Version",
+      "intake": "ps1-discovery",
+      "listTitle": "Groove Jigoku V",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01217": {
+      "title": "Backgainer: Yomigaeru Yuusha Tachi: Kakusei Hen 'Gainer Tensei'",
+      "intake": "ps1-discovery",
+      "listTitle": "Backgainer",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ],
+      "intakeNote": "two parts: Kakusei-hen (SLPS-01217) and Hishou-hen (SLPS-01446)"
+    },
+    "SLPS-01267": {
+      "title": "Image Fight & X-Multiply",
+      "intake": "ps1-discovery",
+      "listTitle": "Image Fight & X-Multiply (Arcade Gears)",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-01318": {
+      "title": "Advanced V.G. 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Advanced V.G. 2",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-01322": {
+      "title": "GUNbare! Game Tengoku: The Game Paradise 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Gunbare! Game Tengoku 2",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-01348": {
+      "title": "G Darius",
+      "intake": "ps1-discovery",
+      "listTitle": "G-Darius",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-01363": {
+      "title": "Slayers Royal",
+      "intake": "ps1-discovery",
+      "listTitle": "Slayers Royal",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01364": {
+      "title": "DoDonPachi",
+      "intake": "ps1-discovery",
+      "listTitle": "DoDonPachi",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-01375": {
+      "title": "Paranoia Scape",
+      "intake": "ps1-discovery",
+      "listTitle": "ParanoiaScape",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01408": {
+      "title": "Gunnm: Kasei no Kioku",
+      "intake": "ps1-discovery",
+      "listTitle": "Gunnm: Kasei no Kioku",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01418": {
+      "title": "Atelier Marie Plus: The Alchemist of Salburg",
+      "intake": "ps1-discovery",
+      "listTitle": "Atelier Marie Plus",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01430": {
+      "title": "Crisis Beat",
+      "intake": "ps1-discovery",
+      "listTitle": "Crisis Beat",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
     },
     "SLPS-01449": {
       "title": "Silhouette Mirage",
       "state": "started",
       "slug": "silhouette-mirage"
     },
+    "SLPS-01489": {
+      "title": "Bakusou Kyoudai Let's & Go!!: Eternal Wings",
+      "intake": "ps1-discovery",
+      "listTitle": "Bakusō Kyōdai Let's & Go!! Eternal Wings",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01553": {
+      "title": "Kaisoku Tenshi: The Rapid Angel",
+      "intake": "ps1-discovery",
+      "listTitle": "Rapid Angel",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-01560": {
+      "title": "SD Gundam: G Generation",
+      "intake": "ps1-discovery",
+      "listTitle": "SD Gundam G Generation",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01601": {
+      "title": "Rally De Africa",
+      "intake": "ps1-discovery",
+      "listTitle": "Rally de Africa",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-01628": {
+      "title": "Spectral Force 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Spectral Force 2",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01642": {
+      "title": "LSD: Dream Emulator",
+      "intake": "ps1-discovery",
+      "listTitle": "LSD: Dream Emulator",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01645": {
+      "title": "Sound Novel Evolution 1: Otogirisou: Sosei Hen",
+      "intake": "ps1-discovery",
+      "listTitle": "Otogirisou Sosei-Hen",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ],
+      "intakeNote": "Sound Novel Evolution 1"
+    },
+    "SLPS-01677": {
+      "title": "Hakaiou: King of Crusher",
+      "intake": "ps1-discovery",
+      "listTitle": "Hakai Ou: King of Crusher",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups"
+      ]
+    },
+    "SLPS-01695": {
+      "title": "Waku Waku Volley",
+      "intake": "ps1-discovery",
+      "listTitle": "Waku Waku Volley",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-01724": {
+      "title": "Kidou Senshi Gundam: Gyakushuu no Char",
+      "intake": "ps1-discovery",
+      "listTitle": "Gundam: Char's Counterattack",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-01727": {
+      "title": "Super Robot Taisen F",
+      "intake": "ps1-discovery",
+      "listTitle": "Super Robot Wars F",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01751": {
+      "title": "Atelier Elie",
+      "intake": "ps1-discovery",
+      "listTitle": "Atelier Elie",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01762": {
+      "title": "Pepsiman",
+      "intake": "ps1-discovery",
+      "listTitle": "Pepsiman",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-01783": {
+      "title": "Mizzurna Falls",
+      "intake": "ps1-discovery",
+      "listTitle": "Mizzurna Falls",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01793": {
+      "title": "Initial D",
+      "intake": "ps1-discovery",
+      "listTitle": "Initial D",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01794": {
+      "title": "Kamaitachi no Yoru Tokubetsu-Hen",
+      "intake": "ps1-discovery",
+      "listTitle": "Kamaitachi no Yoru: Tokubetsu-Hen",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-01803": {
+      "title": "Silent Mobius: Genei no Datenshi",
+      "intake": "ps1-discovery",
+      "listTitle": "Silent Möbius: Genei no Datenshi",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01818": {
+      "title": "Langrisser IV & V",
+      "intake": "ps1-discovery",
+      "listTitle": "Langrisser V",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ],
+      "intakeNote": "on PS1 only as the two-disc Langrisser IV & V"
+    },
+    "SLPS-01823": {
+      "title": "Snowboard Kids Plus",
+      "intake": "ps1-discovery",
+      "listTitle": "Snowboard Kids Plus",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-01845": {
+      "title": "Sound Novel Evolution 3 - Machi",
+      "intake": "ps1-discovery",
+      "listTitle": "Machi",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ],
+      "intakeNote": "Sound Novel Evolution 3"
+    },
     "SLPS-01853": {
       "title": "The Adventure of Little Ralph [The Adventure of Little Ralph]",
       "state": "started",
       "slug": "little-ralph"
     },
+    "SLPS-01900": {
+      "title": "Space Battleship Yamato Distant Iskandar",
+      "intake": "ps1-discovery",
+      "listTitle": "Space Battleship Yamato",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ],
+      "intakeNote": "Harukanaru Hoshi Iscandar (1999), the first PS1 Yamato game"
+    },
+    "SLPS-01924": {
+      "title": "Super Robot Taisen F Kanketsuhen",
+      "intake": "ps1-discovery",
+      "listTitle": "Super Robot Wars F Final",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-01934": {
+      "title": "Dr. Slump",
+      "intake": "ps1-discovery",
+      "listTitle": "Dr. Slump",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01961": {
+      "title": "Soukou Kihei Votoms: Lightning Slash",
+      "intake": "ps1-discovery",
+      "listTitle": "Soukou Kihei Votoms: Lightning Slash",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-01995": {
+      "title": "70's Robot Anime: Geppy-X: The Super Boosted Armor",
+      "intake": "ps1-discovery",
+      "listTitle": "70's Robot Anime: Geppy-X",
+      "tags": [
+        "Run-and-Gun, Mech Action and Beat-'em-Ups",
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-02032": {
+      "title": "UFO: A Day in the Life",
+      "intake": "ps1-discovery",
+      "listTitle": "U.F.O.: A Day in the Life",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-02034": {
+      "title": "Fantastic Night Dreams: Cotton Original",
+      "intake": "ps1-discovery",
+      "listTitle": "Cotton Original",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
+    },
+    "SLPS-02038": {
+      "title": "Racing Lagoon",
+      "intake": "ps1-discovery",
+      "listTitle": "Racing Lagoon",
+      "tags": [
+        "Tactical RPGs and Strategy",
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-02074": {
+      "title": "Asuka 120% BURNING Fest. Final",
+      "intake": "ps1-discovery",
+      "listTitle": "Asuka 120% Burning Fest. Final",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-02107": {
+      "title": "Germs",
+      "intake": "ps1-discovery",
+      "listTitle": "Germs: Nerawareta Machi",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-02111": {
+      "title": "Planet Dob",
+      "intake": "ps1-discovery",
+      "listTitle": "Planet Dob",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-02115": {
+      "title": "Slayers Royal 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Slayers Royal 2",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-02167": {
+      "title": "Echo Night 2: The Lord of Nightmares",
+      "intake": "ps1-discovery",
+      "listTitle": "Echo Night 2: The Lord of Nightmares",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-02182": {
+      "title": "Tokyo Wakusei Planetokio",
+      "intake": "ps1-discovery",
+      "listTitle": "Tokyo Wakusei Planetokio",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-02237": {
+      "title": "Macross VF-X 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Macross VF-X2",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-02320": {
+      "title": "Silver Jiken",
+      "intake": "ps1-discovery",
+      "listTitle": "Silver Case",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ],
+      "intakeNote": "The Silver Case, catalogued as Silver Jiken"
+    },
+    "SLPS-02335": {
+      "title": "Rung Rung - the Wonderful Wizard of Oz - Another World",
+      "intake": "ps1-discovery",
+      "listTitle": "Rung Rung: The Wonderful Wizard of Oz",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-02349": {
+      "title": "Wizardry: New Age of Llylgamyn",
+      "intake": "ps1-discovery",
+      "listTitle": "Wizardry: New Age of Llylgamyn",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02361": {
+      "title": "Touge Max G",
+      "intake": "ps1-discovery",
+      "listTitle": "Touge Max G",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-02376": {
+      "title": "Little Princess - Maru Oukoku no Ningyou Hime 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Little Princess: Marl Oukoku no Ningyou Hime 2",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02380": {
+      "title": "Growlanser",
+      "intake": "ps1-discovery",
+      "listTitle": "Growlanser",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02414": {
+      "title": "Medarot R",
+      "intake": "ps1-discovery",
+      "listTitle": "Medarot R",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-02542": {
+      "title": "Summon Night",
+      "intake": "ps1-discovery",
+      "listTitle": "Summon Night",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02636": {
+      "title": "Super Robot Taisen Alpha",
+      "intake": "ps1-discovery",
+      "listTitle": "Super Robot Wars Alpha",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02652": {
+      "title": "Seirei Hata Rayblade",
+      "intake": "ps1-discovery",
+      "listTitle": "Seireiki Rayblade",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02661": {
+      "title": "Brigandine: Grand Edition",
+      "intake": "ps1-discovery",
+      "listTitle": "Brigandine: Grand Edition",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02679": {
+      "title": "Rally De Europe",
+      "intake": "ps1-discovery",
+      "listTitle": "Rally de Europe",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-02691": {
+      "title": "Wizardry: Dimguil",
+      "intake": "ps1-discovery",
+      "listTitle": "Wizardry: Dimguil",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02850": {
+      "title": "Twilight Syndrome: Saikai",
+      "intake": "ps1-discovery",
+      "listTitle": "Twilight Syndrome: Saikai",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-02854": {
+      "title": "Ningyo no Rakuin",
+      "intake": "ps1-discovery",
+      "listTitle": "Ningyo no Rakuin",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-02939": {
+      "title": "Tatsunoko Fight",
+      "intake": "ps1-discovery",
+      "listTitle": "Tatsunoko Fight",
+      "tags": [
+        "Fighting Games"
+      ]
+    },
+    "SLPS-02950": {
+      "title": "Liberogrande International",
+      "intake": "ps1-discovery",
+      "listTitle": "LiberoGrande 2",
+      "tags": [
+        "Racing, Sports and Unusual Simulations"
+      ]
+    },
+    "SLPS-02952": {
+      "title": "Space Battleship Yamato: Eiyuu no Kiseki: Part 1 Fan Disc",
+      "intake": "ps1-discovery",
+      "listTitle": "Space Battleship Yamato: Eiyuu no Kiseki",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-02962": {
+      "title": "Black/Matrix +",
+      "intake": "ps1-discovery",
+      "listTitle": "Black/Matrix Cross",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-03050": {
+      "title": "Tales of Destiny II",
+      "intake": "ps1-discovery",
+      "listTitle": "Tales of Destiny II",
+      "tags": [
+        "Excluded"
+      ],
+      "intakeNote": "Jake's list: a regional naming trap, the North American name of Tales of Eternia, said to have a PAL release",
+      "state": "excluded"
+    },
+    "SLPS-03090": {
+      "title": "Kamen Rider Kuuga",
+      "intake": "ps1-discovery",
+      "listTitle": "Kamen Rider Kuuga",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-03148": {
+      "title": "Super Robot Taisen Alpha Gaiden",
+      "intake": "ps1-discovery",
+      "listTitle": "Super Robot Wars Alpha Gaiden",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-03170": {
+      "title": "Shin Megami Tensei",
+      "intake": "ps1-discovery",
+      "listTitle": "Shin Megami Tensei (PS1 remake)",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-03177": {
+      "title": "Tear Ring Saga",
+      "intake": "ps1-discovery",
+      "listTitle": "TearRing Saga",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-03189": {
+      "title": "Gear Fighter Dendoh",
+      "intake": "ps1-discovery",
+      "listTitle": "Gear Senshi Dendoh",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-03191": {
+      "title": "Forget Me Not: Pallete",
+      "intake": "ps1-discovery",
+      "listTitle": "Forget Me Not: Palette",
+      "tags": [
+        "Horror, Mystery and Experimental Games"
+      ]
+    },
+    "SLPS-03237": {
+      "title": "Summon Night 2",
+      "intake": "ps1-discovery",
+      "listTitle": "Summon Night 2",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
+    },
+    "SLPS-03336": {
+      "title": "Mr. Driller G",
+      "intake": "ps1-discovery",
+      "listTitle": "Mr. Driller G",
+      "tags": [
+        "Platformers and Colourful Arcade Games"
+      ]
+    },
+    "SLPS-03353": {
+      "title": "Hyakujuu Sentai Gaoranger",
+      "intake": "ps1-discovery",
+      "listTitle": "Hyakujuu Sentai Gaoranger",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
     "SLPS-03354": {
       "title": "Zanac X Zanac",
       "state": "started",
-      "slug": "zanac-x-zanac"
+      "slug": "zanac-x-zanac",
+      "intake": "ps1-discovery",
+      "listTitle": "Zanac X Zanac",
+      "tags": [
+        "Shoot-'em-Ups and Arcade Shooters"
+      ]
     },
-    "SCPS-10130": {
-      "title": "Tiny Bullets",
-      "flag": true,
-      "note": "On the December 2026 asset survey: only weak art online"
+    "SLPS-03432": {
+      "title": "Shaman King: Spirit of Shamans",
+      "intake": "ps1-discovery",
+      "listTitle": "Shaman King: Spirit of Shamans",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-03495": {
+      "title": "Kamen Rider Ryuki",
+      "intake": "ps1-discovery",
+      "listTitle": "Kamen Rider Ryuki",
+      "tags": [
+        "Anime, Manga and Licensed Games"
+      ]
+    },
+    "SLPS-03573": {
+      "title": "Black Matrix 00",
+      "intake": "ps1-discovery",
+      "listTitle": "Black/Matrix 00",
+      "tags": [
+        "Tactical RPGs and Strategy"
+      ]
     }
   }
 }

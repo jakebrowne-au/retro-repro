@@ -1,0 +1,124 @@
+// npm run catalogue -- intake <system> [file]
+//
+// Loads a list of wanted games (catalogue/intake/<system>-discovery.txt by default; the format is at its top) into
+// the catalogue: each line is matched to a release, tagged with its category, and given the PAL check's verdict.
+// Writes Jake's choices file (tags, the list's own wording, compilation contents, reference and excluded states)
+// and a report next to the list (<name>.md) with every line's result, the uncertain matches and the lines that
+// matched nothing. Run it again after editing the list or pinning a serial: it only adds and updates.
+import fs from 'node:fs';
+import path from 'node:path';
+import { root, catalogue, loadChoices, saveChoices, norm } from './lib.mjs';
+import { key } from './pal.mjs';
+
+const SPECIAL = { 'reference only': 'reference', excluded: 'excluded' };
+
+export function parseIntake(text) {
+  const lines = [];
+  let cat = null;
+  for (const raw of text.split('\n')) {
+    const t = raw.trim();
+    if (!t || t.startsWith('#') && !t.startsWith('##')) continue;
+    if (t.startsWith('##')) { cat = t.replace(/^##\s*/, '').replace(/^\d+\.\s*/, ''); continue; }
+    const [title, ...fields] = t.split('|').map(s => s.trim());
+    const f = Object.fromEntries(fields.map(x => { const i = x.indexOf(':'); return [x.slice(0, i).trim(), x.slice(i + 1).trim()]; }));
+    lines.push({ title, category: cat, kind: SPECIAL[norm(cat)] || 'candidate', serial: f.serial, contains: f.contains?.split(';').map(s => s.trim()).filter(Boolean), note: f.note });
+  }
+  return lines;
+}
+
+const words = s => new Set(norm(s).split(' ').filter(w => w.length > 1));
+const overlap = (a, b) => { const A = words(a), B = words(b); let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(A.size, B.size, 1); };
+// The usual release first: an original over a reissue, a mainland serial over an Asian one (SCPS-45xxx), Japan over
+// America (the list's games are mostly Japanese), then the lowest serial.
+const order = (a, b) => (!!a.edition - !!b.edition) || (a.serial.startsWith('SCPS-45') - b.serial.startsWith('SCPS-45')) || ((a.region === 'us') - (b.region === 'us')) || a.serial.localeCompare(b.serial);
+const work = g => key(g.launchbox?.name || g.title.replace(/\s*\[[^\]]*\]$/, ''));
+
+/** The releases one line means: { how: 'serial'|'exact'|'close'|'ambiguous'|'none', hits, primary }. */
+export function resolve(games, line) {
+  if (line.serial) { const g = games.find(g => g.serials.includes(line.serial.toUpperCase())); return g ? { how: 'serial', hits: [g], primary: g } : { how: 'none', hits: [] }; }
+  const tries = [...new Set(line.title.split(/\s+\/\s+/).flatMap(t => [t, t.replace(/\s*\([^)]*\)/g, '')]).map(key))];
+  let hits = games.filter(g => [...(g.names || []), g.title].some(n => tries.includes(key(n))));
+  let how = 'exact';
+  if (!hits.length && line.kind !== 'excluded') { // an exclusion names a game that may not exist: exact names only
+    // Close: most of the words in common (romanisations differ: "Ooedo"/"Oedo", "Kyuumei"/"Kyūmei").
+    const scored = games.map(g => ({ g, s: Math.max(...[...(g.names || []), g.title].map(n => overlap(line.title.replace(/\s*\([^)]*\)/g, ''), n))) })).filter(x => x.s >= 0.6);
+    const best = Math.max(0, ...scored.map(x => x.s));
+    hits = scored.filter(x => x.s === best).map(x => x.g);
+    how = 'close';
+  }
+  if (!hits.length) return { how: 'none', hits: [] };
+  hits.sort(order);
+  const works = new Set(hits.filter(g => !g.edition).map(work));
+  if (works.size > 1) return { how: 'ambiguous', hits };
+  return { how, hits, primary: hits[0] };
+}
+
+export function runIntake(pid, file = path.join(root, 'catalogue', 'intake', `${pid}-discovery.txt`)) {
+  const lines = parseIntake(fs.readFileSync(file, 'utf8'));
+  const games = catalogue(pid), c = loadChoices(pid), list = path.basename(file, '.txt');
+  const today = new Date().toISOString().slice(0, 10);
+  const results = lines.map(l => ({ ...l, ...resolve(games, l) }));
+  for (const r of results) {
+    if (!r.primary) continue;
+    const e = c.games[r.primary.serial] ||= { title: r.primary.title };
+    e.intake = list; e.listTitle = r.title;
+    e.tags = [...new Set([...(e.tags || []), r.category])];
+    if (r.contains) e.contains = r.contains;
+    if (r.note) e.intakeNote = r.note;
+    if (r.kind !== 'candidate' && !['started'].includes(e.state)) e.state = r.kind;
+  }
+  saveChoices(pid, c);
+  const md = report(results, list, today, pid);
+  fs.writeFileSync(file.replace(/\.txt$/, '.md'), md);
+  return results;
+}
+
+const PAL = { eligible: 'eligible', verify: '**verify**', ineligible: 'not eligible' };
+function report(results, list, today, pid) {
+  const seen = new Map();
+  const cand = results.filter(r => r.kind === 'candidate');
+  const unique = [...new Map(cand.filter(r => r.primary).map(r => [r.primary.serial, r])).values()];
+  const n = v => unique.filter(r => r.primary.pal.verdict === v).length;
+  const out = [`# ${list}: intake report`, '',
+    `Generated by \`npm run catalogue -- intake ${pid}\` on ${today} from \`${list}.txt\`. Don't edit this file: edit the list (pin a`,
+    `serial with \`| serial: SLPS-01234\`) and run the intake again. The PAL check's evidence for any game:`,
+    `\`npm run catalogue -- pal ${pid} <serial>\`.`, '',
+    `**${cand.length} lines, ${unique.length} games.** PAL check: ${n('eligible')} eligible, ${n('verify')} to verify, ${n('ineligible')} not eligible. ` +
+    `${cand.filter(r => r.how === 'close').length} close matches to confirm, ${cand.filter(r => r.how === 'ambiguous').length} ambiguous, ${cand.filter(r => r.how === 'none').length} not found.`, ''];
+
+  const attention = cand.filter(r => r.how === 'ambiguous' || r.how === 'none' || r.primary?.pal.verdict !== 'eligible' || r.how === 'close');
+  if (attention.length) {
+    out.push('## Needs a look', '', 'Not eligible, to verify, matched loosely, ambiguous or not found. Everything else is under its category below.', '');
+    out.push('| Your title | Result | Release | PAL check | Why |', '|---|---|---|---|---|');
+    for (const r of attention) {
+      const g = r.primary;
+      const why = r.how === 'none' ? 'No release with this name or most of its words. Pin the serial if it is a PS1 game.'
+        : r.how === 'ambiguous' ? `Could be: ${r.hits.filter(h => !h.edition).slice(0, 4).map(h => `${h.serial} ${h.title}`).join('; ')}`
+          : (r.how === 'close' ? `Close match, check the name. ` : '') + (g.pal.evidence[0] || '');
+      out.push(`| ${r.title} | ${r.how} | ${g ? `${g.serial} ${g.title}` : '–'} | ${g ? PAL[g.pal.verdict] : '–'} | ${why.replace(/\|/g, '/')} |`);
+    }
+    out.push('');
+  }
+  for (const cat of [...new Set(cand.map(r => r.category))]) {
+    out.push(`## ${cat}`, '', '| Your title | Release | Region | PAL check | Match |', '|---|---|---|---|---|');
+    for (const r of cand.filter(r => r.category === cat)) {
+      const g = r.primary, again = g && seen.has(g.serial) && seen.get(g.serial) !== cat ? ` (also in ${seen.get(g.serial)})` : '';
+      if (g && !seen.has(g.serial)) seen.set(g.serial, cat);
+      out.push(`| ${r.title}${r.contains ? `<br>Contains: ${r.contains.join(', ')}` : ''} | ${g ? `${g.serial} ${g.title}${again}` : '–'} | ${g ? g.region.toUpperCase() : '–'} | ${g ? PAL[g.pal.verdict] : '–'} | ${r.how} |`);
+    }
+    out.push('');
+  }
+  for (const kind of ['reference', 'excluded']) {
+    const rs = results.filter(r => r.kind === kind);
+    if (!rs.length) continue;
+    out.push(`## ${kind === 'reference' ? 'Reference only' : 'Excluded'}`, '', '| Your title | Release | PAL check | Note |', '|---|---|---|---|');
+    for (const r of rs) {
+      const g = r.primary;
+      const clash = g && kind === 'excluded' && g.pal.verdict === 'eligible' ? ' **The PAL check disagrees: no PAL PS1 release was found.**' : '';
+      const clash2 = g && kind === 'reference' && g.pal.verdict === 'eligible' ? ' **The PAL check found no PAL PS1 release.**' : '';
+      out.push(`| ${r.title} | ${g ? `${g.serial} ${g.title}` : 'not in the PS1 catalogue'} | ${g ? PAL[g.pal.verdict] : '–'} | ${r.note || ''}${clash}${clash2} |`);
+    }
+    out.push('');
+  }
+  return out.join('\n');
+}
