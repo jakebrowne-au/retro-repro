@@ -137,6 +137,24 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
 
+## Mirage theme (Silhouette Mirage)
+`manual.theme: "mirage"` (`src/render/manual/mirage.js`) follows Silhouette Mirage's own look: the two attributes as
+the two halves of the book, right-hand pages pale pink over the Mirage wallpaper and left-hand pages pale blue over
+the Silhouette wallpaper (`manual.pages["theme:pink"]` and `["theme:blue"]`, tiles from the Japanese front made by
+`npm run prep:silhouette-mirage`), the page title in Cinzel (`fonts/themes.css`) shaded gold to red with a purple
+edge like the logo, pictures in chrome frames, and the folio as the game's two gauges, health and attack power, with
+the page number in a gold diamond. Extras per page:
+- `scene: "attribute"` (Shyna facing each way with her attribute, from `attrNote` and `attrSteps`) or
+  `scene: "gauges"` (the two gauges labelled, from `gaugeNotes` and `gaugeNote`).
+- `icons`: `silhouette`, `mirage`, `half`, `neutral`, `shot`, `reflect`, `grab`, `coin`, `jump`, `num:<n>` or
+  `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and `footPrints` on entries pages, as in the other themes.
+- The back page takes `line` and `back:art` (the clear logo) over the split wallpaper.
+
+`cover.backStyle: "mirage"` on the PS1 PAL back (on `images.bg`, the split wallpaper) sets the tagline in the title
+lettering, four screenshots in chrome frames with `shotCaps` on dark pills, the blurb in a dark panel edged in chrome,
+the attribute diagram (`cover.attrSteps`, `cover.attrNote`) and a row of `cover.callouts` chips in pink and blue when
+there is room.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
