@@ -10,6 +10,8 @@
 //   vs: "BOSS|RALPH"                                 the names under the two health bars (left, right, as in the shot)
 //   vsTitle, vsCaption                               the panel's heading and caption
 //   stages: "Casua|Aqueduct|…", stagesEasy: 5        the route, and the stop where Easy ends (easyNote labels it)
+//   badge: "Versus mode|Fight as any boss"          a HUD badge in the gap left of the publisher logo, on the
+//                                                    feature row (heading|line)
 //   hcBack: "16:18:r:34|47:8:r:22", hcBackX          the faint chart (marks as in pencil.js, mm from the top of the
 //                                                    back); its upright stands between the column and the characters
 //   colShare: 0.72, shotW: 21.5                      the column's share of the panel, the screenshots' width (mm)
@@ -110,4 +112,9 @@ export function eighteenBack(c, k, lx, lw, y, bottom, drawCh, prev) {
   lay.ls.forEach(ls => { ls.forEach(l => { c.fillText(l, lx + pd, ty); ty += lay.lh; }); ty += lay.lh * .4; });
   vsPanel(c, k, lx, vy, cw, vh, prev);
   stageRoute(c, lx, routeY, lw, routeH);
+  const [bh1, bh2] = list(S.badge);
+  if (bh1) { const fh = 4.9, by = bottom + 1.2, bw = num(S.badgeW, 16), bx = lx + lw - 19 - 2 - bw;
+    dialogue(c, bx, by, bw, fh, { tail: 'none', r: .9, edge: .3 });
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = HUD; c.font = `italic 900 2.1px ${SMF()}`; c.fillText(bh1.toUpperCase(), bx + bw / 2, by + (bh2 ? 1.55 : fh / 2), bw - 1.6);
+    if (bh2) { c.fillStyle = '#fff'; c.font = `600 1.8px ${SMF()}`; c.fillText(bh2, bx + bw / 2, by + 3.55, bw - 1.2); } }
 }

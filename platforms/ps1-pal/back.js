@@ -53,7 +53,7 @@ function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,
 /* Feature box text: one line if it fits, else two balanced lines (every word kept), shrinking the font if needed. Leaves c.font set. */
 export function featLines(c,f,maxW){const font=fs=>c.font=`600 ${fs}px ${SMF()}`;let fs=2.3;font(fs);if(c.measureText(f).width<=maxW)return{lines:[f],fs};
   const ws=f.split(/\s+/).filter(Boolean),best=()=>{let b=[f],bm=c.measureText(f).width;for(let i=1;i<ws.length;i++){const l1=ws.slice(0,i).join(' '),l2=ws.slice(i).join(' '),m=Math.max(c.measureText(l1).width,c.measureText(l2).width);if(m<bm){bm=m;b=[l1,l2]}}return[b,bm]};
-  fs=ws.length>1?2.1:2.3;font(fs);let[lines,m]=best();while(m>maxW&&fs>1.6){font(fs-=.05);[lines,m]=best()}return{lines,fs}}
+  fs=ws.length>1?num(S.featFs2,2.1):2.3;font(fs);let[lines,m]=best();while(m>maxW&&fs>1.6){font(fs-=.05);[lines,m]=best()}return{lines,fs}}
 /* Menu-card back for gingham covers (backStyle 'menu'): a tagline ribbon, tilted snapshot prints with white borders,
    a cream menu card holding the blurb and an optional "on the menu" line (S.menu, one item per line), and the
    character cut-out drawn last so it can step over the card's edge. Everything stays inside the left panel. */
