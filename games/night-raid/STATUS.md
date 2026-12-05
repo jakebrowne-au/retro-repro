@@ -2,10 +2,10 @@
 
 Status: review
 Platform: ps1-pal · SLPM 87048
-Direction: First pass: the raid theme, `backStyle: "raid"`. The research brief “Above and below zero” is a proposal, not yet picked.
+Direction: First pass: the raid theme, `backStyle: "raid"` (kept as the Raid variant). Second pass proposed 6 December 2026: Original, in English (lead), Near Zero (creative), three manual concepts.
 Brief: research/night-raid.md
 PRs: PR 22 merged
-Next: Jake critiques it in the gallery, then picks or rejects the brief for a second pass.
+Next: Jake picks an edition and a manual from research/night-raid.md, Second pass.
 
 ## Decisions for this game
 
