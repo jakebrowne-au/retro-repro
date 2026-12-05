@@ -15,6 +15,7 @@ Fan-made PAL-style reproduction packaging and manuals. Read `docs/architecture.m
 ## Design decisions
 Read `DECISIONS.md` before designing or restyling a cover, back or disc. It records Jake's rulings, and you add
 to it when he rules on something new.
+`docs/action-items.md` lists what is waiting on Jake (scans, captures, picks): add to it rather than asking twice.
 
 ## Style
 Copy follows `docs/style-sheet.md` (British/Australian spelling, curly quotes, spaced en dashes, ×, buttons as words,
