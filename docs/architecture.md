@@ -205,6 +205,13 @@ game's column comes from its status card (research, concepts and picked are “c
   `catalogue/<system>.json` through `/api/catalogue/set`), readiness and what is missing, the fetched art (served
   read-only from the library at `/library/…`) or LaunchBox's, and the next command to run.
 
+## Manual flipper
+`/src/ui/book/index.html` (studio home page, and Manuals in the viewer). A game's manual drawn live with the build's
+code: **Book** turns the pages as a reader would (cover alone, then spreads, then the back cover, with a page-turn), and
+**Print sheets** shows each side of each A4 sheet in the print PDF's folding order with the fold line. **Fit** or
+**Real size**: Calibrate once by matching a bank card (85.6 mm) on screen, saved in the browser. Keys: ← → turn,
+Home and End, B and P for the view, F and R for the size.
+
 ## Asset viewer
 `/src/ui/assets/index.html` (studio home page). **By game**: every image in print with its slot, the pixels drawn,
 the printed size and the print dpi, measured by drawing each cover piece and manual page at 1 unit = 1 mm with the
