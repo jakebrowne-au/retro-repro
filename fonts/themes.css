@@ -3,3 +3,6 @@
    Share Tech Mono and Share Tech: the blueprint theme (Gradius Gaiden), after the lettering on the game's inlay. */
 @font-face{font-family:'Share Tech Mono';font-style:normal;font-weight:400;font-display:block;src:url(./open/share-tech-mono-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Share Tech';font-style:normal;font-weight:400;font-display:block;src:url(./open/share-tech-latin-400-normal.woff2) format('woff2')}
+/* Fredoka: the parodius theme (Sexy Parodius), round and bouncy like the game's own lettering. */
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:block;src:url(./open/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:block;src:url(./open/fredoka-latin-700-normal.woff2) format('woff2')}
