@@ -19,3 +19,19 @@ An edition of [Linda³ Again](../linda-cube-again/): the 1997 Japanese packaging
 - Scenario names (Merry Xmas, Happy Child, Astro Ark) are printed in English on the original back.
 - Legal lines follow the original back, inlay and disc (“under license from Alfa System, MARS and NEC Home
   Electronics, Ltd.”), in British spelling.
+
+## Manual (Ranger Corps field manual)
+- Copy for the rules, prologue, personnel, scenarios, seasons, tips, staff and history comes from the parent game's
+  manual and is sourced in ../linda-cube-again/sources.md.
+- Art: Jake's scan of the official guide, *Linda Cube Again Kōshiki Hunters' Manual* (ASCII, 1997), pages rendered to
+  ../linda-cube-again/art/guide/pages/ (never in git). Scenario openings and key persons from the guide's pp. 10–11,
+  20–21 and 42–43 of the scan; Ken and Linda, Hum, Ben and Miem from the “world” spread; Scenario D from its
+  closing spread; specimens from its Beast Guide.
+- Hum is Linda's father (married to the Beastian Ann) and Miem is Ken's mother: the guide's captions (リンダの父親,
+  ケンの母親).
+- Species numbers are printed in the guide's Beast Guide. English names (Wolf, Duck, Peacock, Turban shell, Lion,
+  Rabbit, Sheep, Frog, Bat, Water strider, Jellyfish, Bear) are ASSUMED from the katakana; the English patch may name
+  them differently.
+- Ken's two pencilled notes on the Field notes page are invented flavour, not quotes from the game.
+- The Corps framing (form numbers, stamps, “Issued spring, AMD 1991”) is design, not game content. The eight years
+  run from AMD 1991 to the impact in summer AMD 1999, as in the parent's prologue.

@@ -59,9 +59,15 @@
     "panel": "../linda-cube-again/art/original/back-hands.png",
     "manual": {
       "pages": {
-        "p00:bg": "../linda-cube-again/art/original/booklet-cover.png",
-        "p01:bg": "../linda-cube-again/art/original/i1.png",
-        "p02:bg": "../linda-cube-again/art/original/i2.png"
+        "rc:hand": "../linda-cube-again/art/handprint.png",
+        "rc:logo": "../linda-cube-again/art/original/logo-black.png",
+        "g08": "../linda-cube-again/art/guide/pages/p08.jpg",
+        "g15": "../linda-cube-again/art/guide/pages/p15.jpg",
+        "g21": "../linda-cube-again/art/guide/pages/p21.jpg",
+        "g27": "../linda-cube-again/art/guide/pages/p27.jpg",
+        "g33": "../linda-cube-again/art/guide/pages/p33.jpg",
+        "g38": "../linda-cube-again/art/guide/pages/p38.jpg",
+        "g61": "../linda-cube-again/art/guide/pages/p61.jpg"
       }
     },
     "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text.png"
@@ -73,41 +79,7923 @@
     "pw": "119",
     "ph": "119",
     "trim": true,
-    "accent": "#c8261e",
-    "accent2": "#26244e",
+    "accent": "#d22b23",
+    "accent2": "#1e1a19",
     "pages": [
       {
         "id": "p00",
         "type": "cover",
         "title": "Cover",
-        "blocks": []
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#d22b23"
+          },
+          {
+            "t": "img",
+            "src": "rc:hand",
+            "x": 34,
+            "y": 6,
+            "w": 92,
+            "h": 76,
+            "fit": "contain",
+            "alpha": 0.2,
+            "rot": -10
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 10,
+            "w": 99,
+            "text": "NEO KENYA FEDERATION · RANGER CORPS",
+            "s": 2.1,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "left"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                13.6
+              ],
+              [
+                109,
+                13.6
+              ]
+            ],
+            "c": "rgba(255,255,255,.7)",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 18,
+            "w": 99,
+            "text": "FIELD MANUAL",
+            "s": 9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.6
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 28.5,
+            "w": 99,
+            "text": "Hunting, capture and registration of species for the ark",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "img",
+            "src": "rc:logo",
+            "x": 14,
+            "y": 50,
+            "w": 91,
+            "h": 29,
+            "fit": "contain"
+          },
+          {
+            "t": "box",
+            "x": 10,
+            "y": 92,
+            "w": 62,
+            "h": 15,
+            "stroke": "#fff",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 12.5,
+            "y": 94,
+            "w": 58,
+            "text": "ISSUED TO  KEN CHALLENGER\nPOSTING    HARDIA BRANCH\nISSUED     SPRING, AMD 1991",
+            "s": 2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.5,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "box",
+            "x": 79,
+            "y": 95,
+            "w": 28,
+            "h": 5.6,
+            "stroke": "#fff",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -8
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 96.15,
+            "w": 28,
+            "text": "LINDA³ AGAIN",
+            "s": 3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -8
+          }
+        ]
       },
       {
         "id": "p01",
         "type": "layout",
-        "title": "Hardia, AMD 1982",
-        "blocks": []
+        "title": "Standing orders",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 0",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "STANDING ORDERS",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 22,
+            "w": 100,
+            "text": "READ BEFORE ENTERING THE FIELD. FAILURE TO COMPLY IS A DISCIPLINARY MATTER.",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 28,
+            "w": 101,
+            "text": "**Order 1 · Epilepsy.** A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\n**Order 2 · Stop at once** and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\n**Order 3 · Rest.** Play in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\n**Order 4 · Equipment.** Hold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use. Do not connect the console to a projection television: the picture can burn into the screen.",
+            "s": 2.45,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.5,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 78,
+            "y": 93,
+            "w": 28.128,
+            "h": 5.800000000000001,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -9
+          },
+          {
+            "t": "text",
+            "x": 78,
+            "y": 94.15,
+            "w": 28.128,
+            "text": "APPROVED · HQ",
+            "s": 3.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -9
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                8.8,
+                109.1
+              ],
+              [
+                11.2,
+                109.1
+              ],
+              [
+                10,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": -5,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 1 · 1",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
       },
       {
         "id": "p02",
         "type": "layout",
-        "title": "Astro Ark",
-        "blocks": []
+        "title": "Contents",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ –",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "CONTENTS",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 24,
+            "w": 80,
+            "text": "Briefing",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                28.3
+              ],
+              [
+                109,
+                28.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 24.3,
+            "w": 19,
+            "text": "03",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 29.5,
+            "w": 80,
+            "text": "Personnel",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                33.8
+              ],
+              [
+                109,
+                33.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 29.8,
+            "w": 19,
+            "text": "04",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 35,
+            "w": 80,
+            "text": "Reporting for duty",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                39.3
+              ],
+              [
+                109,
+                39.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 35.3,
+            "w": 19,
+            "text": "05",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 40.5,
+            "w": 80,
+            "text": "Equipment issue",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                44.8
+              ],
+              [
+                109,
+                44.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 40.8,
+            "w": 19,
+            "text": "06",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 46,
+            "w": 80,
+            "text": "Field procedure I · the hunt",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                50.3
+              ],
+              [
+                109,
+                50.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 46.3,
+            "w": 19,
+            "text": "07",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 51.5,
+            "w": 80,
+            "text": "Field procedure II · dogs and camp",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                55.8
+              ],
+              [
+                109,
+                55.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 51.8,
+            "w": 19,
+            "text": "08",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 57,
+            "w": 80,
+            "text": "Specimen plate",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                61.3
+              ],
+              [
+                109,
+                61.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 57.3,
+            "w": 19,
+            "text": "09",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 62.5,
+            "w": 80,
+            "text": "Registration procedure",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                66.8
+              ],
+              [
+                109,
+                66.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 62.8,
+            "w": 19,
+            "text": "11",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 68,
+            "w": 80,
+            "text": "Case file A · Merry Xmas",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                72.3
+              ],
+              [
+                109,
+                72.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 68.3,
+            "w": 19,
+            "text": "12",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 73.5,
+            "w": 80,
+            "text": "Case file B · Happy Child",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                77.8
+              ],
+              [
+                109,
+                77.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 73.8,
+            "w": 19,
+            "text": "13",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 79,
+            "w": 80,
+            "text": "Case file C · Astro Ark",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                83.3
+              ],
+              [
+                109,
+                83.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 79.3,
+            "w": 19,
+            "text": "14",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 84.5,
+            "w": 80,
+            "text": "Case file D · classified",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                88.8
+              ],
+              [
+                109,
+                88.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 84.8,
+            "w": 19,
+            "text": "15",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 90,
+            "w": 80,
+            "text": "Time and the seasons",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                94.3
+              ],
+              [
+                109,
+                94.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 90.3,
+            "w": 19,
+            "text": "16",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 95.5,
+            "w": 80,
+            "text": "Field notes",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                99.8
+              ],
+              [
+                109,
+                99.8
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 95.8,
+            "w": 19,
+            "text": "17",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 101,
+            "w": 80,
+            "text": "Staff and notes",
+            "s": 2.6,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 500
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                105.3
+              ],
+              [
+                109,
+                105.3
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 90,
+            "y": 101.3,
+            "w": 19,
+            "text": "18",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                14.623529411764707,
+                109.1
+              ],
+              [
+                17.023529411764706,
+                109.1
+              ],
+              [
+                15.823529411764707,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 0.8235294117647065,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 1 · 2",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
       },
       {
         "id": "p03",
+        "type": "layout",
+        "title": "Briefing",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 1",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "BRIEFING",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g08",
+            "crop": [
+              1460,
+              300,
+              440,
+              700
+            ],
+            "x": 63,
+            "y": 22,
+            "w": 46,
+            "h": 73,
+            "fit": "cover",
+            "frame": [
+              "#fff",
+              1.2
+            ],
+            "shadow": true,
+            "rot": 2.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 22,
+            "w": 50,
+            "text": "SUBJECT  THE GRIM REAPER\nCLASS    EXTINCTION EVENT\nIMPACT   SUMMER, AMD 1999",
+            "s": 1.95,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.5,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 36,
+            "w": 50,
+            "text": "In AMD 1900 the Federation settled the planet Neo Kenya. Now the colony’s days are numbered: in the summer of AMD 1999 a meteor two hundred kilometres across – the Grim Reaper – will strike, and nothing on the planet will survive.\n\nThen a message arrives from a being called Anabis, who claims to be a god. It has sent an ark. Bring aboard one male and one female of every animal species, it says, and they will be saved.\n\nKen Challenger, fifteen years old and a member of the Ranger Corps, and his childhood friend Linda are chosen as the ark’s crew. They have eight years.",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400,
+            "h": 66
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                20.447058823529414,
+                109.1
+              ],
+              [
+                22.847058823529412,
+                109.1
+              ],
+              [
+                21.647058823529413,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 6.647058823529413,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 1 · 3",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p04",
+        "type": "layout",
+        "title": "Personnel",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 2",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "PERSONNEL",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g15",
+            "crop": [
+              1290,
+              110,
+              175,
+              690
+            ],
+            "x": 10,
+            "y": 23,
+            "w": 19,
+            "h": 60,
+            "fit": "contain",
+            "ax": 0.5
+          },
+          {
+            "t": "text",
+            "x": 32,
+            "y": 23,
+            "w": 77,
+            "text": "**Ken Challenger** · Ranger, Hardia Branch. Fifteen when the story begins, and known to everyone as the king of turning up late.\n\n**Linda** · Ken’s childhood friend, fourteen, and half Beastian through her mother. Her surname – and a great deal more – changes from one scenario to the next.\n\n**Anabis** · The being who claims to be a god, and who sent the ark to Neo Kenya.\n\n**Ben MacDonald** · Captain of the Ranger Corps, and Ken’s commanding officer.\n\n**Hum** · Linda’s father, who married the Beastian Ann. **Miem** · Ken’s mother.",
+            "s": 2.3,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400
+          },
+          {
+            "t": "img",
+            "src": "g08",
+            "crop": [
+              1320,
+              1200,
+              920,
+              245
+            ],
+            "x": 10,
+            "y": 86,
+            "w": 99,
+            "h": 22,
+            "fit": "contain"
+          },
+          {
+            "t": "box",
+            "x": 88,
+            "y": 74,
+            "w": 14.556,
+            "h": 5.2,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": 7
+          },
+          {
+            "t": "text",
+            "x": 88,
+            "y": 75.15,
+            "w": 14.556,
+            "text": "ON FILE",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": 7
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                26.27058823529412,
+                109.1
+              ],
+              [
+                28.67058823529412,
+                109.1
+              ],
+              [
+                27.47058823529412,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 12.47058823529412,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 2 · 4",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p05",
+        "type": "layout",
+        "title": "Reporting for duty",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 3",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "REPORTING FOR DUTY",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 23,
+            "w": 101,
+            "text": "Insert the disc label side up, close the disc cover and switch the console on. Press any button at the title screen.\n\nStart a new game and choose one of the three scenarios. Each covers the same eight years on Neo Kenya, told very differently. Linda Cube Again also lets you choose a difficulty, something the PC Engine original never offered. Saving needs a memory card with 2 free blocks.",
+            "s": 2.4,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 60,
+            "w": 101,
+            "h": 46,
+            "fill": "#e9e2d6"
+          },
+          {
+            "t": "text",
+            "x": 12,
+            "y": 62.5,
+            "w": 95,
+            "text": "THE MENU · SEVEN PAGES",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 12,
+            "y": 67,
+            "w": 95,
+            "text": "Bag, Gear, Tech, Dogs, TCU, Info and NaviS. Press L or R to change page. Ken and Linda are shown side by side, with the year, the season and your funds along the top.",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.45,
+            "wt": 400
+          },
+          {
+            "t": "pill",
+            "x": 12,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "BAG",
+            "fill": "#d22b23",
+            "c": "#fff",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 25.6,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "GEAR",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 39.2,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "TECH",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 52.8,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "DOGS",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 66.4,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "TCU",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 80,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "INFO",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "pill",
+            "x": 93.6,
+            "y": 84,
+            "w": 12.4,
+            "h": 5,
+            "text": "NAVIS",
+            "fill": "#fff",
+            "c": "#1e1a19",
+            "s": 2,
+            "wt": 700,
+            "stroke": "#cdbfb2"
+          },
+          {
+            "t": "text",
+            "x": 12,
+            "y": 93,
+            "w": 95,
+            "text": "MEMORY CARD · 2 BLOCKS   ·   1 PLAYER",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                32.09411764705882,
+                109.1
+              ],
+              [
+                34.49411764705883,
+                109.1
+              ],
+              [
+                33.294117647058826,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 18.294117647058826,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 2 · 5",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p06",
+        "type": "layout",
+        "title": "Equipment issue",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 4",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "EQUIPMENT ISSUE",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 22,
+            "w": 100,
+            "text": "FORM RC-4 · CONTROLLER, STANDARD ISSUE",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "table",
+            "x": 10,
+            "y": 26,
+            "w": 99,
+            "cols": [
+              0.26,
+              0.74
+            ],
+            "rows": [
+              [
+                "Button",
+                "Use in the field"
+              ],
+              [
+                "D-pad",
+                "Move, and move the cursor"
+              ],
+              [
+                "Circle",
+                "Talk, check and confirm"
+              ],
+              [
+                "Cross",
+                "Dash, and cancel"
+              ],
+              [
+                "Square",
+                "NaviS, the navigation system"
+              ],
+              [
+                "R1",
+                "The animal guide"
+              ],
+              [
+                "R2",
+                "Tools"
+              ],
+              [
+                "L1",
+                "Trans Cargo"
+              ],
+              [
+                "L2",
+                "Equipment"
+              ],
+              [
+                "Select",
+                "Pause and settings"
+              ],
+              [
+                "Start",
+                "Make camp"
+              ]
+            ],
+            "s": 2.3,
+            "rh": 5.2,
+            "head": true,
+            "hf": "#1e1a19",
+            "hc": "#fff",
+            "fills": [
+              "#fbf8f2",
+              "#efe8dc"
+            ],
+            "c": "#1e1a19",
+            "line": "#d8cec4",
+            "f": "\"Libre Franklin\",Barlow,sans-serif"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 85,
+            "w": 99,
+            "text": "**In battle**, the D-pad moves the cursor and turns the party, Circle confirms and Cross cancels or checks the lie of the land. L1 or L2 turns the party left, R1 or R2 turns it right. Dashing outside towns costs HP.",
+            "s": 2.3,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 85,
+            "y": 22.5,
+            "w": 13.048,
+            "h": 5.2,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -4
+          },
+          {
+            "t": "text",
+            "x": 85,
+            "y": 23.65,
+            "w": 13.048,
+            "text": "ISSUED",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -4
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                37.917647058823526,
+                109.1
+              ],
+              [
+                40.31764705882353,
+                109.1
+              ],
+              [
+                39.11764705882353,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 24.11764705882353,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 3 · 6",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p07",
+        "type": "layout",
+        "title": "Field procedure I",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 5 · FIELD PROCEDURE I",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "THE HUNT",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 23,
+            "w": 58,
+            "text": "Touch a wild animal in the field and a battle begins. Your party is Ken, Linda and up to two hunting dogs, and beasts can stand in any of the four blocks around you.\n\n**You are not here to kill.** Wear an animal down until it stops resisting and it goes into the Trans Cargo. Hit it too hard and it bursts: no capture, and no experience either.\n\nIf Ken falls, one male and one female are lost from the cargo, and you wake up back at Ranger HQ in Hardia.",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 75,
+            "y": 24,
+            "w": 18,
+            "h": 15,
+            "stroke": "#d22b23",
+            "lw": 0.35,
+            "dash": [
+              1,
+              0.8
+            ]
+          },
+          {
+            "t": "text",
+            "x": 75,
+            "y": 30,
+            "w": 18,
+            "text": "FRONT",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 61,
+            "y": 45,
+            "w": 18,
+            "h": 15,
+            "stroke": "#d22b23",
+            "lw": 0.35,
+            "dash": [
+              1,
+              0.8
+            ]
+          },
+          {
+            "t": "text",
+            "x": 61,
+            "y": 51,
+            "w": 18,
+            "text": "LEFT",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 89,
+            "y": 45,
+            "w": 18,
+            "h": 15,
+            "stroke": "#d22b23",
+            "lw": 0.35,
+            "dash": [
+              1,
+              0.8
+            ]
+          },
+          {
+            "t": "text",
+            "x": 89,
+            "y": 51,
+            "w": 18,
+            "text": "RIGHT",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 75,
+            "y": 66,
+            "w": 18,
+            "h": 15,
+            "stroke": "#d22b23",
+            "lw": 0.35,
+            "dash": [
+              1,
+              0.8
+            ]
+          },
+          {
+            "t": "text",
+            "x": 75,
+            "y": 72,
+            "w": 18,
+            "text": "BACK",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 76,
+            "y": 46,
+            "w": 16,
+            "h": 13,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "text",
+            "x": 76,
+            "y": 48.5,
+            "w": 16,
+            "text": "KEN · LINDA\nDOG · DOG",
+            "s": 1.7,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.5,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 84,
+            "w": 40,
+            "text": "Beasts take the four blocks around the party. Turn to face them with L1 or L2 and R1 or R2.",
+            "s": 2,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#6d6460",
+            "lh": 1.4,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 12,
+            "y": 92,
+            "w": 38.8,
+            "h": 5.6,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -3
+          },
+          {
+            "t": "text",
+            "x": 12,
+            "y": 93.15,
+            "w": 38.8,
+            "text": "CAPTURE, DO NOT KILL",
+            "s": 3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                43.741176470588236,
+                109.1
+              ],
+              [
+                46.14117647058824,
+                109.1
+              ],
+              [
+                44.94117647058824,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 29.94117647058824,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 3 · 7",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p08",
+        "type": "layout",
+        "title": "Field procedure II",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 6 · FIELD PROCEDURE II",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "DOGS AND CAMP",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 23,
+            "w": 47,
+            "text": "**Hunting dogs.** A girl in Hardia gives you your first hunting dog. Buy more, or wear a wild dog down in battle and tame it. You can keep up to ten. Two dogs fight alongside Ken and Linda; dogs act on their own, and a frightened dog may run away. A dog that is knocked out is brought round by a vet, for a fee.\n\n**Traps.** A trap catches an animal without a fight.",
+            "s": 2.25,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.44,
+            "wt": 400
+          },
+          {
+            "t": "text",
+            "x": 62,
+            "y": 23,
+            "w": 47,
+            "text": "**Camp.** Press Start in the field to make camp. Wild animals may attack in the night: set a guard, but only those who sleep get their strength back.\n\n**Meat and gear.** Captured animals can be turned into meat or equipment at the shops, or at camp once you are skilled enough. Meat can be eaten to recover.\n\n**Money.** Animals can be sold. Auctions and proxy hunters are other ways to fill the cargo.\n\n**Bird Line.** Charter flights carry you across Neo Kenya, a service new to Linda Cube Again.",
+            "s": 2.25,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.44,
+            "wt": 400
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                24
+              ],
+              [
+                59.5,
+                104
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                49.56470588235294,
+                109.1
+              ],
+              [
+                51.964705882352945,
+                109.1
+              ],
+              [
+                50.76470588235294,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 35.76470588235294,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 4 · 8",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p09",
+        "type": "layout",
+        "title": "Specimen plate",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 7",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "SPECIMEN PLATE",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 21.5,
+            "w": 100,
+            "text": "ONE MALE AND ONE FEMALE OF EVERY SPECIES. ♂ STRENGTHENS KEN · ♀ STRENGTHENS LINDA.",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "box",
+            "x": 9.2,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              715,
+              165,
+              375,
+              380
+            ],
+            "x": 10,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 19",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 19,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "WOLF",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 42.7,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              1855,
+              165,
+              375,
+              380
+            ],
+            "x": 43.5,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 43.5,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 95",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 52.5,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "DUCK",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 76.2,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              715,
+              685,
+              375,
+              380
+            ],
+            "x": 77,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 77,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 96",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "PEACOCK",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9.2,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              1855,
+              685,
+              375,
+              380
+            ],
+            "x": 10,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 113",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 19,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "TURBAN SHELL",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 42.7,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              715,
+              1200,
+              375,
+              380
+            ],
+            "x": 43.5,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 43.5,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 3",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 52.5,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "LION",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 76.2,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g33",
+            "crop": [
+              1855,
+              1200,
+              375,
+              380
+            ],
+            "x": 77,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 77,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 79",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "RABBIT",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                55.38823529411764,
+                109.1
+              ],
+              [
+                57.78823529411765,
+                109.1
+              ],
+              [
+                56.588235294117645,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 41.588235294117645,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 4 · 9",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p10",
+        "type": "layout",
+        "title": "Specimen plate",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 7 · CONT.",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "TWO OF EVERY KIND",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 21.5,
+            "w": 99,
+            "text": "120 SPECIES ON NEO KENYA · TWELVE SHOWN · NUMBERS FROM THE CORPS REGISTER",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "box",
+            "x": 9.2,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              725,
+              162,
+              372,
+              380
+            ],
+            "x": 10,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 6",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 19,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "SHEEP",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 42.7,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              1840,
+              162,
+              372,
+              380
+            ],
+            "x": 43.5,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 43.5,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 56",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 52.5,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "FROG",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 76.2,
+            "y": 26.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              725,
+              682,
+              372,
+              380
+            ],
+            "x": 77,
+            "y": 27,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 77,
+            "y": 58.39,
+            "w": 12,
+            "text": "No. 30",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 58.190000000000005,
+            "w": 20.5,
+            "text": "BAT",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9.2,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              1840,
+              682,
+              372,
+              380
+            ],
+            "x": 10,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 118",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 19,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "WATER STRIDER",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 42.7,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              725,
+              1203,
+              372,
+              380
+            ],
+            "x": 43.5,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 43.5,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 42",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 52.5,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "JELLYFISH",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 76.2,
+            "y": 66.2,
+            "w": 31.1,
+            "h": 36.49,
+            "fill": "#fbf8f2",
+            "stroke": "#cdbfb2",
+            "lw": 0.2
+          },
+          {
+            "t": "img",
+            "src": "g38",
+            "crop": [
+              1840,
+              1203,
+              372,
+              380
+            ],
+            "x": 77,
+            "y": 67,
+            "w": 29.5,
+            "h": 30.09,
+            "fit": "cover"
+          },
+          {
+            "t": "text",
+            "x": 77,
+            "y": 98.39,
+            "w": 12,
+            "text": "No. 66",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 98.19,
+            "w": 20.5,
+            "text": "BEAR",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "a": "right",
+            "ls": 0.2
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                61.21176470588235,
+                109.1
+              ],
+              [
+                63.61176470588236,
+                109.1
+              ],
+              [
+                62.411764705882355,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 47.411764705882355,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 5 · 10",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p11",
+        "type": "layout",
+        "title": "Registration procedure",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 8",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "REGISTRATION PROCEDURE",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 23,
+            "w": 101,
+            "text": "Every species needs one male and one female registered aboard the ark. Once a pair is registered the species is protected, and you can catch as many more as you like.\n\nRegistering is also how Ken and Linda grow stronger: a male strengthens Ken and a female strengthens Linda, and some animals teach new skills or awaken a beast form.\n\nEach scenario sets a quota of species. Meet it, see the story through, and the ark can launch, which ends the game.",
+            "s": 2.4,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 68,
+            "w": 100,
+            "text": "QUOTA · SPECIES TO REGISTER",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 73,
+            "w": 34,
+            "text": "A · MERRY XMAS",
+            "s": 3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 73.5,
+            "w": 65,
+            "h": 3.6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 73.5,
+            "w": 16.25,
+            "h": 3.6,
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 61.45,
+            "y": 73.8,
+            "w": 16,
+            "text": "30 / 120",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 82,
+            "w": 34,
+            "text": "B · HAPPY CHILD",
+            "s": 3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 82.5,
+            "w": 65,
+            "h": 3.6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 82.5,
+            "w": 27.083333333333332,
+            "h": 3.6,
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 72.28333333333333,
+            "y": 82.8,
+            "w": 16,
+            "text": "50 / 120",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 91,
+            "w": 34,
+            "text": "C · ASTRO ARK",
+            "s": 3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 91.5,
+            "w": 65,
+            "h": 3.6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "box",
+            "x": 44,
+            "y": 91.5,
+            "w": 54.166666666666664,
+            "h": 3.6,
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 99.36666666666666,
+            "y": 91.8,
+            "w": 16,
+            "text": "100 / 120",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                67.03529411764706,
+                109.1
+              ],
+              [
+                69.43529411764706,
+                109.1
+              ],
+              [
+                68.23529411764706,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 53.23529411764706,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 5 · 11",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p12",
+        "type": "layout",
+        "title": "Case file A",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 9.1",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "CASE FILE A · MERRY XMAS",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 22,
+            "w": 101,
+            "h": 3.8,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 22.6,
+            "w": 97,
+            "text": "SCENARIO A  ·  MERRY XMAS  ·  HARDIA BRANCH",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "img",
+            "src": "g15",
+            "crop": [
+              155,
+              250,
+              700,
+              450
+            ],
+            "x": 9,
+            "y": 28.5,
+            "w": 66,
+            "h": 42,
+            "fit": "cover",
+            "frame": [
+              "#fff",
+              1
+            ],
+            "shadow": true
+          },
+          {
+            "t": "img",
+            "src": "g15",
+            "crop": [
+              1290,
+              110,
+              175,
+              690
+            ],
+            "x": 78,
+            "y": 27,
+            "w": 31,
+            "h": 46,
+            "fit": "contain"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 76,
+            "w": 101,
+            "text": "The story of Nek, Ken’s twin brother, and of a disappearance in Minago that leaves Linda without her memory.\n\n**Register 30 species.** The south is closed to you.",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400,
+            "h": 30
+          },
+          {
+            "t": "box",
+            "x": 84,
+            "y": 92,
+            "w": 11.424,
+            "h": 5.800000000000001,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -7
+          },
+          {
+            "t": "text",
+            "x": 84,
+            "y": 93.15,
+            "w": 11.424,
+            "text": "OPEN",
+            "s": 3.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -7
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                72.85882352941177,
+                109.1
+              ],
+              [
+                75.25882352941177,
+                109.1
+              ],
+              [
+                74.05882352941177,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 59.05882352941177,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 5 · 12",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p13",
+        "type": "layout",
+        "title": "Case file B",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 9.2",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "CASE FILE B · HAPPY CHILD",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 22,
+            "w": 101,
+            "h": 3.8,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 22.6,
+            "w": 97,
+            "text": "SCENARIO B  ·  HAPPY CHILD  ·  HARDIA BRANCH",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "img",
+            "src": "g21",
+            "crop": [
+              160,
+              255,
+              710,
+              420
+            ],
+            "x": 9,
+            "y": 28.5,
+            "w": 66,
+            "h": 42,
+            "fit": "cover",
+            "frame": [
+              "#fff",
+              1
+            ],
+            "shadow": true
+          },
+          {
+            "t": "img",
+            "src": "g21",
+            "crop": [
+              1390,
+              140,
+              300,
+              520
+            ],
+            "x": 78,
+            "y": 27,
+            "w": 31,
+            "h": 46,
+            "fit": "contain"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 76,
+            "w": 101,
+            "text": "Linda’s parents are murdered, and a killer known as the Puppeteer is at large. Dr Emori and his daughter Sachiko are caught up in it all.\n\n**Register 50 species.** The west is closed to you.",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400,
+            "h": 30
+          },
+          {
+            "t": "box",
+            "x": 84,
+            "y": 92,
+            "w": 11.424,
+            "h": 5.800000000000001,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": 5
+          },
+          {
+            "t": "text",
+            "x": 84,
+            "y": 93.15,
+            "w": 11.424,
+            "text": "OPEN",
+            "s": 3.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": 5
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                78.68235294117648,
+                109.1
+              ],
+              [
+                81.08235294117648,
+                109.1
+              ],
+              [
+                79.88235294117648,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 64.88235294117648,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 6 · 13",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p14",
+        "type": "layout",
+        "title": "Case file C",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 9.3",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "CASE FILE C · ASTRO ARK",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 22,
+            "w": 101,
+            "h": 3.8,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 22.6,
+            "w": 97,
+            "text": "SCENARIO C  ·  ASTRO ARK  ·  HARDIA BRANCH",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "img",
+            "src": "g27",
+            "crop": [
+              220,
+              260,
+              600,
+              405
+            ],
+            "x": 9,
+            "y": 28.5,
+            "w": 66,
+            "h": 42,
+            "fit": "cover",
+            "frame": [
+              "#fff",
+              1
+            ],
+            "shadow": true
+          },
+          {
+            "t": "img",
+            "src": "g27",
+            "crop": [
+              1262,
+              180,
+              228,
+              620
+            ],
+            "x": 78,
+            "y": 27,
+            "w": 31,
+            "h": 46,
+            "fit": "contain"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 76,
+            "w": 101,
+            "text": "The hunt and nothing but the hunt: all 120 species, every area open, seven years instead of eight, and a good many jokes at the expense of A and B.\n\n**Register 100 species.**",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400,
+            "h": 30
+          },
+          {
+            "t": "box",
+            "x": 84,
+            "y": 92,
+            "w": 11.424,
+            "h": 5.800000000000001,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -4
+          },
+          {
+            "t": "text",
+            "x": 84,
+            "y": 93.15,
+            "w": 11.424,
+            "text": "OPEN",
+            "s": 3.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -4
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 97,
+            "y": 113.1,
+            "w": 12,
+            "text": "IMPACT",
+            "s": 1.55,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b9aea6",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                84.50588235294117,
+                109.1
+              ],
+              [
+                86.90588235294118,
+                109.1
+              ],
+              [
+                85.70588235294117,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 70.70588235294117,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 6 · 14",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p15",
+        "type": "layout",
+        "title": "Case file D",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 9.4",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "CASE FILE D · LAST YEAR",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 22,
+            "w": 101,
+            "h": 3.8,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 22.6,
+            "w": 97,
+            "text": "SCENARIO D  ·  LAST YEAR  ·  ACCESS RESTRICTED",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "img",
+            "src": "g61",
+            "crop": [
+              330,
+              430,
+              950,
+              1260
+            ],
+            "x": 9,
+            "y": 28.5,
+            "w": 52,
+            "h": 69,
+            "fit": "cover",
+            "frame": [
+              "#fff",
+              1
+            ],
+            "shadow": true
+          },
+          {
+            "t": "text",
+            "x": 65,
+            "y": 29,
+            "w": 45,
+            "text": "A secret scenario that opens when its conditions are met: a one-year time trial.\n\nYou start with every ability, but no shop will serve you.\n\n**Register 100 species.**",
+            "s": 2.35,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400
+          },
+          {
+            "t": "box",
+            "x": 65,
+            "y": 72,
+            "w": 40,
+            "h": 2.6,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "box",
+            "x": 65,
+            "y": 76,
+            "w": 32,
+            "h": 2.6,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "box",
+            "x": 65,
+            "y": 80,
+            "w": 37,
+            "h": 2.6,
+            "fill": "#1e1a19"
+          },
+          {
+            "t": "box",
+            "x": 58,
+            "y": 86,
+            "w": 44,
+            "h": 7.6,
+            "stroke": "#d22b23",
+            "lw": 0.45,
+            "r": 0.6,
+            "alpha": 0.85,
+            "rot": -12
+          },
+          {
+            "t": "text",
+            "x": 58,
+            "y": 87.15,
+            "w": 44,
+            "text": "CLASSIFIED",
+            "s": 5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#d22b23",
+            "lh": 1,
+            "wt": 700,
+            "a": "center",
+            "ls": 0.35,
+            "rot": -12
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                90.32941176470588,
+                109.1
+              ],
+              [
+                92.72941176470589,
+                109.1
+              ],
+              [
+                91.52941176470588,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 76.52941176470588,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 7 · 15",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          }
+        ]
+      },
+      {
+        "id": "p16",
+        "type": "layout",
+        "title": "Time and the seasons",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 10",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "TIME AND THE SEASONS",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 23,
+            "w": 99,
+            "text": "Neo Kenya’s clock never stops for long. Each time you leave a town or break camp, the season moves on, and eight years go by in roughly twelve hours of play. Inside towns, time stands still.\n\nThe seasons change the land. Water levels rise and fall, travel gets faster or slower, and animals move from one region to another. Some items rot if you carry them too long.\n\nAs the years pass, people evacuate. In the final year most of the population is gone, and the shops have closed their doors.",
+            "s": 2.4,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.46,
+            "wt": 400
+          },
+          {
+            "t": "pill",
+            "x": 10,
+            "y": 79,
+            "w": 23.5,
+            "h": 5.5,
+            "text": "SPRING",
+            "fill": "#e9c9b8",
+            "c": "#fff",
+            "s": 2.1,
+            "wt": 700
+          },
+          {
+            "t": "pill",
+            "x": 35,
+            "y": 79,
+            "w": 23.5,
+            "h": 5.5,
+            "text": "SUMMER",
+            "fill": "#d9776a",
+            "c": "#fff",
+            "s": 2.1,
+            "wt": 700
+          },
+          {
+            "t": "pill",
+            "x": 60,
+            "y": 79,
+            "w": 23.5,
+            "h": 5.5,
+            "text": "AUTUMN",
+            "fill": "#b74536",
+            "c": "#fff",
+            "s": 2.1,
+            "wt": 700
+          },
+          {
+            "t": "pill",
+            "x": 85,
+            "y": 79,
+            "w": 23.5,
+            "h": 5.5,
+            "text": "WINTER",
+            "fill": "#7d2a22",
+            "c": "#fff",
+            "s": 2.1,
+            "wt": 700
+          },
+          {
+            "t": "box",
+            "x": 10,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1991",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 22.4,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 22.4,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1992",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 34.8,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 34.8,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1993",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 47.2,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 47.2,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1994",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 59.6,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 59.6,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1995",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 72,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 72,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1996",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 84.4,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#e2d9cc"
+          },
+          {
+            "t": "text",
+            "x": 84.4,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1997",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 96.8,
+            "y": 89,
+            "w": 11.4,
+            "h": 6,
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 96.8,
+            "y": 90.6,
+            "w": 11.4,
+            "text": "1998",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 97,
+            "w": 99,
+            "text": "EIGHT YEARS TO THE GRIM REAPER",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                96.15294117647058,
+                109.1
+              ],
+              [
+                98.55294117647058,
+                109.1
+              ],
+              [
+                97.35294117647058,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 7 · 16",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          }
+        ]
+      },
+      {
+        "id": "p17",
+        "type": "layout",
+        "title": "Field notes",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 7,
+            "w": 30,
+            "text": "§ 11",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9,
+                10.2
+              ],
+              [
+                109,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 12.4,
+            "w": 100,
+            "text": "FIELD NOTES",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 23,
+            "w": 70,
+            "text": "**Go gently.** An animal that bursts is gone for good: no capture and no experience.\n\n**Register early.** A registered species is protected, and every registration makes Ken or Linda stronger.\n\n**Watch the calendar.** Animals move with the seasons, and in the last year the shops close.\n\n**Keep a guard at camp.** Sleep restores your strength, but only if someone is keeping watch.\n\n**Look after your dogs.** A knocked-out dog needs the vet, and the vet wants paying.",
+            "s": 2.4,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.5,
+            "wt": 400
+          },
+          {
+            "t": "note",
+            "x": 82,
+            "y": 30,
+            "w": 28,
+            "text": "Linda says I’m always late. I’m not late, I’m early for next time.",
+            "s": 3.1,
+            "c": "#3a3a8a",
+            "rot": 4
+          },
+          {
+            "t": "note",
+            "x": 82,
+            "y": 70,
+            "w": 28,
+            "text": "Ten dogs. Mum says no.",
+            "s": 3.1,
+            "c": "#3a3a8a",
+            "rot": -5
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                101.97647058823529,
+                109.1
+              ],
+              [
+                104.37647058823529,
+                109.1
+              ],
+              [
+                103.17647058823529,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 8 · 17",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          }
+        ]
+      },
+      {
+        "id": "p18",
+        "type": "layout",
+        "title": "Staff and notes",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#f3eee4"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 7,
+            "w": 70,
+            "text": "RANGER CORPS · FIELD MANUAL",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#6d6460",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 7,
+            "w": 30,
+            "text": "§ 12",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                10.2
+              ],
+              [
+                110,
+                10.2
+              ]
+            ],
+            "c": "#d22b23",
+            "lw": 0.5
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 12.4,
+            "w": 100,
+            "text": "STAFF AND NOTES",
+            "s": 7.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#1e1a19",
+            "lh": 1,
+            "wt": 700,
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 23,
+            "w": 48,
+            "text": "**Director, scenario and game design** Shoji Masuda\n**Producer** Tetsuya Sasaki\n**Character design** CANNABIS\n**Music director** Ryoko Kihara\n**Sound composition** Takuya Yasuda\n**Main programmer** Hiroshi Hasegawa\n**Battle design** Katsuya Kira\n**SCEI executive producer** Akira Satoh\n**Ken** Kazuki Yao · **Linda** Minami Takayama\n\n**English translation** Cargodin\n**Romhacking** EsperKnight\n**Font help** Blame · **Proofreading** Mono\n**Playtesting** Gwendolyn, MatatabiMitsu, Radicaldreamerr",
+            "s": 2.05,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                60.5,
+                24
+              ],
+              [
+                60.5,
+                104
+              ]
+            ],
+            "c": "#d8cec4",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 63,
+            "y": 23,
+            "w": 46,
+            "text": "NOTES FOR THIS EDITION",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
+          },
+          {
+            "t": "text",
+            "x": 63,
+            "y": 27.5,
+            "w": 46,
+            "text": "Linda Cube began on the PC Engine CD in 1995. Linda Cube Again followed on PlayStation on 25 September 1997, with redrawn graphics, animated story scenes, difficulty settings, the secret Scenario D and 120 animals. It never left Japan.\n\nIn 2024 Cargodin and EsperKnight released an English patch after ten years of work. This manual follows its names. Art is from the official Hunters’ Manual guide (ASCII, 1997).",
+            "s": 2.05,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "#1e1a19",
+            "lh": 1.42,
+            "wt": 400
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                111.5
+              ],
+              [
+                109,
+                111.5
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                110.7
+              ],
+              [
+                10,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                110.7
+              ],
+              [
+                22.375,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                110.7
+              ],
+              [
+                34.75,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                110.7
+              ],
+              [
+                47.125,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                110.7
+              ],
+              [
+                59.5,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                110.7
+              ],
+              [
+                71.875,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                110.7
+              ],
+              [
+                84.25,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                110.7
+              ],
+              [
+                96.625,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                110.7
+              ],
+              [
+                109,
+                112.3
+              ]
+            ],
+            "c": "#b9aea6",
+            "lw": 0.25
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                107.8,
+                109.1
+              ],
+              [
+                110.2,
+                109.1
+              ],
+              [
+                109,
+                111
+              ]
+            ],
+            "fill": "#d22b23"
+          },
+          {
+            "t": "text",
+            "x": 79,
+            "y": 113.1,
+            "w": 30,
+            "text": "YEAR 8 · 18",
+            "s": 1.75,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#d22b23",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          }
+        ]
+      },
+      {
+        "id": "p19",
         "type": "back",
         "title": "Back cover",
         "blocks": [
           {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#a81d18"
+          },
+          {
+            "t": "img",
+            "src": "rc:hand",
+            "x": -14,
+            "y": 30,
+            "w": 80,
+            "h": 66,
+            "fit": "contain",
+            "alpha": 0.14,
+            "rot": 12
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                46
+              ],
+              [
+                109,
+                46
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                10,
+                45
+              ],
+              [
+                10,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.375,
+                45
+              ],
+              [
+                22.375,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                34.75,
+                45
+              ],
+              [
+                34.75,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.125,
+                45
+              ],
+              [
+                47.125,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                45
+              ],
+              [
+                59.5,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.875,
+                45
+              ],
+              [
+                71.875,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                84.25,
+                45
+              ],
+              [
+                84.25,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.625,
+                45
+              ],
+              [
+                96.625,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109,
+                45
+              ],
+              [
+                109,
+                47
+              ]
+            ],
+            "c": "rgba(255,255,255,.55)",
+            "lw": 0.3
+          },
+          {
+            "t": "poly",
+            "pts": [
+              [
+                107.8,
+                41.6
+              ],
+              [
+                110.2,
+                41.6
+              ],
+              [
+                109,
+                43.6
+              ]
+            ],
+            "fill": "#fff"
+          },
+          {
             "t": "text",
-            "x": 8,
-            "y": 104,
-            "w": 100,
-            "text": "Fan-made English reproduction of the 1997 Japanese booklet. Not for resale.",
-            "s": 1.8,
-            "c": "#ffffff",
-            "wt": 700
+            "x": 10,
+            "y": 50,
+            "w": 99,
+            "text": "IMPACT",
+            "s": 14,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 700,
+            "a": "right",
+            "ls": 1
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 66,
+            "w": 99,
+            "text": "SUMMER · AMD 1999",
+            "s": 2.2,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12,
+            "a": "right"
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 98,
+            "w": 99,
+            "text": "Fan-made English reproduction for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Linda³ Again © 1997 Sony Computer Entertainment Inc. Under licence from Alfa System, MARS and NEC Home Electronics, Ltd.",
+            "s": 1.7,
+            "f": "\"Libre Franklin\",Barlow,sans-serif",
+            "c": "rgba(255,255,255,.85)",
+            "lh": 1.4,
+            "wt": 400
+          },
+          {
+            "t": "text",
+            "x": 10,
+            "y": 110,
+            "w": 99,
+            "text": "SCPS 10039",
+            "s": 1.9,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "ls": 0.12
           }
         ]
       }
