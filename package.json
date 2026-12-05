@@ -19,6 +19,7 @@
     "prep:linda-cube-again": "node scripts/prep/linda-cube-again/index.mjs",
     "prep:gradius-gaiden": "node scripts/prep/gradius-gaiden/index.mjs",
     "prep:night-raid": "node scripts/prep/night-raid/index.mjs",
+    "prep:dragon-warrior-iv": "node scripts/prep/dragon-warrior-iv/index.mjs",
     "prep:raiden-dx": "node scripts/prep/raiden-dx/index.mjs"
   },
   "devDependencies": {
@@ -33,6 +34,8 @@
     "@fontsource/archivo": "^5.3.0",
     "@fontsource/barlow": "^5.3.0",
     "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/eb-garamond": "^5.3.0",
     "@fontsource/libre-franklin": "^5.3.0",
     "@fontsource/lilita-one": "^5.3.0",
     "@fontsource/roboto-condensed": "^5.3.0",
