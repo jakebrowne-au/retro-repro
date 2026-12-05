@@ -18,7 +18,7 @@ const PRESETS={pal:PLATFORMS['ps1-pal'].spec.case,jewel:PLATFORMS['ps1-jewel'].s
 let PLATFORM='ps1-pal',GAME=null;
 let S={...EX};
 try{const saved=JSON.parse(localStorage.getItem('ps1cb5')||'null');if(saved)S={...EX,...saved};else{const old=JSON.parse(localStorage.getItem('ps1cb4')||'null');if(old)S=migHub({...EX,...old})}}catch(e){}
-const IMG={ch:null,chK:null,tlK:null,cd:null,discArt:null,art:null,logo:null,mark:null,bg:null,tlogo:null,panel:null,pub:null,fpub:null,discPub:null,shots:[],badges:[],flags:[],fpubL:[]};
+const IMG={ch:null,chK:null,tlK:null,cd:null,discArt:null,art:null,logo:null,mark:null,bg:null,tlogo:null,panel:null,pub:null,fpub:null,discPub:null,discFpub:null,vs:null,shots:[],badges:[],flags:[],fpubL:[]};
 const $=id=>document.getElementById(id);
 const keys=Object.keys(EX);
 
@@ -150,7 +150,7 @@ $('ai').addEventListener('click',async()=>{const btn=$('ai');btn.disabled=true;b
   finally{btn.disabled=false;btn.textContent='Write back text with AI'}});
 
 fill();render();
-if(document.fonts)Promise.all(['800 20px "Barlow Condensed"','600 20px Barlow','400 20px Barlow','500 20px Barlow','700 20px "Libre Franklin"','800 20px "Libre Franklin"','400 20px "Roboto Condensed"','700 20px "Roboto Condensed"',`700 20px "${String(S.sf).replace(/"/g,'')}"`].map(f=>document.fonts.load(f))).then(render,render);
+if(document.fonts)Promise.all(['800 20px "Barlow Condensed"','600 20px Barlow','400 20px Barlow','500 20px Barlow','700 20px "Libre Franklin"','800 20px "Libre Franklin"','400 20px "Roboto Condensed"','700 20px "Roboto Condensed"','500 20px Caveat',`700 20px "${String(S.sf).replace(/"/g,'')}"`].map(f=>document.fonts.load(f))).then(render,render);
 // Downloads are ordinary browser downloads; the AI writer is optional and stays hidden without credentials.
 downloads=browserDownloads;
 connectAI().then(s=>{sample=s;$('aiRow').hidden=!s});

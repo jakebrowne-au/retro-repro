@@ -4,6 +4,7 @@ import { S, IMG, P, SF, SMF, B, dim } from '../../src/render/cover/state.js';
 import { art, dashed } from '../../src/render/cover/common.js';
 import { containC } from '../../src/render/images.js';
 import { wrap, fitFont } from '../../src/render/text.js';
+import { frontChart } from '../../src/render/cover/pencil.js';
 
 export function drawFront(c,k,b,prev){
   const[W,H]=dim('front');c.save();c.scale(k,k);c.translate(b,b);
@@ -11,6 +12,7 @@ export function drawFront(c,k,b,prev){
   // frontBand false: early PAL style (e.g. Resident Evil, 1996), art runs to the bottom with no black band.
   const hasBand=S.frontBand!==false,band=hasBand?H*P.front.band:H+b;art(c,-b,-b,W+2*b,band+b);
   if(prev&&!IMG.art){c.fillStyle='rgba(255,255,255,.6)';c.font=`600 4px ${B}`;c.textAlign='center';c.textBaseline='middle';c.fillText('Drop front art here',W/2,band/2)}
+  frontChart(c,k,band);
   if(S.showTitle&&S.title){const mw=W*.62,sz=fitFont(c,S.title,800,SF(),15,6,mw,2);c.font=`800 ${sz}px ${SF()}`;
     const lines=wrap(c,S.title,mw);c.save();c.shadowColor='rgba(0,0,0,.75)';c.shadowBlur=2*k;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='alphabetic';
     lines.forEach((l,i)=>c.fillText(l,W*.05,(hasBand?band-5:H-12)-(lines.length-1-i)*sz*.95));c.restore()}

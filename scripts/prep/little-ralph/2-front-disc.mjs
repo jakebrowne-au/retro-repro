@@ -34,10 +34,15 @@ const out=await p.evaluate(async ({F,L,LF})=>{
   const c2=document.createElement('canvas');c2.width=W;c2.height=H;const x2=c2.getContext('2d');x2.filter='blur(5px)';x2.drawImage(c1,0,0);const fa=x2.getImageData(0,0,W,H).data;
   // a little film grain so the fill doesn't look airbrushed
   let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+  const tm=new Uint8ClampedArray(W*H);
   for(let i=0;i<W*H;i++){let t=fa[i*4+3]/255*1.6;if(rm[i])t=Math.max(t,1);const yy=(i/W)|0,X=i%W,l0=.3*d[i*4]+.59*d[i*4+1]+.11*d[i*4+2];
-    if(!rm[i]&&X>=40&&X<1000&&yy>383&&yy<440&&!(X>520&&X<820&&hair(i))){const u=(440-yy)/57;t=Math.max(t,u*Math.sqrt(u)*Math.max(0,Math.min(1,(185-l0)/45)))}t=Math.min(1,t);if(t>0){const n=(rnd()-.5)*8;for(let k=0;k<3;k++)d[i*4+k]=d[i*4+k]*(1-t)+(base[i*3+k]+n)*t}}
+    if(!rm[i]&&X>=40&&X<1000&&yy>383&&yy<440&&!(X>520&&X<820&&hair(i))){const u=(440-yy)/57;t=Math.max(t,u*Math.sqrt(u)*Math.max(0,Math.min(1,(185-l0)/45)))}t=Math.min(1,t);if(t>0){tm[i]=t*255;const n=(rnd()-.5)*8;for(let k=0;k<3;k++)d[i*4+k]=d[i*4+k]*(1-t)+(base[i*3+k]+n)*t}}
   x.putImageData(id,0,0);
   const clean=document.createElement('canvas');clean.width=W;clean.height=H;clean.getContext('2d').drawImage(cv,0,0);
+  // the fill and where it went, for 6-hires-front (which lays them over the 2818 px front)
+  const fcl=document.createElement('canvas');fcl.width=1385;fcl.height=1165;fcl.getContext('2d').drawImage(cv,-8,0);
+  const mc=document.createElement('canvas');mc.width=W;mc.height=H;{const mx=mc.getContext('2d'),mi=mx.createImageData(W,H);for(let i=0;i<W*H;i++){mi.data[i*4]=mi.data[i*4+1]=mi.data[i*4+2]=255;mi.data[i*4+3]=tm[i]}mx.putImageData(mi,0,0)}
+  const fmk=document.createElement('canvas');fmk.width=1385;fmk.height=1165;fmk.getContext('2d').drawImage(mc,-8,0);
   // the clean logo, right of the PAL logo box (box right edge at x 263 of the 1385-wide crop), above the English line
   const lw=1060,lh=lw*lg.height/lg.width,lx=320,ly=382-lh;
   x.drawImage(lg,lx,ly,lw,lh);
@@ -56,11 +61,15 @@ const out=await p.evaluate(async ({F,L,LF})=>{
   {const m=document.createElement('canvas');m.width=260;m.height=260;const mx=m.getContext('2d');mx.translate(260,0);mx.scale(-1,1);mx.drawImage(dc,880,1140,260,260,0,0,260,260);
    mx.setTransform(1,0,0,1,0,0);mx.globalCompositeOperation='destination-in';const g=mx.createLinearGradient(0,0,60,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');mx.fillStyle=g;mx.fillRect(0,0,260,260);
    dx.drawImage(m,1140,1140)}
+  // the same disc without the logo baked in, for discs that set the logo in colour on top (cover.discLogo)
+  const pc=document.createElement('canvas');pc.width=1400;pc.height=1400;pc.getContext('2d').drawImage(dc,0,0);
   const lgF=await load(LF);const fw=1000,fh=fw*lgF.height/lgF.width;dx.drawImage(lgF,(1400-fw)/2,150,fw,fh);
-  const di=dx.getImageData(0,0,1400,1400),dd=di.data;const lo=[34,31,30],hi=[236,231,222];
+  const mono=cx2=>{const di=cx2.getImageData(0,0,1400,1400),dd=di.data;const lo=[34,31,30],hi=[236,231,222];
   for(let i=0;i<1400*1400;i++){let l=(.3*dd[i*4]+.59*dd[i*4+1]+.11*dd[i*4+2])/255;l=Math.pow(l,.85);for(let k=0;k<3;k++)dd[i*4+k]=lo[k]+(hi[k]-lo[k])*l}
-  dx.putImageData(di,0,0);
-  return {front:fc.toDataURL('image/png'),disc:dc.toDataURL('image/png')};
+  cx2.putImageData(di,0,0)};mono(dx);mono(pc.getContext('2d'));
+  return {front:fc.toDataURL('image/png'),disc:dc.toDataURL('image/png'),discPlain:pc.toDataURL('image/png'),clean:fcl.toDataURL('image/png'),mask:fmk.toDataURL('image/png')};
 },{LF:'data:image/png;base64,'+fs.readFileSync(A+'title-logo.png').toString('base64'),F:'data:image/jpeg;base64,'+fs.readFileSync(A+'scans/jp-F.jpg').toString('base64'),L:'data:image/png;base64,'+fs.readFileSync(A+'title-logo-jp.png').toString('base64')});
 fs.writeFileSync(A+'front.png',Buffer.from(out.front.split(',')[1],'base64'));fs.writeFileSync(A+'disc-art.png',Buffer.from(out.disc.split(',')[1],'base64'));
+fs.writeFileSync(A+'disc-art-plain.png',Buffer.from(out.discPlain.split(',')[1],'base64'));
+fs.writeFileSync(A+'front-clean.png',Buffer.from(out.clean.split(',')[1],'base64'));fs.writeFileSync(A+'front-fillmask.png',Buffer.from(out.mask.split(',')[1],'base64'));
 await b.close();

@@ -18,6 +18,7 @@ import { THU, TALL, titleText as thuTitle, framed as thuFramed, bar as thuBar, p
 import { SYS, SQUARE, titleText as sysTitle, slash as sysSlash, framed as sysFramed, chip as sysChip, chipsScene } from '../../src/render/manual/system.js';
 import { iconKind } from '../../src/render/manual/icons.js';
 import { palText } from './front.js';
+import { eighteenBack } from './back-eighteen.js';
 import { parchment, frame, rule, ribbon, medallion, PARCH, GOLD, INKB, ROYAL, CRIMSON } from '../../src/render/ornament.js';
 
 export function spine(c,x,sp,H,prev){
@@ -270,15 +271,15 @@ export function drawBackPal(c,k,b,prev){
   const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
   if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
   else if(!IMG.panel){
-    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',BP=!GH&&S.backStyle==='blueprint',RB=!GH&&S.backStyle==='raid',SB=!GH&&S.backStyle==='system',TB=!GH&&S.backStyle==='thunder',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
-      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB&&!BP&&!RB&&!SB&&!TB&&!(PM&&S.backStyle==='tome'))drawCh();
+    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',BP=!GH&&S.backStyle==='blueprint',RB=!GH&&S.backStyle==='raid',SB=!GH&&S.backStyle==='system',TB=!GH&&S.backStyle==='thunder',EB=!GH&&S.backStyle==='eighteen',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB&&!BP&&!RB&&!SB&&!TB&&!EB&&!(PM&&S.backStyle==='tome'))drawCh();
     let y=3;const th=13;
     if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
     else if(PM){const sz=fitFont(c,S.title,800,SF(),9,4.5,lw-10,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle=INKB;c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.6);rule(c,lx+8,lx+lw-8,y+th+.6);c.restore()}
     else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
       c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
     else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
-    y+=th+3;if(PM&&S.backStyle==='tome')tomeBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(BP)blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(RB)raidBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(SB)systemBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(TB)thunderBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    y+=th+3;if(PM&&S.backStyle==='tome')tomeBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(BP)blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(RB)raidBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(SB)systemBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(TB)thunderBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(EB)eighteenBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
     for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
     y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
     const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;

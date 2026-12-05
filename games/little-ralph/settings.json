@@ -28,18 +28,38 @@
     "chKey": "none",
     "tlKey": "none",
     "showTitle": false,
-    "chS": 0.62,
-    "chX": 0.81,
+    "chS": 0.6,
+    "chX": 0.865,
     "chY": 0.47,
-    "tlS": 0.92,
+    "tlS": 1.18,
     "reproBadge": true,
-    "backStyle": "quest",
+    "backStyle": "eighteen",
     "menu": "",
     "chain": "100|200|400|800|1,600|3,200|6,400",
     "chainTitle": "Fruit chain – each one doubles",
     "heartNote": "Heart",
     "backLight": true,
-    "fpubPlate": false
+    "fpubPlate": false,
+    "heightChart": "7.8:RALPH – 18|40:RALPH – NOW:l:27",
+    "hcX": 24.2,
+    "hcTop": 5.5,
+    "hcBottom": 45,
+    "discTicks": "8|18",
+    "discLogo": true,
+    "discLogoBox": "16.1,11.9,85.7,25.7",
+    "scores": "NARUSIMA 700,000|FURUKAWA 650,000|SHICHIJO 600,000|KAWABATA 550,000|MAEKAWA 500,000|TSUCHIYA 450,000|KURONUMA 400,000",
+    "scoresTitle": "Beat the developers",
+    "scoresNote": "The staff’s own scores, posted on the 1999 internet ranking",
+    "vs": "BOSS|RALPH",
+    "vsTitle": "Boss duels",
+    "vsCaption": "Meet strong magic, and he’s himself again – for one fight.",
+    "stages": "Casua|Aqueduct|Verde Desert|Donan Highlands|Mount Etna|Queen Desta II|Floating continent|Broaver Castle",
+    "stagesEasy": 5,
+    "hcBack": "16:18:r:34|49.5:8:r:22",
+    "colShare": 0.72,
+    "shotW": 21.5,
+    "topGap": 3,
+    "discFpubBox": "95.5,50.5,12.5,16.5"
   },
   "manual": {
     "title": "The Adventure of Little Ralph",
@@ -171,7 +191,7 @@
     ]
   },
   "images": {
-    "art": "art/front.png",
+    "art": "art/front-hires.png",
     "logo": "../../assets/logos/ps1-pal/console-logo.svg",
     "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
     "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
@@ -208,12 +228,14 @@
     "ch": "art/character.png",
     "tlogo": "art/title-logo-dark.png",
     "bg": "art/back-bg.png",
-    "discArt": "art/disc-art.png",
+    "discArt": "art/disc-art-plain.png",
+    "vs": "art/vs-duel.png",
     "pub": "art/publisher-new.png",
     "discPub": "art/publisher-new-white.png",
     "fpubL": [
       "art/publisher-new-outline.png"
     ],
-    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text.png",
+    "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }
