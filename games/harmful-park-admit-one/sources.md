@@ -12,6 +12,7 @@ manual stays with the Picnic box (games/harmful-park).
 - “Look out!” stickers are close-ups of psxdatacenter ss7 (the dinosaur balloon, stage 1's boss per HG101) and ss10 (the blue ghost in the Horror House); arcade screens are ss13 (Punch Ball) and ss14 (Sky Circuit). Tank Battle has no screenshot, so it is drawn as a tank icon.
 - English edition: Hilltop's fan translation, April 2022: https://retrorgb.com/harmful-park-english-translation-released.html
 - “Valid 14·2·1997” uses the Japanese release date (Wikipedia above).
+- Inside map: no official park map is known (searched HG101, TCRF, psxdatacenter, shmups.wiki), so it is drawn from the stage list and gags above. Its photos are psxdatacenter ss5 (Opening Field), ss9 (Horror House), ss1 (the opening, at the gate); stickers are close-ups of ss7, ss6 (the swinging boat), ss10, ss12. Its notices (×16 chains, a snowman worth 50,000 in every stage, gems worth 500 more each in a row, a bonus picture for clearing every enemy): https://shmups.wiki/library/Harmful_Park
 - ASSUMED: the flavour names, “One day pass”, “Closed for maintenance” and “Today only” are the box’s own jokes, not from the game.
 - ASSUMED: feature lines are from the prototype's example copy and have not been checked.
 - Serial SLPS 00498: ASSUMED, check against the disc.

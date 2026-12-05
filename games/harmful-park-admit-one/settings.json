@@ -56,7 +56,16 @@
     "watch": "1:3|2:4",
     "watchLabel": "Look out!",
     "arcade": "Arcade|Three mini-games for two players|Punch Ball:5|Sky Circuit:6|Tank Battle",
-    "ticketLine": "ONE DAY PASS · VALID 14·2·1997"
+    "ticketLine": "ONE DAY PASS · VALID 14·2·1997",
+    "insideMap": true,
+    "insideTitle": "Park guide",
+    "mapPos": "24,80|20,46|44,33|78,33|100,46|96,80",
+    "mapPhotos": "0@37,77|1@18,65.5",
+    "mapWatch": "3@46.5,73.5+8@47,82|4@29.5,62.5+9@31,71",
+    "gate": "Entrance|7|Opening day",
+    "mapNotes": "Park notices|Hit several at once with one shot: up to ×16|Every stage hides a snowman worth 50,000|Gems in a row: each worth 500 more|Clear every enemy for a bonus picture",
+    "lakeX": 89,
+    "lakeY": 69
   },
   "images": {
     "art": "../harmful-park/art/front.png",
@@ -70,7 +79,11 @@
       "../harmful-park/art/bestiary/dinosaur.png",
       "../harmful-park/art/bestiary/ghost.png",
       "../harmful-park/art/psxdc/ss13-4x.png",
-      "../harmful-park/art/psxdc/ss14-4x.png"
+      "../harmful-park/art/psxdc/ss14-4x.png",
+      "../harmful-park/art/psxdc/ss1-4x.png",
+      "../harmful-park/art/bestiary/serpent.png",
+      "../harmful-park/art/bestiary/seahorse.png",
+      "../harmful-park/art/bestiary/oldman.png"
     ],
     "badges": [],
     "flags": [],

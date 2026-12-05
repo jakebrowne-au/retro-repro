@@ -14,7 +14,7 @@ if (!slugs.length) { console.error('Usage: npm run sheet -- <slug…|--all> [--n
 if (!args.includes('--no-build')) execFileSync(process.execPath, [path.join(root, 'scripts/build-game.js'), ...slugs, '--no-psd'], { stdio: 'inherit' });
 
 const ROW = 600, GAP = 24, LABEL = 44;
-const rows = slugs.map(s => ({ slug: s, files: ['front', 'back', 'disc'].map(p => path.join(root, 'out', s, p + '.png')).filter(f => fs.existsSync(f)) })).filter(r => r.files.length);
+const rows = slugs.map(s => ({ slug: s, files: ['front', 'back', 'disc', 'inside'].map(p => path.join(root, 'out', s, p + '.png')).filter(f => fs.existsSync(f)) })).filter(r => r.files.length);
 const uri = f => 'data:image/png;base64,' + fs.readFileSync(f).toString('base64');
 const b = await chromium.launch(), page = await b.newPage();
 const png = await page.evaluate(async ({ rows, ROW, GAP, LABEL }) => {
