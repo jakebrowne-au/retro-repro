@@ -220,6 +220,11 @@ count; the files under 300 dpi first; then every file in `art/` with its pixels,
 and whether it is used. **Shared logos and marks**: `assets/logos/**` and every game's logo slots (console marks,
 publishers, developers, badges) with format (true vector, SVG with a bitmap inside, or bitmap), size, which games
 use each, and a missing or worth-replacing list; “Measure print dpi in every game” fills in the worst dpi per file.
+**Trace to SVG** turns one of the owner's own bitmaps or scans into an SVG in the browser
+(`src/ui/assets/trace.js`, imagetracer.js in `src/vendor/`, public domain): the logo's own main colours are found first
+(not k-means averages), small images are enlarged before tracing, and the original, the SVG and a difference map sit
+side by side with a match score. Saving writes `assets/logos/<platform>/traced/<name>.svg` and a `.json` note
+(`POST /api/assets/trace`), never committed.
 Data from `/api/assets/game/<slug>` and `/api/assets/shared` (`src/server/assets.js`).
 
 ## Logos over art, discs and light backs

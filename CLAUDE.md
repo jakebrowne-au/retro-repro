@@ -3,8 +3,10 @@
 Fan-made PAL-style reproduction packaging and manuals. Read `docs/architecture.md` for the layout.
 
 ## Rules that never bend
-- Never draw, trace, generate or bundle trademark logos (PlayStation, Compact Disc, ELSPA, publisher logos) or
-  copyrighted characters. They are image slots filled from the owner's files in `assets/logos/` and `games/<slug>/art/`.
+- Never draw, generate or bundle trademark logos (PlayStation, Compact Disc, ELSPA, publisher logos) or copyrighted
+  characters. They are image slots filled from the owner's files in `assets/logos/` and `games/<slug>/art/`.
+  Tracing is allowed only on the owner's own scans and files, locally, with the Assets page's tracer (Trace to SVG);
+  the SVGs go to `assets/logos/<platform>/traced/` and are never committed (Jake, 5 December 2026).
   Never commit image files under `assets/logos/`, `games/` or `reference/` (`npm run audit` checks).
 - Every output stays marked as a fan-made reproduction.
 - Never change a measurement in `platforms/*/spec.js` without the owner asking. Run `npm test` after any change under

@@ -88,6 +88,20 @@ export function sharedAssets() {
     games: [...new Set(f.uses.map(u => u.game))] })).sort((a, b) => a.path.localeCompare(b.path)) };
 }
 
+/** Saves a traced SVG into assets/logos/<platform>/traced/ (ignored by git, as every logo is) with a .json note of
+ *  where it came from. Jake's ruling of 5 December 2026: trace only his own scans, locally, never committed. */
+export function saveTrace({ platform, name, svg, source, options, replace }) {
+  if (!/^[a-z0-9][a-z0-9-]{0,40}$/.test(platform || '')) throw new Error('platform: lower-case letters, digits and dashes');
+  if (!/^[a-z0-9][a-z0-9-]{0,80}$/.test(name || '')) throw new Error('name: lower-case letters, digits and dashes');
+  if (typeof svg !== 'string' || !/^<svg[\s>]/.test(svg.trim()) || /<script|on\w+=|<foreignObject|xlink:href="(?!#)/i.test(svg)) throw new Error('not a plain SVG');
+  const dir = path.join(logosDir, platform, 'traced'), file = path.join(dir, `${name}.svg`), rel = `assets/logos/${platform}/traced/${name}.svg`;
+  if (fs.existsSync(file) && !replace) return { exists: true, path: rel, error: 'already exists' };
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(file, svg);
+  fs.writeFileSync(file.replace(/\.svg$/, '.json'), JSON.stringify({ traced: new Date().toISOString(), source: source || null, options: options || null, tool: 'imagetracer.js 1.2.6 (src/ui/assets/trace.js)' }, null, 2) + '\n');
+  return { path: rel };
+}
+
 export function assetsPlugin() {
   return {
     name: 'retro-repro-assets',
@@ -97,6 +111,11 @@ export function assetsPlugin() {
         try {
           const u = req.url.split('?')[0].replace(/^\/+/, '').split('/').map(decodeURIComponent);
           if (u[0] === 'shared') return send(200, sharedAssets());
+          if (u[0] === 'trace' && req.method === 'POST') {
+            let body = ''; req.on('data', c => { body += c; if (body.length > 20e6) req.destroy(); });
+            req.on('end', () => { try { const out = saveTrace(JSON.parse(body || '{}')); send(out.exists ? 409 : 200, out); } catch (err) { send(400, { error: err.message }); } });
+            return;
+          }
           if (u[0] === 'game' && u[1]) return send(200, gameAssets(u[1]));
           send(404, { error: 'not found' });
         } catch (err) { send(400, { error: err.message }); }

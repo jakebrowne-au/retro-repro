@@ -2,6 +2,7 @@
 // its source, and the shared logos and marks across all games. Data from /api/assets (src/server/assets.js) and
 // measure.js. The URL hash keeps the tab and game.
 import { measure } from './measure.js';
+import { trace, compare, PRESETS, autoUpscale } from './trace.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -16,8 +17,8 @@ const sharpTo = px => Math.round(px / 300 * 25.4); // mm wide it can print at 30
 let studio = [], st = { tab: 'game', game: null };
 const measured = new Map(); // slug -> rows
 
-function readHash() { const p = new URLSearchParams(location.hash.slice(1)); st.tab = p.get('tab') || 'game'; st.game = p.get('game') || st.game; }
-function writeHash() { history.replaceState(null, '', '#' + new URLSearchParams({ tab: st.tab, ...(st.game ? { game: st.game } : {}) })); }
+function readHash() { const p = new URLSearchParams(location.hash.slice(1)); st.tab = p.get('tab') || 'game'; st.game = p.get('game') || st.game; st.trace = p.get('file'); }
+function writeHash() { history.replaceState(null, '', '#' + new URLSearchParams({ tab: st.tab, ...(st.game && st.tab === 'game' ? { game: st.game } : {}), ...(st.trace && st.tab === 'trace' ? { file: st.trace } : {}) })); }
 
 async function getRows(slug) {
   if (!measured.has(slug)) measured.set(slug, measure(slug).catch(e => [{ piece: 'all', error: e.message }]));
@@ -91,7 +92,7 @@ async function showShared() {
       <h3>Every shared file</h3>
       <table><tr><th></th><th>File</th><th>Format</th><th>Size</th><th>Print</th><th>Used by</th></tr>
         ${files.filter(f => !f.missing).map(f => { const d = dpis.get(f.path); return `<tr><td>${thumb(src(f.path))}</td><td>${esc(f.path)}</td>
-          <td>${f.vector ? `<span class="dpi vec">vector</span> ${f.paths} shapes` : f.format === 'svg' ? '<span class="warn">SVG with a bitmap inside</span>' : esc(f.format.toUpperCase())}</td>
+          <td>${f.vector ? `<span class="dpi vec">vector</span> ${f.paths} shapes` : f.format === 'svg' ? '<span class="warn">SVG with a bitmap inside</span>' : `${esc(f.format.toUpperCase())} · <a href="#tab=trace&file=${encodeURIComponent(f.path)}" data-trace="${esc(f.path)}">trace</a>`}</td>
           <td>${f.vector ? (f.size ? `viewBox ${f.size.join(' × ')}` : '') : f.size ? `${f.size.join(' × ')} px` : '?'} · ${kb(f.bytes)}</td>
           <td>${f.vector ? 'any size' : d ? `${dpiPill(d.dpi, f.path)} <span class="muted">worst, ${esc(d.game)}</span>` : f.size ? `sharp to ${sharpTo(f.size[0])} mm wide` : ''}</td>
           <td>${f.uses.length ? f.uses.map(u => `${esc(u.game)} <span class="muted">${esc(u.slot)}</span>`).join('<br>') : '<span class="muted">not used</span>'}</td></tr>`; }).join('')}
@@ -110,14 +111,81 @@ async function showShared() {
   draw();
 }
 
+// ---- trace a bitmap into an SVG ----
+// Jake's ruling (5 December 2026, DECISIONS.md): only his own scans and files, traced on his machine, never committed.
+const tr = { img: null, name: '', from: '', svg: null };
+async function showTrace(preselect) {
+  const { files } = await (await fetch('/api/assets/shared')).json();
+  const bitmaps = files.filter(f => !f.missing && !f.vector && f.format !== 'svg');
+  $('#main').innerHTML = `
+    <div class="gamehead"><h2>Trace a logo into an SVG</h2>
+      <p class="note">For your own scans and files only. Works best on bold, flat logos from a large, clean source: scan
+        small marks at 600 to 1200 dpi. Fine print, gradients and textures don't trace well; keep a bitmap for those.
+        Saved SVGs go to <code>assets/logos/&lt;platform&gt;/traced/</code>, which git ignores, with a note of the source.</p></div>
+    <div class="trace-controls">
+      <label>Source <select id="t-src"><option value="">Choose a file…</option>${bitmaps.map(f => `<option value="${esc(f.path)}">${esc(f.path)} (${f.size?.join(' × ')} px)</option>`).join('')}</select></label>
+      <label class="file-btn">or open a scan <input id="t-file" type="file" accept="image/*"></label>
+      <label title="0 picks the logo's own main colours">Colours <input id="t-col" type="number" min="0" max="16" value="0"></label>
+      <label>Detail <select id="t-pre">${Object.entries(PRESETS).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('')}</select></label>
+      <label>Enlarge first <select id="t-up"><option value="0">auto</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      <button id="t-go">Trace</button>
+      <label>Zoom <input id="t-zoom" type="range" min="0.25" max="6" step="0.25" value="1"></label>
+    </div>
+    <p id="t-stats" class="muted"></p>
+    <div class="trace-panes"><figure><figcaption>Original</figcaption><div class="th big" id="t-a"></div></figure>
+      <figure><figcaption>Traced SVG</figcaption><div class="th big" id="t-b"></div></figure>
+      <figure><figcaption>Difference (red: doesn't match)</figcaption><div class="th big" id="t-c"></div></figure></div>
+    <div class="trace-save" id="t-save" hidden>
+      <label>Platform <input id="t-plat" type="text" value="ps1-pal" size="10"></label>
+      <label>Name <input id="t-name" type="text" size="34"></label>
+      <button id="t-write">Save SVG</button> <span id="t-saved" class="muted"></span></div>`;
+  const load = async (url, name, from) => {
+    const img = new Image(); img.src = url; await img.decode();
+    Object.assign(tr, { img, name, from, svg: null });
+    $('#t-a').innerHTML = ''; $('#t-a').appendChild(img); $('#t-b').innerHTML = $('#t-c').innerHTML = '';
+    $('#t-stats').textContent = `${img.naturalWidth} × ${img.naturalHeight} px · will enlarge ${autoUpscale(img.naturalWidth)}× before tracing`;
+    $('#t-name').value = name.replace(/\.[a-z]+$/i, '').replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
+    zoom(); run();
+  };
+  const zoom = () => { const z = +$('#t-zoom').value; for (const el of document.querySelectorAll('.trace-panes img, .trace-panes canvas')) { el.style.width = `${(tr.img?.naturalWidth || 0) * z}px`; el.style.maxWidth = 'none'; el.style.maxHeight = 'none'; } };
+  const run = async () => {
+    if (!tr.img) return;
+    $('#t-stats').textContent = 'Tracing…';
+    await new Promise(r => setTimeout(r, 20));
+    const up = +$('#t-up').value || autoUpscale(tr.img.naturalWidth), t0 = performance.now();
+    const out = trace(tr.img, { colours: +$('#t-col').value, preset: $('#t-pre').value, upscale: up });
+    const cmp = await compare(tr.img, out.svg);
+    tr.svg = out.svg; tr.opts = { colours: +$('#t-col').value, preset: $('#t-pre').value, upscale: up, match: cmp.match };
+    const u = URL.createObjectURL(new Blob([out.svg], { type: 'image/svg+xml' }));
+    $('#t-b').innerHTML = `<img src="${u}" alt="">`; $('#t-c').innerHTML = ''; $('#t-c').appendChild(cmp.diff);
+    $('#t-stats').innerHTML = `${out.colours} colour${out.colours === 1 ? '' : 's'}${+$('#t-col').value ? '' : ' (auto)'} · ${out.shapes} shapes · ${kb(out.bytes)} · enlarged ${up}× · <b>${cmp.match}% of pixels match</b> · ${Math.round(performance.now() - t0)} ms` +
+      (cmp.match < 97 ? ' · <span class="warn">check the red areas at a high zoom: try more colours, Fine detail, or a bigger scan</span>' : '');
+    $('#t-save').hidden = false; zoom();
+  };
+  $('#t-src').onchange = e => e.target.value && load(src(e.target.value), e.target.value.split('/').pop(), e.target.value);
+  $('#t-file').onchange = e => { const f = e.target.files[0]; if (f) load(URL.createObjectURL(f), f.name, `scan opened from this computer: ${f.name}`); };
+  $('#t-go').onclick = run;
+  for (const id of ['#t-col', '#t-pre', '#t-up']) $(id).onchange = run;
+  $('#t-zoom').oninput = zoom;
+  $('#t-write').onclick = async () => {
+    const body = { platform: $('#t-plat').value, name: $('#t-name').value, svg: tr.svg, source: tr.from, options: tr.opts };
+    let r = await fetch('/api/assets/trace', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+    let out = await r.json();
+    if (r.status === 409 && confirm(`${out.path} already exists. Replace it?`)) { r = await fetch('/api/assets/trace', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...body, replace: true }) }); out = await r.json(); }
+    $('#t-saved').innerHTML = r.ok ? `Saved <code>${esc(out.path)}</code>. Point a game's settings at <code>../../${esc(out.path)}</code>.` : `<span class="err">${esc(out.error || 'not saved')}</span>`;
+  };
+  if (preselect) { $('#t-src').value = preselect; if ($('#t-src').value) $('#t-src').onchange({ target: $('#t-src') }); }
+}
+
 function render() {
   for (const b of document.querySelectorAll('[data-tab]')) b.setAttribute('aria-selected', b.dataset.tab === st.tab);
   $('#gamepick').hidden = st.tab !== 'game';
   writeHash();
-  if (st.tab === 'game') showGame(st.game); else showShared();
+  if (st.tab === 'game') showGame(st.game); else if (st.tab === 'trace') showTrace(st.trace); else showShared();
 }
 
-for (const b of document.querySelectorAll('[data-tab]')) b.addEventListener('click', () => { st.tab = b.dataset.tab; render(); });
+for (const b of document.querySelectorAll('[data-tab]')) b.addEventListener('click', () => { st.tab = b.dataset.tab; st.trace = null; render(); });
+$('#main').addEventListener('click', e => { const a = e.target.closest('[data-trace]'); if (a) { e.preventDefault(); st.tab = 'trace'; st.trace = a.dataset.trace; render(); } });
 $('#game').addEventListener('change', e => { st.game = e.target.value; render(); });
 
 readHash();
