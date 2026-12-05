@@ -5,3 +5,6 @@
 @font-face{font-family:'Share Tech';font-style:normal;font-weight:400;font-display:block;src:url(./open/share-tech-latin-400-normal.woff2) format('woff2')}
 /* Anton: the thunder theme (Raiden DX), after the tall condensed RAIDEN DX lettering across the Japanese box back. */
 @font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:block;src:url(./open/anton-latin-400-normal.woff2) format('woff2')}
+/* Orbitron: the system theme (Zanac x Zanac), after the squared, chrome lettering of the game's logo and HUD. */
+@font-face{font-family:'Orbitron';font-style:normal;font-weight:700;font-display:block;src:url(./open/orbitron-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Orbitron';font-style:normal;font-weight:900;font-display:block;src:url(./open/orbitron-latin-900-normal.woff2) format('woff2')}

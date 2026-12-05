@@ -159,6 +159,23 @@ medal-blue, power, oneup). The box back (`cover.backStyle: "thunder"`, `platform
 and the slogan over `images.bg` (the lavender ground made by `npm run prep:raiden-dx`), four framed screenshots, a dark
 violet blurb panel and the power-up items. Everything is drawn from shapes and type: no logos and no characters.
 
+## System theme (Zanac × Zanac)
+`manual.theme: "system"` (`src/render/manual/system.js`) follows Zanac × Zanac's own look: pale steel pages with the
+player select screen's faint diagonal mesh, a starfield title band with the page title in Orbitron (`fonts/open/`)
+in the logo's chrome blue, the logo's red slash and the slanted charge gauge beside it, a column of the game's numbered
+blue item boxes (0 to 7) down the outer edge, and the folio as an orange item with the page number. Extras per page:
+- `scene: "ships"` (coloured plates with a plain chevron each, from `shipNote`, `shipSteps`, `shipCols`, `shipH`),
+  `scene: "chips"` (the eight numbered sub-weapon items, from `chipNote`, `chipSteps`, `chipKind`, `chipH`) or
+  `scene: "gauge"` (the charge gauge filling, from `gaugeNote`, `gaugeSteps`, `gaugeH`).
+- `icons`: `num:<n>`, `orange:<n>`, `green:<n>`, `grey:<n>`, `power`, `box`, `ship:<colour>` or `img:<key>`. `<id>:p1`
+  to `p3` with `printCaps`, and `footPrints` on entries pages, as in the other themes.
+- The back page takes `line`, set over the red slash, and `back:art` (the clear logo).
+
+`cover.backStyle: "system"` on the PS1 PAL back (on `images.bg`, the starfield made by `npm run prep:zanac-x-zanac`)
+sets the tagline in chrome capitals, four screenshots in steel frames with `shotCaps`, the blurb in a dark window, the
+eight sub-weapons (`cover.chipSteps`, `cover.chipNote`, `cover.chipKind`) and a row of `cover.callouts` when there is
+room.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.

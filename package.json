@@ -20,7 +20,8 @@
     "prep:gradius-gaiden": "node scripts/prep/gradius-gaiden/index.mjs",
     "prep:night-raid": "node scripts/prep/night-raid/index.mjs",
     "prep:dragon-warrior-iv": "node scripts/prep/dragon-warrior-iv/index.mjs",
-    "prep:raiden-dx": "node scripts/prep/raiden-dx/index.mjs"
+    "prep:raiden-dx": "node scripts/prep/raiden-dx/index.mjs",
+    "prep:zanac-x-zanac": "node scripts/prep/zanac-x-zanac/index.mjs"
   },
   "devDependencies": {
     "jpeg-js": "^0.4.4",
