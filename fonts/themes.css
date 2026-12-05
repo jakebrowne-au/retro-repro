@@ -10,3 +10,10 @@
 @font-face{font-family:'Orbitron';font-style:normal;font-weight:900;font-display:block;src:url(./open/orbitron-latin-900-normal.woff2) format('woff2')}
 /* Caveat: the pencil height chart on The Adventure of Little Ralph (cover.heightChart). */
 @font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:block;src:url(./open/caveat-latin-500-normal.woff2) format('woff2')}
+/* M PLUS Rounded 1c: the Little Ralph manuals, after the rounded gothic the 1999 Japanese manual is set in (the
+   “Original” English variant, and the official voice of “Two Ralphs”). Caveat Bold: grown-up Ralph's pencil notes. */
+@font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:400;font-display:block;src:url(./open/m-plus-rounded-1c-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:500;font-display:block;src:url(./open/m-plus-rounded-1c-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:700;font-display:block;src:url(./open/m-plus-rounded-1c-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'M PLUS Rounded 1c';font-style:normal;font-weight:800;font-display:block;src:url(./open/m-plus-rounded-1c-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:700;font-display:block;src:url(./open/caveat-latin-700-normal.woff2) format('woff2')}

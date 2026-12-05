@@ -2,7 +2,8 @@
 //
 // Packaging QA for one game, against its platform spec. It renders every piece with a recording
 // canvas and checks:
-//   - safe area: text closer than spec.safe.trimHard mm to the trim fails, closer than spec.safe.trim warns;
+//   - safe area: text closer than spec.safe.trimHard mm to the trim fails, closer than spec.safe.trim warns (in the
+//     manual's centre spread, type may cross the fold);
 //     spine text is checked against its ends and folds instead (disc: the outer edge and hub)
 //   - smallest reversed type: light text no smaller than spec.safe.minReversed mm
 //   - red notice box at least spec.back.notice.minH mm tall; barcode panel at its spec size
@@ -145,8 +146,11 @@ if (manual) {
   for (const p of pages) {
     const label = `page ${p.index + 1}${p.title ? ` (${p.title})` : ''}`;
     if (p.over) add('error', 'manual', 'text fit', `${label} has more text than fits`);
+    // The centre spread is one sheet, so type may run across its fold: there the inner edge is no trim.
+    const mid = pages.length % 2 === 0 && pages.length > 2 ? pages.length / 2 : -1;
+    const innerFree = p.index === mid - 1 ? 'r' : p.index === mid ? 'l' : '';
     for (const t of p.texts) {
-      const d = Math.min(t.x0, t.y0, W - t.x1, H - t.y1);
+      const d = Math.min(innerFree === 'l' ? Infinity : t.x0, t.y0, innerFree === 'r' ? Infinity : W - t.x1, H - t.y1);
       if (d < hardM - EPS) add('error', 'manual', 'safe area', `${label}: "${short(t.text)}" is ${Math.max(0, d).toFixed(2)} mm from the trim (hard minimum ${hardM})`);
       else if (d < margin - EPS) add('warning', 'manual', 'safe area', `${label}: "${short(t.text)}" is ${d.toFixed(2)} mm from the trim (recommended ${margin})`);
     }

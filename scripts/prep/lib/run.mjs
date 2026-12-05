@@ -44,16 +44,17 @@ const HELPERS = `window.H={
     for(let y=0;y<c.height;y++)for(let X=0;X<c.width;X++)if(d[(y*c.width+X)*4+3]>8){if(X<x0)x0=X;if(X>x1)x1=X;if(y<y0)y0=y;if(y>y1)y1=y}
     const o=H_.canvas(x1-x0+1,y1-y0+1);o.getContext('2d').drawImage(c,-x0,-y0);return o},
 };window.H_=window.H;`;
-/** runIn(A, inputs, fn): inputs maps names to files under the art folder A; fn runs in the page as fn(images, H) and
- *  returns { 'out.png': dataURL }, written back under A. */
-export async function runIn(A, inputs, fn) {
+/** runIn(A, inputs, fn, vars): inputs maps names to files under the art folder A; fn runs in the page as fn(images, H) and
+ *  returns { 'out.png': dataURL }, written back under A. vars (plain data) become globals in the page for fn to read. */
+export async function runIn(A, inputs, fn, vars = {}) {
   const b = await chromium.launch(), p = await b.newPage();
   await p.addScriptTag({ content: HELPERS });
   const files = Object.fromEntries(Object.entries(inputs).map(([k, f]) => [k, `data:${mime(f)};base64,` + fs.readFileSync(A + f).toString('base64')]));
-  const out = await p.evaluate(async ([files, src]) => {
+  const out = await p.evaluate(async ([files, src, vars]) => {
+    Object.assign(window, vars);
     const imgs = {}; for (const [k, v] of Object.entries(files)) imgs[k] = await H.load(v);
     return await (0, eval)('(' + src + ')')(imgs, H);
-  }, [files, fn.toString()]);
+  }, [files, fn.toString(), vars]);
   for (const [name, data] of Object.entries(out)) { fs.mkdirSync((A + name).replace(/[^/]+$/, ''), { recursive: true }); fs.writeFileSync(A + name, Buffer.from(data.split(',')[1], 'base64')); }
   await b.close(); return Object.keys(out);
 }

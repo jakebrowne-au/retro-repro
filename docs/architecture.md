@@ -239,3 +239,16 @@ Data from `/api/assets/game/<slug>` and `/api/assets/shared` (`src/server/assets
 - Themed manuals draw the original PS1 controller on the controls page (`manual.pad: "legacy"` keeps the old pad).
 - Picnic entries pages with `cards: true` lay out each entry as a taped snapshot (`manual.pages["<id>:<n>"]`) with its
   name and description, two to a row (the bestiary); a long staff list goes into two columns.
+
+## Layout pages, and the localised and tworalphs themes (Little Ralph)
+A page with `type: "layout"` draws a list of `blocks` positioned in millimetres (`src/render/manual/layout.js`, which
+documents every block: `text`, `head`, `img` with `crop`, `fit` and `fade`, `box`, `poly`, `line`, `pill`, `note` (a
+pencil scribble in Caveat, with `under`, `circle` and `arrow`) and `table`). Generators write them: hand-placing them in
+settings.json is impractical.
+- `manual.theme: "localised"` draws `manual.pages["<id>:bg"]` (a cleaned scan of the original page, at 300 dpi held to the
+  spine) under the blocks: the original manual set in English. `games/little-ralph-original`, made by
+  `scripts/prep/little-ralph/manual-original.mjs` over the pages from `npm run prep:little-ralph` step 7
+  (`7-manual-1999.mjs`, which lifts the Japanese lettering out of the boxes in `manual-1999-masks.json`).
+- `manual.theme: "tworalphs"` draws cream pages under a sky gradient with the townscape (`two:town`) faint at the foot,
+  navy titles in M PLUS Rounded 1c with an orange first letter, and the folio in a navy disc. Pictures are crops of the
+  cleaned 1999 pages. `games/little-ralph`, made by `scripts/prep/little-ralph/manual-two-ralphs.mjs`.
