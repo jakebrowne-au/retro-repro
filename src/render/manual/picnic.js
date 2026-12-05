@@ -275,7 +275,8 @@ function fireworks(c, x0, x1, base) {
   c.restore();
 }
 /** Draws a scene in the room left between y and the foot, shrunk (never enlarged) to fit; skipped below 55% size. */
-function fitScene(c, name, M, H, y) { const S = SCENES[name], h = SCENE_H[name]; if (!S) return; const room = BASE(H) - y - 1, f = Math.min(1, room / h); if (f < .55) return;
+function fitScene(c, name, M, H, y, pg) { const S = SCENES[name], h = SCENE_H[name]; if (!S) return; const room = BASE(H) - y - 1, f = Math.min(1, room / h); if (f < .55) return;
+  if (pg && room >= 18 && capture(c, pg, M, H, Math.min(room, 40))) return;
   const cx = (M.x + M.x1) / 2, b = BASE(H); c.save(); c.translate(cx, b); c.scale(f, f); c.translate(-cx, -b); S(c, cx - (M.w / 2 + 1) / f, cx + (M.w / 2 + 1) / f, b); c.restore(); }
 let BOARD = [];
 function scoreboard(c, x0, x1, base) { const w = x1 - x0, cols = [ACC(), MUSTARD, MINT, SKY, PINK], a2 = ACC2(), n = BOARD.length; if (!n) return fireworks(c, x0, x1, base);
@@ -284,9 +285,38 @@ function scoreboard(c, x0, x1, base) { const w = x1 - x0, cols = [ACC(), MUSTARD
     sticker(c, cx, cy, r, { text: fig, fill: cols[i % 5], ink: i % 5 === 0 ? WHITE : a2, tilt: [-7, 5, -4, 6][i % 4], burst: i % 2 === 0 });
     c.fillStyle = a2; c.font = `600 2.2px ${SMF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(note, cx, base + 1.8, w / n - 2); });
   c.restore(); }
-const SCENES = { scoreboard, fireworks, skyline, balloons: balloonsScene, picnic: picnicScene, treats: treatsScene, teacups: teacupsScene };
+// Scenes drawn only from the game itself: its four weapons, their Specials and the gem chain.
+const WEAPONS = [['potato', 'Potato'], ['cone', 'Ice'], ['pie', 'Pie'], ['jelly', 'Jelly']];
+function plateDoodle(c, kind, cx, cy, s, ring) { c.save(); c.shadowColor = 'rgba(74,44,32,.3)'; c.shadowBlur = .8; c.shadowOffsetY = .3; c.fillStyle = WHITE; dot(c, cx, cy, s / 2); c.restore();
+  c.strokeStyle = tint(ring, .8); c.lineWidth = .55; c.beginPath(); c.arc(cx, cy, s / 2 - 1, 0, 7); c.stroke(); food(c, kind, cx - s / 2 + 2, cy - s / 2 + 2, s - 4); }
+function arsenal(c, x0, x1, base) { const w = x1 - x0, cols = pal(), a2 = ACC2(), n = WEAPONS.length, s = Math.min(14, w / n - 4); c.save();
+  c.strokeStyle = tint(a2, .35); c.lineWidth = .3; c.setLineDash([.8, .7]); c.beginPath(); c.moveTo(x0 + w / n / 2, base - 5 - s / 2); c.lineTo(x1 - w / n / 2, base - 5 - s / 2); c.stroke(); c.setLineDash([]);
+  WEAPONS.forEach(([k, name], i) => { const cx = x0 + w * (i + .5) / n, cy = base - 5 - s / 2; plateDoodle(c, k, cx, cy, s, cols[i % 5]);
+    c.fillStyle = a2; c.font = `400 2.9px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(name, cx, base - .6); });
+  c.restore(); }
+function specials(c, x0, x1, base) { const w = x1 - x0, cols = pal(), a2 = ACC2(), sp = [['potato', 'Sweet potato'], ['cone', 'Sundae laser'], ['pie', 'Cake ring'], ['jelly', 'Jelly shield']], n = sp.length, r = Math.min(7.6, w / n / 2 - 2); c.save();
+  c.fillStyle = a2; c.font = `600 2.1px ${SMF}`; LS(c, '.25px'); c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText('SPECIAL ATTACKS', (x0 + x1) / 2, base - 2 * r - 6.2); LS(c, '0px');
+  sp.forEach(([k, name], i) => { const cx = x0 + w * (i + .5) / n, cy = base - r - 3.4; sticker(c, cx, cy, r, { fill: cols[i % 5], tilt: [-6, 5, -4, 7][i], burst: true });
+    food(c, k, cx - r * .62, cy - r * .62, r * 1.24); c.fillStyle = a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.fillText(name, cx, base, w / n - 1); });
+  c.restore(); }
+function chain(c, x0, x1, base) { const w = x1 - x0, a = ACC(), a2 = ACC2(), vals = ['500', '1,000', '1,500', '2,000'], n = vals.length; c.save();
+  const gx = i => x0 + 4 + i * (w * .62) / (n - 1), gy = i => base - 6 - i * 2.6, s = i => 5.2 + i * 1.1;
+  c.strokeStyle = tint(a2, .4); c.lineWidth = .3; c.setLineDash([.6, .6]); c.beginPath(); vals.forEach((v, i) => i ? c.lineTo(gx(i), gy(i) - s(i) / 2) : c.moveTo(gx(i), gy(i) - s(i) / 2)); c.stroke(); c.setLineDash([]);
+  vals.forEach((v, i) => { food(c, 'gem', gx(i) - s(i) / 2, gy(i) - s(i), s(i)); c.fillStyle = a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(v, gx(i), gy(i) + 2.6); });
+  const sx = x1 - w * .14, ss = 13; food(c, 'snowman', sx - ss / 2, base - ss - 1, ss); sticker(c, sx + ss * .55, base - ss - 1.5, 4.6, { text: '50,000', fill: a, tilt: 9, burst: true });
+  c.fillStyle = a2; c.font = `600 2px ${SMF}`; LS(c, '.2px'); c.textAlign = 'left'; c.fillText('GEMS: +500 EACH IN A RUN', x0 + 2, base + 1.4); LS(c, '0px');
+  c.restore(); }
+/** A real capture (bonus illustration, screenshot) as a taped print in the scene's place; a labelled gap in preview when it is missing. */
+let PV = false;
+function capture(c, pg, M, H, h) { const im = PIMG[pg.id + ':art']; if (!im && !(PV && pg.capture)) return false;
+  const fh = h - 4, fw = Math.min(M.w * .8, fh * 4 / 3), cx = (M.x + M.x1) / 2, cy = BASE(H) - h / 2 + .5; c.save(); c.translate(cx, cy); c.rotate(-1.4 * P / 180);
+  c.save(); c.shadowColor = 'rgba(74,44,32,.4)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-fw / 2 - 1.2, -fh / 2 - 1.2, fw + 2.4, fh + 2.4); c.restore();
+  if (im) cover(c, im, -fw / 2, -fh / 2, fw, fh); else { c.strokeStyle = tint(ACC2(), .5); c.lineWidth = .3; c.setLineDash([1.2, 1]); c.strokeRect(-fw / 2, -fh / 2, fw, fh); c.setLineDash([]);
+    c.fillStyle = ACC2(); c.font = `600 2.4px ${SMF}`; c.textAlign = 'center'; c.textBaseline = 'middle'; wrap(c, 'Capture: ' + pg.capture, fw - 4).slice(0, 3).forEach((l, i, a) => c.fillText(l, 0, (i - (a.length - 1) / 2) * 3)); }
+  c.fillStyle = 'rgba(242,178,58,.7)'; c.save(); c.rotate(-.06); c.fillRect(-5, -fh / 2 - 2.6, 10, 2.8); c.restore(); c.restore(); return true; }
+const SCENES = { arsenal, attacks: specials, chain, scoreboard, fireworks, skyline, balloons: balloonsScene, picnic: picnicScene, treats: treatsScene, teacups: teacupsScene };
 
-const SCENE_H = { scoreboard: 26, fireworks: 26, skyline: 24, balloons: 22, picnic: 25, treats: 22, teacups: 25 };
+const SCENE_H = { arsenal: 22, attacks: 25, chain: 24, scoreboard: 26, fireworks: 26, skyline: 24, balloons: 22, picnic: 25, treats: 22, teacups: 25 };
 
 /** A row of admission tickets, one per label, gently tilted. */
 function ticketRow(c, labels, title, x, w, y) {
@@ -325,12 +355,12 @@ function feet(c, pg, W, H, M, sc, tk, y) {
   let ty = y;
   if (tk.length) { const lim = H - 12.5 - (sc ? sc + 1 : 0) - 14; ticketRow(c, tk, pg.ticketsTitle || '', M.x, M.w, Math.min(lim, ty + 2 + Math.max(0, (lim - ty - 2) * .5))); }
   BOARD = String(pg.board || '').split(';').map(e => e.split('|').map(t => t.trim())).filter(e => e[0]);
-  const S = SCENES[pg.scene]; if (S) S(c, M.x - 1, M.x1 + 1, BASE(H) - (pg.scene === 'scoreboard' ? 2.5 : 0));
+  const S = SCENES[pg.scene]; if (S && !capture(c, pg, M, H, sc)) S(c, M.x - 1, M.x1 + 1, BASE(H) - (pg.scene === 'scoreboard' ? 2.5 : 0));
 }
 function pText(c, pg, W, H, k, prev, idx, bare) {
   // Decoration never pushes copy off the page: if the text would not fit with the scene and tickets, they are left out.
   if (!bare && (pg.scene || pg.tickets) && pTextFits(c, pg, W, H, idx)) return pText(c, pg, W, H, k, prev, idx, true);
-  const { M, sc, tk, maxY } = bodyBox(pg, W, H, idx, bare); paper(c, W, H); header(c, pg, W, M);
+  PV = prev; const { M, sc, tk, maxY } = bodyBox(pg, W, H, idx, bare); paper(c, W, H); header(c, pg, W, M);
   const ims = Object.keys(PIMG).length ? [pg.id, pg.id + ':s1', pg.id + ':s2'].map(q => PIMG[q]).filter(Boolean) : []; let x = M.x, w = M.w;
   if (ims.length) { w = 63; x = M.right ? M.x : M.x1 - 63; snapshots(c, pg, ims, M.right ? M.x1 - 33 : M.x, TOP + 1, maxY); }
   let cut;
@@ -355,7 +385,7 @@ function pWarning(c, pg, W, H, k, prev, idx) {
   c.strokeStyle = ACC(); c.lineWidth = .3; c.setLineDash([.9, .6]); rr(c, bx + 1.1, by + 1.1, bw - 2.2, bh - 2.2, 1.3); c.stroke(); c.setLineDash([]);
   c.fillStyle = MUSTARD; c.save(); c.translate(bx + bw - 6, by + 5.6); c.rotate(.2); poly(c, [[0, -3], [3.2, 2.4], [-3.2, 2.4]]); c.fill(); c.strokeStyle = ACC2(); c.lineWidth = .3; c.lineJoin = 'round'; c.stroke();
   c.fillStyle = ACC2(); c.fillRect(-.3, -1.2, .6, 2); dot(c, 0, 1.6, .35); c.restore();
-  const wr = draw(); if (!wr.over) fitScene(c, pg.scene, M, H, by + bh + 2); return wr.over;
+  const wr = draw(); PV = prev; if (!wr.over) fitScene(c, pg.scene, M, H, by + bh + 2, pg); return wr.over;
 }
 function pContents(c, pg, W, H, k, prev, idx) {
   const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const a2 = ACC2(), cols = pal();
@@ -375,11 +405,36 @@ function pContents(c, pg, W, H, k, prev, idx) {
     c.fillStyle = n % cols.length === 0 ? WHITE : a2; c.font = `400 4.4px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(String(i + 1), x, y + 1.55);
     c.font = `600 2.55px ${SMF}`; c.fillStyle = INK; const ls = wrap(c, p.title.trim(), cw - 3).slice(0, 2); ls.forEach((l, j) => c.fillText(l, x, y + sr + 3.6 + j * 2.9)); });
   { const n = rows.length - 1, r = Math.floor(n / nc), j = n % nc, ex = X(r % 2 ? nc - 1 - j : j) + (r % 2 ? -8.5 : 8.5); c.fillStyle = MUSTARD; star(c, ex, Y(r), 2.4, 1.1); c.strokeStyle = a2; c.lineWidth = .25; c.stroke(); }
-  skyline(c, M.x - 1, M.x1 + 1, BASE(H));
+  specials(c, M.x - 1, M.x1 + 1, BASE(H));
   return false;
 }
+/** Bestiary cards (an entries page with cards: true): each entry a taped snapshot from the game (manual.pages
+ *  "<id>:<n>") with its name and a line or two, two to a row, tilted a little like photos pinned up at the park.
+ *  The page's body follows under the cards. */
+function pCards(c, pg, W, H, k, prev, idx) {
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), gap = 5, cw = (M.w - gap) / 2, ih = cw * (its.length > 2 ? .5 : .62);
+  let y = TOP + 3;
+  for (let r = 0; r * 2 < its.length; r++) {
+    let rowH = 0; const row = its.slice(r * 2, r * 2 + 2);
+    row.forEach(([name, desc], j) => {
+      const i = r * 2 + j, x = M.x + j * (cw + gap), im = PIMG[pg.id + ':' + i], tilt = ((i % 3) - 1) * .9 * P / 180;
+      c.font = `400 2.3px ${SMF}`; const ls = wrap(c, desc || '', cw - 1).slice(0, 3), h = ih + 2.4 + 4.6 + ls.length * 2.9;
+      c.save(); c.translate(x + cw / 2, y + ih / 2 + 1.2); c.rotate(tilt);
+      c.save(); c.shadowColor = 'rgba(74,44,32,.4)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-cw / 2, -ih / 2 - 1.2, cw, ih + 2.4); c.restore();
+      if (im) cover(c, im, -cw / 2 + 1.2, -ih / 2, cw - 2.4, ih); else if (prev) { c.strokeStyle = tint(a2, .5); c.lineWidth = .3; c.setLineDash([1.2, 1]); c.strokeRect(-cw / 2 + 1.2, -ih / 2, cw - 2.4, ih); c.setLineDash([]); }
+      c.fillStyle = 'rgba(242,178,58,.7)'; c.save(); c.rotate(-.08 + j * .14); c.fillRect(-4.5, -ih / 2 - 2.6, 9, 2.6); c.restore(); c.restore();
+      const ty = y + ih + 2.4 + 4; c.fillStyle = a; c.font = `400 3.6px ${CF}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText(name, x, ty);
+      c.fillStyle = INK; c.font = `400 2.3px ${SMF}`; ls.forEach((l, q) => c.fillText(l, x, ty + 3.3 + q * 2.9)); rowH = Math.max(rowH, h);
+    });
+    y += rowH + 4;
+  }
+  if (pg.body) { c.font = `400 2.45px ${SMF}`; c.fillStyle = INK; c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+    for (const para of String(pg.body).split(/\n\s*\n/)) { for (const l of wrap(c, para.replace(/\n/g, ' '), M.w)) { if (y > BASE(H) - 2) return true; c.fillText(l, M.x, y + 2); y += 3.2; } y += 1.6; } }
+  return y - 4 > H - 12;
+}
 function pEntries(c, pg, W, H, k, prev, idx) {
-  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), weap = /weapon/i.test(pg.title || ''), T = 13, tx = M.x + T + 3.5, tw = M.x1 - tx, top = TOP + 1.5, maxY = H - 12, gap = 3.2, d0 = weap ? 7.4 : 5.4;
+  if (pg.cards) return pCards(c, pg, W, H, k, prev, idx);
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const its = items(pg), a = ACC(), a2 = ACC2(), weap = /weapon/i.test(pg.title || ''), T = its.length > 5 ? 9.6 : 13, tx = M.x + T + 3.5, tw = M.x1 - tx, top = TOP + 1.5, maxY = H - 12, gap = 3.2, d0 = weap ? 7.4 : 5.4;
   let size = 2.6, L = [], hs = []; for (size of [2.6, 2.45, 2.3, 2.15]) { L = its.map(([, d]) => richLines(c, descRuns(d), tw, size)); hs = L.map(ls => Math.max(T, d0 + ls.length * size * 1.32)); if (top + hs.reduce((s, h) => s + h, 0) + gap * (its.length - 1) <= maxY) break; }
   const lh = size * 1.32; let y = top, over = false;
   its.forEach(([name], i) => { if (over) return; if (y + hs[i] > maxY) { over = true; return; } const im = PIMG[pg.id + ':' + i], kind = foodOf(name), cx = M.x + T / 2, cy = y + T / 2;
@@ -393,7 +448,7 @@ function pEntries(c, pg, W, H, k, prev, idx) {
     if (weap) { for (let p = 0; p < 4; p++) { c.fillStyle = MUSTARD; star(c, tx + 1 + p * 2.5, y + 5.5, 1.05, .48); c.strokeStyle = a2; c.lineWidth = .18; c.stroke(); } c.fillStyle = a2; c.font = `600 1.75px ${SMF}`; LS(c, '.12px'); c.fillText('POWER 1–4', tx + 10.6, y + 6.15); LS(c, '0px'); }
     let dy = y + d0; for (const ln of L[i]) { drawRich(c, ln, tx, dy + size * .8, size); dy += lh; }
     y += hs[i] + gap; if (i < its.length - 1) { c.fillStyle = tint(a2, .4); for (let x = M.x; x < M.x1; x += 1.3) dot(c, x, y - gap / 2, .16); } });
-  if (!over) fitScene(c, pg.scene, M, H, y);
+  PV = prev; if (!over) fitScene(c, pg.scene, M, H, y, pg);
   return over;
 }
 function drawRich(c, line, x, y, size) { c.font = `400 ${size}px ${SMF}`; const sp = c.measureText(' ').width, a = ACC(); c.textAlign = 'left'; c.textBaseline = 'alphabetic';
@@ -403,7 +458,7 @@ function pControls(c, pg, W, H, k, prev, idx) {
   // the controller sits on a round picnic plate
   const cx = M.x + M.w / 2, cy = 52;
   c.save(); c.shadowColor = 'rgba(74,44,32,.22)'; c.shadowBlur = 1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.beginPath(); c.ellipse(cx, cy - .5, 29, 15.5, 0, 0, 7); c.fill(); c.restore();
-  c.strokeStyle = tint(ACC(), .3); c.lineWidth = .5; c.setLineDash([.9, .7]); c.beginPath(); c.ellipse(cx, cy - .5, 27, 13.6, 0, 0, 7); c.stroke(); c.setLineDash([]);
+  c.strokeStyle = tint(ACC(), .3); c.lineWidth = .5; c.setLineDash([.9, .7]); c.beginPath(); c.ellipse(cx, cy + 1.5, 26.5, 15, 0, 0, 7); c.stroke(); c.setLineDash([]);
   return pControlsBody(c, pg, W, H, M);
 }
 // The prototype's controller layout (src/render/manual/controls.js) with the picnic text styling.
@@ -442,26 +497,45 @@ function cycleStrip(c, names, M, y) { const n = names.length, s = 9, gap = (M.w 
   c.beginPath(); c.moveTo(xb, y - .3); c.quadraticCurveTo(xb, yl - 1.2, (xa + xb) / 2, yl - 1.2); c.quadraticCurveTo(xa, yl - 1.2, xa, y - .3); c.stroke(); c.setLineDash([]);
   c.fillStyle = tint(ACC(), .6); poly(c, [[xa, y - .2], [xa - .9, y - 1.6], [xa + .9, y - 1.6]]); c.fill(); }
 function pCredits(c, pg, W, H, k, prev, idx) {
-  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const cols = pal(), a2 = ACC2(), cw = M.w * .74, cx = M.x + M.w / 2;
+  const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); const cols = pal(), a2 = ACC2();
   const lines = String(pg.body || '').split('\n').map(s => s.trim()).filter(Boolean);
-  c.font = `600 3.1px ${SMF}`; const L = lines.map(l => { const m = l.match(/^([^:]{1,60}):\s*(.+)$/); return m ? { role: m[1], name: wrap(c, m[2], cw - 6) } : { role: '', name: wrap(c, l, cw - 6) }; });
-  const hOf = e => (e.role ? 4.6 : 1.6) + e.name.length * 3.9 + 2.2, gap = 3.2, total = L.reduce((s, e) => s + hOf(e) + gap, 0) - gap;
-  const scene = H - FOOT - 24; let y = TOP + 2 + Math.max(0, (scene - TOP - 2 - total) * .5), over = false;
-  L.forEach((e, i) => { const h = hOf(e); if (y + h > H - 13) { over = true; return; } const x = cx - cw / 2, tilt = (i % 2 ? 2.2 : -2) * P / 180;
+  // One column of name cards, or two when a long staff list would not fit above the scene (the scene is then left out).
+  const lay = n => { const cw = n === 1 ? M.w * .74 : (M.w - 4) / 2; c.font = `600 3.1px ${SMF}`;
+    const L = lines.map(l => { const m = l.match(/^([^:]{1,60}):\s*(.+)$/); return m ? { role: m[1], name: wrap(c, m[2], cw - 4) } : { role: '', name: wrap(c, l, cw - 4) }; });
+    const hOf = e => (e.role ? 4.6 : 1.6) + e.name.length * 3.9 + 2.2, per = Math.ceil(L.length / n), colH = q => L.slice(q * per, q * per + per).reduce((s, e) => s + hOf(e) + 3.2, 0) - 3.2;
+    return { cw, L, hOf, per, total: Math.max(...Array.from({ length: n }, (_, q) => colH(q))) }; };
+  let n = 1, Lo = lay(1); const scene = H - FOOT - 24;
+  if (TOP + 2 + Lo.total > (pg.scene ? scene : H - 13)) { n = 2; Lo = lay(2); }
+  const { cw, L, hOf, per, total } = Lo, gap = 3.2, room = (n === 1 && pg.scene ? scene : H - 13) - TOP - 2;
+  const y0 = TOP + 2 + Math.max(0, (room - total) * .5); let over = false;
+  L.forEach((e, i) => { const q = Math.floor(i / per), cx = n === 1 ? M.x + M.w / 2 : M.x + cw / 2 + q * (cw + 4);
+    let y = y0; for (let j = q * per; j < i; j++) y += hOf(L[j]) + gap;
+    const h = hOf(e); if (y + h > H - 13) { over = true; return; } const x = cx - cw / 2, tilt = (i % 2 ? 2.2 : -2) * P / 180 / n;
     c.save(); c.translate(cx, y + h / 2); c.rotate(tilt); c.translate(-cx, -(y + h / 2));
     c.save(); c.shadowColor = 'rgba(74,44,32,.3)'; c.shadowBlur = .8; c.shadowOffsetY = .3; c.fillStyle = WHITE; rr(c, x, y, cw, h, 1.6); c.fill(); c.restore();
     if (e.role) { c.save(); rr(c, x, y, cw, h, 1.6); c.clip(); c.fillStyle = cols[i % cols.length]; c.fillRect(x, y, cw, 3.6); c.restore();
       c.fillStyle = i % cols.length === 0 ? WHITE : a2; c.font = `400 2.5px ${CF}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(e.role, cx, y + 2.65); }
-    c.fillStyle = INK; c.font = `600 3.1px ${SMF}`; c.textAlign = 'center'; let ny = y + (e.role ? 4.6 : 1.6) + 3; for (const n of e.name) { c.fillText(n, cx, ny); ny += 3.9; }
+    c.fillStyle = INK; c.font = `600 3.1px ${SMF}`; c.textAlign = 'center'; let ny = y + (e.role ? 4.6 : 1.6) + 3; for (const nm of e.name) { c.fillText(nm, cx, ny); ny += 3.9; }
     c.fillStyle = 'rgba(242,178,58,.75)'; c.save(); c.translate(i % 2 ? x + cw - 3 : x + 3, y - .2); c.rotate(i % 2 ? .6 : -.6); c.fillRect(-3, -1, 6, 2); c.restore();
-    c.restore(); y += h + gap; });
-  balloonsScene(c, M.x, M.x1, BASE(H));
+    c.restore(); });
+  PV = prev; if (pg.scene && n === 1) fitScene(c, pg.scene, M, H, scene, pg);
   return over;
 }
 function pNotes(c, pg, W, H, k, prev, idx) { const M = MG(idx, W); paper(c, W, H); header(c, pg, W, M); c.strokeStyle = tint(ACC(), .3); c.lineWidth = .2; for (let y = 29; y < H - 13; y += 7) { c.beginPath(); c.moveTo(M.x, y); c.lineTo(M.x1, y); c.stroke(); } }
 /** Back page: the prototype's back (logo box, serial and small print stay put) with a scalloped awning and a picnic spread. */
 function pBackPicnic(c, pg, W, H, k, prev) {
   pBack(c, pg, W, H, k, prev);
+  const art = PIMG['back:art'], shots = ['back:s1', 'back:s2', 'back:s3'].map(q => PIMG[q]).filter(Boolean);
+  if (art) { // real key art across the top, then the game's own screenshots as taped prints
+    const ay = 9.5, ah = H * .42; c.save(); c.beginPath(); c.rect(-BL.l, ay, W + BL.l + BL.r, ah); c.clip(); cover(c, art, -BL.l, ay, W + BL.l + BL.r, ah); c.restore();
+    c.fillStyle = ACC(); c.fillRect(-BL.l, ay + ah, W + BL.l + BL.r, .8);
+    awning(c, W, 8.2);
+    if (shots.length) { const n = shots.length, g = 4, fw = Math.min(31, (W - 16 - g * (n - 1)) / n), fh = fw * .75, tot = n * fw + (n - 1) * g, x0 = (W - tot) / 2, y0 = ay + ah + 5.5, tilts = [-3, 2, -2.4];
+      shots.forEach((im, i) => { const cx = x0 + i * (fw + g) + fw / 2, cy = y0 + fh / 2 + (i === 1 ? .8 : 0); c.save(); c.translate(cx, cy); c.rotate(tilts[i % 3] * P / 180);
+        c.save(); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 1.1; c.shadowOffsetY = .4; c.fillStyle = WHITE; c.fillRect(-fw / 2 - 1.1, -fh / 2 - 1.1, fw + 2.2, fh + 2.2); c.restore();
+        cover(c, im, -fw / 2, -fh / 2, fw, fh); c.fillStyle = 'rgba(242,178,58,.75)'; c.save(); c.rotate(-.08); c.fillRect(-4.5, -fh / 2 - 2.4, 9, 2.6); c.restore(); c.restore(); }); }
+    return;
+  }
   awning(c, W, 8.2);
   const kinds = ['potato', 'cone', 'pie', 'jelly'], s = 13, g = 4.5, tot = kinds.length * s + (kinds.length - 1) * g, x0 = (W - tot) / 2, y = H * .42 + 8;
   kinds.forEach((kd, i) => { const cx = x0 + i * (s + g) + s / 2, cy = y + s / 2; c.fillStyle = WHITE; dot(c, cx, cy, s / 2); c.strokeStyle = tint(ACC(), .5); c.lineWidth = .5; c.beginPath(); c.arc(cx, cy, s / 2 - 1.1, 0, 7); c.stroke(); food(c, kd, cx - s / 2 + 2.2, cy - s / 2 + 2.2, s - 4.4); });

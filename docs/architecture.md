@@ -10,7 +10,7 @@ src/render/             shared drawing code: text, colour, patterns, barcode, im
   cover/  manual/       renderer state (bound before drawing) and shared pieces
   export/               png300 (pHYs), the A4 sheet, manual PDFs (jsPDF), layered PSD (ag-psd)
 src/schema/             defaults and migrate(): prototype exports (ps1-cover v1–2, manual) → schema 3
-src/ui/                 the cover and manual editors (Vite pages), downloads, AI client, game folders
+src/ui/                 the cover and manual editors and the gallery (Vite pages), downloads, AI client, game folders
 src/server/             Vite dev-server endpoints: /api/ai (Anthropic API, key from .env) and /api/games
 src/headless/           the same renderers without UI, driven by Playwright for the CLI
 scripts/                build-game, audit, lint-copy, new-platform, measure
@@ -57,3 +57,109 @@ hand-drawn island map for the contents, a scroll for credits and an "Adventure l
 
 The matching cover look is opt-in too: `backBg: "parchment"` with `backStyle: "tome"` gives a framed parchment back
 with three gold screenshot frames and the `menu` items as a row of numbered medallions.
+
+## Logo files
+Logo slots take SVG as well as PNG, and SVG prints sharpest. A game can point `images.logo` and `images.mark` at
+`assets/logos/ps1-pal/console-logo.svg` and `console-wordmark-white.svg` (the owner's own files, never committed).
+`cover.wmRight` (mm) overrides how far the front band wordmark sits from the right trim (spec default 3.8).
+
+Picnic scenes drawn from the game rather than invented: `arsenal` (the four weapons on plates), `attacks` (their
+Specials) and `chain` (rising gem values and the 50,000 snowman). A page can also set `capture` (what to grab, such as
+"a bonus illustration"); the image `manual.pages["<id>:art"]` then prints as a taped photo in the scene's place, and
+the preview shows a labelled gap until it is supplied.
+
+`images.fpubL` (a list) stacks developer and publisher logos in the front's bottom-left corner above the band, on a
+white plate unless `cover.fpubPlate` is false, as on PAL fronts such as Crash Bandicoot 2. `images.fpub` stays the
+single logo on the right (for example the Sony Computer Entertainment mark).
+
+On the PS1 PAL menu back, a fourth and fifth `images.shots` entry fill the column beside the menu card as taped prints
+when there is no character cut-out. In the picnic manual, `manual.pages["back:art"]` puts real key art across the back
+page with `back:s1` to `back:s3` as screenshot prints beneath it.
+
+## Quest theme (The Adventure of Little Ralph)
+`manual.theme: "quest"` (`src/render/manual/quest.js`) draws parchment pages under a crenellated castle wall, titles
+in the game’s own black dialogue boxes, a stone-and-grass footer and orange HUD-style folios. Warning, contents,
+controls, entries and credits pages reuse the house layouts underneath. Extras per page:
+- `scene`: `fruits` (the fruit chain), `sword`, `stages` (with `stagesEasy`, the stage where Easy ends, and
+  `stagesNote`), `versus` (a boss duel). Shrunk or left out rather than pushing copy off the page.
+- `icons` (`"fruit|heart|img:who:0|shield|chest"`): a small tile beside each entry, drawn (`fruit`, `heart`, `shield`,
+  `chest`, `sword`, `slash`, `thrust`, `charge`, `power`) or taken from a page image with `img:<key>`.
+- `manual.pages["<id>:fig"]` with `figH` (mm): a cut-out figure beside an entries page.
+- `manual.pages["<id>:screen"]` with `screen` (`"Score@.8,.08;Hearts@.3,.08"`, label at fractions of the image) and
+  `screenTitle`: a labelled screenshot diagram.
+- `manual.pages["<id>:p1"]` to `p3` with `printCaps` (`|`-separated) and `printAspect`: framed prints with captions.
+- `capture`: what to grab; the preview shows a labelled gap in the scene’s place until `<id>:art` is supplied.
+
+`cover.backStyle: "quest"` on the PS1 PAL back sets the tagline and blurb in dialogue boxes, overlaps four framed
+screenshots and adds a fruit-chain row from `cover.chain` (`|`-separated values), `chainTitle` and `heartNote`.
+
+Game art that is cut from scans is rebuilt by a script per game, such as `npm run prep:little-ralph`
+or `npm run prep:linda-cube-again` (`scripts/prep/<slug>/`), so the untracked files can always be made again from the owner’s scans.
+
+## Ark theme (Linda Cube Again)
+`manual.theme: "ark"` (`src/render/manual/ark.js`) is drawn from the game's own screens: pale granite paper under a
+granite title bar, page titles on the game's green bevelled menu buttons, pictures in granite window frames, and a
+granite foot strip with the folio on a small button. The granite is a speckled tile generated with a fixed seed, so
+renders always match. Warning, contents, controls, entries and credits pages reuse the house layouts underneath.
+Extras per page:
+- `scene`: `seasons` (an eight-year bar of season cells ending at the meteor, from `years`, `seasons`, `yearsNote`),
+  `quota` (a granite panel per scenario with ♂ ♀ and its quota, from `quota: "Name:30|…"` and `quotaNote`) or
+  `battle` (the party in the middle of four blocks, from `blocks`, `party` and `blocksNote`).
+- `icons`: `paw`, `tent`, `meat`, `coin`, `plane`, `crate`, `mars`, `venus`, `ark`, `season`, or `img:<key>`.
+- `<id>:screen` with `screen` and `screenTitle`, and `<id>:p1` to `p3` with `printCaps`, as in the quest theme.
+  On entries pages, `footPrints` (mm) sets the prints at the foot and keeps the entries above them.
+
+`cover.backStyle: "ark"` on the PS1 PAL back puts the tagline on a green button, a 2 × 2 grid of granite-framed
+screenshots (`cover.arkShotW`, its share of the panel width) beside the character cut-out, and the blurb in a granite
+window with white text.
+
+## Blueprint theme (Gradius Gaiden)
+`manual.theme: "blueprint"` (`src/render/manual/blueprint.js`) follows the game's own inlay: pale drafting paper on
+2.5 mm and 10 mm blue grids, a black grid title band with the page title in neon Share Tech Mono and a strip of six
+power-meter cells, a black grid foot, and the folio in a lit orange meter cell. The fonts are Share Tech and Share Tech
+Mono (OFL), loaded from `fonts/themes.css`. Extras per page:
+- `ship`: a black panel with the fighter's wireframe (`wire`, an image key), `shipName`, `role`, and its own meter
+  (`gauge`, letters, and `gaugeNames`); `panelH` sets its height. The page's entries sit below it.
+- `scene: "meter"`: the power meter (`meter`, `gaugeNames`, `meterNote`), with `meterEdit` and `editNote` for a
+  Gauge Edit row underneath.
+- `icons`: `cell:X` (a meter cell lettered X), `num:N`, `shield`, `force`, `guard`, `limit`, `capsule`, `blue`, or
+  `img:<key>`. `<id>:p1` to `p3` with `printCaps` and `footPrints`, as in the quest theme.
+
+`cover.backStyle: "blueprint"` on the PS1 PAL back puts the tagline in a neon grid bar, `cover.bpShots` (default 3)
+neon-framed screenshots with `shotCaps`, the blurb in a black grid window, a row of fighters (`cover.fighters`, drawn
+from the shot images after the screenshots) and the power meter (`cover.meter`, with `cover.meterLit` cells lit).
+On the disc, `cover.discFpub: false` leaves out the publisher's mark at the top, and `cover.discFootY` (mm) moves the
+foot line.
+
+## Raid theme (Night Raid)
+`manual.theme: "raid"` (`src/render/manual/raid.js`) follows Night Raid's own look: pale silver pages (the disc is a
+silver print) with faint blue speed streaks from the front, a title band of the red nebula from the Japanese inlay's
+story page (`manual.pages["theme:nebula"]`, made by `npm run prep:night-raid`) with the page title in widely spaced
+glowing capitals over a bracketed subtitle (`sub`), the game's green score thermometer down the outer edge, and the
+folio as the red WAVE gauge with the bombs as green dots, filling as the book goes on. Extras per page:
+- `scene: "wave"` (the WAVE gauge filling, the wings launched, a chain, from `waveNote`, `waveSteps` and `waveH`) or
+  `scene: "thermo"` (the score thermometer from −100 to +100, from `thermoNote`, `thermoUp` and `thermoDown`).
+- `icons`: `wing`, `chain`, `guard`, `gauge`, `item`, `power`, `bomb`, `plus`, `minus`, `zero`, `enemy`, `num:<n>` or
+  `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and `footPrints` on entries pages, as in the other themes.
+- The back page takes `line`, a line set across the nebula, and `back:art` (the clear logo).
+
+`cover.backStyle: "raid"` on the PS1 PAL back (on `images.bg`, the nebula) sets the tagline in spaced capitals, four
+screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
+WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
+
+## Gallery
+`npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
+`games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
+
+## Logos over art, discs and light backs
+- `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
+  `cover.fpubBox` (off by default) instead puts a white plate behind the right-hand front logo and the disc's.
+- `cover.discVariants: [{ name, cover: {…}, images: {…} }]` are alternative discs for the same game; the gallery shows
+  them under the main disc. `disc_style: "gingham"` (with `discCol`) and `cover.discLogo` (the back's title logo across
+  the top of the disc) are there for them, and for any game.
+- `cover.backLight` sets the back's footer in dark ink for a light back ground.
+- Manual covers: the band wordmark is centred (`spec.manualMarkCentre`), and `manual.pages["cover:pub"]` and
+  `["cover:fpub"]` put the publisher and Sony logos on the art above the band, as on PAL manuals such as Tekken 3.
+- Themed manuals draw the original PS1 controller on the controls page (`manual.pad: "legacy"` keeps the old pad).
+- Picnic entries pages with `cards: true` lay out each entry as a taped snapshot (`manual.pages["<id>:<n>"]`) with its
+  name and description, two to a row (the bestiary); a long staff list goes into two columns.

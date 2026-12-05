@@ -1,0 +1,219 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "The Adventure of Little Ralph",
+    "serial": "SLPS 01853"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "THE ADVENTURE OF LITTLE RALPH",
+    "tag": "The classic jump-action adventure PlayStation was waiting for",
+    "pub": "English fan translation edition",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "The Adventure of Little Ralph © 1999 New Corporation. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. English translation by its fan authors.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "Demons have invaded the human world, and when young Ralph stood up to them, their leader Valgo shrank him into a child! Armed with the Holy Sword, Little Ralph must chase the demons to a lost continent and rescue his friend Leticia.\n\nSlash and thrust through eight stages of traps, hidden routes and peculiar monsters – then grow back to full size for head-to-head boss duels.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "chS": 0.62,
+    "chX": 0.81,
+    "chY": 0.47,
+    "tlS": 0.92,
+    "reproBadge": true,
+    "backStyle": "quest",
+    "menu": "",
+    "chain": "100|200|400|800|1,600|3,200|6,400",
+    "chainTitle": "Fruit chain – each one doubles",
+    "heartNote": "Heart",
+    "backLight": true,
+    "fpubPlate": false
+  },
+  "manual": {
+    "title": "The Adventure of Little Ralph",
+    "accent": "#d9661f",
+    "accent2": "#1f2a6b",
+    "theme": "quest",
+    "serial": "SLPS 01853",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "The Adventure of Little Ralph",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
+        "id": "warning"
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Prologue",
+        "id": "story",
+        "body": "Demons have poured into the world of humans. When a brave young man named Ralph stood up to them, their leader Valgo cast a spell that shrank him into a little boy.\n\nRalph’s friend Leticia used her magic to save his life, but Valgo carried her away. Then the Holy Sword appeared before Ralph and chose him to save the world.\n\nNow, sword in hand and a good deal shorter than he would like, Little Ralph sets out after the demons – all the way to a lost continent.",
+        "caption": "Through the old town|Over the rooftops and far away",
+        "imgPos": "top"
+      },
+      {
+        "type": "entries",
+        "title": "Who’s who",
+        "id": "who",
+        "items": "Ralph | A brave young man turned into a child by Valgo’s spell. He may be small, but with the Holy Sword in hand he is more than a match for any monster.\nLeticia | Ralph’s friend, whose magic saved his life. Valgo has carried her off, and nobody yet knows why.\nValgo | Leader of the demons that invaded the human world. It was his spell that shrank Ralph.\nThe Holy Sword | A legendary blade that appeared before Ralph and chose him as its bearer. One good blow sends monsters flying.",
+        "icons": "|||sword",
+        "figH": "33"
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "id": "getting-started",
+        "body": "Insert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nChoose Easy or Normal. On Easy you play the first five stages and start every life with a shield. Normal takes you through all eight stages, and only Normal leads to the true ending.\n\nClear the game and a versus mode opens, where two players can fight as Ralph or any of the bosses.",
+        "scene": "stages",
+        "stages": "8",
+        "stagesEasy": "5",
+        "stagesNote": "Easy ends here|True ending",
+        "capture": "the screen where you choose Easy or Normal",
+        "screen": "Stage and time, or high score@.19,.09;Lives and hearts@.5,.09;Score@.86,.09",
+        "screenTitle": "Reading the screen"
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "id": "controls",
+        "items": "D-pad | Run, and climb ropes and ladders\nCross | Jump\nSquare | Attack with the sword\nTriangle | Second attack\nStart | Pause",
+        "body": "Hold Square for a moment, then let go, for a Swing attack. When a boss appears, Ralph grows back to full size and the controls change – see Boss battles.\n\nOn some stages a pet joins in, and a second player can take control of it by pressing Select on controller 2."
+      },
+      {
+        "type": "entries",
+        "title": "Sword skills",
+        "id": "sword",
+        "items": "Slash | Ralph’s everyday attack: quick, reliable and good for most monsters.\nDown thrust | Drive the sword downwards from a jump to strike whatever is underneath.\nSwing | Hold Square, then release. It does double damage, knocks back enemy shots, and sends small monsters flying into the ones behind them.\nPower-ups | Some lengthen the sword’s reach and others let it fire shots. Lose a life and you lose them all.",
+        "icons": "slash|thrust|charge|power"
+      },
+      {
+        "type": "entries",
+        "title": "Items",
+        "id": "items",
+        "items": "Fruit | Appears in groups along the way. The first is worth 100 points and every one after it doubles, up to 6,400 each.\nHeart | Every eighth fruit in a chain becomes a heart. Collect enough of them to earn an extra life.\nRalph | A little Ralph icon is an extra life on the spot.\nShield | Protects Ralph from one hit. Without it, the next hit costs a life.\nTreasure | Hidden routes are full of extra fruit and treasure.",
+        "icons": "fruit|heart|img:who:0|shield|chest"
+      },
+      {
+        "type": "text",
+        "title": "The fruit chain",
+        "id": "scoring",
+        "body": "Pass certain points and a group of fruit appears. The first one you grab is worth 100 points, and each one after it is worth double the last, up to 6,400 points apiece.\n\nThe value drops back to 100 the moment no fruit is left in play: when the last of a group fades away, or when you pick up every one. Experts take all but one, then hurry on to bring out the next group before the straggler vanishes.\n\nKeep a chain going until eight fruits have appeared, and the eighth becomes a heart.",
+        "scene": "fruits",
+        "chain": "100|200|400|800|1,600|3,200|6,400",
+        "chainTitle": "Each fruit doubles",
+        "heartNote": "HEART"
+      },
+      {
+        "type": "text",
+        "title": "Boss battles",
+        "id": "bosses",
+        "body": "When a boss appears, Ralph grows back to full size for a one-on-one duel, fought like a head-to-head fighting game with a health bar for each side.\n\nAt full size Ralph can block, jump high and dash out of trouble, and the Holy Sword gains special attacks performed with fighting-game motions on the D-pad.\n\nClear the game and every boss becomes playable in versus mode.",
+        "scene": "versus",
+        "vs": "Ralph|Boss",
+        "capture": "a boss duel with both health bars on screen",
+        "printCaps": "Full size and face to face|Not every boss fights fair"
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "id": "tips",
+        "body": "Read the scenery. No route is hidden without a clue: an exit in plain sight, or a foothold disguised as background.\n\nUse the Swing to knock back enemy shots, or to bowl one small monster into a whole row of them.\n\nMind the clock. Running out of time costs a life, and losing a life costs every power-up you were carrying.\n\nContinues are unlimited, but a Game Over resets your score to zero.",
+        "scene": "sword",
+        "moves": "Slash|Down thrust|Swing",
+        "movesNote": "Three ways with the Holy Sword",
+        "printCaps": "A Swing turns one monster into a bowling ball|Ropes and ladders lead to hidden routes"
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "id": "notes-history",
+        "body": "Little Ralph began life in 1991 as a game for the Sharp X68000 home computer, before New Corporation – an arcade operator from Kashiwazaki, Niigata – brought it to PlayStation. Its makers name Wonder Boy, Rastan and Quartet among their inspirations.\n\nIt reached Japanese shops on 3 June 1999 with a high-score contest offering an iMac and MiniDisc players as prizes. It never left Japan, but returned in 2007 as a download for PlayStation 3 and PSP.\n\nIn February 2025 zander3312 and TABA released an English fan translation of all the in-game dialogue. Much of the on-screen text was already in English, so the original graphics are untouched.",
+        "printCaps": "The Japanese cover, 1999",
+        "printAspect": "1"
+      },
+      {
+        "type": "credits",
+        "title": "Staff",
+        "id": "credits",
+        "body": "Producer: Yasuyuki Narushima\nGame design: Ryūta Aoyagi\nProgramming: Hiroyuki Murata, Katsuyoshi Yamaki, Kazuya Furukawa\nArt: Aki Wataya, Hiromi Ōi, Kenichi Orito\nScenario: Kōji Maekawa\nMusic: Hideki Satō, Hiroshi Kuronuma, Naoki Tsuchiya\nCover illustration: Shūichirō Ōtomo\nEnglish translation: zander3312 and TABA, 2025"
+      },
+      {
+        "type": "back",
+        "title": "The Adventure of Little Ralph",
+        "id": "back",
+        "body": "The Adventure of Little Ralph © 1999 New Corporation. This is a fan-made reproduction manual created for personal display. Not an official release and not for resale."
+      }
+    ]
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss2-4x.png",
+      "art/psxdc/ss10-4x.png",
+      "art/psxdc/ss16-4x.png",
+      "art/psxdc/ss20-4x.png"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "story": "art/psxdc/ss3-4x.png",
+        "story:s1": "art/psxdc/ss4-4x.png",
+        "who:0": "art/portrait-ralph.png",
+        "who:1": "art/portrait-leticia.png",
+        "back:art": "art/manual-back-art.png",
+        "back:title": "art/title-logo.png",
+        "who:fig": "art/character.png",
+        "getting-started:screen": "art/psxdc/ss9-4x.png",
+        "bosses:p1": "art/jp-back-duel.png",
+        "bosses:p2": "art/jp-back-pharaoh.png",
+        "tips:p1": "art/psxdc/ss13-4x.png",
+        "tips:p2": "art/psxdc/ss7-4x.png",
+        "notes-history:p1": "art/scans/jp-F.jpg",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:pub": "art/publisher-new-outline.png"
+      }
+    },
+    "ch": "art/character.png",
+    "tlogo": "art/title-logo-dark.png",
+    "bg": "art/back-bg.png",
+    "discArt": "art/disc-art.png",
+    "pub": "art/publisher-new.png",
+    "discPub": "art/publisher-new-white.png",
+    "fpubL": [
+      "art/publisher-new-outline.png"
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
+  }
+}

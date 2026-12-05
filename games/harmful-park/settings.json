@@ -32,7 +32,43 @@
     "reproBadge": true,
     "backStyle": "menu",
     "menu": "Potato\nIce\nPie\nJelly",
-    "menuTitle": "Four weapons on the menu"
+    "menuTitle": "Four weapons on the menu",
+    "wmRight": 8,
+    "frontRepro": false,
+    "discVariants": [
+      {
+        "name": "Red gingham with chocolate lettering",
+        "cover": {
+          "disc_style": "gingham",
+          "discCol": "#c8202e",
+          "discLogo": true,
+          "discInk": "dark"
+        }
+      },
+      {
+        "name": "Silver with chocolate lettering",
+        "cover": {
+          "disc_style": "silver",
+          "discLogo": true
+        }
+      },
+      {
+        "name": "Chocolate disc",
+        "cover": {
+          "disc_style": "colour",
+          "discCol": "#4a2c20",
+          "discInk": "light",
+          "discLogo": true
+        }
+      },
+      {
+        "name": "Black disc",
+        "cover": {
+          "disc_style": "black",
+          "discLogo": true
+        }
+      }
+    ]
   },
   "manual": {
     "title": "Harmful Park",
@@ -54,8 +90,7 @@
         "type": "warning",
         "title": "Before you play",
         "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
-        "id": "warning",
-        "scene": "balloons"
+        "id": "warning"
       },
       {
         "type": "contents",
@@ -65,11 +100,12 @@
       {
         "type": "text",
         "title": "Getting started",
-        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
+        "body": "Set up your console as described in its instruction manual, and make sure the power is off before inserting or removing a disc.\n\nInsert the disc label side up, close the disc cover and switch the power on. Plug a controller into port 1, and a memory card into slot 1 if you want to save.\n\nFrom the main menu you can play the main game through all six stages, take on Score Attack in the Starlight Dome – a special stage built for high scores – or relax with the bonus mini-games. Choose Easy (the default), Normal, Hard or Very Hard in Options.",
         "id": "getting-started",
         "tickets": "Easy|Normal|Hard|Very Hard",
         "ticketsTitle": "Difficulty",
-        "scene": "picnic"
+        "scene": "arsenal",
+        "capture": "the difficulty select screen"
       },
       {
         "type": "controls",
@@ -80,13 +116,21 @@
         "cycle": "Potato|Ice|Pie|Jelly"
       },
       {
+        "type": "entries",
+        "id": "attractions",
+        "title": "The attractions",
+        "items": "1 Opening Field | The gates are open and the welcome committee has gone haywire.\n2 Horror House | A haunted ride where the scares fight back.\n3 Animal Zone | The park’s animals, and some very large stand-ins.\n4 Coaster World | Rides at full tilt, and you are in the firing line.\n5 Ray Night Parade | The evening parade marches on, floats and all.\n6 Central Castle | The heart of the park, and Dr. Tequila’s fortress.",
+        "body": ""
+      },
+      {
         "type": "text",
         "title": "Story",
         "body": "Heartful Park was the happiest amusement park in the land, until the mad scientist Dr. Tequila sent its rides and machines berserk and turned the whole park into a fortified base.\n\nNow its gorillas, inflatable dinosaurs and runaway rides are out of control, and the visitors are being held hostage.\n\nA rival scientist sends her two fearless daughters in on flying machines, armed with nothing but a full-course meal of food. Fight through all six stages, smash the robots and bring the fun back to the park.",
         "id": "story",
         "caption": "Storm the park turned fortress | Four weapons to beat every gimmick",
         "imgPos": "top",
-        "scene": "fireworks"
+        "scene": "attacks",
+        "capture": "a bonus illustration (100% kills)"
       },
       {
         "type": "entries",
@@ -99,7 +143,22 @@
         "title": "Items",
         "items": "Gem | Each gem you collect in a row is worth 500 more than the last. Let one slip away and the value starts again at 500.\nSnowman | Every stage hides at least one. Shoot its hiding spot, keep firing until it turns white, then grab it for 50,000 points.\nPower Up | Raises your current weapon by one level.\nSpecial | Adds one Special to your stock.",
         "id": "items",
-        "scene": "treats"
+        "scene": "chain"
+      },
+      {
+        "type": "entries",
+        "id": "bestiary",
+        "title": "Bestiary",
+        "cards": true,
+        "items": "Inflatable dinosaur | A patched-up balloon monster that has clearly been popped before. It is still very big.\nThe big blue ghost | It drifts out of the gloom with its mouth wide open. Keep out of the way of whatever comes out.\nRock-face fortress | A whole wall of red stone with a furnace for a mouth, guarding the way in.\nRunaway ride | A fairground ride in a pink-and-white suit that has decided to fly about on its own."
+      },
+      {
+        "type": "entries",
+        "id": "residents",
+        "title": "More park residents",
+        "cards": true,
+        "items": "The purple diva | Lipstick, earrings and a stream of glowing bubbles. She has the stage, and she knows it.\nThe flying genie | Whooshes about in a whirl of sparkles, while a hostage waits on the shelf behind him.",
+        "body": "The park’s own mascots, the Mamesu – little blue fellows with yellow antennae – turn up everywhere: floating on balloons, dressed as ghosts, riding the attractions. Look out too for clowns, flying gumball machines, pandas, and bats swinging baseball bats."
       },
       {
         "type": "text",
@@ -118,13 +177,25 @@
         "title": "Hints and tips",
         "body": "Weaken a big enemy first, let a crowd of small ones gather, then finish them all with a Potato Special for a ×16 chain.\n\nTough enemies flash yellow when first hit and red when they are nearly destroyed.\n\nOut of Specials? Losing a life refills your stock, so a spare life can buy a fresh stock in a tight spot.\n\nCollect gems in an unbroken run – each one is worth 500 more than the last, and missing one resets the value.\n\nEvery stage hides at least one snowman worth 50,000 points.\n\nDestroy every enemy in a stage to unlock a bonus illustration.",
         "id": "tips",
-        "scene": "teacups"
+        "scene": "chain",
+        "capture": "the stage-end bonus tally"
+      },
+      {
+        "type": "text",
+        "id": "behind",
+        "title": "Behind the scenes",
+        "body": "Harmful Park was made by Sky Think System and released in Japan on 14 February 1997 – Valentine’s Day. It was the studio’s last game, and it never left Japan, not even when it came back on the PlayStation Network in 2012.\n\nIts makers wanted a shooter anyone could enjoy, whatever their age, and reviewers called it a cute ’em up in the line of Parodius. Retro Gamer later named it one of the greatest PlayStation games you’ve never played.\n\nAbout the translation: the menus and the score display were already in English. Hilltop’s 2022 fan translation adds English subtitles to the opening and the cutscenes between stages, and re-letters the park signs and enemy drops that were printed in Japanese.",
+        "caption": "The opening, with its original Japanese subtitles",
+        "imgPos": "top",
+        "scene": "skyline"
       },
       {
         "type": "credits",
         "title": "Park staff",
-        "body": "Original game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction\nSpecial thanks: the fan translation and preservation communities",
-        "id": "credits"
+        "body": "Director: Kenichi Fujita\nProducers: Junji Ōura, Masahiro Kubota\nGame design: Hisato Igami\nProgramming: Tomohisa Yamagata\nArt: Chinatsu Shibata, Eiji Kuroda, Hideki Nishimura\nMusic: Hitoshi Sawa\nOriginal game: Sky Think System, 1997\nEnglish translation: Hilltop (HilltopWorks), 2022\nManual and cover: fan reproduction",
+        "id": "credits",
+        "scene": "arsenal",
+        "capture": "a bonus illustration"
       },
       {
         "type": "back",
@@ -136,30 +207,51 @@
   },
   "images": {
     "art": "art/front.png",
-    "logo": "../../assets/logos/ps1-pal/console-logo.png",
-    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
     "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
     "shots": [
       "art/shot-1.png",
       "art/shot-2.png",
-      "art/shot-3.png"
+      "art/shot-3.png",
+      "art/shot-4.png",
+      "art/shot-5.png"
     ],
     "badges": [],
     "flags": [],
     "manual": {
       "cover": "art/front.png",
-      "logo": "../../assets/logos/ps1-pal/console-logo.png",
-      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
         "story": "art/shot-1.png",
         "story:s1": "art/shot-2.png",
-        "scoring": "art/shot-3.png"
+        "scoring": "art/shot-3.png",
+        "back:art": "art/manual-back-art.png",
+        "back:s1": "art/psxdc/ss4-4x.png",
+        "back:s2": "art/psxdc/ss6-4x.png",
+        "back:s3": "art/psxdc/ss9-4x.png",
+        "tips:art": "art/psxdc/ss8-4x.png",
+        "story:art": "art/psxdc/ss2-4x.png",
+        "bestiary:0": "art/bestiary/dinosaur.png",
+        "bestiary:1": "art/bestiary/ghost.png",
+        "bestiary:2": "art/bestiary/colossus.png",
+        "bestiary:3": "art/bestiary/serpent.png",
+        "residents:0": "art/bestiary/seahorse.png",
+        "residents:1": "art/bestiary/oldman.png",
+        "behind": "art/psxdc/ss1-4x.png",
+        "cover:fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png",
+        "cover:pub": "art/publisher-sky-think-lowres.png"
       }
     },
     "ch": "art/character.png",
     "tlogo": "art/title-logo.png",
     "discArt": "art/disc-art.png",
     "pub": "art/publisher-sky-think-lowres.png",
-    "discPub": "art/publisher-sky-think-white.png"
+    "discPub": "art/publisher-sky-think-white.png",
+    "fpubL": [
+      "art/publisher-sky-think-lowres.png"
+    ],
+    "fpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-outline.png"
   }
 }

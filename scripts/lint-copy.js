@@ -9,7 +9,7 @@
 //   - PAL-style feature lines, e.g. "1–2 Players", "Memory Card 1 Block"
 //   - controller buttons named as words (Cross, Circle), not symbols or "X button"
 //   - game terms capitalised as listed in games/<slug>/style.json ({"terms": ["Special", …]}); phrases in its
-//     "allow" list (e.g. "ice cream") are ordinary words and skipped
+//     "allow" list (e.g. "ice cream", "power meter") are ordinary words and skipped by this and the spelling check
 // --fix rewrites games/<slug>/settings.json with the fixable changes only, and lists what it changed.
 // Exit code 1 when anything is left to fix.
 import fs from 'node:fs';
@@ -25,7 +25,7 @@ const styleFile = path.join(root, 'games', slug, 'style.json');
 const style = fs.existsSync(styleFile) ? JSON.parse(fs.readFileSync(styleFile, 'utf8')) : {};
 
 // Fields that hold settings rather than words.
-const NOT_COPY = /^(id|type|layers|platform|schema|accent2?|disc_style|discCol|discInk|backBg|layout|preset|sf|smf|font|.*Col|.*Key|.*Bg|hub|pw|ph|trim|bleed|ean|cat|img.*|images?)$/i;
+const NOT_COPY = /^(id|type|layers|platform|schema|accent2?|disc_style|discCol|discInk|backBg|layout|preset|sf|smf|font|.*Col|.*Key|.*Bg|hub|pw|ph|trim|bleed|ean|cat|img.*|images?|icons|scene)$/i;
 
 const US = {
   color: 'colour', colors: 'colours', colored: 'coloured', colorful: 'colourful', favorite: 'favourite', favorites: 'favourites',
@@ -56,17 +56,20 @@ const RULES = [
 ];
 
 const findings = [], changes = [];
+// Is position i of s inside one of style.json's "allow" phrases (e.g. "power meter", an instrument, not a length)?
+const allowedAt = (s, i) => (style.allow || []).some(ph => { const lo = s.toLowerCase(), p = ph.toLowerCase(); for (let j = lo.indexOf(p); j >= 0; j = lo.indexOf(p, j + 1)) if (j <= i && i < j + p.length) return true; return false; });
 function lintString(where, value, key) {
   let out = value;
   for (const [check, re, message, fixer] of RULES) {
     re.lastIndex = 0;
-    const hits = [...out.matchAll(re)].filter(m => !(check === 'serial' && m[0] === `${m[1].toUpperCase()} ${m[2]}${m[3]}`));
+    const hits = [...out.matchAll(re)].filter(m => !(check === 'serial' && m[0] === `${m[1].toUpperCase()} ${m[2]}${m[3]}`) && !(check === 'spelling' && allowedAt(out, m.index)));
     for (const m of hits) findings.push({ where, check, message, text: context(out, m.index, m[0].length), fixable: !!fixer });
     if (fix && fixer && hits.length) {
       const before = out;
       out = out.replace(re, (...a) => {
         const groups = a.slice(1, -2), m = Object.assign([a[0], ...groups], { index: a[a.length - 2], input: a[a.length - 1] });
         if (check === 'serial' && a[0] === `${m[1].toUpperCase()} ${m[2]}${m[3]}`) return a[0];
+        if (check === 'spelling' && allowedAt(m.input, m.index)) return a[0];
         return fixer(m);
       });
       if (out !== before) changes.push({ where, check, from: context(before, 0, 0, 60), to: context(out, 0, 0, 60) });
@@ -80,7 +83,7 @@ function lintString(where, value, key) {
   // Game terms.
   for (const term of style.terms || []) {
     const re = new RegExp(`\\b${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}s?\\b`, 'gi');
-    const allowed = i => (style.allow || []).some(ph => { const lo = out.toLowerCase(), p = ph.toLowerCase(); for (let j = lo.indexOf(p); j >= 0; j = lo.indexOf(p, j + 1)) if (j <= i && i < j + p.length) return true; return false; });
+    const allowed = i => allowedAt(out, i);
     for (const m of out.matchAll(re)) if (!m[0].startsWith(term) && m[0] !== m[0].toUpperCase() && !allowed(m.index)) findings.push({ where, check: 'game terms', message: `write “${term}” with a capital, as a game term`, text: context(out, m.index, m[0].length), fixable: false });
   }
   // Feature lines.

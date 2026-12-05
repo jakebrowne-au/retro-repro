@@ -16,6 +16,21 @@ The PRO-1000 is an A2 desktop pigment printer, so A4 and A3+ sheets are easy and
   stack and print the other. Do a plain-paper test first to learn which way your stack needs turning.
 - Disc: the PRO-1000 has no disc tray, so discs go through the Epson below.
 
+## Manuals as Officeworks booklets
+Officeworks prints and saddle-stitches booklets in A5 or A4 from a PDF (300 dpi, CMYK, a multiple of 4 pages from 8
+to 56) and keeps a 5 mm white border, so the A5 printable area is 138 × 200 mm. The build writes
+`manual-booklet-A5.pdf` for this:
+- One A5 page per manual page, in reading order, so the shop's own imposition and stapling put them in order.
+- Each 119 mm page sits against the fold, centred top to bottom, with 3 mm bleed and crop marks on its three outer
+  edges, all inside the printable area. Order an A5 booklet, then trim the top, foot and outer edge at the marks
+  (a rotary trimmer, a stack at a time). What is left is a booklet the size of the manual.
+- Pages are converted to CMYK with macOS's Generic CMYK profile, and the crop marks are black only.
+- Ask for a proof or check the first copy at the fold. If the shop leaves its 5 mm border at the fold too, there is a
+  white strip at the spine; `npm run build:game -- <slug> --booklet-gutter=5` makes a file that keeps the pages off
+  the fold by 5 mm instead, which prints whole but leaves that strip white by design and makes the trimmed booklet 5 mm wider.
+- The A4 `manual-print.pdf` still works for ordinary double-sided A4 printing there (flip on the short edge, 100%):
+  fold the sheets and staple them yourself.
+
 ## Discs on the Epson Expression Premium XP-6100
 The XP-6100 prints directly on printable CDs and DVDs from its disc tray, using Epson Print CD (or the
 Epson Photo+ app).

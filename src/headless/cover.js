@@ -18,7 +18,7 @@ export async function prepareCover(slug, rawDoc) {
   const S = coverSettings(doc, EX);
   if (!Array.isArray(S.layers)) S.layers = [];
   const images = await loadGameImages(slug, doc, window.__rrGamesBase || '/games/');
-  const IMG = { ch: null, chK: null, tlK: null, cd: null, discArt: null, art: null, logo: null, mark: null, bg: null, tlogo: null, panel: null, pub: null, fpub: null, discPub: null, shots: [], badges: [], flags: [], ...images.cover };
+  const IMG = { ch: null, chK: null, tlK: null, cd: null, discArt: null, art: null, logo: null, mark: null, bg: null, tlogo: null, panel: null, pub: null, fpub: null, discPub: null, shots: [], badges: [], flags: [], fpubL: [], ...images.cover };
   // As rekey() in the editor: background removal for the character art and the back title logo.
   IMG.chK = IMG.ch ? keyImage(IMG.ch, S.chKey, num(S.chTol, 14)) : null;
   IMG.tlK = IMG.tlogo ? keyImage(IMG.tlogo, S.tlKey, num(S.tlTol, 18)) : null;

@@ -10,7 +10,12 @@ import { gingham } from '../../src/render/patterns.js';
 import { ean13 } from '../../src/render/barcode.js';
 import { featIcon, kindOf } from '../../src/render/icons.js';
 import { food } from '../../src/render/manual/picnic.js';
+import { dialogue, fruit } from '../../src/render/manual/quest.js';
+import { stone, button, sayText, framed } from '../../src/render/manual/ark.js';
+import { blackGrid, neonText, meterCell, NEON, MONO, up, framed as neonFramed } from '../../src/render/manual/blueprint.js';
+import { RAID, glowText as raidGlow, spaced as raidSpaced, hudFrame, waveScene } from '../../src/render/manual/raid.js';
 import { iconKind } from '../../src/render/manual/icons.js';
+import { palText } from './front.js';
 import { parchment, frame, rule, ribbon, medallion, PARCH, GOLD, INKB, ROYAL, CRIMSON } from '../../src/render/ornament.js';
 
 export function spine(c,x,sp,H,prev){
@@ -18,7 +23,8 @@ export function spine(c,x,sp,H,prev){
   const bw=sp*P.spine.logoShare,bh=bw*P.spine.logoAspect,bx=x+(sp-bw)/2,by=P.spine.logoTop;
   c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(bx,by,bw,bh);logoBox(c,bx,by,bw,bh,prev);
   const py=by+bh+P.spine.palGap,ph=P.spine.palH;c.fillStyle='#fff';c.fillRect(bx,py,bw,ph);
-  c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1);
+  if(P.palMatch){palText(c,x+sp/2,py+ph*.545,ph,P.front.palBar.text||{},SMF());c.textAlign='center';c.textBaseline='middle'}
+  else{c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1)}
   const parts=String(S.serial).trim().split(/\s+/).filter(Boolean),ssz=Math.min(sp*P.spine.serialShare,P.spine.serialMax);c.fillStyle='#fff';c.textBaseline='alphabetic';
   let yy=H-P.spine.serialBaseline;for(let i=parts.length-1;i>=0;i--){let f=ssz;c.font=`700 ${f}px ${SMF()}`;while(c.measureText(parts[i]).width>sp-1.4&&f>1)c.font=`700 ${f-=.1}px ${SMF()}`;c.fillText(parts[i],x+sp/2,yy);yy-=ssz*P.spine.serialStep}
   const catEnd=yy-2;c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
@@ -81,7 +87,105 @@ function menuBack(c,k,lx,lw,y,bottom,drawCh,prev){
       food(c,iconKind(t),px-ps2/2+1.1,py-ps2/2+1.1,ps2-2.2,{a:red,a2:ink});c.fillStyle=ink;c.font=`800 ${fs*1.1}px ${SF()}`;c.textAlign='center';c.textBaseline='top';c.fillText(t,px,ty+ps2+.9,cell-.4)});}
     else{let f2=fs*1.25;const line=items.join('  ·  ');c.font=`800 ${f2}px ${SF()}`;while(c.measureText(line).width>tw&&f2>1.6)c.font=`800 ${f2-=.05}px ${SF()}`;
     c.fillStyle=ink;c.fillText(line,mx,ty)}}
+  // No character cut-out: the fourth and fifth screenshots fill the column beside the menu card as taped prints.
+  const extra=IMG.shots.slice(3,5);if(!IMG.chK&&extra.length){const rx=cx+cw+3.5,rw=lx+lw-rx-1,top=y+.5,room=bottom-1.5-top,n=extra.length,gap=3.4,pad2=1.1;
+    let pw=rw-2*pad2,ph=pw*.75;if(n*(ph+2*pad2)+(n-1)*gap>room){ph=(room-(n-1)*gap)/n-2*pad2;pw=ph/.75}
+    extra.forEach((im,i)=>{const pcx=rx+rw/2+(i%2?-1:1),pcy=top+i*(ph+2*pad2+gap)+(ph+2*pad2)/2;c.save();c.translate(pcx,pcy);c.rotate((i%2?2.6:-2.2)*Math.PI/180);
+      c.save();c.shadowColor='rgba(0,0,0,.45)';c.shadowBlur=1.4*k;c.shadowOffsetY=.4*k;c.fillStyle='#fff';c.fillRect(-pw/2-pad2,-ph/2-pad2,pw+2*pad2,ph+2*pad2);c.restore();
+      cover(c,im,-pw/2,-ph/2,pw,ph,1,0,0);c.fillStyle='rgba(242,178,58,.8)';c.save();c.rotate(-.07);c.fillRect(-4.5,-ph/2-pad2-1.3,9,2.6);c.restore();c.restore()})}
   drawCh();
+}
+/* Quest back (backStyle 'quest', on a picture or plain ground): the tagline and blurb in the game's black, white-edged
+   dialogue boxes, up to four screenshots in orange frames overlapping as on the Japanese back cover, the character
+   cut-out standing beside them, and an optional fruit-chain line (S.chain, values split by |, S.chainTitle). */
+function questBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  if(S.tag){c.save();c.font=`700 2.5px ${SMF()}`;const t=String(S.tag),tw=Math.min(lw*.66,c.measureText(t).width+6),h=5;dialogue(c,lx,y,tw,h,{tail:'left',r:1.2,edge:.35});
+    c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.fillText(t,lx+tw/2,y+h/2+.1,tw-3);c.restore();y+=h+4.2}
+  const cw=lw*.64,sw=cw*.5,sh=sw*.75,fr=.8,pos=[[0,0],[cw-sw,2.6],[cw*.05,sh*.86],[cw-sw-cw*.03,sh*.86+3.4]],n=Math.min(4,Math.max(IMG.shots.length,prev?4:0));
+  for(let i=0;i<n;i++){const[px,py]=pos[i],x=lx+px+fr,yy=y+py+fr;c.save();c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=1.2*k;c.shadowOffsetY=.4*k;c.fillStyle='#e8902a';c.fillRect(x-fr,yy-fr,sw+2*fr,sh+2*fr);c.restore();
+    if(IMG.shots[i])cover(c,IMG.shots[i],x,yy,sw,sh,1,0,0);else if(prev)dashed(c,x,yy,sw,sh,'screenshot')}
+  if(n)y+=pos[n-1][1]+sh+2*fr+4;
+  drawCh();
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),vals=String(S.chain||'').split('|').map(s=>s.trim()).filter(Boolean),
+    bw=lw*.7,pd=2.6,tw=bw-2*pd,maxH=bottom-1.5-y,fs0=vals.length?7.6:0;
+  let fs=2.25,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.3,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4+(vals.length?fs0+2:0)}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);dialogue(c,lx,y,bw,bh,{tail:'side',r:1.8,edge:.45});
+  let ty=y+pd;c.fillStyle='#fff';c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{c.fillText(l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+  if(vals.length){const n2=vals.length+1,cell=tw/n2,s=Math.min(4.2,cell-1.2),fy=y+bh-pd-fs0+2.2;c.font=`800 1.85px ${SMF()}`;c.fillStyle='#f7b733';c.textAlign='left';c.textBaseline='alphabetic';
+    c.fillText(String(S.chainTitle||'Fruit chain').toUpperCase(),lx+pd,fy-.2);
+    for(let i=0;i<n2;i++){const cx=lx+pd+cell*(i+.5),heart=i===n2-1;fruit(c,heart?'heart':i%7,cx,fy+s/2+.6,s);c.fillStyle=heart?'#ff8fb0':'#fff';c.font=`800 1.8px ${SMF()}`;c.textAlign='center';c.fillText(heart?(S.heartNote||'Heart'):vals[i],cx,fy+s+2.5)}}
+}
+/* Ark back (backStyle 'ark', on a picture or plain ground), from Linda Cube Again's own screens: the tagline on the
+   game's green menu button, four screenshots in granite frames, the character cut-out beside them, and the blurb in the
+   speckled granite window the game speaks in, white text with a drop shadow. */
+function arkBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  if(S.tag){c.save();const fs=2.5;c.font=`700 ${fs}px ${SMF()}`;const t=String(S.tag),tw=Math.min(lw*.7,c.measureText(t).width+7);button(c,lx,y,tw,5.4,t,fs);c.restore();y+=5.4+3.4}
+  const cw=lw*(+S.arkShotW||.62),g=2.6,sw=(cw-g)/2,sh=sw*.75,n=Math.min(4,Math.max(IMG.shots.length,prev?4:0));
+  for(let i=0;i<n;i++){const x=lx+1.1+(i%2)*(sw+g),yy=y+1.1+Math.floor(i/2)*(sh+g);if(IMG.shots[i])framed(c,IMG.shots[i],x,yy,sw,sh);else if(prev)dashed(c,x,yy,sw,sh,'screenshot')}
+  if(n)y+=Math.ceil(n/2)*(sh+g)+2.6;
+  drawCh();
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),bw=lw*.74,pd=3,tw=bw-2*pd,maxH=bottom-1.5-y;
+  let fs=2.3,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.32,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);stone(c,lx,y,bw,bh,{edge:.55});
+  let ty=y+pd;c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{sayText(c,l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+}
+/* Blueprint back (backStyle 'blueprint', on a picture ground), from Gradius Gaiden's inlay: the tagline as neon lettering
+   in a black grid bar, three screenshots in black frames edged in the four fighters' colours with optional captions
+   (S.shotCaps, split by |), the blurb in a black grid window with a cyan edge, the fighters' line drawings in a row
+   (S.fighters, their names split by |, drawn from the images.shots after the screenshots) and the game's power meter
+   as a strip of six cells (S.meter, split by |; S.meterLit, the lit cell) when there is room for them. */
+function blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  const cols=[NEON.cyan,NEON.pink,NEON.green,NEON.lavender];
+  if(S.tag){const t=String(S.tag).toUpperCase(),h=5.2;c.font=`400 3px ${MONO}`;const tw=Math.min(lw,c.measureText(t).width+8),tx=lx+(lw-tw)/2;blackGrid(c,tx,y,tw,h,2.6);c.strokeStyle=NEON.cyan;c.lineWidth=.3;c.strokeRect(tx+.15,y+.15,tw-.3,h-.3);
+    neonText(c,t,lx+lw/2,y+h/2+1.05,NEON.cyan,3,{align:'center',maxW:tw-3});y+=h+3.2}
+  const n=Math.min(+S.bpShots||3,4),g=2.6,sw=(lw-2-g*(n-1))/n,sh=sw*.75,caps=String(S.shotCaps||'').split('|').map(s=>s.trim());
+  for(let i=0;i<n;i++){const x=lx+1+i*(sw+g);if(IMG.shots[i])neonFramed(c,IMG.shots[i],x,y+.9,sw,sh,cols[i%4]);else if(prev)dashed(c,x,y+.9,sw,sh,'screenshot');
+    if(caps[i]){c.fillStyle=cols[i%4];c.font=`400 1.75px ${MONO}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillText(caps[i].toUpperCase(),x+sw/2,y+sh+4,sw+1)}}
+  y+=sh+(caps.some(Boolean)?6:3.4);
+  drawCh();
+  const meter=String(S.meter||'').split('|').map(s=>s.trim()).filter(Boolean),mh=meter.length?9:0;
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),bw=lw,pd=3,tw=bw-2*pd,maxH=bottom-1.5-y-mh;
+  let fs=2.35,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.32,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);c.save();c.globalAlpha=.86;blackGrid(c,lx,y,bw,bh,3);c.restore();c.strokeStyle=NEON.cyan;c.lineWidth=.3;c.strokeRect(lx+.15,y+.15,bw-.3,bh-.3);
+  let ty=y+pd;c.fillStyle='#eef4ff';c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{c.fillText(l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+  y+=bh;
+  // S.fighters (names split by |): line drawings from the shots after the first S.bpShots, in a row under the blurb
+  const fn=String(S.fighters||'').split('|').map(s=>s.trim()).filter(Boolean),fims=IMG.shots.slice(n,n+fn.length),room=bottom-1.5-y-(mh?7:0);
+  if(fn.length&&fims.length&&room>9){const fw=lw/fn.length,ih=Math.min(room-5.4,fw*.95);fn.forEach((t,i)=>{const cx=lx+fw*(i+.5),im=fims[i];
+    if(im){c.save();c.shadowColor=cols[i%4];c.shadowBlur=.5;containC(c,im,cx-fw/2+1.5,y+2.6,fw-3,ih);c.restore()}neonText(c,up(t),cx,y+2.6+ih+2.4,cols[i%4],1.8,{align:'center',maxW:fw-1})});y+=ih+5}
+  if(meter.length){const my=y+1.6,nm=meter.length,cw=(lw-(nm-1)*.8)/nm,ch=4.2,lit=+S.meterLit||0;
+    meter.forEach((t,i)=>meterCell(c,lx+i*(cw+.8),my,cw,ch,t.toUpperCase(),i===lit,2))}
+}
+/* Raid back (backStyle 'raid', on a picture ground such as the Night Raid nebula), from the game's own look: the
+   tagline in widely spaced glowing capitals, four screenshots in the game's bracketed frames with captions
+   (S.shotCaps, split by |), the blurb in a dark window edged in the title lettering's cyan and red, the WAVE gauge
+   diagram from the manual (S.waveSteps, S.waveNote) and a row of
+   short callouts (S.callouts, split by |) as glowing chips when there is room. */
+function raidBack(c,k,lx,lw,y,bottom,drawCh,prev){
+  if(S.tag){raidSpaced(c,S.tag,lx+lw/2,y+3.2,3.1,lw-4,{align:'center'});y+=7}
+  const n=4,g=2.4,sw=(lw-2.4-g*(n-1))/n,sh=sw*.75,caps=String(S.shotCaps||'').split('|').map(s=>s.trim());
+  for(let i=0;i<n;i++){const x=lx+1.2+i*(sw+g);if(IMG.shots[i])hudFrame(c,IMG.shots[i],x,y+1.2,sw,sh);else if(prev)dashed(c,x,y+1.2,sw,sh,'screenshot');
+    if(caps[i]){c.fillStyle='#ffe4ea';c.font=`500 1.8px ${SMF()}`;c.textAlign='center';c.textBaseline='alphabetic';wrap(c,caps[i],sw+1).slice(0,2).forEach((l,j)=>c.fillText(l,x+sw/2,y+sh+4.6+j*2.2))}}
+  y+=sh+(caps.some(Boolean)?8.6:4);
+  drawCh();
+  const chips=String(S.callouts||'').split('|').map(s=>s.trim()).filter(Boolean),chH=chips.length?7.4:0;
+  const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean),bw=lw,pd=3,tw=bw-2*pd,maxH=bottom-1.5-y-chH;
+  let fs=2.35,lay;const layout=f=>{c.font=`500 ${f}px ${SMF()}`;const lh=f*1.32,ps=paras.map(p=>wrap(c,p,tw));return{lh,ps,h:2*pd+ps.reduce((a,l)=>a+l.length*lh,0)+(ps.length-1)*lh*.4}};
+  while((lay=layout(fs)).h>maxH&&fs>1.85)fs-=.05;
+  const bh=Math.min(lay.h,maxH);c.fillStyle='rgba(12,4,12,.78)';c.fillRect(lx,y,bw,bh);
+  const eg=c.createLinearGradient(lx,0,lx+bw,0);eg.addColorStop(0,RAID.cyan);eg.addColorStop(.5,'#fff');eg.addColorStop(1,RAID.red);c.strokeStyle=eg;c.lineWidth=.3;c.strokeRect(lx+.15,y+.15,bw-.3,bh-.3);
+  let ty=y+pd;c.fillStyle='#f6eef2';c.textAlign='left';c.textBaseline='top';c.font=`500 ${fs}px ${SMF()}`;lay.ps.forEach(ls=>{ls.forEach(l=>{c.fillText(l,lx+pd,ty);ty+=lay.lh});ty+=lay.lh*.4});
+  y+=bh;
+  // the Hug Launcher in three steps (S.waveSteps, split by |), as in the manual, when there is room for it
+  // (it takes the callouts' place when there is room for one or the other only)
+  const wh=Math.min(30,bottom-1.5-y-2.4);let showChips=true;
+  if(S.waveSteps&&wh>=20){const both=wh-chH>=20,h=both?Math.min(30,wh-chH):wh;waveScene(c,{waveNote:S.waveNote,waveSteps:S.waveSteps,waveH:h},{x:lx,w:lw,x1:lx+lw,glass:true},y+2.4+h);y+=2.4+h;showChips=both}
+  if(showChips&&chips.length&&bottom-1.5-y>=chH-.5){const cy=y+2.2,h=4.2,gap=1.6;c.font=`400 1.85px ${MONO}`;const ws=chips.map(t=>c.measureText(t.toUpperCase()).width+4),tot=ws.reduce((a,b)=>a+b,0)+gap*(chips.length-1);
+    let x=lx+Math.max(0,(lw-tot)/2);chips.forEach((t,i)=>{if(x+ws[i]>lx+lw+.01)return;c.fillStyle='rgba(12,4,12,.7)';c.fillRect(x,cy,ws[i],h);c.strokeStyle=i%2?RAID.red:RAID.cyan;c.lineWidth=.25;c.strokeRect(x+.12,cy+.12,ws[i]-.24,h-.24);
+      raidGlow(c,t.toUpperCase(),x+ws[i]/2,cy+h/2+.65,i%2?RAID.red:RAID.cyan,1.85,{font:MONO,align:'center',glow:.5});x+=ws[i]+gap})}
 }
 /* Storybook back for parchment covers (backStyle 'tome'): an italic tagline, three gilt-framed screenshots, the blurb
    set straight on the parchment in a book face, and the chapters (S.menu, one per line) as gilt medallions with roman
@@ -120,15 +224,15 @@ export function drawBackPal(c,k,b,prev){
   const m=2.6,lx=P0+m,lw=MX-m-lx,bottom=H-13;
   if(S.layout==='free'&&!IMG.panel){c.save();c.beginPath();c.rect(P0,-b,MX-P0,H+2*b);c.clip();for(const L of S.layers)drawLayer(c,L,k,prev);c.restore()}
   else if(!IMG.panel){
-    const MENU=GH&&S.backStyle==='menu',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
-      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!(PM&&S.backStyle==='tome'))drawCh();
+    const MENU=GH&&S.backStyle==='menu',QB=!GH&&S.backStyle==='quest',AB=!GH&&S.backStyle==='ark',BP=!GH&&S.backStyle==='blueprint',RB=!GH&&S.backStyle==='raid',drawCh=()=>{if(IMG.chK){const ih=H*num(S.chS,1),iw=ih*IMG.chK.width/IMG.chK.height,ccx=P0+(MX-P0)*num(S.chX,.7),ccy=H*num(S.chY,.55);
+      c.save();c.beginPath();c.rect(P0,0,MX-P0,H-12);c.clip();c.translate(ccx,ccy);if(S.chFlip)c.scale(-1,1);c.drawImage(IMG.chK,-iw/2,-ih/2,iw,ih);c.restore()}};if(!MENU&&!QB&&!AB&&!BP&&!RB&&!(PM&&S.backStyle==='tome'))drawCh();
     let y=3;const th=13;
     if(IMG.tlK){const s2=num(S.tlS,1),w2=lw*s2,h2=th*Math.max(s2,.6);containC(c,IMG.tlK,lx+(lw-w2)/2,y,w2,h2)}
     else if(PM){const sz=fitFont(c,S.title,800,SF(),9,4.5,lw-10,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle=INKB;c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.6);rule(c,lx+8,lx+lw-8,y+th+.6);c.restore()}
     else if(GH){const sz=fitFont(c,S.title,800,SF(),9.5,5,lw-6,1);c.save();c.font=`800 ${sz}px ${SF()}`;const tw0=Math.min(lw,c.measureText(S.title).width+7),tx0=lx+(lw-tw0)/2;
       c.fillStyle='#fbf3e4';c.fillRect(tx0,y,tw0,th);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(tx0,y,tw0,th);c.fillStyle='#4a2c20';c.textAlign='center';c.textBaseline='middle';c.fillText(S.title,lx+lw/2,y+th/2+.2);c.restore()}
     else{const sz=fitFont(c,S.title,800,SF(),11,6,lw,1);c.save();c.font=`800 ${sz}px ${SF()}`;c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.shadowColor='rgba(0,0,0,.8)';c.shadowBlur=1.5*k;c.fillText(S.title,lx+lw/2,y+th/2);c.restore()}
-    y+=th+3;if(PM&&S.backStyle==='tome')tomeBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
+    y+=th+3;if(PM&&S.backStyle==='tome')tomeBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(MENU)menuBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(QB)questBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(AB)arkBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(BP)blueprintBack(c,k,lx,lw,y,bottom,drawCh,prev);else if(RB)raidBack(c,k,lx,lw,y,bottom,drawCh,prev);else{const g=2.2,sw=(lw-2*g)/3,sh=sw*.75;
     for(let i=0;i<3;i++){const sx2=lx+i*(sw+g);if(IMG.shots[i]){cover(c,IMG.shots[i],sx2,y,sw,sh,1,0,0);c.strokeStyle=GH?'#4a2c20':'rgba(255,255,255,.45)';c.lineWidth=.2;c.strokeRect(sx2,y,sw,sh)}else if(prev)dashed(c,sx2,y,sw,sh,'screenshot',GH)}
     y+=sh+3;const paras=String(S.blurb).split(/\n\s*\n/).map(s=>s.replace(/\n/g,' ').trim()).filter(Boolean);
     const ic=(IMG.flags.length||prev)?6:0,tx=lx+(ic?ic+2.2:1.2),tw=lx+lw-tx-1.4,lhh=2.95;c.font=`500 2.3px ${SMF()}`;
@@ -152,8 +256,8 @@ export function drawBackPal(c,k,b,prev){
   // Footer baseline H-3.8; the PAL box (10.8 x 1.7 mm) has its top at H-4.9 beside it.
   c.font=`500 2.5px ${SMF()}`;const ftw=c.measureText(S.foot).width,pbx=lx+ftw+2,pbw=P.back.palBox.w,pbh=P.back.palBox.h,pby=H-P.back.palBox.top;
   if(GH&&S.foot){c.fillStyle='#fbf3e4';c.fillRect(lx-1,H-6.2,ftw+14.8,3.4);c.strokeStyle='#4a2c20';c.lineWidth=.2;c.strokeRect(lx-1,H-6.2,ftw+14.8,3.4)}
-  c.fillStyle=GH?'#2b1a12':'#fff';c.textAlign='left';c.textBaseline='alphabetic';c.fillText(S.foot,lx,H-P.back.footBaseline);
-  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08);
+  c.fillStyle=GH||S.backLight?'#2b1a12':'#fff';c.textAlign='left';c.textBaseline='alphabetic';c.fillText(S.foot,lx,H-P.back.footBaseline);
+  c.fillStyle='#fff';c.fillRect(pbx,pby,pbw,pbh);if(GH||S.backLight){c.strokeStyle='#000';c.lineWidth=.15;c.strokeRect(pbx,pby,pbw,pbh)}if(P.palMatch){palText(c,pbx+pbw/2,pby+pbh*.545,pbh,P.front.palBar.text||{},SMF());c.textAlign='center';c.textBaseline='middle'}else{c.fillStyle='#000';c.font=`700 ${pbh*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',pbx+pbw/2,pby+pbh/2+.08)}
   const rx=MX+P.back.rightColumn.pad,rw=RC-2*P.back.rightColumn.pad;let ry=3.4;const lbw=Math.min(rw*.48,14.2),lbh=lbw*1.02,lbx=rx+(rw-lbw)/2;
   c.fillStyle='#000';c.fillRect(lbx,ry,lbw,lbh);c.strokeStyle='#fff';c.lineWidth=.3;c.strokeRect(lbx,ry,lbw,lbh);logoBox(c,lbx,ry,lbw,lbh,prev);ry+=lbh+3.6;
   // Reversed small print: 1.9 mm, weight 500, justified (last line of each paragraph ragged).

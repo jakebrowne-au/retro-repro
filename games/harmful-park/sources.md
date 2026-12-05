@@ -39,5 +39,26 @@ page title. `npm run audit -- harmful-park` reads this file.
 - Source: captions paraphrase the Japanese back of box (SLPS 00498), which Jake scanned.
 
 ## Park staff
+- Director, producers, designer, programmer, artists and composer: https://en.wikipedia.org/wiki/Harmful_Park
 - English translation by Hilltop (HilltopWorks), released April 2022: https://retrorgb.com/harmful-park-english-translation-released.html
 - Sky Think System, Japan, 14 February 1997: Wikipedia, https://en.wikipedia.org/wiki/Harmful_Park
+
+## The attractions
+- Six attractions (Opening Field, Horror House, Animal Zone, Coaster World, Ray Night Parade, Central Castle) and the Starlight Dome Score Attack stage: https://psxdatacenter.com/games/J/H/SLPS-00498.html
+- Starlight Dome is named on the Getting started page.
+- ASSUMED: the one-line descriptions are written from the stage names, and that Central Castle is Dr. Tequila's base.
+
+## Bestiary
+- Each card is a close-up of a psxdatacenter screenshot (SLPS-00498 ss6, ss7, ss9, ss10): https://psxdatacenter.com/games/J/H/SLPS-00498.html
+- Inflatable dinosaurs: https://en.wikipedia.org/wiki/Harmful_Park
+- ASSUMED: the names are descriptive, not the in-game names, and the descriptions only say what the screenshots show.
+
+## More park residents
+- Close-ups of psxdatacenter screenshots ss11 and ss12: https://psxdatacenter.com/games/J/H/SLPS-00498.html
+- Mamesu (little blue mascots with yellow antennae, on balloons, as ghosts, riding attractions), clowns, flying gumball machines, pandas, bats with baseball bats: https://psxdatacenter.com/games/J/H/SLPS-00498.html
+- ASSUMED: descriptive names for the diva and the genie.
+
+## Behind the scenes
+- Sky Think System, 14 February 1997, Japan only, final game, PSN 2012 Japan only, for all ages, Parodius comparisons, Retro Gamer list: https://en.wikipedia.org/wiki/Harmful_Park
+- Translation: English menus and HUD in the original; Hilltop's patch subtitles the intro and cutscenes and re-letters signs and item drops, April 2022: https://retrorgb.com/harmful-park-english-translation-released.html
+- The opening's Japanese subtitles: psxdatacenter screenshot ss1.
