@@ -71,6 +71,9 @@ In `~/Documents/retro-library/ps1/<serial>/` (fetched 6 December 2026; nothing i
 A PAL front needs about 1,400 px across to print cleanly, so every front wants Jake’s 600 dpi scan, and the
 *Innocent Sin* front needs it most. LaunchBox also has Japanese flyers, clear logos and spines for all three.
 
+**Picked (Jake, 6 December 2026):** Original, in English, for all three, with The Velvet Room register manuals.
+“Upright and reversed” is kept for later.
+
 ## Edition per game – “Original, in English”
 
 The pattern from Linda³ Again, Gradius Gaiden, Night Raid and SMT: the box Atlus printed, as if Atlus had put it out in
@@ -87,7 +90,8 @@ Europe the same year, with only the words changed. The three are built as one se
   place of the Japanese screens, PAL legal lines and barcode area. Manual covers carry the **standard black PlayStation
   PAL panel along the bottom**.
 - Names: the fan patch for *Persona* keeps the Japanese names; the 1996 US release renamed nearly everyone (Masao became
-  Mark, and so on). **Default: the Japanese names, as in the patches**, with a question for Jake in the action items.
+  Mark, and so on). **Ruled (Jake, 6 December 2026): names follow the translation each edition is based on**, so the Japanese names of
+  the Redeted patch for *Persona*, Gemini’s patch for *Innocent Sin* and the US release for *Eternal Punishment*.
 
 | | Persona | Innocent Sin | Eternal Punishment |
 |---|---|---|---|

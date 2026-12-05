@@ -550,7 +550,9 @@
       "tags": [
         "Tactical RPGs and Strategy"
       ],
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "persona"
     },
     "SLPS-00548": {
       "title": "DonPachi",
@@ -1155,7 +1157,9 @@
     },
     "SLPS-02100": {
       "title": "Persona 2: Innocent Sin",
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "persona-2-innocent-sin"
     },
     "SLPS-02107": {
       "title": "Germs",
@@ -1312,7 +1316,9 @@
     },
     "SLPS-02825": {
       "title": "Persona 2: Eternal Punishment",
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "persona-2-eternal-punishment"
     },
     "SLPS-02850": {
       "title": "Twilight Syndrome: Saikai",
