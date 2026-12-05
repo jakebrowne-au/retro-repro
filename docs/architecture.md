@@ -148,6 +148,17 @@ folio as the red WAVE gauge with the bombs as green dots, filling as the book go
 screenshots in the game's bracketed frames with `shotCaps`, the blurb in a dark window edged in cyan and red, the
 WAVE diagram (`cover.waveSteps`, `cover.waveNote`) and a row of `cover.callouts` chips when there is room.
 
+## Thunder theme (Raiden DX)
+`manual.theme: "thunder"` (`src/render/manual/thunder.js`) follows Raiden DX's own look: pale lavender pages under a
+deep violet band lettered faintly with RAIDEN DX, as on the Japanese box back, the page title in white condensed
+capitals (Anton, `fonts/themes.css`) over the yellow-to-red bar of the course select screen, a column of bomb marks down
+the outer edge, a dark plate at the foot, and the folio as a course select plate with the page number in green-yellow.
+`scene: "courses"` draws the three course plates with one lit, and `scene: "weapons"` the five power-up items in their
+colours. Entries pages take item icons (`icons`: vulcan, laser, plasma, nuclear, homing, bomb, cluster, medal,
+medal-blue, power, oneup). The box back (`cover.backStyle: "thunder"`, `platforms/ps1-pal/back.js`) puts the clear logo
+and the slogan over `images.bg` (the lavender ground made by `npm run prep:raiden-dx`), four framed screenshots, a dark
+violet blurb panel and the power-up items. Everything is drawn from shapes and type: no logos and no characters.
+
 ## Gallery
 `npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
 `games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.

@@ -1,0 +1,221 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Raiden DX",
+    "serial": "SLPS 00728"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "RAIDEN DX",
+    "tag": "Raiden keeps on evolving!",
+    "pub": "Seibu Kaihatsu",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1–9 Blocks",
+    "foot": "Fan-made reproduction",
+    "legal": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "dark",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "Three years after the Crystals were driven off, what is left of their machines has regrouped to take the Earth again. Against them flies the Raiden Mk-II, a fighter-bomber built from the Crystals’ own technology.\n\nChoose from three courses, each with its own stages and play: Training, one long unbroken stage; Novice, five stages; and Expert, eight reworked stages and a hidden ninth. Every course ends with a rating of your skill, and all three are scattered with secrets and bonuses to keep you flying long after the last level.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Three courses to choose from|Bosses over the city|Battleships at sea|The fortress",
+    "reproBadge": true,
+    "backStyle": "thunder",
+    "menu": "",
+    "fpubPlate": false,
+    "callouts": "Three courses|Skill rating|Two players at once|New soundtrack",
+    "weaponSteps": "Vulcan: spreads wide|Laser: straight and strong|Plasma: bends to lock on|Nuclear: big blasts|Homing: seeks targets",
+    "weaponNote": "Power-up items"
+  },
+  "images": {
+    "art": "art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "art/psxdc/ss3.jpg",
+      "art/psxdc/ss12.jpg",
+      "art/psxdc/ss10.jpg",
+      "art/psxdc/ss16.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "cover:fpub": "art/seibu.png",
+        "story:p1": "art/psxdc/ss1.jpg",
+        "story:p2": "art/psxdc/ss2.jpg",
+        "getting-started:p1": "art/psxdc/ss5.jpg",
+        "courses:p1": "art/psxdc/ss4.jpg",
+        "weapons:p1": "art/psxdc/ss7.jpg",
+        "advanced:p1": "art/psxdc/ss19.jpg",
+        "two-players:p1": "art/psxdc/ss9.jpg",
+        "tips:p1": "art/psxdc/ss15.jpg",
+        "history:p1": "art/psxdc/F-500.jpg",
+        "history:p2": "art/launchbox/arcade-flyer.jpg",
+        "back:art": "art/launchbox/clear-logo.png"
+      }
+    },
+    "tlogo": "art/launchbox/clear-logo.png",
+    "bg": "art/back-ground.png",
+    "discArt": "art/disc-art.png",
+    "fpubL": [],
+    "fpub": "art/seibu.png",
+    "pub": "art/seibu.png",
+    "discPub": "art/seibu.png"
+  },
+  "manual": {
+    "title": "Raiden DX",
+    "accent": "#4b3590",
+    "accent2": "#e3262a",
+    "theme": "thunder",
+    "serial": "SLPS 00728",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Raiden DX",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "The Crystals return",
+        "id": "story",
+        "printCaps": "The Raiden Mk-II|Take-off",
+        "body": "Three years ago the Earth drove back the invasion of the Crystals. Now what is left of the machines they controlled has gathered into a new army, and it means to take the planet once more.\n\nTo meet it, a new fighter has been built from the Crystals’ own technology: the Raiden Mk-II, a fighter-bomber made to fly and fight at great height.\n\nRaiden DX is a new version of Raiden II, rebalanced from top to bottom, with three courses to choose from."
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Choose a course",
+        "id": "getting-started",
+        "printCaps": "Two players at once",
+        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen, then choose a course: Training, Novice or Expert.\n\nWatch the lightning bolt at the top of the course select screen. It flashes yellow and red, and its colour at the moment you choose decides which kind of bomb you start with.\n\nTwo players can play at once: player 1 flies the red fighter, player 2 the blue. When the game ends, your play is rated for skill.\n\nThe PlayStation version adds a new soundtrack, more difficulty settings as you clear the courses, and replays and a gallery to unlock. Settings and records can be saved to a memory card."
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Shot and bomb",
+        "id": "controls",
+        "items": "D-pad | Move\nTriangle | Fire\nSquare | Rapid fire\nCross or Circle | Bomb\nStart | Pause",
+        "body": "Your shot and your missiles fire together. Missiles are only fitted once you pick one up. Bombs are limited: you start with three and can carry up to seven."
+      },
+      {
+        "type": "text",
+        "title": "Courses",
+        "sub": "Training, Novice, Expert",
+        "id": "courses",
+        "scene": "courses",
+        "courseNote": "Choose a course",
+        "courseLit": 3,
+        "courseSteps": "Training: one stage, three times as long|Novice: Raiden II’s first five stages|Expert: nine stages, reworked",
+        "body": "Training (LEVEL 0) is a single stage about three times the usual length. Reach the end and the game is over.\n\nNovice is Raiden II’s first five stages, made a little easier.\n\nExpert is the hardest: nine stages laid out much as in Raiden II, but with very different scenery and enemies. Reach the end of stage 8 without losing a life or using a bomb and a ninth stage opens. In this PlayStation version, scoring 2,000,000 points on one credit opens it instead. Clear the last stage and the course starts again, harder each time."
+      },
+      {
+        "type": "text",
+        "title": "Weapons",
+        "sub": "Shots and missiles",
+        "id": "weapons",
+        "scene": "weapons",
+        "weaponNote": "Power-up items",
+        "weaponSteps": "Vulcan: spreads wide|Laser: straight and strong|Plasma: bends to lock on|Nuclear: big blasts|Homing: seeks targets",
+        "body": "Shot items change colour as they drift. Take one the colour of your shot to power it up, up to eight levels; take another colour to switch. Vulcan (red) fans out up to seven ways. Laser (blue) hits harder. Plasma (purple) bends round to lock on to enemies while you keep firing.\n\nMissiles power up to four levels in the same way. Nuclear (yellow) is slow off the mark but strong; Homing (green) chases enemies down."
+      },
+      {
+        "type": "entries",
+        "title": "Bombs and items",
+        "sub": "Pick them up",
+        "id": "items",
+        "icons": "bomb|cluster|medal|medal-blue|power|oneup",
+        "items": "Bomb | Drops one big bomb ahead that bursts after a moment, hurting enemies and wiping out their shots. Strong, but too slow for a last-second escape.\nCluster Bomb | Scatters small bombs all round you that catch enemies and their shots. Good for a quick escape, but weaker.\nMedal | Worth 500 points at first, less as it dulls. Take it as it flashes for 3,000.\nBlue Medal | Worth 3,000 at first, less as it dulls; take it as it flashes for 10,000.\nFull Power | The P item: your shot and missiles at full strength.\n1UP | An extra life, in certain stages when certain conditions are met."
+      },
+      {
+        "type": "text",
+        "title": "Mission Advanced",
+        "sub": "For the best",
+        "id": "advanced",
+        "bullets": true,
+        "printCaps": "Near the end of a long course",
+        "body": "Clear the Training course meeting all of these, and a buzzer sounds during your rating: MISSION ADVANCED.\n\nNo lives lost.\n\nNo bombs used.\n\nAt least 99 per cent of enemies destroyed.\n\nEvery radar destroyed.\n\nThen the game does not end. You take off again into a Novice course as hard as Expert’s second round, and if you clear that the same way, on into Expert itself."
+      },
+      {
+        "type": "text",
+        "title": "Secrets",
+        "sub": "Look closer",
+        "id": "secrets",
+        "bullets": true,
+        "body": "Sol. Fly over a small bump in the ground and a tower rises out of it. The name comes from Xevious.\n\nRadars. Hover over certain spots for a while and a radar appears: red, silver or gold, each with a bigger blast.\n\nMiclus. A bonus worth 10,000 points, or 50,000 if you take it just as it starts to move again.\n\nThe fairy. Hidden in certain stages. Take her for 10,000 points, and when you next lose a life she flies in and scatters items.\n\nThe results screen. Line your fighter up with where it will be shown on the results screen for a bonus by distance.\n\nCarry seven bombs of one kind and pick up one more of the same kind for 50,000."
+      },
+      {
+        "type": "text",
+        "title": "Two players",
+        "sub": "Red and blue",
+        "id": "two-players",
+        "printCaps": "Flying together",
+        "body": "Two players can play at once. Player 1 flies the red fighter and player 2 the blue one.\n\nIn a one-player game the two handle differently: the red fighter moves a little faster up and down, the blue one a little faster from side to side. With two players, both handle like the red one."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Stay alive",
+        "id": "tips",
+        "bullets": true,
+        "printCaps": "Low over the beach",
+        "body": "Choose your course at the right moment: the bolt’s colour sets your first bombs.\n\nStick with one shot colour to build it up. Every switch starts the new one again from the bottom.\n\nA full-power shot or missile picking up its own colour again scores 5,000.\n\nMedals pay most when they flash. Let them dull and wait.\n\nBombs left over count towards the bonus at the end of each stage.\n\nVulcan covers the most of the screen; Plasma follows its target while you keep firing."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The 1997 Japanese PlayStation cover|The arcade flyer",
+        "body": "Seibu Kaihatsu made Raiden DX for arcades in 1994 as a new version of Raiden II: the same game, rebalanced throughout, with new graphics in many places, three courses and a skill rating. Game Machine listed it as the fifth most successful table arcade unit in its 15 September 1994 issue.\n\nThe PlayStation version, published in Japan by Nihon System on 11 April 1997, adds a new soundtrack, the music of Viper Phase 1 and the arcade original, harder difficulty settings, replays and a gallery. Hamster reissued it in 2000.\n\nIt was never released in Europe."
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "雷電. Raiden: thunder and lightning.\n\nThe courses. 練習 renshū (Training), 初級 shokyū (Novice) and 上級 jōkyū (Expert), as Japanese sources name them.\n\nThe skill rating. 腕前判定, udemae hantei, the judgment of your skill shown when the game ends.\n\nThe fighter. 超高空戦闘爆撃機・雷電マークII, the Raiden Mk-II super high-altitude fighter-bomber.\n\nThe slogan. 雷電は進化し続ける!: Raiden keeps on evolving!"
+      },
+      {
+        "type": "back",
+        "title": "Raiden DX",
+        "id": "back",
+        "line": "Raiden keeps on evolving!",
+        "body": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition."
+      }
+    ]
+  }
+}
