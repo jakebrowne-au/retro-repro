@@ -2,42 +2,69 @@
 <html lang="en-GB">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Retro Repro gallery</title>
+<title>Retro Repro viewer</title>
 <link rel="stylesheet" href="../../../fonts/cover.css">
 <link rel="stylesheet" href="../../../fonts/themes.css">
-<style>
-:root{color-scheme:dark;--mat:#14322a;--paper:#1a211e;--ink:#e9eee9;--muted:#9fb0a7;--acc:#e6007e}
-body{margin:0;background:var(--mat);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif}
-header{position:sticky;top:0;z-index:2;background:rgba(20,50,42,.94);backdrop-filter:blur(6px);padding:12px max(3vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.1)}
-header h1{font:800 28px/1 "Barlow Condensed",sans-serif;margin:0}
-header a{color:var(--ink)}
-nav{display:flex;gap:8px;flex-wrap:wrap}
-nav a{background:var(--paper);padding:4px 12px;border-radius:999px;text-decoration:none;font-size:14px}
-nav a:hover{outline:2px solid var(--acc)}
-main{padding:20px max(3vw,16px) 60px;display:grid;gap:44px}
-section h2{font:800 34px/1.1 "Barlow Condensed",sans-serif;margin:0 0 4px}
-section .meta{color:var(--muted);margin:0 0 14px;font-size:14px}
-h3{font:700 15px/1 Barlow,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 10px}
-.row{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
-figure{margin:0;display:grid;gap:6px}
-figure img{display:block;height:var(--h,340px);width:auto;border-radius:3px;box-shadow:0 6px 20px rgba(0,0,0,.45);cursor:zoom-in;background:#222}
-figure.disc img{border-radius:50%;background:conic-gradient(#cfd3d6,#f4f5f6,#b7bcc0,#eef0f1,#c4c9cc,#cfd3d6)}
-figcaption{font-size:13px;color:var(--muted)}
-.pages{--h:230px}
-.status{color:var(--muted);font-style:italic}
-.err{color:#ff9b9b}
-dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh}
-dialog img{max-width:96vw;max-height:94vh;display:block;cursor:zoom-out}
-dialog::backdrop{background:rgba(0,0,0,.85)}
-label.size{margin-left:auto;font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}
-</style>
-<header>
-  <h1>Gallery</h1>
-  <nav id="nav"></nav>
-  <label class="size">Size <input id="size" type="range" min="160" max="700" value="340"></label>
+<link rel="stylesheet" href="./viewer.css">
+<body>
+<header class="top">
+  <h1>Viewer</h1>
+  <div class="tabs" role="tablist" aria-label="Browse">
+    <button data-mode="game" role="tab">By game</button>
+    <button data-mode="piece" role="tab">By piece</button>
+  </div>
+  <label>Images
+    <select id="source">
+      <option value="live">Live (current settings)</option>
+      <option value="built">Built (out/)</option>
+      <option value="approved">Approved (npm run snap)</option>
+    </select>
+  </label>
+  <label class="size">Size <input id="size" type="range" min="140" max="640" value="300"></label>
+  <button id="help-btn" class="ghost" title="Keyboard shortcuts (?)">Keys</button>
   <a href="../../../index.html">Studio home</a>
 </header>
-<main id="main"><p class="status">Rendering every game…</p></main>
-<dialog id="zoom"><img alt=""></dialog>
+<div class="layout">
+  <aside id="side" aria-label="Games"></aside>
+  <main id="main"><p class="muted">Loading…</p></main>
+</div>
+
+<div id="flick" class="flick" hidden>
+  <div class="bar">
+    <div class="where"><strong id="f-title"></strong> <span id="f-piece"></span> <span id="f-count" class="muted"></span></div>
+    <div class="chips" id="f-chips"></div>
+    <div class="tools">
+      <button data-act="overlay" title="Trim, bleed, safe area, folds and hub (O)">Guides</button>
+      <button data-act="compare" title="Side by side with the approved version, or another edition (C)">Compare</button>
+      <button data-act="diff" title="What changed since it was approved (D)">Diff</button>
+      <button data-act="spread" title="Manual pages as printed spreads (S)">Spreads</button>
+      <button data-act="zoom" title="Fit, 1:1 pixels at 300 dpi, or actual size (Z)">Fit</button>
+      <button data-act="info" title="Status card and check report (I)">Info</button>
+      <button data-act="close" title="Close (Esc)">✕</button>
+    </div>
+  </div>
+  <div class="stage" id="f-stage"></div>
+  <aside class="info" id="f-info" hidden></aside>
+  <div class="hint">← → pieces · ↑ ↓ <span id="f-lane">games</span> · E edition · O guides · C compare · D diff · S spreads · Z zoom · I info · Esc close</div>
+</div>
+
+<dialog id="help">
+  <h2>Keyboard</h2>
+  <dl>
+    <dt>← →</dt><dd>Previous or next piece (by game), or game (by piece)</dd>
+    <dt>↑ ↓</dt><dd>Previous or next game (by game), or piece type (by piece)</dd>
+    <dt>E</dt><dd>Switch to the next edition of the same game (concept boxes), same piece</dd>
+    <dt>O</dt><dd>Guides: trim, bleed, safe area, spine folds, disc edge and hub</dd>
+    <dt>C</dt><dd>Compare side by side: the approved version, or else another edition</dd>
+    <dt>D</dt><dd>Diff against the approved version (after <code>npm run diff</code>)</dd>
+    <dt>S</dt><dd>Manual pages as printed spreads</dd>
+    <dt>Z</dt><dd>Zoom: fit, 1:1 pixels at 300 dpi, actual size on screen</dd>
+    <dt>I</dt><dd>The game's status card and its last check report</dd>
+    <dt>Esc</dt><dd>Close</dd>
+  </dl>
+  <p class="muted">Links keep their place: copy the address to come back to the same piece.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
 <script type="module" src="./gallery.js"></script>
+</body>
 </html>

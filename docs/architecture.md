@@ -176,9 +176,20 @@ sets the tagline in chrome capitals, four screenshots in steel frames with `shot
 eight sub-weapons (`cover.chipSteps`, `cover.chipNote`, `cover.chipKind`) and a row of `cover.callouts` when there is
 room.
 
-## Gallery
-`npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It renders every game in
-`games/` with the build's own code: front, back with spines, disc and every manual page. Click an image to zoom.
+## Viewer (the gallery)
+`npm run dev`, then open `/src/ui/gallery/index.html` (also linked from the studio home page). It shows every game with
+the build's own code (`src/ui/gallery/render.js`) and the facts from `/api/studio` (`src/server/studio.js`: status
+card, check report, approved baseline, last diff, built files).
+- **By game** (one game's cover, disc variations and manual pages) or **by piece** (every front, back, disc, disc
+  variation, inside insert, manual cover or manual page, side by side).
+- **Images**: live (current settings), built (`out/<slug>/`) or approved (`out/approved/<slug>/`, from `npm run snap`).
+- Click a piece to **flick through**: ← → pieces, ↑ ↓ games (or piece types), E the next edition of the same game,
+  O guides (trim, bleed, safe area, spine folds, disc edge and hub, from the spec), C compare (with the approved
+  version, or else another edition), D the diff from `npm run diff`, S manual spreads as printed, Z fit / 1:1 pixels /
+  actual size, I the status card and check report. The address keeps the place, so a link opens the same piece.
+- Editions: a game whose images all come from another game's `art/` is listed under it (the Harmful Park concepts).
+- The pieces come from the platform (`pieces` in `platforms/<id>/index.js`), so another console's pieces (a long box
+  wrap, a spine card) show without changes to the viewer.
 
 ## Logos over art, discs and light backs
 - `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
