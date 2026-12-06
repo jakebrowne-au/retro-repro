@@ -567,7 +567,9 @@
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
       ],
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "donpachi"
     },
     "SLPS-00559": {
       "title": "Airgrave",
@@ -881,7 +883,9 @@
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
       ],
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "dodonpachi"
     },
     "SLPS-01375": {
       "title": "Paranoia Scape",
