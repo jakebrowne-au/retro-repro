@@ -5,12 +5,11 @@ items off when they land.
 
 ## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
 - [x] **Picked** (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.
-- [ ] **Check the built set** (`npm run sheet -- soul-hackers soul-hackers-disc-2 soul-hackers-disc-3`): the DEVIL SUMMONER
-      brush lettering, the back copy (my translations, marked ASSUMED) and the 24-page manual.
+- [x] **Checked the built set** (6 December 2026): “Looks great”, merged as PR 56.
 - [ ] **The 1995 Devil Summoner** was never on PlayStation (Saturn and PSP only). Leave it, or build it on another
       platform later?
-- [ ] **Disc 3** (the *Persona 2: Innocent Sin* preview): no scan exists online, so it is built from the Persona set’s
-      *Innocent Sin* disc marked PREVIEW DISC · DISC 3. A 600 dpi scan of yours, or say if your copy is a 2-disc reissue.
+- [x] **Disc 3** (the *Persona 2: Innocent Sin* preview): kept as built from the Persona set’s *Innocent Sin* disc
+      marked PREVIEW DISC · DISC 3; you won’t chase a scan (6 December 2026).
 - [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
 - [ ] **Back captures:** the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
       English captures?

@@ -1,11 +1,11 @@
 # Devil Summoner: Soul Hackers
 
-Status: review
+Status: done
 Platform: ps1-pal · SLPS 01921–3
 Direction: Original, in English (the Japanese three-disc release localised as a PAL one) with the GUMP operating manual.
 Brief: research/devil-summoner-soul-hackers.md
-PR: 56 (brief and build, open)
-Next: Jake reviews front, back, discs 1–3 and the 24-page manual.
+PR: 56 (brief and build, merged)
+Next: scans, Kaneko art and in-game checks (docs/action-items.md); "Closed beta" kept for later.
 
 ## Decisions for this game
 
