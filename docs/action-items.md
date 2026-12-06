@@ -3,12 +3,23 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Gaia Seed (PS1, SLPS 00624)
+- [x] **Picked** (6 December 2026): Original, in English, with the Gaia’s briefing manual. Seed packet kept for later.
+- [ ] **Review the build** (`npm run sheet -- gaia-seed`; manual pages via `npm run diff -- gaia-seed` in out/current/gaia-seed/):
+      the SIDE-SCROLLING SHOOTER lock-up on the front, the localised back (my translations, marked ASSUMED), the redrawn
+      disc and the 20-page manual. Then say “merge PR 64”.
+- [ ] **600 dpi scans of your copy:** front **without the obi**, back, spine, obi, disc and inlay. The real front scans
+      online are about 500 px; the 1,200 px copy is a fan reconstruction. The back is only 515 px.
+- [ ] **The manual**, every page (none online): story text, controls, the cover illustrator’s credit, and whether the
+      winged woman on the cover is Gaia and the red eyes Uranos.
+- [ ] **Captures:** the English opening narration, title, each of the seven stages and bosses, Intense Fire in use,
+      a Boss Limit running out (the G-Vector), the sound-test track titles, the three endings and the staff roll.
+- [ ] **Check in the game:** boss names (not online), starting lives, continues and difficulty settings.
+
 ## Sexy Parodius (PS1, SLPM 86009)
 - [x] **Picked** (6 December 2026): Original, in English, with The agency ledger. The Takosuke Agency, GOOD or BAD? and
       The programme kept for later; the first pass kept as `sexy-parodius-nouveau`.
-- [ ] **Review the build** (`npm run sheet -- sexy-parodius`; manual pages via `npm run diff -- sexy-parodius` in
-      out/current/): the English logo on the front and disc, the back (my translations, marked ASSUMED) and the 20-page
-      ledger. Then say “merge PR 63”, and close PR 25 (it is inside PR 63).
+- [x] **Reviewed and merged** (6 December 2026): PR 63, on Jake's word (“Looks great”). PR 25 closed (it was inside PR 63).
 - [ ] **600 dpi scans of the PS back and disc:** both are 640 px online. The build works without them (Saturn back
       layout, disc redrawn), but the disc sprites would be sharper.
 - [ ] **The English SEXY PARODIUS logo:** only 512 px online. A bigger copy, or your OK to rebuild it at print size from

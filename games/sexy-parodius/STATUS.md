@@ -1,11 +1,11 @@
 # Sexy Parodius
 
-Status: review
+Status: approved
 Platform: ps1-pal · SLPM 86009
 Direction: Original, in English with The agency ledger manual (Jake's pick, 6 December 2026): the PS front with Konami's English logo on Takosuke's plinth, the Saturn back's picture with its lines in English and the flyer's feature lines on the clouds below, the PS teal disc with the English logo, and a 20-page ledger manual whose folio is the balance carried forward. The first pass is kept as `sexy-parodius-nouveau`.
 Brief: research/sexy-parodius.md
-PRs: PR 25 (first pass) taken into PR 63; PR 63 (brief and build) open
-Next: Jake reviews the build (`npm run sheet -- sexy-parodius`; manual pages via `npm run diff -- sexy-parodius` in out/current/sexy-parodius/), then says “merge PR 63”, and PR 25 can be closed.
+PRs: PR 63 (brief and build, with PR 25 inside it) merged 6 December 2026; PR 25 closed
+Next: Nothing until scans arrive (docs/action-items.md). The Takosuke Agency, GOOD or BAD? and The programme are kept for later.
 
 ## Decisions for this game
 
@@ -14,7 +14,7 @@ Next: Jake reviews the build (`npm run sheet -- sexy-parodius`; manual pages via
 
 ## Waiting on Jake
 
-- A look at the build, and the scans listed in docs/action-items.md.
+- The scans listed in docs/action-items.md.
 
 ## Notes
 

@@ -42,6 +42,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Persona (set of three)](persona.md) | “Upright and reversed” | The other self | Tarot card, upright | The same card reversed: the shadow | Card back |
 | [DonPachi (set of two)](donpachi.md) | “Curtain fire” | The bullet curtain, sparse then dense | The title as the boss, a pattern spreading from it | Copy set in the gaps between bullets | Bullet rosette from the hub |
 | [Baroque](baroque.md) | “The misshapen pearl” | The title, taken literally | Jeweller’s specimen card | Grading sheet of flaws | The pearl, with the warped grid |
+| [Gaia Seed](gaia-seed.md) | “Original, in English”; alternative “Seed packet” | The title taken at its word: a seed you must dig up | Nursery seed packet with the 1996 painting as the bloom | Sowing instructions and a weed warning for Uranos | The seed in cross-section |
 
 ## The biggest gaps in the art
 
