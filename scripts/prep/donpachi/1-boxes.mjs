@@ -152,9 +152,9 @@ export async function build(slug) {
         const o = H.canvas(OW, OH), x = o.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, OW, OH); x.imageSmoothingQuality = 'high';
         const lh = 95 * FM, lw = lh * logo.width / logo.height; x.drawImage(logo, 67 * FM - lw / 2, 4.2 * FM, lw, lh);
         // アーケード完全移植!! in English, down the left edge, reading top to bottom
-        // it starts below the PAL frame's PlayStation logo box (top left, about 22 mm deep)
-        const t = 'ARCADE-PERFECT CONVERSION!!', len = 73 * FM, fs = fitW(x, 'ANTON', t, len);
-        x.save(); x.translate(3.6 * FM, 27.5 * FM); x.rotate(Math.PI / 2); x.font = fnt('ANTON', fs); x.textBaseline = 'alphabetic';
+        // it starts below the PAL frame's PlayStation logo box and PAL label (the manual cover's sit lower than the box's)
+        const t = 'ARCADE-PERFECT CONVERSION!!', len = 70 * FM, fs = fitW(x, 'ANTON', t, len);
+        x.save(); x.translate(3.6 * FM, 30.5 * FM); x.rotate(Math.PI / 2); x.font = fnt('ANTON', fs); x.textBaseline = 'alphabetic';
         x.lineJoin = 'round'; x.strokeStyle = '#ffffff'; x.lineWidth = fs * .08; x.strokeText(t, 0, 0); x.fillStyle = '#0c0c0c'; x.fillText(t, 0, 0); x.restore();
         const w = 21 * FM, h = w * sps.height / sps.width; x.globalCompositeOperation = 'multiply'; x.drawImage(sps, OW - 3 * FM - w, OH - 3 * FM - h, w, h); x.globalCompositeOperation = 'source-over';
         R['original/front.png'] = o.toDataURL('image/png');

@@ -1,24 +1,22 @@
 # DonPachi
 
-Status: research
+Status: review
 Platform: ps1-pal · SLPS 00548
-Direction: None picked yet.
-Brief: research/donpachi.md (to write)
-PRs: none
-Next: Research dossier and two or three concepts (see DECISIONS.md, Process).
+Direction: Original, in English (SPS box localised) with the TATE manual; set of two with dodonpachi.
+Brief: research/donpachi.md (Edition per game; Manual concepts 1)
+PRs: 58 (brief), 61 (build)
+Next: Jake reviews the boxes and manual; swap in his 600 dpi scans.
 
 ## Decisions for this game
 
-- None yet. Studio-wide rulings are in `DECISIONS.md`.
+- 6 December 2026: Original, in English, with the TATE manual (Jake: “Agree with your recommendations”). DonPachi uses the 1996 first-print front. Curtain fire kept for later.
 
 ## Waiting on Jake
 
-- front 805 px (needs 1453)
-- back 772 px (needs 1783)
-- disc 800 px (needs 1394)
-- translation status
+- Review, scans, retail disc and checks: see `docs/action-items.md` under DonPachi.
 
 ## Notes
 
-- Started from the catalogue on 2026-12-06, readiness 54/100. 34 library files copied into `art/`.
-- The settings point the front, disc, logo and screenshots at the largest fetched files as placeholders, not a design.
+- Rebuild with `npm run prep:donpachi`. Art lives in the main checkout's games/donpachi/art/.
+- Spine carries a series hexagon (`cover.spineNo`). No inlay piece exists in the renderer, so the Cyclone Best art is on the DonPachi back.
+- TATE manual: pages are written in the reader's frame and turned by `tate()` in scripts/prep/donpachi/manual-tate.mjs.

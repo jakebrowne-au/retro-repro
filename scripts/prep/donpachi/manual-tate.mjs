@@ -51,7 +51,7 @@ export const VOLS = {
   dodonpachi: {
     name: 'DoDonPachi', serial: 'SLPS 01364', vol: 2, stages: 6,
     pal: { ground: '#fbfaf6', panel: '#ffffff', ink: '#16120f', soft: '#6f665c', acc: '#ef5a14', acc2: '#1948c8', hot: '#d81c1c', rule: '#e4ddd2', bar: '#f1ebe1' },
-    imgs: { title: 'launchbox/screenshot-game-title-japan.png', jpfront: 'launchbox/box-front-japan.jpg', jpback: 'launchbox/box-back-japan.jpg', demo: 'launchbox/disc-japan.png', sps: 'original/sps.png', logo: 'launchbox/clear-logo-japan.png',
+    imgs: { title: 'launchbox/screenshot-game-title-japan.png', jpfront: 'launchbox/box-front-japan.jpg', jpback: 'launchbox/box-back-japan.jpg', demo: 'launchbox/disc-japan.png', sps: 'original/sps.png',
       ...Object.fromEntries([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16].map(i => [`ss${i}`, `psxdc/ss${i}.jpg`])) },
     shot: { ar: 181 / 240, crop: [70, 0, 181, 240] }, // TATE playfield inside the YOKO captures
     text: {
@@ -145,11 +145,14 @@ export function build(slug) {
   // 8 bombs
   Pg.push(page(8, 'Bombs', [...head('Bombs', 'Spread or laser'), Tx(L, 27, CW, T.bombs, { s: 2.4, h: 44 }), ...shot('ss8', L, 74, 44, 'A bomb going off'), ...shot('ss7', L + 48, 74, 44)]));
   // 9–10 the centre spread, read TATE as one tall screen: the upper page counts the chain, the lower explains it
+  // DonPachi's window is half a second; DoDonPachi's is looser and unpublished, so its upper page counts the chain instead
+  const big = slug === 'donpachi' ? ['0.5', 'SECONDS BETWEEN KILLS', 'Each kill inside the window adds to the chain. The chain runs on to the next page.']
+    : ['100', 'HITS AND COUNTING', 'Kill, laser a big enemy or reveal a bee to keep the chain alive. The chain runs on to the next page.'];
   Pg.push(page(9, 'Get Point', [Tx(L, 8, CW, 'GET POINT', { f: COND, wt: 800, s: 3.4, c: P.acc, ls: 1.2 }),
-    Tx(L - 2, 16, CW + 4, '0.5', { f: ANTON, s: 46, c: P.ink, a: 'center', lh: 1 }),
-    Tx(L, 68, CW, 'SECONDS BETWEEN KILLS', { f: COND, wt: 800, s: 4.2, c: P.hot, a: 'center', ls: .8 }),
+    Tx(L - 2, 16, CW + 4, big[0], { f: ANTON, s: 46, c: P.ink, a: 'center', lh: 1 }),
+    Tx(L, 68, CW, big[1], { f: COND, wt: 800, s: 4.2, c: P.hot, a: 'center', ls: .8 }),
     ...[1, 2, 3, 4, 5, 6, 7].map(i => box(L + 4 + (i - 1) * 12.6, 80, 9.4, 9.4, { r: 4.7, fill: i < 7 ? P.acc : P.hot, alpha: .35 + i * .09 })),
-    Tx(L, 92, CW, 'Each kill inside the window adds to the chain. The chain runs on to the next page.', { s: 2.3, c: P.soft, a: 'center' })]));
+    Tx(L, 92, CW, big[2], { s: 2.3, c: P.soft, a: 'center' })]));
   Pg.push(page(10, 'Get Point', [...head('Get Point', 'The chain'), Tx(L, 27, CW, T.chain, { s: 2.45, h: 44 }),
     box(L, 74, CW, 22, { r: 1.2, fill: P.panel, stroke: P.hot, lw: .45 }), Tx(L + 3, 76.2, 30, '27 HITS', { f: ANTON, s: 6, c: P.hot, lh: 1 }), Tx(L + 38, 76.6, CW - 41, T.chainHits, { s: 2.2, h: 17 })]));
   // 11 bees

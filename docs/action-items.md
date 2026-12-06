@@ -6,7 +6,7 @@ items off when they land.
 ## DonPachi (PS1 set: DonPachi, DoDonPachi)
 - [x] **Picked** (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print
       front, with the Cyclone Best art as the inlay. Curtain fire kept for later.
-- [ ] **Review the build** (`npm run sheet -- donpachi dodonpachi`): boxes rendered; the TATE manuals are generated but not yet checked page by page. Back copy is my translation (ASSUMED). The Cyclone Best art sits on the DonPachi back as the ground (no inlay piece in the renderer yet).
+- [ ] **Review the build** (`npm run sheet -- donpachi dodonpachi`, manual pages via `npm run diff -- donpachi dodonpachi` in out/current/): boxes, discs and both 20-page TATE manuals. Back copy and button layouts are ASSUMED. The Cyclone Best art sits on the DonPachi back (no inlay piece in the renderer yet).
 - [ ] **600 dpi scans of your copies:** front **without the obi**, back, spines, obi, disc and inlay of SLPS 00548 and
       SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.
 - [ ] **DoDonPachi retail disc:** not online at all (only the SLPM 80286 demo disc). A flat scan, or a photo.

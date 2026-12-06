@@ -31,7 +31,12 @@ export function spine(c,x,sp,H,prev){
   else{c.fillStyle='#000';c.font=`700 ${ph*.8}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText('PAL',x+sp/2,py+ph/2+.1)}
   const parts=String(S.serial).trim().split(/\s+/).filter(Boolean),ssz=Math.min(sp*P.spine.serialShare,P.spine.serialMax);c.fillStyle='#fff';c.textBaseline='alphabetic';
   let yy=H-P.spine.serialBaseline;for(let i=parts.length-1;i>=0;i--){let f=ssz;c.font=`700 ${f}px ${SMF()}`;while(c.measureText(parts[i]).width>sp-1.4&&f>1)c.font=`700 ${f-=.1}px ${SMF()}`;c.fillText(parts[i],x+sp/2,yy);yy-=ssz*P.spine.serialStep}
-  const catEnd=yy-2;c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
+  let catEnd=yy-2;
+  // cover.spineNo (opt-in): a series number in a small white hexagon above the serial, so a set lines up on the shelf
+  // (DonPachi set, 6 December 2026). Standard spine lettering is unchanged.
+  if(S.spineNo){const r=sp*.3,cx=x+sp/2,cy=catEnd-r;c.beginPath();for(let i=0;i<6;i++){const a=Math.PI/3*i+Math.PI/6;c[i?'lineTo':'moveTo'](cx+r*Math.cos(a),cy+r*Math.sin(a))}c.closePath();c.strokeStyle='#fff';c.lineWidth=.35;c.stroke();
+    c.fillStyle='#fff';c.font=`700 ${r*1.05}px ${SMF()}`;c.textAlign='center';c.textBaseline='middle';c.fillText(String(S.spineNo),cx,cy+r*.06);c.textBaseline='alphabetic';catEnd-=2*r+2.5}
+  c.font=`400 1.8px ${SMF()}`;const cl=S.cat?c.measureText(S.cat).width:0;
   if(S.cat){c.textAlign='right';vtext(c,S.cat,x+sp/2,catEnd,c.font,'#fff',Math.PI/2)}
   const top=py+ph+3,bot=catEnd-cl-4,mw=bot-top;let sz=Math.min(sp*P.spine.titleShare,P.spine.titleMax);
   c.font=`800 ${sz}px ${SF()}`;while(c.measureText(S.spine).width>mw&&sz>2)c.font=`800 ${sz-=.1}px ${SF()}`;

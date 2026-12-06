@@ -36,7 +36,8 @@
     "backStyle": "",
     "menu": "",
     "fpubPlate": false,
-    "discRing": false
+    "discRing": false,
+    "spineNo": 1
   },
   "images": {
     "art": "art/original/front.png",
