@@ -25,10 +25,33 @@
     "Puyo Puyo",
     "The Guardian Legend",
     "Blazing Lazers",
-    "Game Archives"
+    "Game Archives",
+    "AFX-6502",
+    "Aleste",
+    "Gunhed",
+    "Gun-Nac",
+    "MUSHA",
+    "Spriggan",
+    "Robo Aleste",
+    "Disc Station",
+    "Puyo Puyo~n",
+    "Puyo Puyo Box",
+    "Puyo Puyo Tsu",
+    "Puyo Puyo Sun",
+    "Super Puyo Puyo",
+    "Makuhari Messe",
+    "Pony Canyon",
+    "FCI",
+    "Hokuto Yūki",
+    "Noa Clonebit",
+    "Myctness Ikstess",
+    "ALC",
+    "Mega-CD",
+    "Famicom",
+    "Tokyo Character Show"
   ],
   "allow": [],
   "features": [
-    "Vibration Function Compatible"
+    "Analogue Controller Compatible"
   ]
 }

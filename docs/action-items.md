@@ -3,6 +3,20 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Zanac × Zanac (PS1, SLPS 03354)
+- [x] **Picked** (6 December 2026): Original, in English, with the Head to tail manual. Crossed kept for later.
+- [ ] **600 dpi scans of your copy:** back (only 548 px online, and it is the piece to localise), disc (785 px), front
+      (1200 px), spine, obi and inlay.
+- [ ] **The manual**, every page (none online): it may hold the *Zanac Neo* story and pilots.
+- [ ] **Captures from *Zanac Neo*:** title, ship select, a Hit chain, charge shot, blast mode, a boss, and the staff roll
+      (pilot spellings: Hokuto Yūki, Noa Clonebit, Myctness Ikstess; and the staff).
+- [ ] **Check the built set** (`games/zanac-x-zanac`, PR 59): the English back (my translations, marked ASSUMED), the
+      disc's navy ribbon, and the Head to tail manual (the 2001 half prints upside down). Then say “merge PR 59”.
+- [ ] **More 1986 captures** for the manual's Zanac half (only one Famicom capture exists online): a fortress, the
+      special weapons, the game select, the ending.
+- [x] **Front katakana line:** replaced with “THE 15TH ANNIVERSARY OF ZANAC · 1986–2001” (6 December 2026).
+- [ ] **Check in the game:** whether 1–2 players is alternating play; the main-shot button (ASSUMED Square).
+
 ## DonPachi (PS1 set: DonPachi, DoDonPachi)
 - [x] **Picked** (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print
       front, with the Cyclone Best art as the inlay. Curtain fire kept for later.

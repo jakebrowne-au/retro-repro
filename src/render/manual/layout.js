@@ -243,6 +243,9 @@ export function drawBlocks(c, blocks, head) {
 
 // ---------- the "localised" theme: the original manual's pages, set in English ----------
 function scanPage(c, pg, W, H, k, prev, idx) {
+  // pg.flip: the page is printed upside down, for a tête-bêche (head to tail) booklet read from both covers
+  // (Zanac × Zanac, 6 December 2026). The bleed is assumed even on all sides.
+  if (pg.flip) { c.save(); c.translate(W, H); c.rotate(P); try { return scanPage(c, { ...pg, flip: false }, W, H, k, prev, idx + 1); } finally { c.restore(); } }
   const im = PIMG[`${pg.id}:bg`];
   if (im) {
     // The scan at its own 300 dpi, held against the spine (so pictures that run across a spread meet at the fold) and
@@ -257,7 +260,14 @@ function scanPage(c, pg, W, H, k, prev, idx) {
 }
 // pg.palCover: the platform's own cover page (art, PlayStation logo box, PAL bar and black band), as on every PAL manual
 // cover, for localised manuals whose cover is new rather than a scan (Gradius Gaiden Original, Jake, 6 December 2026).
-export const LOCALISED = new Proxy({}, { get: (t, type) => (type === 'cover' ? (c, pg, ...a) => (pg.palCover ? coverPage(c, pg, ...a) : scanPage(c, pg, ...a)) : scanPage) });
+// pg.coverArt names a page image to use as the cover art instead of the booklet's, and with pg.flip the cover is drawn
+// upside down: the second front cover of a head-to-tail booklet, on its back page (Zanac × Zanac, 6 December 2026).
+function palPage(c, pg, W, H, ...a) {
+  const old = PIMG.cover, art = pg.coverArt && PIMG[pg.coverArt]; c.save();
+  if (pg.flip) { c.translate(W, H); c.rotate(P); }
+  try { if (art) PIMG.cover = art; coverPage(c, pg, W, H, ...a); return drawBlocks(c, pg.blocks, headLocalised); } finally { PIMG.cover = old; c.restore(); }
+}
+export const LOCALISED = new Proxy({}, { get: (t, type) => (type === 'cover' ? (c, pg, ...a) => (pg.palCover ? (pg.coverArt || pg.flip ? palPage(c, pg, ...a) : coverPage(c, pg, ...a)) : scanPage(c, pg, ...a)) : (c, pg, ...a) => (pg.palCover ? palPage(c, pg, ...a) : scanPage(c, pg, ...a))) });
 export function localisedFolio() {}
 
 // ---------- the "tworalphs" theme ----------

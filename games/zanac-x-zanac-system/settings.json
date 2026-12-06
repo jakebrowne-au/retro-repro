@@ -1,0 +1,229 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Zanac × Zanac",
+    "serial": "SLPS 03354"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "ZANAC × ZANAC",
+    "tag": "Two Zanacs on one disc",
+    "pub": "Compile",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block\nVibration Function Compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "Zanac × Zanac © 2001 Compile. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "Thirty years after humanity first beat back the System, its copies are still attacking, and the war has worn everyone down. Then a pilot traces the System’s signals to their source: the original System, the core that commands all the rest. Destroy it and every System falls silent. Fail, and humanity is next.\n\nZanac Neo is the all-new game, with four ships, eight sub-weapons each, a charge shot, blast mode and Hit chains up to 999. And Zanac itself is here as well: the Disk and ROM versions, a harder Special version, Score Attack and an Edit mode.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "The core of a fortress|Above the clouds|The desert fortress|Classic Zanac, as it was",
+    "reproBadge": true,
+    "backStyle": "system",
+    "menu": "",
+    "fpubPlate": false,
+    "callouts": "Two games|Four ships|Hit chains to 999|Charge shot",
+    "chipSteps": "Reverse Cannon: fires against the D-pad|Wind Crusher: a weaving shot that passes through|Reflector: soaks up shots, fires them back|Neo Circular α: orbs circle your ship|Drill Missile: drills into its target|Divide Cannon: bursts into a fan of beams|Blast Bomb: slow, but a huge blast|Hyper Velocity: a blade that sweeps wide",
+    "chipNote": "Knife-Edge sub-weapons",
+    "chipKind": "orange"
+  },
+  "images": {
+    "art": "../zanac-x-zanac/art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "../zanac-x-zanac/art/psxdc/ss10.jpg",
+      "../zanac-x-zanac/art/psxdc/ss12.jpg",
+      "../zanac-x-zanac/art/psxdc/ss15.jpg",
+      "../zanac-x-zanac/art/psxdc/ss16.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "../zanac-x-zanac/art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "cover:fpub": "../zanac-x-zanac/art/compile.png",
+        "story:p1": "../zanac-x-zanac/art/psxdc/ss5.jpg",
+        "story:p2": "../zanac-x-zanac/art/psxdc/ss6.jpg",
+        "getting-started:p1": "../zanac-x-zanac/art/psxdc/ss1.jpg",
+        "charge:p1": "../zanac-x-zanac/art/psxdc/ss3.jpg",
+        "hits:p1": "../zanac-x-zanac/art/psxdc/ss14.jpg",
+        "hits:p2": "../zanac-x-zanac/art/psxdc/ss9.jpg",
+        "zanac:p1": "../zanac-x-zanac/art/psxdc/ss16.jpg",
+        "extras:p1": "../zanac-x-zanac/art/psxdc/ss11.jpg",
+        "tips:p1": "../zanac-x-zanac/art/psxdc/ss2.jpg",
+        "tips:p2": "../zanac-x-zanac/art/psxdc/ss13.jpg",
+        "history:p1": "../zanac-x-zanac/art/psxdc/F-500.jpg",
+        "back:art": "../zanac-x-zanac/art/launchbox/clear-logo.png"
+      }
+    },
+    "tlogo": "../zanac-x-zanac/art/launchbox/clear-logo.png",
+    "bg": "../zanac-x-zanac/art/stars.png",
+    "discArt": "../zanac-x-zanac/art/disc-art.png",
+    "fpubL": [],
+    "fpub": "../zanac-x-zanac/art/compile.png",
+    "pub": "../zanac-x-zanac/art/compile.png",
+    "discPub": "../zanac-x-zanac/art/compile.png"
+  },
+  "manual": {
+    "title": "Zanac × Zanac",
+    "accent": "#2346b4",
+    "accent2": "#e2262a",
+    "theme": "system",
+    "serial": "SLPS 03354",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Zanac × Zanac",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "Zanac Neo",
+        "id": "story",
+        "printCaps": "Through the asteroids|Into deep space",
+        "body": "Long ago, humanity barely drove off the System, a war machine left behind in space that had run out of control. But the System it destroyed was only one small part. The rest had multiplied, and for thirty years the attacks went on, back and forth.\n\nThen, after one System was beaten back, a pilot chased down the unit it used to send data and decoded its signals. They led to something higher: the core System, the first one ever made. Destroy it, and its own chain of command could stop every other System at once.\n\nBut the core outclasses them all, and if the attack fails, humanity will be wiped out. Everything now rides on the ZANAC squadron and the three new fighters of ProjectZANAC."
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Two games, one disc",
+        "id": "getting-started",
+        "printCaps": "Player select",
+        "body": "Insert the disc, close the disc cover and switch the console on. At the title screen, choose a game.\n\nZanac Neo is the new game, built on Zanac with new graphics and sound. Choose one of three ships at the player select screen; a fourth can be unlocked.\n\nZanac is the original, in three versions: the Disk version, based on the Family Computer Disk System game; the ROM version, based on the cartridge (with a harder ROM Plus setting); and the Special version, a hard arrangement with new touches of its own.\n\nOne or two players. Records save to a memory card (1 block), and the game supports vibration."
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Zanac Neo",
+        "id": "controls",
+        "items": "D-pad | Move\nSquare | Main weapon\nCircle or Cross | Sub-weapon\nTriangle or R1 | Charge shot; hold for blast mode\nStart | Pause",
+        "body": "The charge gauge sits at the lower left of the screen. It fills slowly as you play, and by one bar each time you take a sub-weapon item."
+      },
+      {
+        "type": "text",
+        "title": "The ships",
+        "sub": "ProjectZANAC",
+        "id": "ships",
+        "scene": "ships",
+        "shipNote": "Choose your ship",
+        "shipH": 34,
+        "shipSteps": "Knife-Edge: AFX-68030, red. The fastest; the easiest for Hit chains|Scar-Face: AFX-80586, blue. Strong weapons with quirks, for experts|Hammer-Duke: AFX-3000R, green. The slowest; weapons that pierce and lock on|FC-Custom: AFX-6502FC, grey. The original Zanac, hidden until unlocked",
+        "body": "Knife-Edge is ProjectZANAC’s first ship and the truest to its plan: the fastest of all, with weapons that suit any pilot. Scar-Face, the second, is a next-generation all-rounder, a little slower, whose powerful weapons take skill to use well. Hammer-Duke, the third, was built to break through, with a new engine but only about half Knife-Edge’s speed.\n\nThe FC-Custom is the first Zanac itself, the ship ProjectZANAC grew from. It cannot charge or use blast mode, but every one of its sub-weapons can cancel enemy shots. To fly it, clear Zanac Neo with a Family Computer Zanac save on your memory card."
+      },
+      {
+        "type": "text",
+        "title": "Sub-weapons",
+        "sub": "Numbered 0 to 7",
+        "id": "sub-weapons",
+        "scene": "chips",
+        "chipNote": "Knife-Edge sub-weapons",
+        "chipKind": "orange",
+        "chipH": 42,
+        "chipSteps": "Reverse Cannon: fires against the D-pad|Wind Crusher: a weaving shot that passes through|Reflector: soaks up shots, fires them back|Neo Circular α: orbs circle your ship|Drill Missile: drills into its target|Divide Cannon: bursts into a fan of beams|Blast Bomb: slow, but a huge blast|Hyper Velocity: a blade that sweeps wide",
+        "body": "Every ship carries eight sub-weapons, numbered 0 to 7, and each ship’s eight are its own. Take an item with a number to switch to that sub-weapon. Take the same number again to power it up: every sub-weapon starts at level 0 and climbs to a top level of between 2 and 6.\n\nEach keeps its level when you switch away. Lose a life and they all go back to 0."
+      },
+      {
+        "type": "text",
+        "title": "Charge and blast",
+        "sub": "The gauge",
+        "id": "charge",
+        "scene": "gauge",
+        "gaugeNote": "Charge gauge",
+        "gaugeH": 24,
+        "gaugeSteps": "One bar: a small charge shot|Two bars: a wider, stronger blast|Hold: blast mode while the gauge lasts",
+        "body": "Press Triangle or R1 and your ship glows white, forms a ball of energy and fires it. It wipes out every enemy shot and breaks through enemies until it fades. Enemies it destroys explode, and their blasts set off the enemies around them in a chain. A chain explosion scores double.\n\nHold the button with at least one bar charged for blast mode: your main weapon becomes a band of fire, your sub-weapon turns green, and both destroy enemy shots. The gauge drains as you go; take sub-weapon items to keep it going."
+      },
+      {
+        "type": "text",
+        "title": "Hit chains",
+        "sub": "Up to 999",
+        "id": "hits",
+        "printCaps": "Over the city|Down in the canyons",
+        "body": "Destroy two or more targets in a row before any escape off the screen and a Hit counter appears at the top left. Keep destroying everything that comes, enemies, blocks, cargo and ground targets alike, and it climbs from 002 all the way to 999.\n\nEvery target in a chain adds its own bonus to a running total shown under the counter. The counter stops at 999, but the bonus keeps on adding up, with no limit.\n\nLet a target escape and the chain is broken. Lose a life, though, and the chain lives on, as long as you destroy the next target before it leaves the screen."
+      },
+      {
+        "type": "entries",
+        "title": "Items",
+        "sub": "Cargo and chips",
+        "id": "items",
+        "icons": "power|orange:3|green:5|box",
+        "items": "Power Chip | Powers up your main weapon, step by step, from a single slow shot to three streams of fire.\nOrange item | Keeps its number. Take it to switch to that sub-weapon, or to level it up.\nGreen item | Counts from 0 to 7. Take it directly and your sub-weapon goes up a level; shoot it and it counts on from two numbers back.\nCargo | Drops in from the depths and hovers for a few seconds before flying off. Take its item directly, or shoot it down and catch the item as it falls."
+      },
+      {
+        "type": "text",
+        "title": "Zanac",
+        "sub": "Three versions",
+        "id": "zanac",
+        "bullets": true,
+        "printCaps": "The original Zanac",
+        "body": "The original Zanac, in three versions. Fly the AFX-6502 Zanac through twelve areas to destroy the System. Fortresses must be destroyed within a time limit for a bonus.\n\nDisk version: from the Family Computer Disk System game.\n\nROM version: from the cartridge, with a harder ROM Plus setting.\n\nSpecial version: a hard arrangement with its own ship. Several sub-weapons gain new tricks, worked with R1.\n\nThe System watches how you play: how much you fire, what you pick up and how fast you destroy its fortresses. Play well and it sends more against you; struggle and it eases off."
+      },
+      {
+        "type": "text",
+        "title": "Score Attack and Edit",
+        "sub": "Extras",
+        "id": "extras",
+        "printCaps": "Above the clouds",
+        "body": "Score Attack runs from the first area of the ROM version to the final fortress at level 4: eighteen short stages, from fairly easy to superhuman.\n\nEdit mode opens once certain conditions are met. In it you can change how many enemies and shots can be on the screen at once, how accurately enemies aim, your sub-weapon type, the map, how enemies move, and whether destroying a fortress early earns a time bonus. Score Trial lets you play a single area on its own."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Stay alive",
+        "id": "tips",
+        "bullets": true,
+        "printCaps": "Inside the base|Over the forest",
+        "body": "For a first run, take Knife-Edge. Its 0, 3 and 7 are the ones to lean on.\n\nTaking a chip or item makes you invincible for a few seconds, long enough to cancel shots.\n\nSave a charge for a crowd: chain explosions score double.\n\nIf you mean to chase a long Hit chain, sweep the whole screen. Ground targets count.\n\nFighting a long boss? Pick up sub-weapon items in blast mode to keep it going.\n\nIn Zanac, a calm, careful game keeps the System calm too."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The 2001 Japanese PlayStation cover",
+        "body": "Compile’s Zanac first appeared in 1986 on the MSX and the Family Computer Disk System, then on cartridge. Its main makers went on to The Guardian Legend, Blazing Lazers and Puyo Puyo.\n\nZanac × Zanac came out in Japan on 29 November 2001, for Zanac’s fifteenth anniversary. It was first planned as a two-disc set, and Zanac Neo’s story and characters were written for it but appear almost nowhere in the game.\n\nAfter Compile went bankrupt no one took the game over, and copies became rare and expensive. It returned on PlayStation Store’s Game Archives on 28 July 2010. It was never released in Europe."
+      },
+      {
+        "type": "back",
+        "title": "Zanac × Zanac",
+        "id": "back",
+        "line": "Two Zanacs on one disc",
+        "body": "Zanac × Zanac © 2001 Compile. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition."
+      }
+    ]
+  }
+}
