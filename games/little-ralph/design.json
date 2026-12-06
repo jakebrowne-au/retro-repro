@@ -1,0 +1,53 @@
+{
+  "game": "little-ralph",
+  "variant": "Eighteen, really (Option A)",
+  "status": "review",
+  "brief": {
+    "idea": "**The idea:** the game’s premise is a man trapped in a boy’s body. Ralph is really 18; he looks 8; he grows back for\nthe boss fights. Every surface plays with that **height gap**.\n\n- **Front:** Ōtomo’s painting, uncropped and large. Running up the left edge of the art window, a **door-frame\n  height chart** in pencil: a high mark “RALPH – 18” near the top and a low mark “RALPH – NOW” at the boy’s head. One\n  small, warm, hand-drawn touch on a dramatic painting.\n- **Back:** your light back, rebuilt around **“two Ralphs”**: little Ralph and Leticia on the left as now; on the right,\n  a fighting-game **VS panel** – Ralph at full size against Valgo, with two health bars (from the duel screenshots),\n  captioned “Meet strong magic, and he’s himself again – for one fight.” Four screenshots, the eight stages as a strip\n  of named stops along the bottom, the pencil height chart repeated faintly behind the feature lines.\n- **Disc:** silver, with the height chart as a ring of pencil tick marks round the outer edge, a single mark labelled\n  “8” and one labelled “18”; the copper logo in the centre band.\n\n*Why it wins:* it comes straight from the official character profile, it explains the boss duels (the game’s most\nunusual feature) and it adds charm without covering the painting.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/little-ralph.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10,
+  "gameWide": {
+    "notes": "",
+    "research": "research/little-ralph.md",
+    "actions": [],
+    "moodboard": []
+  }
+}

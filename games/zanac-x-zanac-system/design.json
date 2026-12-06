@@ -1,0 +1,47 @@
+{
+  "game": "zanac-x-zanac",
+  "variant": "System theme (first pass)",
+  "status": "parked",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/zanac-x-zanac.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 90
+}

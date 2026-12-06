@@ -1,0 +1,53 @@
+{
+  "game": "persona-2-innocent-sin",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "The pattern from Linda³ Again, Gradius Gaiden, Night Raid and SMT: the box Atlus printed, as if Atlus had put it out in\nEurope the same year, with only the words changed. The three are built as one set.\n\n**Common to all three**\n\n- Standard PAL frame, band at the foot, standard spine in the standard spine font, with a **series number** (1, 2·罪,\n  2·罰) so the three line up on a shelf. The corner PlayStation logo goes; ATLUS stays in its corner, outlined, no plate.\n- English title **PERSONA** / **PERSONA 2** set once in a serif matched to the Japanese flash, reused on all three, with\n  the Japanese kept small beneath it (as SMT kept 真・女神転生 and Gradius kept 外伝). The kanji 罪 and 罰 stay **large**,\n  because they are the design: the cross and the X.\n- Backs are kept and localised: same layout and art, English copy in the same blocks, English-patch or US captures in\n  place of the Japanese screens, PAL legal lines and barcode area. Manual covers carry the **standard black PlayStation\n  PAL panel along the bottom**.\n- Names: the fan patch for *Persona* keeps the Japanese names; the 1996 US release renamed nearly everyone (Masao became\n  Mark, and so on). **Ruled (Jake, 6 December 2026): names follow the translation each edition is based on**, so the Japanese names of\n  the Redeted patch for *Persona*, Gemini’s patch for *Innocent Sin* and the US release for *Eternal Punishment*.\n\n| | Persona | Innocent Sin | Eternal Punishment |\n|---|---|---|---|\n| Front | Violet frost art; **PERSONA** in the orange flash where 〜ペルソナ〜 sits, 女神異聞録ペルソナ small under it, *BE YOUR TRUE MIND.* kept | Barbed-wire art; **PERSONA 2** in red where ペルソナ2 sits, *INNOCENT SIN.* kept, 罪 kept large on its navy bar | Red art; **PERSONA 2** on the X, *ETERNAL PUNISHMENT.* kept, 罰 kept large |\n| Back headline (ASSUMED) | The back has no headline; the two starred lines become “★ Full-polygon dungeons: a world that feels real” and “★ Events played out in a quarter-view” | **“Rumours become reality.”** (噂は、現実になる。) | **“The truth lies behind memory.”** (真実は記憶の裏にある。) |\n| Back captures | English-patch captures (Redeted) | English-patch captures (Gemini) | US-version captures, official script |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/persona.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "Persona",
+  "gameWide": {
+    "notes": "",
+    "research": "research/persona.md",
+    "actions": [],
+    "moodboard": []
+  }
+}

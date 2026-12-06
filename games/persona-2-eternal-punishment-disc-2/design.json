@@ -1,0 +1,47 @@
+{
+  "game": "persona-2-eternal-punishment",
+  "variant": "Disc 2 (Sumaru TV preview)",
+  "status": "review",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/persona.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "discOf": "persona-2-eternal-punishment"
+}

@@ -1,0 +1,47 @@
+{
+  "game": "harmful-park",
+  "variant": "Be My Valentine",
+  "status": "concept",
+  "brief": {
+    "idea": "**The idea:** it came out on Valentine’s Day, and its weapons are desserts. The box becomes a **Valentine’s\nchocolate box**.\n- **Front:** the plate photograph full bleed, with a satin ribbon drawn across one corner and a small gift tag:\n  “14·2·1997”. The ribbon is drawn from shapes. No added text goes on the photograph itself.\n- **Back:** the **chocolate key card** from inside the lid: a tray of seven chocolates in gold cups, each one a\n  stage, named like a flavour with a one-line description (“No. 2 Haunted Praline – a chapel wedding, a jilted\n  groom, a giant pumpkin”). The Starlight Dome is the hidden chocolate in the middle. Screenshots sit in the cups.\n  The weapons go along the bottom as “fillings”: Potato, Ice, Pie, Jelly. A gingham tissue edge keeps his favourite\n  pattern.\n- **Disc:** a **gold-foil chocolate**: gold with a foil crinkle texture, the chocolate logo pressed into it, and the\n  Sony mark right of the hole.\n- *Why:* it’s true, it’s specific to this game, and it explains the sweets without a word. *Risk:* the key card\n  needs care to stay readable.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/harmful-park.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 20
+}

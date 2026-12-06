@@ -1,0 +1,47 @@
+{
+  "game": "gradius-gaiden",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/gradius-gaiden-original` · edition name “Original, in English”\n\n**The idea:** the box Konami printed in Japan in August 1997, as if Konami’s European office had put it out that\nautumn with only the words changed. Hashizume’s painting, the yellow and blue logo, the navy and orange disc. Every\nchange is one a 1997 localiser would have made. Hashizume’s front is one of the best shooter covers of its time, so the\ncraft is in clean lifts and English that reads as if it had always been there.\n\n**What the Japanese release looks like** (from `art/psxdc/`, read 6 December 2026)\n\n| Piece | Japanese original | PAL localisation |\n|---|---|---|\n| Front | Hashizume’s painting full bleed: the four fighters over a floating ice mountain, planets and explosions. The yellow and blue **GRADIUS** logo with red **外伝** (“Gaiden”) and ®, set low across the ships. Konami logo on a white plate top right; PlayStation logo bottom right; “©1997 KONAMI ALL RIGHTS RESERVED.” bottom left; a blue band at the foot reading **SHOOTING GAME** | Same painting and logo in the same place, rebuilt from the 3,599 px key art with the 2,400 px clear logo so it prints sharper than the 1,412 px scan, colour-matched to the scan. **外伝 stays**: it is part of the logo mark (to verify how the Western *Gradius Collection* treated it). The Konami logo keeps its corner but loses the white plate, outlined instead (DECISIONS.md: no white plates; `art/konami.png` already exists). The corner PlayStation logo goes; the standard PAL band takes the place of the SHOOTING GAME band, which sits at the same height. The © line stays as printed. No front repro line. |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/gradius-gaiden.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10
+}

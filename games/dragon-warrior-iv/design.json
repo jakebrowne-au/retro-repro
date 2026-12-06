@@ -1,0 +1,53 @@
+{
+  "game": "dragon-warrior-iv",
+  "variant": "Storybook (first pass)",
+  "status": "parked",
+  "brief": {
+    "idea": "**Concept – “The Book of Chapters.”** Toriyama’s art leads the front, as you asked. Around it, the box becomes a bound\n**book of the five chapters**, with ribbon bookmarks, and the disc is a **mini medal**.\n\n**What the box looks like**\n- **Front:** Toriyama’s framed illustration large, breaking its frame as on the 2001 cover. From the top edge, five\n  thin **silk ribbon bookmarks** in the chapter colours hang down into the art. English logo above.\n- **Back:** a **chapter index**: Chapter 1 Ragnar, 2 Alena, 3 Taloon, 4 Mara and Nara, 5 the Hero, and the remake’s\n  hidden 6, each with a Toriyama portrait, one line of story and a screenshot. The fan-translation credit sits on the\n  final “colophon” line.\n- **Disc:** a **mini medal**: gold, with the star motif and a beaded rim – the collectable that began in this game.\n- **Spine:** standard PAL, with the PAL text, as you specified.\n\n**Reference covers to study**\n- *Dragon Quest IV: Chapters of the Chosen* (Square Enix, PAL Nintendo DS, 2008) – the official European box.\n- *Dragon Warrior VII* (Enix, US PlayStation, 2001) – the Western PS1 Dragon Quest box of the same era.\n- *Final Fantasy IX* (Square, PAL PlayStation, 2001) – a storybook mood on a PAL RPG box.\n\n**The one idea:** the **chapters** – the box reads like the game is structured, and the disc is a mini medal.\n\n**Assets needed:** the 5420 px Toriyama art and the English logo (you have both); chapter hero portraits; a front\nscan for colour reference.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/dragon-warrior-iv.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "gameTitle": "Dragon Quest IV",
+  "gameWide": {
+    "notes": "",
+    "research": "research/dragon-warrior-iv.md",
+    "actions": [],
+    "moodboard": []
+  }
+}

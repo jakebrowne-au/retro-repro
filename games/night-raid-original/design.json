@@ -1,0 +1,47 @@
+{
+  "game": "night-raid",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/night-raid-original` · edition name “Original, in English”\n\n**The idea:** the box Takumi printed in Japan in October 2002, as if a European publisher had put it out that winter\nwith only the words changed. The blue speed-streak painting, the glowing hand-drawn logo, the red nebula story page,\nthe grey disc. Every change is one a 2002 localiser would have made.\n\n**What the Japanese release looks like** (from `art/psxdc/`, read 6 December 2026)\n\n| Piece | Japanese original | PAL localisation |\n|---|---|---|\n| Front (F, 1,422 px) | Full-bleed CG: Vector’s angular blue hull and green panels through violet and blue speed streaks, a gold flare low left. The ragged, glowing **NIGHT RAID** logo across the middle (small katakana hidden inside the letters), with ナイトレイド set beneath it. PlayStation logo top right; Takumi’s round mark and wordmark bottom right | Same painting, logo and Takumi mark in place; the corner PlayStation logo goes (PR 22’s `front.png` already fills it from the streaks) and the standard PAL band sits at the foot. The katakana *inside* the letters stays: it is part of the mark. The **ナイトレイド line beneath goes**, as a localiser would drop it, so the logo is re-keyed from LaunchBox’s 2,400 px clear logo with that line masked (sharper than the scan; DECISIONS.md: sharp logos only). Takumi mark outlined, no plate. No front repro line. |\n| Back (B, 1,620 px) | Two of Vector’s blue wings rising from a rainbow (yellow to violet) gradient; PlayStation logo top left; a huge **vertical** headline down the centre, 意志を持った翼 / ハグランチャーで連爆せよ! (“Wings with a will of their own. Chain-blast them with the Hug Launcher!”) and a column of copy (“The new-sensation shooter that won over the arcades, Night Raid, is back!!”); four framed screenshots with yellow captions; Takumi block; caution box, icons, barcode | **Redesigned in the front’s look** (see below). The Japanese back’s design *is* its vertical Japanese type: set horizontally in English it leaves a rainbow gradient with four screenshots, which is weak, and the rainbow belongs to no other piece of the release. DECISIONS.md allows a new back for a weak original. |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/night-raid.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10
+}

@@ -1,0 +1,117 @@
+{
+  "game": "soul-hackers",
+  "variant": "Original, in English",
+  "status": "approved",
+  "brief": {
+    "idea": "The box Atlus printed, as if Atlus had put it out in Europe in 1999, with only the words changed.\n\n- **Front:** the black front kept whole, rebuilt at print size. **SOUL HACKERS** stays (it is already English).\n  デビルサマナー becomes **DEVIL SUMMONER** in a red brush matched to the katakana stroke, across the logo in the same place;\n  ソウルハッカーズ goes, or stays small under it (as SMT kept 真・女神転生 small). The corner PlayStation logo goes for the\n  PAL band; ATLUS stays in its corner. A small **3 DISCS** mark kept where the Japanese spine had it.\n- **Spine:** standard PAL spine in the standard font: DEVIL SUMMONER: SOUL HACKERS.\n- **Back:** kept and localised. Nemissa and the spotlight stay; headline in English (**“Allies, talk and fusion: the\n  series you know.”**, ASSUMED, to tune); the five blocks in English; the PocketStation panel kept as **“Raise a demon\n  on PocketStation”**. The Japanese captures stay (no English PlayStation script exists to capture) unless Jake prefers\n  3DS captures, which would look different. PAL legal lines and barcode area.\n- **Discs:** disc 1 Hitomi and disc 2 Nemissa cleaned up from the photos, English brush, PAL marks. **Disc 3:** a new\n  label for the *Persona 2: Innocent Sin* preview, in the house style of the Persona set’s *Innocent Sin* disc (barbed\n  wire, 罪), marked “Preview disc”, until a scan of the real one turns up.\n- Built as `games/soul-hackers` with `games/soul-hackers-disc-2` and `games/soul-hackers-disc-3` (`game.parent`), the way\n  *Eternal Punishment*’s second disc was done.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/devil-summoner-soul-hackers.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "gameWide": {
+    "notes": "",
+    "research": "research/devil-summoner-soul-hackers.md",
+    "actions": [
+      {
+        "id": "ah5u1fj",
+        "text": "Picked (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "1d7brwi",
+        "text": "Checked the built set (6 December 2026): “Looks great”, merged as PR 56.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "wxqdsun",
+        "text": "The 1995 Devil Summoner was never on PlayStation (Saturn and PSP only). Leave it, or build it on another platform later?",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ca8hqvg",
+        "text": "Disc 3 (the *Persona 2: Innocent Sin* preview): kept as built from the Persona set’s *Innocent Sin* disc marked PREVIEW DISC · DISC 3; you won’t chase a scan (6 December 2026).",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "kprd134",
+        "text": "600 dpi scans of your copy: front, back, discs 1–2, spine, obi, and the manual (every page, none online).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "0x7owi9",
+        "text": "Back captures: the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS English captures?",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "s94xpx8",
+        "text": "Kaneko demon art for the 12 registry plates, saved as `games/soul-hackers/art/manual/kaneko/<id>.png` (pixie, jackfrost, pyrojack, nekomata, cuchulainn, yatagarasu, titania, lakshmi, thor, cerberus, garuda, odin).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "6elsspw",
+        "text": "Check in the game: controls, Magnetite upkeep, what MG means, and the rest marked ASSUMED in `games/soul-hackers/sources.md`.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

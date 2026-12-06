@@ -1,0 +1,53 @@
+{
+  "game": "shin-megami-tensei-if",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/shin-megami-tensei.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "Shin Megami Tensei",
+  "gameWide": {
+    "notes": "",
+    "research": "research/shin-megami-tensei.md",
+    "actions": [],
+    "moodboard": []
+  }
+}

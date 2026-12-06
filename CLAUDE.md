@@ -17,6 +17,8 @@ Fan-made PAL-style reproduction packaging and manuals. Read `docs/architecture.m
 ## Design decisions
 Read `DECISIONS.md` before designing or restyling a cover, back or disc. It records Jake's rulings, and you add
 to it when he rules on something new.
+Each variant's brief, Q&A, action items and mood board live in `games/<slug>/design.json`, edited by Jake on the design
+desk (`docs/design-desk.md`): read it before working on a variant and answer his open questions there.
 `docs/action-items.md` lists what is waiting on Jake (scans, captures, picks): add to it rather than asking twice.
 The front repro line is off by Jake's choice (`cover.frontRepro: false`, he marks pieces with stickers); the back, disc
 and manual stay marked. The audit lists the front as accepted, not failed.

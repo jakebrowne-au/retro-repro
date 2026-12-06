@@ -1,0 +1,102 @@
+{
+  "game": "shin-megami-tensei",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/shin-megami-tensei-original` · edition name “Original, in English”\n\n**The idea:** the box Atlus printed in May 2001, as if Atlus had put it out in Europe that summer to warm players up\nfor Nocturne, with only the words changed. The green relief, the seal, the red title, the cyan disc. Every change is\none a 2001 localiser would have made.\n\n| Piece | Japanese original | PAL localisation |\n|---|---|---|\n| Front | Green demon relief full bleed, the seal upper left, red brush 真・女神転生 lower right, PlayStation logo on a white plate top right, ATLUS bottom right, SLPS 03170 bottom left | Same art and layout, cleaned up from the 1,280 px LaunchBox front (and Jake’s 600 dpi scan when he has one). **Title:** **SHIN MEGAMI TENSEI** in a red brush italic we set ourselves, matched to the kanji’s stroke weight, colour and slant, in the kanji’s position. 真・女神転生 stays small in the same red underneath, as Gradius Gaiden kept 外伝 (the kanji is the mark Japanese fans know). The corner PlayStation logo goes; the standard PAL band takes the foot. ATLUS stays in its corner, outlined, no plate (DECISIONS.md). No front repro line. |\n| Back | Near-black with the ghosted seal; three screenshots down the left; red headline 1人の少年に、悪魔は舞い降りた——。; three blocks of copy; caution box; icons; Atlus address, price, barcode; Japanese spines | **Kept and localised.** It is not weak: dark, atmospheric and full of real content. English copy below, set in the same blocks; red headline stays red; icons relabelled “1 Player” and “Memory Card 1–4 Blocks”; caution box becomes an English notice; address, price, rental notice and barcode give way to the studio’s PAL legal lines, PAL bar and barcode area. Screenshots swapped for **English-patch captures** of the same scenes, so the back reads in English throughout. |\n| Disc | Cyan print, cast in silver line art, black brush title, PlayStation logo plate left, ATLUS right | Rebuilt at print size from the 640 px scan (the line art is simple enough to redraw cleanly, or Jake scans the disc at 600 dpi). English title in black brush beside or under the kanji, matching the front. NTSC J becomes PAL; FOR JAPAN ONLY / MADE IN JAPAN give way to the studio’s PAL disc lines; plates become outlines. |\n| Spine | Black, vertical kanji, SLPS 03170 | Standard PAL spine with the standard spine font, as always. |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/shin-megami-tensei.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "Shin Megami Tensei",
+  "gameWide": {
+    "notes": "",
+    "research": "research/shin-megami-tensei.md",
+    "actions": [
+      {
+        "id": "76da0pb",
+        "text": "Pick an edition and a manual: Original, in English, with Devil Analyze (6 December 2026).",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "qc67pru",
+        "text": "Review the Original edition (`games/shin-megami-tensei`): front, back, disc and the 24-page Devil Analyze manual.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "utc86xw",
+        "text": "600 dpi scans of your copy: the manual (every page, none online), then front, back, disc, spine and obi.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "4vmiioh",
+        "text": "Kaneko demon art: scans from your *Kazuma Kaneko Works* artbooks for the 21 card plates, saved as `games/shin-megami-tensei/art/manual/kaneko/<name>.png` (odin, loki, lakshmi, sarasvati, kushinada, shiva, yama, agni, bishamonten, mikazuchi, gabriel, raphael, uriel, power, archangel, angel, ananta, vritra, garuda, yatagarasu, phoenix).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "s99rel4",
+        "text": "Check in the game: controls, the hero’s six statistics, the moon phases and the Jakyou Manor (marked ASSUMED).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "nkgv93q",
+        "text": "English-patch captures (v1.1): title, the email and program scene, a negotiation, the demon list, a fusion, a dungeon, the map, a moon-phase readout, and the staff roll.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

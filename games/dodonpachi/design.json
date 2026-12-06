@@ -1,0 +1,53 @@
+{
+  "game": "dodonpachi",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "The pattern from Gradius Gaiden, Night Raid, SMT and Persona: the box SPS printed, as if it had come out in Europe the\nsame year, with only the words changed. Both built as one set.\n\n**Common to both**\n\n- Standard PAL frame, band at the foot, standard spine in the standard spine font, with a **series mark** on the spine:\n  a small hexagon holding 1 and 2 (the honeycomb from the DonPachi disc), so the two sit together on a shelf. The corner\n  PlayStation logo goes; SPS stays in its corner, outlined, no plate.\n- The titles stay as printed. Both fronts already carry their English name (*DonPachi* script; *DODONPACHI* chrome), so\n  the kanji logos stay **large**: they are the design.\n- Japanese lines become English in the same place and the same weight. Backs are kept and localised: same layout, same\n  screenshots, English copy in the same blocks, PAL legal lines and barcode area, in British spelling.\n- Manual covers carry the **standard black PlayStation PAL panel along the bottom**; the Sony lettering is white.\n\n| | DonPachi | DoDonPachi |\n|---|---|---|\n| Front | **1996 first print** (gold mech, three fighters, black). The obi’s line becomes a small strap under the title: “The legendary shooter returns.” | White front as printed; the vertical katakana becomes **ARCADE-PERFECT CONVERSION!!** set vertically down the left in the same heavy black |\n| Back (ASSUMED copy) | The JP back is thin (a pale blue wash, four screens, one option block), so by the Linda³ rule it is **redesigned in the front’s look**: black, gold mech edge, the three fighters as a Type A/B/C panel, more screens. Headlines kept: “The vertical shooter that set the arcades alight is back, on PlayStation!!” and “Score big: Get Point within 0.5 seconds!!”; the Option block becomes an English list of the display modes and four difficulty levels | The JP back is busy with game content, so it is **kept and localised** (Gradius rule). “Super slow-motion! Easy Kids Mode! Every explosion pattern reproduced!” set vertically as on the scan; badges: “Choose from three fighters”, “Multi-bomber system”, “Get Point system”; middle line “More thrills than you can count, and the speed to match: the legendary shooter awakens.” |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/donpachi.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "DonPachi",
+  "gameWide": {
+    "notes": "",
+    "research": "research/donpachi.md",
+    "actions": [],
+    "moodboard": []
+  }
+}

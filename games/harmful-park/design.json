@@ -1,0 +1,102 @@
+{
+  "game": "harmful-park",
+  "variant": "Picnic",
+  "status": "concept",
+  "brief": {
+    "idea": "The box Jake already has stays as it is, as the **“Picnic” variant**: the plate photograph in the PAL window, the\ngingham menu-card back (his favourite) and the plate disc he loves. A new concept is added beside it, not over it.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/harmful-park.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10,
+  "gameWide": {
+    "notes": "",
+    "research": "research/harmful-park.md",
+    "actions": [
+      {
+        "id": "cxcwrg2",
+        "text": "Pick the box: Picnic (`games/harmful-park`), Admit One (`games/harmful-park-admit-one`) or Be My Valentine (`games/harmful-park-valentine`). Compare with `npm run sheet -- harmful-park harmful-park-admit-one harmful-park-valentine`.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "3gnonhk",
+        "text": "Sharper Sky Think logo: a 600 dpi scan of the disc or the back cover (the logo is printed on both), or a vector if you find one. The current copy is the only bitmap logo on the front that looks soft.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "3i6z0z5",
+        "text": "Screenshots of stages 3–6 (Animal Zone, Coaster World, Ray Night Parade, Central Castle), ideally a boss or a gag from each. They replace the drawn ride icons on the Admit One map and back.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ri1tfkc",
+        "text": "A capture of any park overview in the opening or the cutscenes between stages, if one exists. The inside map could then be built on it instead of being drawn from the stage list.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "zpdgpb3",
+        "text": "The bonus illustrations (clear every enemy in a stage, or open them from the Test Mode: the button code is on [TCRF](https://tcrf.net/Harmful_Park)). They are the only other official art and would suit the inside map or a manual.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "qiubmd3",
+        "text": "600 dpi scans of your front and back covers, for the largest, colour-true art.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

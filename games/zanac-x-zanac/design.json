@@ -1,0 +1,118 @@
+{
+  "game": "zanac-x-zanac",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "The Gradius Gaiden, Night Raid, DonPachi and Baroque pattern: the box Compile printed, as if it had come out in Europe\nthe same winter, with only the words changed.\n\n- **Front:** the Japanese front as printed. The logo stays **large**: it is already English, and the red × is the\n  design. The katakana reading under it goes, rebuilt from the black, and in its place a thin tracked line in the same\n  black-outline style: **THE 15TH ANNIVERSARY OF ZANAC · 1986–2001** (a question: or leave the space clean). Corner\n  PlayStation logo off, standard PAL frame and band; Compile’s name outlined in white in the band’s publisher slot, no\n  plate.\n- **Back:** busy with real content, so **kept and localised** (Gradius rule). Same black ground, same two-logo layout,\n  same captures; the red headline becomes “Across fifteen years, history crosses at last!!” in a heavy red Gothic; the\n  two red handwritten lines become English in a brush hand (“Wipe them out with the Charge Shot!”, “Where games began.”).\n  The FC menu capture stays (it is already English). Compile’s address block becomes the PAL legal and publisher block;\n  the feature boxes become the PAL icons (1–2 players, memory card 1 block, analogue controller). British spelling.\n- **Disc:** the blue-on-silver disc rebuilt at print size: the logo with its red ×, Knife-Edge ghosted behind the hub,\n  COMPILE at the foot, PAL small print in place of the Japanese, the white Sony lettering where the PAL disc carries it.\n- **Spine:** standard PAL, standard spine font, a small red × as the only flourish.\n- **Inlay:** the back of the clear tray carries the 1986 game: the ZANAC logo and the Famicom captures from the back,\n  enlarged, so opening the case is stepping back fifteen years.\n\n**Why recommended:** the front is strong and already English; only the back needs real work, and it is all type.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/zanac-x-zanac.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10,
+  "gameWide": {
+    "notes": "",
+    "research": "research/zanac-x-zanac.md",
+    "actions": [
+      {
+        "id": "b73dy58",
+        "text": "Picked (6 December 2026): Original, in English, with the Head to tail manual. Crossed kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ik5vwe8",
+        "text": "600 dpi scans of your copy: back (only 548 px online, and it is the piece to localise), disc (785 px), front (1200 px), spine, obi and inlay.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "miarjwr",
+        "text": "The manual, every page (none online): it may hold the *Zanac Neo* story and pilots.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "6x47xb3",
+        "text": "Captures from *Zanac Neo*: title, ship select, a Hit chain, charge shot, blast mode, a boss, and the staff roll (pilot spellings: Hokuto Yūki, Noa Clonebit, Myctness Ikstess; and the staff).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "85lk2t2",
+        "text": "Check the built set (`games/zanac-x-zanac`, PR 59): the English back (my translations, marked ASSUMED), the disc's navy ribbon, and the Head to tail manual (the 2001 half prints upside down). Then say “merge PR 59”.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "pntbar0",
+        "text": "More 1986 captures for the manual's Zanac half (only one Famicom capture exists online): a fortress, the special weapons, the game select, the ending.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ps2aex9",
+        "text": "Front katakana line: replaced with “THE 15TH ANNIVERSARY OF ZANAC · 1986–2001” (6 December 2026).",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "s8jh9h1",
+        "text": "Check in the game: whether 1–2 players is alternating play; the main-shot button (ASSUMED Square).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}
