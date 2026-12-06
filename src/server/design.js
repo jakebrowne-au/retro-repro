@@ -107,7 +107,11 @@ export function designPlugin() {
           if (!slug && req.method === 'GET') return send(200, tree());
           if (!SLUG.test(slug) || !fs.existsSync(path.join(gamesDir, slug, 'settings.json'))) return send(404, { error: 'no such game folder' });
           const design = readDesign(slug), gameDir = path.join(gamesDir, SLUG.test(design.game) ? design.game : slug);
-          if (!action && req.method === 'GET') return send(200, { slug, design, game: design.game !== slug ? readDesign(design.game) : null });
+          if (!action && req.method === 'GET') {
+            // the edit recipe's proof sheets (npm run recipe -- <slug> --proof), shown beside the change list
+            const pd = path.join(path.dirname(gamesDir), 'out', 'recipe', slug), proofs = fs.existsSync(pd) ? fs.readdirSync(pd).filter(f => f.endsWith('-proof.jpg')).sort().map(f => `/out/recipe/${slug}/${f}`) : [];
+            return send(200, { slug, design, proofs, recipe: fs.existsSync(path.join(gamesDir, slug, 'recipe.json')), game: design.game !== slug ? readDesign(design.game) : null });
+          }
           if (!action && req.method === 'PUT') {
             const d = await body(); delete d.missing;
             fs.writeFileSync(path.join(gamesDir, slug, 'design.json'), JSON.stringify(d, null, 2) + '\n');

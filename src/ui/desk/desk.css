@@ -81,3 +81,18 @@ dialog#picker::backdrop{background:rgba(0,0,0,.6)}
 .pk img{width:100%;height:90px;object-fit:contain}
 .pk span{font-size:11px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pk.on{outline:2px solid var(--acc)}
+
+/* change list (docs/recipe.md) */
+.changes{width:100%;border-collapse:collapse;font-size:13px}
+.changes th{text-align:left;font-weight:600;border-bottom:1px solid var(--line);padding:6px 8px}
+.changes td{vertical-align:top;border-bottom:1px solid var(--line);padding:8px}
+.changes td:first-child{white-space:nowrap}
+.changes td:last-child{width:210px}
+.changes select,.changes textarea{width:100%}
+.changes tr.ch-approved td:first-child{border-left:3px solid #3a9a5b}
+.changes tr.ch-proposed td:first-child{border-left:3px solid var(--acc)}
+.changes tr.ch-change-it td:first-child{border-left:3px solid #d9a21b}
+.changes tr.ch-rejected td{opacity:.5}
+.changes tr.ch-rejected td:first-child{border-left:3px solid #b33}
+.proofs{display:flex;gap:10px;flex-wrap:wrap}
+.proofs img{height:180px;border:1px solid var(--line);border-radius:4px}
