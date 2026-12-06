@@ -3,6 +3,21 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
+- [x] **Picked** (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.
+- [x] **Checked the built set** (6 December 2026): “Looks great”, merged as PR 56.
+- [ ] **The 1995 Devil Summoner** was never on PlayStation (Saturn and PSP only). Leave it, or build it on another
+      platform later?
+- [x] **Disc 3** (the *Persona 2: Innocent Sin* preview): kept as built from the Persona set’s *Innocent Sin* disc
+      marked PREVIEW DISC · DISC 3; you won’t chase a scan (6 December 2026).
+- [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
+- [ ] **Back captures:** the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
+      English captures?
+- [ ] **Kaneko demon art** for the 12 registry plates, saved as `games/soul-hackers/art/manual/kaneko/<id>.png` (pixie,
+      jackfrost, pyrojack, nekomata, cuchulainn, yatagarasu, titania, lakshmi, thor, cerberus, garuda, odin).
+- [ ] **Check in the game:** controls, Magnetite upkeep, what MG means, and the rest marked ASSUMED in
+      `games/soul-hackers/sources.md`.
+
 ## Baroque (PS1, SLPM 86341)
 - [x] **Picked** (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.
 - [ ] **Check the built edition** once it lands (`games/baroque`): the English text wall, the back copy (my

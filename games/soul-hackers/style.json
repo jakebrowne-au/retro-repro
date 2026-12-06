@@ -1,0 +1,5 @@
+{
+  "terms": ["Spookies", "Paradigm X", "Amami", "GUMP", "Nemissa", "Hitomi", "Magnetite", "P-Metchie", "PocketStation", "Vision Quest"],
+  "allow": ["GUMP", "MAG"],
+  "features": ["PocketStation Compatible"]
+}

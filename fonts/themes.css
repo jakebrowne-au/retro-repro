@@ -21,3 +21,6 @@
    Analyze manual's headings. */
 @font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:600;font-display:block;src:url(./open/shippori-mincho-b1-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:800;font-display:block;src:url(./open/shippori-mincho-b1-latin-800-normal.woff2) format('woff2')}
+/* Permanent Marker (Apache 2.0): Devil Summoner: Soul Hackers, DEVIL SUMMONER brushed over the red katakana (used by
+   scripts/prep/soul-hackers/1-box.mjs). */
+@font-face{font-family:'Permanent Marker';font-style:normal;font-weight:400;font-display:block;src:url(./open/permanent-marker-latin-400-normal.woff2) format('woff2')}
