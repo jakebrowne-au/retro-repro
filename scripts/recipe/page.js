@@ -209,10 +209,33 @@ window.RECIPE = (() => {
   const cropTo = (c, [x0, y0, x1, y1]) => { const o = H.canvas(x1 - x0, y1 - y0); o.getContext('2d').drawImage(c, -x0, -y0); return o; };
 
   // ---------- the proof: the untouched source with every op's box drawn and labelled with its change id ----------
-  function proof(spec, imgs, crop) {
-    const src = imgs[spec.source], k = Math.min(1, 1600 / src.width), c = H.canvas(Math.round(src.width * k), Math.round(src.height * k)), x = c.getContext('2d');
+  // The PAL frame (scripts/recipe/frame.mjs) mapped from the piece's millimetres onto the source: what the trim cuts off
+  // is darkened, and what the frame prints over the art (logo box, PAL bar, feature row, disc furniture) is a white
+  // tint with its name, so a clash shows on the proof before anything is rendered.
+  function drawFrame(x, fr, crop, k) {
+    const { place: pl, r } = fr, iw = r.canvas.width, ih = r.canvas.height, s = Math.max(pl.w / iw, pl.h / ih) * pl.z;
+    const ix0 = pl.x + (pl.w - iw * s) / 2 + pl.ox * (iw * s - pl.w) / 2, iy0 = pl.y + (pl.h - ih * s) / 2 + pl.oy * (ih * s - pl.h) / 2;
+    const X = v => (crop[0] + ((v - ix0) / s - r.dx) / r.sc) * k, Y = v => (crop[1] + ((v - iy0) / s - r.dy) / r.sc) * k, L = v => v / s / r.sc * k;
+    const shape = (o, rect) => { x.beginPath(); if (rect) x.rect(X(rect[0]), Y(rect[1]), L(rect[2]), L(rect[3])); else x.arc(X(o[0]), Y(o[1]), L(o[2]), 0, Math.PI * 2); };
+    x.save(); x.beginPath(); x.rect(0, 0, x.canvas.width, x.canvas.height);
+    if (fr.visible.rect) { const [a, b2, w, h] = fr.visible.rect; x.rect(X(a), Y(b2), L(w), L(h)); } else { const [cx, cy, rr] = fr.visible.circle; x.moveTo(X(cx) + L(rr), Y(cy)); x.arc(X(cx), Y(cy), L(rr), 0, Math.PI * 2); }
+    x.fillStyle = 'rgba(0,0,0,.6)'; x.fill('evenodd');
+    x.font = '700 15px Helvetica'; x.textBaseline = 'top';
+    for (const sh of fr.shapes) {
+      if (sh.line) { x.setLineDash([4, 4]); x.lineWidth = 1.5; x.strokeStyle = 'rgba(120,230,255,.9)'; shape(null, sh.line); x.stroke(); x.setLineDash([]); continue; }
+      if (sh.ring) { x.lineWidth = 1.5; x.strokeStyle = 'rgba(255,255,255,.8)'; x.setLineDash([3, 3]); for (const rr of [sh.ring[2], sh.ring[3]]) { shape([sh.ring[0], sh.ring[1], rr]); x.stroke(); } x.setLineDash([]); continue; }
+      shape(sh.circle, sh.rect); x.fillStyle = 'rgba(255,255,255,.3)'; x.fill(); x.lineWidth = 2; x.strokeStyle = '#fff'; x.stroke();
+      const lx = sh.rect ? X(sh.rect[0]) + 3 : X(sh.circle[0]) - 30, ly = sh.rect ? Y(sh.rect[1]) + 3 : Y(sh.circle[1]) - 8;
+      x.fillStyle = 'rgba(0,0,0,.7)'; x.fillRect(lx - 2, ly - 1, x.measureText(sh.label).width + 4, 17); x.fillStyle = '#fff'; x.fillText(sh.label, lx, ly);
+    }
+    x.restore();
+  }
+
+  function proof(spec, imgs, crop, frame) {
+    const src = imgs[spec.source], k = src.width < 1200 ? 1200 / src.width : Math.min(1, 1600 / src.width), c = H.canvas(Math.round(src.width * k), Math.round(src.height * k)), x = c.getContext('2d');
     x.drawImage(src, 0, 0, c.width, c.height); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 0, c.width, c.height); x.drawImage(src, ...crop.flatMap((v, i) => i < 2 ? [v] : []), crop[2] - crop[0], crop[3] - crop[1], crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k);
     x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeStyle = '#fff'; x.strokeRect(crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k); x.setLineDash([]);
+    if (frame) drawFrame(x, frame, crop, k);
     const col = { lift: '#ff3b6b', text: '#3bd1ff', image: '#7dff5a', rect: '#ffd23b', gradient: '#ffd23b', caution: '#ffd23b' };
     for (const op of spec.ops || []) for (const [x0, y0, x1, y1] of op.rects || (op.box ? [op.box] : op.shape ? [op.shape.box] : [])) {
       x.strokeStyle = col[op.op] || '#fff'; x.lineWidth = 3; x.strokeRect(x0 * k, y0 * k, (x1 - x0) * k, (y1 - y0) * k);
@@ -220,5 +243,5 @@ window.RECIPE = (() => {
     return c;
   }
 
-  return { build, proof };
+  return { build, proof, inks };
 })();
