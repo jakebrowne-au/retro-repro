@@ -126,6 +126,9 @@ comparison, the way earlier first passes were kept.
 
 ---
 
+**Picked (Jake, 6 December 2026):** Original, in English, with the Head to tail manual and the anniversary line under
+the logo. Crossed is kept for later.
+
 ## Edition – “Original, in English” (recommended)
 
 The Gradius Gaiden, Night Raid, DonPachi and Baroque pattern: the box Compile printed, as if it had come out in Europe
