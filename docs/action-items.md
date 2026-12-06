@@ -3,6 +3,19 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## DonPachi (PS1 set: DonPachi, DoDonPachi)
+- [x] **Picked** (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print
+      front, with the Cyclone Best art as the inlay. Curtain fire kept for later.
+- [ ] **600 dpi scans of your copies:** front **without the obi**, back, spines, obi, disc and inlay of SLPS 00548 and
+      SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.
+- [ ] **DoDonPachi retail disc:** not online at all (only the SLPM 80286 demo disc). A flat scan, or a photo.
+- [ ] **Both manuals**, every page (none online), for the story text, controls and stage names.
+- [ ] **Cyclone Best (SLPM 86855)**, if you own it: front, back and disc at 600 dpi.
+- [ ] **Check in the game:** fighter colours for Types A, B and C; the option screens (English or Japanese?); the
+      slow-motion and Kids Mode settings in DoDonPachi.
+- [ ] **Captures:** title screens, ship select, a Get Point chain, slow motion in use, a boss in each game, and the
+      staff roll.
+
 ## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
 - [x] **Picked** (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.
 - [x] **Checked the built set** (6 December 2026): “Looks great”, merged as PR 56.

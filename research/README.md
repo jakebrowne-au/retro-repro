@@ -40,6 +40,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Dragon Quest IV](dragon-warrior-iv.md) | “The Book of Chapters” | Chapters and a mini medal | Toriyama with ribbon bookmarks | Chapter index | Mini medal |
 | [Shin Megami Tensei](shin-megami-tensei.md) | “One new message” | The download that starts the game | Phosphor screen, art still loading | Program README | Download progress ring |
 | [Persona (set of three)](persona.md) | “Upright and reversed” | The other self | Tarot card, upright | The same card reversed: the shadow | Card back |
+| [DonPachi (set of two)](donpachi.md) | “Curtain fire” | The bullet curtain, sparse then dense | The title as the boss, a pattern spreading from it | Copy set in the gaps between bullets | Bullet rosette from the hub |
 | [Baroque](baroque.md) | “The misshapen pearl” | The title, taken literally | Jeweller’s specimen card | Grading sheet of flaws | The pearl, with the warped grid |
 
 ## The biggest gaps in the art
