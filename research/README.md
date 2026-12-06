@@ -33,7 +33,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Night Raid](night-raid.md) | “Above and below zero” | A negative score made visible | Split at the zero line | Plus / Minus / Near Zero | Half white, half black |
 | [Genei Tougi](genei-tougi.md) | “Fight night poster” | Ink, newsprint and wood type | Letterpress fight bill | Undercard bracket | Championship medal |
 | [Silhouette Mirage](silhouette-mirage.md) | “Turn it around” | A reversible cover | Blue side / pink side | Facing diagram | Two-tone split |
-| [Sexy Parodius](sexy-parodius.md) | “A Takosuke Agency Mystery” | A pulp paperback, told straight | Pulp cover | Paperback back | 7-inch single label |
+| [Sexy Parodius](sexy-parodius.md) | Original, in English (second pass); alt. “The Takosuke Agency” | Konami’s box with its own English logo | PS front, English logo | Saturn back, localised | PS teal disc |
 | [Raiden DX](raiden-dx.md) | “Original, in English”; alternative “The cabinet in a box” | Made of cabinet parts | Backlit instruction card | Power-up chart | Coin door |
 | [Zanac × Zanac](zanac-x-zanac.md) | “×: two eras crossed” | The × is literal | 1986 and 2001 crossed | Timeline | Anniversary pressing |
 | [Panzer Bandit](panzer-bandit.md) | “Two planes” | Depth, in layers | Cut-paper diorama | Stage cross-section | Stacked paper rings |
