@@ -83,6 +83,9 @@ In `games/raiden-dx/art/` (local, gitignored) and on LaunchBox and psxdatacenter
 | Screenshots | `psxdc/ss1–20` | 320 × 240 | Fine for the back and manual |
 | Spine, obi, inlay, manual | — | — | **Not online** |
 
+**Picked (Jake, 6 December 2026):** Original, in English, with the One long stage manual. The cabinet in a box is kept
+for later.
+
 ## Edition – “Original, in English” (recommended)
 
 `games/raiden-dx` (rebuilds the first pass)

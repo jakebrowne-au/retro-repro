@@ -14,7 +14,7 @@
     "cat": "",
     "feat": "1–2 Players\nMemory Card 1–9 Blocks",
     "foot": "Fan-made reproduction",
-    "legal": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition.",
+    "legal": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction of the Japanese release, localised into English. Not an official release and not affiliated with the original publisher or platform holder. Raiden DX was never released in Europe on PlayStation: this is an imagined PAL edition.",
     "warn": "",
     "frontDigits": false,
     "frontRepro": false,
@@ -22,7 +22,7 @@
     "cdScale": 1.4,
     "disc_style": "art",
     "discInk": "dark",
-    "discFpub": false,
+    "discFpub": true,
     "discFootY": 111.4,
     "rcBlack": true,
     "backBg": "art",
@@ -31,190 +31,6928 @@
     "tlKey": "none",
     "showTitle": false,
     "tlS": 1,
-    "shotCaps": "Three courses to choose from|Bosses over the city|Battleships at sea|The fortress",
     "reproBadge": true,
-    "backStyle": "thunder",
+    "backStyle": "",
     "menu": "",
     "fpubPlate": false,
-    "callouts": "Three courses|Skill rating|Two players at once|New soundtrack",
-    "weaponSteps": "Vulcan: spreads wide|Laser: straight and strong|Plasma: bends to lock on|Nuclear: big blasts|Homing: seeks targets",
-    "weaponNote": "Power-up items"
+    "discFpubBox": "80,52.5,17,15"
   },
   "images": {
-    "art": "art/front.png",
+    "art": "art/original/front.png",
     "logo": "../../assets/logos/ps1-pal/console-logo.svg",
     "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
     "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
-    "shots": [
-      "art/psxdc/ss3.jpg",
-      "art/psxdc/ss12.jpg",
-      "art/psxdc/ss10.jpg",
-      "art/psxdc/ss16.jpg"
-    ],
+    "shots": [],
     "badges": [],
     "flags": [],
     "manual": {
-      "cover": "art/front.png",
+      "cover": "art/original/front.png",
       "logo": "../../assets/logos/ps1-pal/console-logo.svg",
       "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
-        "cover:fpub": "art/seibu.png",
-        "story:p1": "art/psxdc/ss1.jpg",
-        "story:p2": "art/psxdc/ss2.jpg",
-        "getting-started:p1": "art/psxdc/ss5.jpg",
-        "courses:p1": "art/psxdc/ss4.jpg",
-        "weapons:p1": "art/psxdc/ss7.jpg",
-        "advanced:p1": "art/psxdc/ss19.jpg",
-        "two-players:p1": "art/psxdc/ss9.jpg",
-        "tips:p1": "art/psxdc/ss15.jpg",
-        "history:p1": "art/psxdc/F-500.jpg",
-        "history:p2": "art/launchbox/arcade-flyer.jpg",
-        "back:art": "art/launchbox/clear-logo.png"
+        "strip": "art/original/strip.png",
+        "seibu": "art/original/seibu.png",
+        "ss1": "art/psxdc/ss1.jpg",
+        "ss2": "art/psxdc/ss2.jpg",
+        "ss5": "art/psxdc/ss5.jpg"
       }
     },
-    "tlogo": "art/launchbox/clear-logo.png",
-    "bg": "art/back-ground.png",
-    "discArt": "art/disc-art.png",
+    "tlogo": "",
+    "bg": "",
+    "discArt": "art/original/disc-art.png",
     "fpubL": [],
-    "fpub": "art/seibu.png",
-    "pub": "art/seibu.png",
-    "discPub": "art/seibu.png"
+    "fpub": "art/original/seibu.png",
+    "pub": "",
+    "discPub": "art/original/seibu.png",
+    "panel": "art/original/back-panel.png",
+    "discFpub": "../../assets/logos/ps1-pal/sony-computer-entertainment-white-text-dark-outline.png"
   },
   "manual": {
     "title": "Raiden DX",
-    "accent": "#4b3590",
-    "accent2": "#e3262a",
-    "theme": "thunder",
     "serial": "SLPS 00728",
+    "theme": "localised",
     "pw": "119",
     "ph": "119",
     "trim": true,
-    "notes": "",
+    "accent": "#e3241e",
+    "accent2": "#121831",
+    "notes": "One long stage: a concertina, 16 panels. Cover and the stage (S1–S7) on one side; the briefing (B1–B7) and the back cover on the other.",
     "pages": [
       {
+        "id": "cover",
         "type": "cover",
-        "title": "Raiden DX",
-        "id": "cover"
+        "title": "Cover",
+        "palCover": true,
+        "blocks": []
       },
       {
-        "type": "warning",
+        "id": "b1",
+        "type": "layout",
         "title": "Before you play",
-        "id": "warning",
-        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "BEFORE YOU PLAY",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "Health, and how this manual opens",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 27,
+            "w": 103,
+            "h": 18.4,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 29.2,
+            "w": 97,
+            "text": "**This manual folds out.** This side is the briefing. Turn it over and open it to its full length: the other side is **one unbroken stage**, from the runway to the fortress, the way the Training course is one long stage. The clock along the foot counts down to take-off here, then runs from 00:00 to 15:00 across the stage.",
+            "s": 2.3,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 50,
+            "w": 103,
+            "text": "**Epilepsy.** A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\n**Stop playing at once** and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\n**Play in comfort.** Play in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\n**The disc.** Hold it by its edges, keep it clean and out of direct sunlight, and put it back in its case after use.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 50
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": -0.5,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": -0.5,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−07:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "contents",
+        "id": "b2",
+        "type": "layout",
         "title": "Contents",
-        "id": "contents"
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "CONTENTS",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "Briefing on this side; the stage on the other",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 27.4,
+            "w": 20,
+            "text": "T−07",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 27.4,
+            "w": 80,
+            "text": "Before you play",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                31.799999999999997
+              ],
+              [
+                111,
+                31.799999999999997
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 32.699999999999996,
+            "w": 20,
+            "text": "T−05",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 32.699999999999996,
+            "w": 80,
+            "text": "Story",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                37.099999999999994
+              ],
+              [
+                111,
+                37.099999999999994
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 38,
+            "w": 20,
+            "text": "T−04",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 38,
+            "w": 80,
+            "text": "Getting started",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                42.4
+              ],
+              [
+                111,
+                42.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 43.3,
+            "w": 20,
+            "text": "T−03",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 43.3,
+            "w": 80,
+            "text": "Controls and two players",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                47.699999999999996
+              ],
+              [
+                111,
+                47.699999999999996
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 48.599999999999994,
+            "w": 20,
+            "text": "T−02",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 48.599999999999994,
+            "w": 80,
+            "text": "Courses",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                52.99999999999999
+              ],
+              [
+                111,
+                52.99999999999999
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 53.9,
+            "w": 20,
+            "text": "T−01",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 53.9,
+            "w": 80,
+            "text": "Behind the scenes · Words",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                58.3
+              ],
+              [
+                111,
+                58.3
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 63.99999999999999,
+            "w": 20,
+            "text": "00:00",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 63.99999999999999,
+            "w": 80,
+            "text": "Take-off · The three courses",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                68.39999999999999
+              ],
+              [
+                111,
+                68.39999999999999
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 69.3,
+            "w": 20,
+            "text": "02:09",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 69.3,
+            "w": 80,
+            "text": "The fields · Shots",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                73.7
+              ],
+              [
+                111,
+                73.7
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 74.6,
+            "w": 20,
+            "text": "04:17",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 74.6,
+            "w": 80,
+            "text": "The coast · Missiles",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                79
+              ],
+              [
+                111,
+                79
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 79.89999999999999,
+            "w": 20,
+            "text": "06:26",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 79.89999999999999,
+            "w": 80,
+            "text": "At sea · Bombs and items",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                84.3
+              ],
+              [
+                111,
+                84.3
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 85.2,
+            "w": 20,
+            "text": "08:34",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 85.2,
+            "w": 80,
+            "text": "The far shore · Secrets",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                89.60000000000001
+              ],
+              [
+                111,
+                89.60000000000001
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 90.49999999999999,
+            "w": 20,
+            "text": "10:43",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 90.49999999999999,
+            "w": 80,
+            "text": "The city · Hints and tips",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                94.89999999999999
+              ],
+              [
+                111,
+                94.89999999999999
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 95.8,
+            "w": 20,
+            "text": "12:51",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 95.8,
+            "w": 80,
+            "text": "The fortress · Skill rating and Mission Advanced",
+            "s": 2.45,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 500,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                100.2
+              ],
+              [
+                111,
+                100.2
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.18
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 59.8,
+            "w": 103,
+            "text": "THE STAGE · TURN THE MANUAL OVER AND OPEN IT OUT",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#e3241e",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 14.214285714285715,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 14.214285714285715,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−06:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "text",
+        "id": "b3",
+        "type": "layout",
         "title": "Story",
-        "sub": "The Crystals return",
-        "id": "story",
-        "printCaps": "The Raiden Mk-II|Take-off",
-        "body": "Three years ago the Earth drove back the invasion of the Crystals. Now what is left of the machines they controlled has gathered into a new army, and it means to take the planet once more.\n\nTo meet it, a new fighter has been built from the Crystals’ own technology: the Raiden Mk-II, a fighter-bomber made to fly and fight at great height.\n\nRaiden DX is a new version of Raiden II, rebalanced from top to bottom, with three courses to choose from."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "STORY",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "The Crystals return",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 27,
+            "w": 56,
+            "text": "Three years ago the Earth drove back the invasion of the Crystals. Now what is left of the machines they controlled has gathered into a new army, and it means to take the planet once more.\n\nTo meet it, a new fighter has been built from the Crystals’ own technology: the **Raiden Mk-II**, a fighter-bomber made to fly and fight at great height.\n\nRaiden DX is a new version of Raiden II, rebalanced from top to bottom, with three courses to choose from.",
+            "s": 2.4,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 76
+          },
+          {
+            "t": "img",
+            "src": "ss1",
+            "x": 68,
+            "y": 28,
+            "w": 43,
+            "h": 32.25,
+            "fit": "cover",
+            "frame": [
+              "#a998d8",
+              0.4
+            ]
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 61.25,
+            "w": 43,
+            "text": "THE RAIDEN MK-II",
+            "s": 1.75,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.25
+          },
+          {
+            "t": "img",
+            "src": "ss2",
+            "x": 68,
+            "y": 66,
+            "w": 43,
+            "h": 32.25,
+            "fit": "cover",
+            "frame": [
+              "#a998d8",
+              0.4
+            ]
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 99.25,
+            "w": 43,
+            "text": "TAKE-OFF",
+            "s": 1.75,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 28.92857142857143,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 28.92857142857143,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−05:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "text",
+        "id": "b4",
+        "type": "layout",
         "title": "Getting started",
-        "sub": "Choose a course",
-        "id": "getting-started",
-        "printCaps": "Two players at once",
-        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen, then choose a course: Training, Novice or Expert.\n\nWatch the lightning bolt at the top of the course select screen. It flashes yellow and red, and its colour at the moment you choose decides which kind of bomb you start with.\n\nTwo players can play at once: player 1 flies the red fighter, player 2 the blue. When the game ends, your play is rated for skill.\n\nThe PlayStation version adds a new soundtrack, more difficulty settings as you clear the courses, and replays and a gallery to unlock. Settings and records can be saved to a memory card."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "GETTING STARTED",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "Choose a course",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 27,
+            "w": 58,
+            "text": "Insert the disc, close the disc cover and switch the console on. Press START at the title screen, then choose a course: **Training**, **Novice** or **Expert**.\n\nWatch the **lightning bolt** at the top of the course select screen. It flashes yellow and red, and its colour at the moment you choose decides which kind of bomb you start with.\n\nWhen the game ends, your play is rated for skill. Settings and records can be saved to a memory card.",
+            "s": 2.35,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 52
+          },
+          {
+            "t": "img",
+            "src": "ss5",
+            "x": 70,
+            "y": 28,
+            "w": 41,
+            "h": 30.75,
+            "fit": "cover",
+            "frame": [
+              "#a998d8",
+              0.4
+            ]
+          },
+          {
+            "t": "text",
+            "x": 70,
+            "y": 59.75,
+            "w": 41,
+            "text": "COURSE SELECT",
+            "s": 1.75,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.25
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 84,
+            "w": 103,
+            "h": 16.6,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 85.6,
+            "w": 40,
+            "text": "ON PLAYSTATION",
+            "s": 2.4,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 89.6,
+            "w": 97,
+            "text": "A newly recorded soundtrack, and **BGM MODE** to choose it; the music of **Viper Phase 1** after one play with NEW RELEASE; harder **ARCADE 2–4** settings as you clear the courses; and **replays** and a **gallery** to unlock.",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 17
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 43.642857142857146,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 43.642857142857146,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−04:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "controls",
+        "id": "b5",
+        "type": "layout",
         "title": "Controls",
-        "sub": "Shot and bomb",
-        "id": "controls",
-        "items": "D-pad | Move\nTriangle | Fire\nSquare | Rapid fire\nCross or Circle | Bomb\nStart | Pause",
-        "body": "Your shot and your missiles fire together. Missiles are only fitted once you pick one up. Bombs are limited: you start with three and can carry up to seven."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "CONTROLS",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "Shot, bomb, and a second fighter",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "table",
+            "x": 8,
+            "y": 27,
+            "w": 60,
+            "cols": [
+              0.48,
+              0.52
+            ],
+            "rows": [
+              [
+                "Button",
+                "In flight"
+              ],
+              [
+                "D-pad",
+                "Move"
+              ],
+              [
+                "Triangle",
+                "Fire"
+              ],
+              [
+                "Square",
+                "Rapid fire"
+              ],
+              [
+                "Cross or Circle",
+                "Bomb"
+              ],
+              [
+                "START",
+                "Pause"
+              ]
+            ],
+            "s": 2.45,
+            "rh": 6.4,
+            "head": true,
+            "hf": "#e3241e",
+            "hc": "#fff",
+            "fills": [
+              "#1b2244",
+              "#161c3a"
+            ],
+            "c": "#f3f1fb",
+            "line": "#3a3f66",
+            "f": "Barlow,\"Libre Franklin\",sans-serif"
+          },
+          {
+            "t": "text",
+            "x": 72,
+            "y": 27.4,
+            "w": 39,
+            "text": "Your shot and your missiles fire together. Missiles are only fitted once you pick one up.\n\nBombs are limited: you start with three and can carry up to seven.",
+            "s": 2.3,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 38
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 72,
+            "w": 103,
+            "h": 25,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                25.1,
+                79
+              ],
+              [
+                22.04,
+                78.15
+              ],
+              [
+                20.34,
+                78.15
+              ],
+              [
+                18.98,
+                74.92
+              ],
+              [
+                17.79,
+                74.92
+              ],
+              [
+                18.3,
+                78.15
+              ],
+              [
+                16.6,
+                78.235
+              ],
+              [
+                15.58,
+                76.96
+              ],
+              [
+                14.9,
+                76.96
+              ],
+              [
+                15.24,
+                79
+              ],
+              [
+                14.9,
+                81.04
+              ],
+              [
+                15.58,
+                81.04
+              ],
+              [
+                16.6,
+                79.765
+              ],
+              [
+                18.3,
+                79.85
+              ],
+              [
+                17.79,
+                83.08
+              ],
+              [
+                18.98,
+                83.08
+              ],
+              [
+                20.34,
+                79.85
+              ],
+              [
+                22.04,
+                79.85
+              ]
+            ]
+          },
+          {
+            "t": "poly",
+            "fill": "#3b6fd8",
+            "stroke": "#0c1430",
+            "lw": 0.15,
+            "pts": [
+              [
+                25.1,
+                90
+              ],
+              [
+                22.04,
+                89.15
+              ],
+              [
+                20.34,
+                89.15
+              ],
+              [
+                18.98,
+                85.92
+              ],
+              [
+                17.79,
+                85.92
+              ],
+              [
+                18.3,
+                89.15
+              ],
+              [
+                16.6,
+                89.235
+              ],
+              [
+                15.58,
+                87.96
+              ],
+              [
+                14.9,
+                87.96
+              ],
+              [
+                15.24,
+                90
+              ],
+              [
+                14.9,
+                92.04
+              ],
+              [
+                15.58,
+                92.04
+              ],
+              [
+                16.6,
+                90.765
+              ],
+              [
+                18.3,
+                90.85
+              ],
+              [
+                17.79,
+                94.08
+              ],
+              [
+                18.98,
+                94.08
+              ],
+              [
+                20.34,
+                90.85
+              ],
+              [
+                22.04,
+                90.85
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 30,
+            "y": 74.2,
+            "w": 78,
+            "text": "**Two players at once.** Player 1 flies the red fighter, player 2 the blue one.\n\nIn a one-player game they handle differently: the red fighter moves a little faster up and down, the blue one a little faster from side to side. With two players, both handle like the red one.",
+            "s": 2.25,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 30
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 98.6,
+            "w": 103,
+            "text": "Fighter drawings are diagrams, not the game’s own art.",
+            "s": 1.6,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 58.35714285714286,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 58.35714285714286,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−03:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "text",
+        "id": "b6",
+        "type": "layout",
         "title": "Courses",
-        "sub": "Training, Novice, Expert",
-        "id": "courses",
-        "scene": "courses",
-        "courseNote": "Choose a course",
-        "courseLit": 3,
-        "courseSteps": "Training: one stage, three times as long|Novice: Raiden II’s first five stages|Expert: nine stages, reworked",
-        "body": "Training (LEVEL 0) is a single stage about three times the usual length. Reach the end and the game is over.\n\nNovice is Raiden II’s first five stages, made a little easier.\n\nExpert is the hardest: nine stages laid out much as in Raiden II, but with very different scenery and enemies. Reach the end of stage 8 without losing a life or using a bomb and a ninth stage opens. In this PlayStation version, scoring 2,000,000 points on one credit opens it instead. Clear the last stage and the course starts again, harder each time."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "COURSES",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "Training, Novice, Expert",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 27,
+            "w": 33,
+            "h": 40,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 27,
+            "w": 33,
+            "h": 1.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 10.4,
+            "y": 30.4,
+            "w": 29,
+            "text": "TRAINING",
+            "s": 4.6,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 10.4,
+            "y": 36.8,
+            "w": 29,
+            "text": "LEVEL 0",
+            "s": 2.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.3
+          },
+          {
+            "t": "text",
+            "x": 10.4,
+            "y": 41.4,
+            "w": 28.2,
+            "text": "A single stage about three times the usual length. Reach the end and the game is over: the stage on the other side of this manual.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 34
+          },
+          {
+            "t": "box",
+            "x": 43,
+            "y": 27,
+            "w": 33,
+            "h": 40,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 43,
+            "y": 27,
+            "w": 33,
+            "h": 1.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 45.4,
+            "y": 30.4,
+            "w": 29,
+            "text": "NOVICE",
+            "s": 4.6,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 45.4,
+            "y": 36.8,
+            "w": 29,
+            "text": "5 STAGES",
+            "s": 2.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.3
+          },
+          {
+            "t": "text",
+            "x": 45.4,
+            "y": 41.4,
+            "w": 28.2,
+            "text": "Raiden II’s first five stages, made a little easier.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 34
+          },
+          {
+            "t": "box",
+            "x": 78,
+            "y": 27,
+            "w": 33,
+            "h": 40,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 78,
+            "y": 27,
+            "w": 33,
+            "h": 1.2,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 80.4,
+            "y": 30.4,
+            "w": 29,
+            "text": "EXPERT",
+            "s": 4.6,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 80.4,
+            "y": 36.8,
+            "w": 29,
+            "text": "8 + 1 STAGES",
+            "s": 2.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#e3241e",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.3
+          },
+          {
+            "t": "text",
+            "x": 80.4,
+            "y": 41.4,
+            "w": 28.2,
+            "text": "Nine stages laid out much as in Raiden II, with very different scenery and enemies. Clear the last and it starts again, harder each time.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 34
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 72,
+            "w": 103,
+            "text": "**The ninth stage.** In Expert, reach the end of stage 8 without losing a life or using a bomb and a ninth stage opens. In this PlayStation version, scoring **2,000,000 points on one credit** opens it instead.",
+            "s": 2.3,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 16
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 73.07142857142857,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 73.07142857142857,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−02:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "text",
-        "title": "Weapons",
-        "sub": "Shots and missiles",
-        "id": "weapons",
-        "scene": "weapons",
-        "weaponNote": "Power-up items",
-        "weaponSteps": "Vulcan: spreads wide|Laser: straight and strong|Plasma: bends to lock on|Nuclear: big blasts|Homing: seeks targets",
-        "body": "Shot items change colour as they drift. Take one the colour of your shot to power it up, up to eight levels; take another colour to switch. Vulcan (red) fans out up to seven ways. Laser (blue) hits harder. Plasma (purple) bends round to lock on to enemies while you keep firing.\n\nMissiles power up to four levels in the same way. Nuclear (yellow) is slow off the mark but strong; Homing (green) chases enemies down."
-      },
-      {
-        "type": "entries",
-        "title": "Bombs and items",
-        "sub": "Pick them up",
-        "id": "items",
-        "icons": "bomb|cluster|medal|medal-blue|power|oneup",
-        "items": "Bomb | Drops one big bomb ahead that bursts after a moment, hurting enemies and wiping out their shots. Strong, but too slow for a last-second escape.\nCluster Bomb | Scatters small bombs all round you that catch enemies and their shots. Good for a quick escape, but weaker.\nMedal | Worth 500 points at first, less as it dulls. Take it as it flashes for 3,000.\nBlue Medal | Worth 3,000 at first, less as it dulls; take it as it flashes for 10,000.\nFull Power | The P item: your shot and missiles at full strength.\n1UP | An extra life, in certain stages when certain conditions are met."
-      },
-      {
-        "type": "text",
-        "title": "Mission Advanced",
-        "sub": "For the best",
-        "id": "advanced",
-        "bullets": true,
-        "printCaps": "Near the end of a long course",
-        "body": "Clear the Training course meeting all of these, and a buzzer sounds during your rating: MISSION ADVANCED.\n\nNo lives lost.\n\nNo bombs used.\n\nAt least 99 per cent of enemies destroyed.\n\nEvery radar destroyed.\n\nThen the game does not end. You take off again into a Novice course as hard as Expert’s second round, and if you clear that the same way, on into Expert itself."
-      },
-      {
-        "type": "text",
-        "title": "Secrets",
-        "sub": "Look closer",
-        "id": "secrets",
-        "bullets": true,
-        "body": "Sol. Fly over a small bump in the ground and a tower rises out of it. The name comes from Xevious.\n\nRadars. Hover over certain spots for a while and a radar appears: red, silver or gold, each with a bigger blast.\n\nMiclus. A bonus worth 10,000 points, or 50,000 if you take it just as it starts to move again.\n\nThe fairy. Hidden in certain stages. Take her for 10,000 points, and when you next lose a life she flies in and scatters items.\n\nThe results screen. Line your fighter up with where it will be shown on the results screen for a bonus by distance.\n\nCarry seven bombs of one kind and pick up one more of the same kind for 50,000."
-      },
-      {
-        "type": "text",
-        "title": "Two players",
-        "sub": "Red and blue",
-        "id": "two-players",
-        "printCaps": "Flying together",
-        "body": "Two players can play at once. Player 1 flies the red fighter and player 2 the blue one.\n\nIn a one-player game the two handle differently: the red fighter moves a little faster up and down, the blue one a little faster from side to side. With two players, both handle like the red one."
-      },
-      {
-        "type": "text",
-        "title": "Hints and tips",
-        "sub": "Stay alive",
-        "id": "tips",
-        "bullets": true,
-        "printCaps": "Low over the beach",
-        "body": "Choose your course at the right moment: the bolt’s colour sets your first bombs.\n\nStick with one shot colour to build it up. Every switch starts the new one again from the bottom.\n\nA full-power shot or missile picking up its own colour again scores 5,000.\n\nMedals pay most when they flash. Let them dull and wait.\n\nBombs left over count towards the bonus at the end of each stage.\n\nVulcan covers the most of the screen; Plasma follows its target while you keep firing."
-      },
-      {
-        "type": "text",
+        "id": "b7",
+        "type": "layout",
         "title": "Behind the scenes",
-        "sub": "History",
-        "id": "history",
-        "printCaps": "The 1997 Japanese PlayStation cover|The arcade flyer",
-        "body": "Seibu Kaihatsu made Raiden DX for arcades in 1994 as a new version of Raiden II: the same game, rebalanced throughout, with new graphics in many places, three courses and a skill rating. Game Machine listed it as the fifth most successful table arcade unit in its 15 September 1994 issue.\n\nThe PlayStation version, published in Japan by Nihon System on 11 April 1997, adds a new soundtrack, the music of Viper Phase 1 and the arcade original, harder difficulty settings, replays and a gallery. Hamster reissued it in 2000.\n\nIt was never released in Europe."
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 30,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 6,
+            "w": 80,
+            "text": "RAIDEN DX · BRIEFING",
+            "s": 1.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.4
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 10,
+            "w": 103,
+            "text": "BEHIND THE SCENES",
+            "s": 7.2,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 19.2,
+            "w": 103,
+            "text": "History, and a few words",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c",
+            "ls": 0.2
+          },
+          {
+            "t": "box",
+            "x": 8,
+            "y": 23.4,
+            "w": 14,
+            "h": 0.9,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "box",
+            "x": 22,
+            "y": 23.4,
+            "w": 89,
+            "h": 0.3,
+            "fill": "#3a3f66"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 27,
+            "w": 52,
+            "text": "Seibu Kaihatsu made Raiden DX for arcades in 1994 as a new version of Raiden II: the same game, rebalanced throughout, with new graphics in many places, three courses and a skill rating. Game Machine listed it as the fifth most successful table arcade unit in its 15 September 1994 issue.\n\nThe PlayStation version, published in Japan by Nihon System on 11 April 1997, adds the new soundtrack, the extras and harder settings. Hamster reissued it in 2000. It was never released in Europe; this edition imagines the PAL release it never had.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 78
+          },
+          {
+            "t": "box",
+            "x": 63,
+            "y": 27,
+            "w": 48,
+            "h": 56,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 65.4,
+            "y": 29.2,
+            "w": 43,
+            "text": "TRANSLATOR’S NOTES",
+            "s": 2.3,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 65.4,
+            "y": 33.6,
+            "w": 43.4,
+            "text": "**雷電.** Raiden: thunder and lightning.\n\n**練習, 初級, 上級.** Training, Novice and Expert.\n\n**腕前判定.** Udemae hantei, the judgment of your skill when the game ends.\n\n**雷電マークII.** The Raiden Mk-II, a super high-altitude fighter-bomber.\n\n**雷電は進化し続ける!** Raiden keeps on evolving!",
+            "s": 2.05,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 48
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                111,
+                112.4
+              ]
+            ],
+            "c": "#3a3f66",
+            "lw": 0.3
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                8,
+                112.4
+              ],
+              [
+                8,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                22.714285714285715,
+                112.4
+              ],
+              [
+                22.714285714285715,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.42857142857143,
+                112.4
+              ],
+              [
+                37.42857142857143,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                52.142857142857146,
+                112.4
+              ],
+              [
+                52.142857142857146,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                66.85714285714286,
+                112.4
+              ],
+              [
+                66.85714285714286,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.57142857142857,
+                112.4
+              ],
+              [
+                81.57142857142857,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                96.28571428571429,
+                112.4
+              ],
+              [
+                96.28571428571429,
+                111
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.25
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111,
+                112.4
+              ],
+              [
+                111,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.25
+          },
+          {
+            "t": "box",
+            "x": 87.78571428571429,
+            "y": 103.80000000000001,
+            "w": 17,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#a998d8"
+          },
+          {
+            "t": "text",
+            "x": 87.78571428571429,
+            "y": 104.65,
+            "w": 17,
+            "text": "T−01:00",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 113.80000000000001,
+            "w": 50,
+            "text": "BRIEFING · COUNTDOWN TO TAKE-OFF",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 81,
+            "y": 113.80000000000001,
+            "w": 30,
+            "text": "TAKE-OFF 00:00",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
       },
       {
-        "type": "text",
-        "title": "Translator’s notes",
-        "sub": "Words",
-        "id": "translation",
-        "body": "雷電. Raiden: thunder and lightning.\n\nThe courses. 練習 renshū (Training), 初級 shokyū (Novice) and 上級 jōkyū (Expert), as Japanese sources name them.\n\nThe skill rating. 腕前判定, udemae hantei, the judgment of your skill shown when the game ends.\n\nThe fighter. 超高空戦闘爆撃機・雷電マークII, the Raiden Mk-II super high-altitude fighter-bomber.\n\nThe slogan. 雷電は進化し続ける!: Raiden keeps on evolving!"
+        "id": "s1",
+        "type": "layout",
+        "title": "Take-off",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              0,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "00:00 · THE RUNWAY",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "TAKE-OFF",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 82,
+            "w": 107,
+            "h": 17.4,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 83.8,
+            "w": 101,
+            "text": "This is the **Training** course, opened out: one stage about three times the usual length, from this runway to the fortress at the far end. Fly it in one go, without a continue. The clock along the foot is the mission clock, a guide of about fifteen minutes from take-off to the core. The other two courses, **Novice** and **Expert**, are set out in the briefing.",
+            "s": 2.25,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 17
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                60,
+                71
+              ],
+              [
+                68,
+                82
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3,
+            "dash": [
+              0.8,
+              0.7
+            ]
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                0,
+                112.4
+              ],
+              [
+                0,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 1.2,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "00:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                13.883333333333333,
+                112.4
+              ],
+              [
+                13.883333333333333,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                27.766666666666666,
+                112.4
+              ],
+              [
+                27.766666666666666,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                41.65,
+                112.4
+              ],
+              [
+                41.65,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                55.53333333333333,
+                112.4
+              ],
+              [
+                55.53333333333333,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 49.53333333333333,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "01:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                69.41666666666666,
+                112.4
+              ],
+              [
+                69.41666666666666,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                83.3,
+                112.4
+              ],
+              [
+                83.3,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                97.18333333333334,
+                112.4
+              ],
+              [
+                97.18333333333334,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                111.06666666666666,
+                112.4
+              ],
+              [
+                111.06666666666666,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "01:04",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
       },
       {
-        "type": "back",
-        "title": "Raiden DX",
+        "id": "s2",
+        "type": "layout",
+        "title": "Shots",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              1190,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "02:09 · THE FIELDS",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "SHOTS",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 22,
+            "w": 64,
+            "h": 31,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 24,
+            "w": 58,
+            "text": "Shot items change colour as they drift. Take one the colour of your shot to power it up, up to **eight levels**; take another colour to switch.\n\n**Vulcan** (red) fans out up to seven ways. **Laser** (blue) hits harder. **Plasma** (purple) bends round to lock on to enemies while you keep firing.",
+            "s": 2.3,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 28
+          },
+          {
+            "t": "box",
+            "x": 80,
+            "y": 30,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#e3241e",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 80.9,
+            "y": 30.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 80,
+            "y": 31.55,
+            "w": 7,
+            "text": "V",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "text",
+            "x": 73,
+            "y": 38.6,
+            "w": 21,
+            "text": "VULCAN",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "box",
+            "x": 92,
+            "y": 52,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#2f6bff",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 92.9,
+            "y": 52.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 92,
+            "y": 53.55,
+            "w": 7,
+            "text": "L",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "text",
+            "x": 85,
+            "y": 60.6,
+            "w": 21,
+            "text": "LASER",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "box",
+            "x": 78,
+            "y": 74,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#8c4fd8",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 78.9,
+            "y": 74.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 78,
+            "y": 75.55,
+            "w": 7,
+            "text": "P",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "text",
+            "x": 71,
+            "y": 82.6,
+            "w": 21,
+            "text": "PLASMA",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 55.4,
+            "w": 60,
+            "text": "Item drawings are diagrams, not the game’s own art.",
+            "s": 1.6,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                5.949999999999989,
+                112.4
+              ],
+              [
+                5.949999999999989,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                19.833333333333314,
+                112.4
+              ],
+              [
+                19.833333333333314,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                33.71666666666667,
+                112.4
+              ],
+              [
+                33.71666666666667,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                47.599999999999994,
+                112.4
+              ],
+              [
+                47.599999999999994,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 41.599999999999994,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "03:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                61.48333333333332,
+                112.4
+              ],
+              [
+                61.48333333333332,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                75.36666666666667,
+                112.4
+              ],
+              [
+                75.36666666666667,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                89.25,
+                112.4
+              ],
+              [
+                89.25,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                103.13333333333333,
+                112.4
+              ],
+              [
+                103.13333333333333,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 97.13333333333333,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "04:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                117.01666666666665,
+                112.4
+              ],
+              [
+                117.01666666666665,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "03:13",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "type": "layout",
+        "title": "Missiles",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              2380,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "04:17 · THE COAST",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "MISSILES",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 50,
+            "y": 22,
+            "w": 61,
+            "h": 34,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 53,
+            "y": 24,
+            "w": 55,
+            "text": "Missiles power up to four levels in the same way, and fire together with your shot.\n\n**Nuclear** (yellow) is slow off the mark but strong. **Homing** (green) chases enemies down.\n\nA full-power shot or missile that picks up its own colour again scores **5,000**.",
+            "s": 2.3,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 31
+          },
+          {
+            "t": "box",
+            "x": 18,
+            "y": 40,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#f4c81c",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 18.9,
+            "y": 40.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 18,
+            "y": 41.55,
+            "w": 7,
+            "text": "M",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#140c0a",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 11,
+            "y": 48.6,
+            "w": 21,
+            "text": "NUCLEAR",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "box",
+            "x": 28,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#2ea84a",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 28.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 28,
+            "y": 67.55,
+            "w": 7,
+            "text": "H",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "text",
+            "x": 21,
+            "y": 74.6,
+            "w": 21,
+            "text": "HOMING",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -1.9833333333333485,
+                112.4
+              ],
+              [
+                -1.9833333333333485,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                11.899999999999977,
+                112.4
+              ],
+              [
+                11.899999999999977,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                25.783333333333303,
+                112.4
+              ],
+              [
+                25.783333333333303,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                39.66666666666663,
+                112.4
+              ],
+              [
+                39.66666666666663,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 33.66666666666663,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "05:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                53.55000000000001,
+                112.4
+              ],
+              [
+                53.55000000000001,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                67.43333333333334,
+                112.4
+              ],
+              [
+                67.43333333333334,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                81.31666666666666,
+                112.4
+              ],
+              [
+                81.31666666666666,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                95.19999999999999,
+                112.4
+              ],
+              [
+                95.19999999999999,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 89.19999999999999,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "06:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                109.08333333333331,
+                112.4
+              ],
+              [
+                109.08333333333331,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                122.96666666666664,
+                112.4
+              ],
+              [
+                122.96666666666664,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "05:21",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "type": "layout",
+        "title": "Bombs and items",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              3570,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "06:26 · AT SEA",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "BOMBS AND ITEMS",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 22,
+            "w": 107,
+            "h": 25,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 24,
+            "w": 50,
+            "text": "**Bomb** (red). One big bomb ahead that bursts after a moment, hurting enemies and wiping out their shots. Strong, but too slow for a last-second escape.\n\n**Cluster Bomb** (yellow). Small bombs scattered all round you: a quick escape, but weaker.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 30
+          },
+          {
+            "t": "text",
+            "x": 63,
+            "y": 24,
+            "w": 49,
+            "text": "**Medal.** 500 points, less as it dulls; take it as it flashes for **3,000**. **Blue Medal:** 3,000, or **10,000** as it flashes.\n\n**Full Power** (P): shot and missiles at full strength. **1UP:** an extra life, in certain stages.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 30
+          },
+          {
+            "t": "box",
+            "x": 14,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#e3241e",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 14.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 67.55,
+            "w": 7,
+            "text": "B",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "box",
+            "x": 26,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#f4c81c",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 26.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 26,
+            "y": 67.55,
+            "w": 7,
+            "text": "B",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#140c0a",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 38,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#d9a521",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 38.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 38,
+            "y": 67.55,
+            "w": 7,
+            "text": "★",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#140c0a",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "box",
+            "x": 50,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#3b8fe0",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 50.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 50,
+            "y": 67.55,
+            "w": 7,
+            "text": "★",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "halo": [
+              "#140c0a",
+              0.5
+            ]
+          },
+          {
+            "t": "box",
+            "x": 62,
+            "y": 66,
+            "w": 7,
+            "h": 7,
+            "r": 1.4,
+            "fill": "#f0f0f0",
+            "stroke": "#140c0a",
+            "lw": 0.35
+          },
+          {
+            "t": "box",
+            "x": 62.9,
+            "y": 66.9,
+            "w": 5.2,
+            "h": 2,
+            "r": 0.8,
+            "fill": "rgba(255,255,255,.35)"
+          },
+          {
+            "t": "text",
+            "x": 62,
+            "y": 67.55,
+            "w": 7,
+            "text": "P",
+            "s": 4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#140c0a",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 75,
+            "w": 80,
+            "text": "BOMB · CLUSTER · MEDAL · BLUE MEDAL · FULL POWER",
+            "s": 2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1.42,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "ls": 0.3,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.6
+            ]
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                3.96666666666664,
+                112.4
+              ],
+              [
+                3.96666666666664,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                17.849999999999966,
+                112.4
+              ],
+              [
+                17.849999999999966,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                31.73333333333335,
+                112.4
+              ],
+              [
+                31.73333333333335,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 25.73333333333335,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "07:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                45.616666666666674,
+                112.4
+              ],
+              [
+                45.616666666666674,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                59.5,
+                112.4
+              ],
+              [
+                59.5,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                73.38333333333333,
+                112.4
+              ],
+              [
+                73.38333333333333,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                87.26666666666665,
+                112.4
+              ],
+              [
+                87.26666666666665,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 81.26666666666665,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "08:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                101.14999999999998,
+                112.4
+              ],
+              [
+                101.14999999999998,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                115.0333333333333,
+                112.4
+              ],
+              [
+                115.0333333333333,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "07:30",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "type": "layout",
+        "title": "Secrets",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              4760,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "08:34 · THE FAR SHORE",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "SECRETS",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 22,
+            "w": 107,
+            "h": 45,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 24,
+            "w": 101,
+            "text": "**Sol.** Fly over a small bump in the ground and a tower rises out of it. The name comes from Xevious.\n\n**Radars.** Hover over certain spots for a while and a radar appears: red, silver or gold, each with a bigger blast.\n\n**Miclus.** A bonus worth 10,000 points, or 50,000 if you take it just as it starts to move again.\n\n**The fairy.** Hidden in certain stages. Take her for 10,000 points, and when you next lose a life she flies in and scatters items.\n\n**The results screen.** Line your fighter up with where it will be shown on the results screen for a bonus by distance.\n\n**Seven bombs** of one kind, and one more of the same kind, for 50,000.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 42
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -3.966666666666697,
+                112.4
+              ],
+              [
+                -3.966666666666697,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                9.916666666666629,
+                112.4
+              ],
+              [
+                9.916666666666629,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                23.799999999999955,
+                112.4
+              ],
+              [
+                23.799999999999955,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 17.799999999999955,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "09:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                37.68333333333328,
+                112.4
+              ],
+              [
+                37.68333333333328,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                51.566666666666606,
+                112.4
+              ],
+              [
+                51.566666666666606,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                65.44999999999993,
+                112.4
+              ],
+              [
+                65.44999999999993,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                79.33333333333326,
+                112.4
+              ],
+              [
+                79.33333333333326,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 73.33333333333326,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "10:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                93.2166666666667,
+                112.4
+              ],
+              [
+                93.2166666666667,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                107.10000000000002,
+                112.4
+              ],
+              [
+                107.10000000000002,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                120.98333333333335,
+                112.4
+              ],
+              [
+                120.98333333333335,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "09:39",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "type": "layout",
+        "title": "Hints and tips",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              5950,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "10:43 · THE CITY",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "HINTS AND TIPS",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 22,
+            "w": 64,
+            "h": 49,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 24,
+            "w": 58,
+            "text": "• Choose your course at the right moment: the bolt’s colour sets your first bombs.\n\n• Stick with one shot colour to build it up. Every switch starts the new one again from the bottom.\n\n• Medals pay most when they flash. Let them dull and wait.\n\n• Bombs left over count towards the bonus at the end of each stage.\n\n• Vulcan covers the most of the screen; Plasma follows its target while you keep firing.",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 46
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                1.9833333333333485,
+                112.4
+              ],
+              [
+                1.9833333333333485,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                15.866666666666674,
+                112.4
+              ],
+              [
+                15.866666666666674,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 9.866666666666674,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "11:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                29.75,
+                112.4
+              ],
+              [
+                29.75,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                43.633333333333326,
+                112.4
+              ],
+              [
+                43.633333333333326,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                57.51666666666665,
+                112.4
+              ],
+              [
+                57.51666666666665,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                71.39999999999998,
+                112.4
+              ],
+              [
+                71.39999999999998,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 65.39999999999998,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "12:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                85.2833333333333,
+                112.4
+              ],
+              [
+                85.2833333333333,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                99.16666666666663,
+                112.4
+              ],
+              [
+                99.16666666666663,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                113.04999999999995,
+                112.4
+              ],
+              [
+                113.04999999999995,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "11:47",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "type": "layout",
+        "title": "The skill rating",
+        "blocks": [
+          {
+            "t": "img",
+            "src": "strip",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fit": "fill",
+            "crop": [
+              7140,
+              0,
+              1270,
+              1270
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 5,
+            "w": 34,
+            "h": 5.4,
+            "r": 0.8,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 6.05,
+            "w": 34,
+            "text": "12:51 · THE FORTRESS",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.35
+          },
+          {
+            "t": "text",
+            "x": 6,
+            "y": 12.2,
+            "w": 70,
+            "text": "THE SKILL RATING",
+            "s": 6.4,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "ls": 0.15,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.9
+            ]
+          },
+          {
+            "t": "box",
+            "x": 6,
+            "y": 22,
+            "w": 58,
+            "h": 72,
+            "r": 1.4,
+            "fill": "rgba(12,16,34,.86)",
+            "stroke": "rgba(169,152,216,.5)",
+            "lw": 0.25
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 24,
+            "w": 52,
+            "text": "Reach the core and the game rates your skill. Clear the Training course meeting **all** of these, and a buzzer sounds during your rating:",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 16
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 38.6,
+            "w": 3.6,
+            "h": 3.6,
+            "r": 0.5,
+            "stroke": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 14.8,
+            "y": 38.4,
+            "w": 46,
+            "text": "No lives lost",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 45.2,
+            "w": 3.6,
+            "h": 3.6,
+            "r": 0.5,
+            "stroke": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 14.8,
+            "y": 45,
+            "w": 46,
+            "text": "No bombs used",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 51.8,
+            "w": 3.6,
+            "h": 3.6,
+            "r": 0.5,
+            "stroke": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 14.8,
+            "y": 51.599999999999994,
+            "w": 46,
+            "text": "At least 99 per cent of enemies destroyed",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "box",
+            "x": 9,
+            "y": 58.4,
+            "w": 3.6,
+            "h": 3.6,
+            "r": 0.5,
+            "stroke": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "text",
+            "x": 14.8,
+            "y": 58.199999999999996,
+            "w": 46,
+            "text": "Every radar destroyed",
+            "s": 2.2,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 600,
+            "bc": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 66,
+            "w": 52,
+            "text": "Then the game does not end. You take off again into a Novice course as hard as Expert’s second round, and if you clear that the same way, on into Expert itself.",
+            "s": 2.15,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#f3f1fb",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "h": 24
+          },
+          {
+            "t": "box",
+            "x": 68,
+            "y": 78,
+            "w": 44,
+            "h": 12,
+            "r": 1,
+            "fill": "rgba(227,36,30,.92)",
+            "stroke": "#fff",
+            "lw": 0.45,
+            "rot": -6
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 80.4,
+            "w": 44,
+            "text": "MISSION ADVANCED",
+            "s": 4.8,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.3,
+            "rot": -6
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": 107.80000000000001,
+            "w": 127,
+            "h": 11.2,
+            "fill": "rgba(8,10,22,.72)"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                -4,
+                112.4
+              ],
+              [
+                123,
+                112.4
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.35
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                7.93333333333328,
+                112.4
+              ],
+              [
+                7.93333333333328,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 1.9333333333332803,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "13:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                21.816666666666606,
+                112.4
+              ],
+              [
+                21.816666666666606,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                35.69999999999993,
+                112.4
+              ],
+              [
+                35.69999999999993,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                49.58333333333326,
+                112.4
+              ],
+              [
+                49.58333333333326,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                63.4666666666667,
+                112.4
+              ],
+              [
+                63.4666666666667,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "text",
+            "x": 57.4666666666667,
+            "y": 113.60000000000001,
+            "w": 12,
+            "text": "14:00",
+            "s": 1.9,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                77.35000000000002,
+                112.4
+              ],
+              [
+                77.35000000000002,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                91.23333333333335,
+                112.4
+              ],
+              [
+                91.23333333333335,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                105.11666666666667,
+                112.4
+              ],
+              [
+                105.11666666666667,
+                111.30000000000001
+              ]
+            ],
+            "c": "#b4add0",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                119,
+                112.4
+              ],
+              [
+                119,
+                110
+              ]
+            ],
+            "c": "#f4e81c",
+            "lw": 0.3
+          },
+          {
+            "t": "box",
+            "x": 50.5,
+            "y": 102.80000000000001,
+            "w": 18,
+            "h": 4.4,
+            "r": 2.2,
+            "fill": "#f4e81c"
+          },
+          {
+            "t": "text",
+            "x": 50.5,
+            "y": 103.65,
+            "w": 18,
+            "text": "13:56",
+            "s": 2.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#121831",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.2
+          },
+          {
+            "t": "poly",
+            "fill": "#e3241e",
+            "stroke": "#160c08",
+            "lw": 0.15,
+            "pts": [
+              [
+                62.65,
+                112.4
+              ],
+              [
+                60.76,
+                111.875
+              ],
+              [
+                59.71,
+                111.875
+              ],
+              [
+                58.87,
+                109.88000000000001
+              ],
+              [
+                58.135,
+                109.88000000000001
+              ],
+              [
+                58.45,
+                111.875
+              ],
+              [
+                57.4,
+                111.92750000000001
+              ],
+              [
+                56.769999999999996,
+                111.14
+              ],
+              [
+                56.35,
+                111.14
+              ],
+              [
+                56.56,
+                112.4
+              ],
+              [
+                56.35,
+                113.66000000000001
+              ],
+              [
+                56.769999999999996,
+                113.66000000000001
+              ],
+              [
+                57.4,
+                112.8725
+              ],
+              [
+                58.45,
+                112.92500000000001
+              ],
+              [
+                58.135,
+                114.92
+              ],
+              [
+                58.87,
+                114.92
+              ],
+              [
+                59.71,
+                112.92500000000001
+              ],
+              [
+                60.76,
+                112.92500000000001
+              ]
+            ]
+          },
+          {
+            "t": "text",
+            "x": 44.5,
+            "y": 100,
+            "w": 30,
+            "text": "MISSION CLOCK",
+            "s": 1.7,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.45,
+            "halo": [
+              "rgba(8,10,22,.85)",
+              0.5
+            ]
+          },
+          {
+            "t": "box",
+            "x": 117.6,
+            "y": 107.2,
+            "w": 1.4,
+            "h": 5.2,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 84.5,
+            "y": 113.60000000000001,
+            "w": 30,
+            "text": "15:00 · STOP",
+            "s": 2.1,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1,
+            "wt": 800,
+            "bc": "#f4e81c",
+            "a": "right",
+            "ls": 0.35
+          }
+        ]
+      },
+      {
         "id": "back",
-        "line": "Raiden keeps on evolving!",
-        "body": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released in Japan only: this is an imagined PAL edition."
+        "type": "layout",
+        "title": "Back cover",
+        "blocks": [
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 127,
+            "fill": "#121831"
+          },
+          {
+            "t": "box",
+            "x": -4,
+            "y": -4,
+            "w": 127,
+            "h": 60,
+            "grad": {
+              "to": "b",
+              "stops": [
+                [
+                  0,
+                  "#2a3260"
+                ],
+                [
+                  1,
+                  "#121831"
+                ]
+              ]
+            }
+          },
+          {
+            "t": "img",
+            "src": "seibu",
+            "x": 34,
+            "y": 14,
+            "w": 51,
+            "h": 8,
+            "fit": "contain"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 38,
+            "w": 103,
+            "text": "RAIDEN DX",
+            "s": 13,
+            "f": "Anton,\"Barlow Condensed\",sans-serif",
+            "c": "#fff",
+            "lh": 1,
+            "wt": 400,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.4
+          },
+          {
+            "t": "box",
+            "x": 28,
+            "y": 55.5,
+            "w": 63,
+            "h": 1.2,
+            "fill": "#e3241e"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 60,
+            "w": 103,
+            "text": "Raiden keeps on evolving!",
+            "s": 3.8,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#f4e81c",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center"
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 68,
+            "w": 103,
+            "text": "One stage, fifteen minutes. Open it out.",
+            "s": 2.5,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.4
+          },
+          {
+            "t": "img",
+            "src": "strip",
+            "x": 8,
+            "y": 74.4,
+            "w": 103,
+            "h": 15.55410225921522,
+            "fit": "fill",
+            "frame": [
+              "#a998d8",
+              0.3
+            ]
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 90.95410225921523,
+            "w": 103,
+            "text": "00:00 RUNWAY · FIELDS · COAST · SEA · FAR SHORE · CITY · FORTRESS 15:00",
+            "s": 1.6,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "a": "center",
+            "ls": 0.3
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 94,
+            "w": 103,
+            "text": "SLPS 00728",
+            "s": 2.2,
+            "f": "\"Barlow Condensed\",\"Roboto Condensed\",sans-serif",
+            "c": "#a998d8",
+            "lh": 1.42,
+            "wt": 700,
+            "bc": "#f4e81c",
+            "ls": 0.3
+          },
+          {
+            "t": "text",
+            "x": 8,
+            "y": 98,
+            "w": 103,
+            "text": "Raiden DX © 1997 Seibu Kaihatsu. Published in Japan by Nihon System. Fan-made reproduction for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Raiden DX was released only in Japan: this is an imagined PAL edition.",
+            "s": 1.6,
+            "f": "Barlow,\"Libre Franklin\",sans-serif",
+            "c": "#b4add0",
+            "lh": 1.4,
+            "wt": 400,
+            "bc": "#f4e81c"
+          }
+        ]
       }
     ]
   }

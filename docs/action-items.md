@@ -4,13 +4,17 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Raiden DX (PS1, SLPS 00728)
-- [ ] **Pick from the brief** (`research/raiden-dx.md`, PR 62): Original, in English (recommended) or The cabinet
-      in a box, and one manual: One long stage (recommended), Strike or Mission Advanced.
+- [x] **Picked** (6 December 2026): Original, in English, with the One long stage manual. The cabinet in a box kept for
+      later; the first pass kept as `raiden-dx-thunder`.
+- [ ] **Review the build** (`npm run sheet -- raiden-dx`; manual pages via `npm run diff -- raiden-dx` in out/current/):
+      the RAIDEN DX bar on the front and disc, the localised back (my translations, marked ASSUMED), and the 16-panel
+      concertina manual. Then say “merge PR 62”.
 - [ ] **600 dpi scan of the back:** only 638 px online, and it is the piece to localise.
 - [ ] **The 1997 front without the obi** (the big copy online is the 2000 Major Wave reissue), plus spine, obi and inlay.
 - [ ] **The manual**, every page (none online): the story text, controls and any staff names.
 - [ ] **SCPS 45019:** if you know what this print is (same date and publisher, no barcode), say; otherwise ignore.
-- [ ] **Check in the game:** the skill rating's rank names, the option screens (BGM MODE, GAME CONFIG, ARCADE 2–4) and
+- [ ] **Check in the game:** how long the Training course takes (the manual's mission clock assumes about 15 minutes),
+      the skill rating's rank names, the option screens (BGM MODE, GAME CONFIG, ARCADE 2–4) and
       the memory card blocks used (the back says 1–9).
 - [ ] **Captures:** title, course select with the bolt, a boss, the skill rating screen, and Mission Advanced if you
       can reach it.
