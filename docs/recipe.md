@@ -12,7 +12,8 @@ npm run recipe -- <slug> --only front    only outputs whose name contains "front
 npm run recipe -- <slug> --proof         also write out/recipe/<slug>/<output>-proof.jpg
 ```
 
-Pilot: `games/genei-tougi-original/recipe.json`.
+Pilot: `games/genei-tougi-original/recipe.json`. Also: `games/thunder-force-v-original/recipe.json` (a logo re-set
+from a clear logo, a medal moved and re-lettered, a disc from a photo with `crop` given by hand).
 
 ## The loop
 
@@ -55,7 +56,7 @@ Source pass (on the scan at its own size, before scaling):
 
 - `lift` – take printed matter off and rebuild the print around it.
   - `rects`, `ink`: which pixels in the boxes are the printing. `all` (the whole box), `light`/`dark` (`min`/`max`),
-    `red`, `yellow`, `blue`, `brighter`/`darker` (than a blurred copy, by `by`: strokes on a busy picture).
+    `red`, `green`, `yellow`, `blue`, `brighter`/`darker` (than a blurred copy, by `by`: strokes on a busy picture).
   - `shape: { src, box, search }` instead of rects: lift a printed logo by its own outline. `src` is a clean cut-out
     of the same logo (often lifted off the disc), `box` roughly where it sits; the runner finds the exact position and
     scale and lifts exactly that shape. Best for title logos over art.
@@ -63,6 +64,11 @@ Source pass (on the scan at its own size, before scaling):
   - `texture: [x0, y0, x1, y1]`: a clean patch of the same ground (wood, halftone, streaks). The fill is smooth, so
     the patch's detail is tiled back over it. With `ink: "all"` this replaces a whole block of lettering on a
     textured ground cleanly.
+
+- `recolour` – change the colour of printed matter in place: the same `rects` and `ink` as `lift`; matched pixels take
+  `colour` (alpha kept). `edge: { px, colour }` paints a solid keyline that wide round them, even on a transparent
+  ground. Use it on a clean logo whose subtitle is printed in another colour on the box (Thunder Force V: the clear
+  logo's white “Perfect System” set in the Japanese box's red with a white edge).
 
 Draw pass (on the output, but still in source pixels):
 

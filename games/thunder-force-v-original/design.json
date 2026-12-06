@@ -1,0 +1,280 @@
+{
+ "game": "thunder-force-v",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/thunder-force-v-original` · edition name “Original, in English”\n\nTechnosoft’s 1998 Japanese PlayStation box (SLPS 01406) as if Technosoft had put it out in Europe that summer, with only the words changed: the RVR-01 fighter over the ruined city, the wireframe back with its ship render and screenshots, the teal wireframe disc. The logo was already English, so the job is mostly the back’s copy, the medal and moving the logo clear of the PAL logo box.\n\nEvery change below is a row of the change list and an op in `games/thunder-force-v-original/recipe.json`. Mark a row *rejected* and the build leaves that change out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- thunder-force-v-original --proof`; the proof sheets in `out/recipe/thunder-force-v-original/` show every box on the scan.",
+  "palette": "",
+  "type": "Logo: the LaunchBox clear logo, Perfect System recoloured to the Japanese box’s red with a white edge. Back headline: Helvetica Neue Bold in red with a white edge; bullets in white with a dark edge, as printed. Medal: Helvetica Neue Heavy, cream on blue.",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition.",
+  "poster": "",
+  "extras": "",
+  "references": "North American release: SLUS 00727 (Working Designs / SPAZ); its front and back are in art/launchbox/."
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Front title: the clear logo set right of the PAL logo box with Perfect System in red (as built, like Working Designs’ move on the North American front), or the printed logo kept and the whole picture shifted down and right under the box?",
+   "a": "",
+   "at": "2026-12-06",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "The medal cites a Sega Saturn magazine ranking. Keep it in English (as built) or drop it, as a PAL PlayStation publisher might have?",
+   "a": "",
+   "at": "2026-12-06",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Should the North American release guide the English? Its box has no copy to borrow (Working Designs printed only screenshots and the logo), so I translated the Japanese back directly and kept the Japanese box’s names. Working Designs’ manual wording could guide names if you have a copy.",
+   "a": "",
+   "at": "2026-12-06",
+   "answeredAt": ""
+  },
+  {
+   "id": "q4",
+   "from": "claude",
+   "q": "Spine: THUNDER FORCE V (as built) or THUNDER FORCE V: PERFECT SYSTEM?",
+   "a": "",
+   "at": "2026-12-06",
+   "answeredAt": ""
+  },
+  {
+   "id": "q5",
+   "from": "claude",
+   "q": "Picture source: the Japanese scan (500 px, full width, as built) or the North American front (about twice the resolution, but cropped on the left and needing the ESRB, Working Designs and SPAZ marks lifted)? Best of all is your own 600 dpi scan.",
+   "a": "",
+   "at": "2026-12-06",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: 500 px, 678 px and a 1000 px disc photo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-06",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "Have the back’s headline, six bullets and the front medal checked by a reader of Japanese",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-06",
+   "doneAt": ""
+  },
+  {
+   "id": "a3",
+   "text": "Once a flat disc scan lands, re-tune D1–D3 to clear the soft patches where the plate, legal lines and katakana crossed the wireframe",
+   "owner": "claude",
+   "piece": "disc",
+   "done": false,
+   "at": "2026-12-06",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "review",
+   "note": ""
+  },
+  "back": {
+   "status": "review",
+   "note": ""
+  },
+  "disc": {
+   "status": "review",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo on a black plate, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "THUNDER FORCE V logo top left, with サンダーフォースV in small katakana above it and Perfect System in red script",
+   "change": "Lifted by its own shape and set again from the 1200 px clear logo, right of the PAL logo box (it sat where the box goes), with Perfect System recoloured to the box’s red with a white edge; the katakana dropped",
+   "why": "The logo is already English; it has to clear the PAL logo box, as Working Designs moved it for the North American front. The katakana reading is for Japanese buyers",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Gold medal: ユーザーランキング 第1位 (user ranking No. 1), right side",
+   "change": "Moved down so the logo’s V clears its ribbon, and set in English: USER RANKING / No.1 / SIX WEEKS RUNNING",
+   "why": "Keeps the box’s boast in English. The bottom arc is unreadable at 500 px, so its line comes from the back’s last bullet (ASSUMED). Alternative: drop the medal, as it cites a Sega Saturn magazine",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "Tecno Soft logo bottom right, below the PAL band’s line",
+   "change": "Cut off the dark ground (no added plate) and moved up into the window’s bottom right corner",
+   "why": "Publisher mark in the window, as on PAL fronts and as on the North American front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01406 along the foot",
+   "change": "Dropped with the strip below the window",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box, top left",
+   "change": "Lifted, the wireframe rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Red headline with a white edge: ミリオンセラー「Thunder Force」シリーズの最新作がパワーアップしてついにプレイステーションで登場！",
+   "change": "“The latest in the million-selling Thunder Force series, powered up and on PlayStation at last!” set where it stood, in the same red with a white edge",
+   "why": "Translation by Claude, ASSUMED until a reader checks it",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Six bullets in white with a dark edge (3D space, movies, Time Attack, Digital Viewer, Analog Controller, the Sega Saturn Magazine ranking)",
+   "change": "Set in English where they stood, beside the original blue dots (wording in sources.md)",
+   "why": "Translation by Claude, ASSUMED until checked. The last bullet keeps the Saturn magazine ranking, as the Japanese PlayStation box did",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "The ship render, the OPERATION Thunder Force wireframe and three screenshots",
+   "change": "Kept as printed",
+   "why": "Game content, busy is good (DECISIONS.md)",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame, raised a little so the PAL feature row clears it",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only, player, memory card and analog controller icons",
+   "change": "Lifted; the PAL frame draws the feature boxes (1 Player, Memory Card 1 Block, Analog Controller Compatible)",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Tecno Soft logo, bottom right",
+   "change": "Kept as printed",
+   "why": "Publisher mark, as on the North American back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "Legal column, COMPACT disc, NTSC J, barcode, and the two spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "THUNDER FORCE V Perfect System, and the Japanese spine card",
+   "change": "Standard PAL spine lettering: THUNDER FORCE V",
+   "why": "DECISIONS.md: standard PAL spine, always. Alternative: THUNDER FORCE V: PERFECT SYSTEM, smaller",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "Green PlayStation plate and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 01406, © and legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "サンダーフォースV in small katakana over the logo",
+   "change": "Lifted, as on the front",
+   "why": "Front and disc match",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "Wireframe ship, the English story text, the logo and the Tecno Soft mark",
+   "change": "Kept as printed (the story text is already English)",
+   "why": "Faithful disc",
+   "status": "approved",
+   "note": ""
+  }
+ ]
+}
