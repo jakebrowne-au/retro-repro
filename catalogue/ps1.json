@@ -560,7 +560,8 @@
       "listTitle": "DonPachi",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "flag": true
     },
     "SLPS-00559": {
       "title": "Airgrave",
@@ -873,7 +874,8 @@
       "listTitle": "DoDonPachi",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "flag": true
     },
     "SLPS-01375": {
       "title": "Paranoia Scape",

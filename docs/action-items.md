@@ -3,6 +3,21 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## DonPachi (PS1 set: DonPachi, DoDonPachi)
+- [ ] **Pick an edition and a manual** from `research/donpachi.md`: Original, in English (recommended) or Curtain fire;
+      manual TATE (recommended), Get Point or Longhena’s file.
+- [ ] **DonPachi front:** 1996 first print (recommended, Cyclone Best art kept as the inlay) or the 2001 Cyclone Best
+      line art?
+- [ ] **600 dpi scans of your copies:** front **without the obi**, back, spines, obi, disc and inlay of SLPS 00548 and
+      SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.
+- [ ] **DoDonPachi retail disc:** not online at all (only the SLPM 80286 demo disc). A flat scan, or a photo.
+- [ ] **Both manuals**, every page (none online), for the story text, controls and stage names.
+- [ ] **Cyclone Best (SLPM 86855)**, if you own it: front, back and disc at 600 dpi.
+- [ ] **Check in the game:** fighter colours for Types A, B and C; the option screens (English or Japanese?); the
+      slow-motion and Kids Mode settings in DoDonPachi.
+- [ ] **Captures:** title screens, ship select, a Get Point chain, slow motion in use, a boss in each game, and the
+      staff roll.
+
 ## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
 - [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is
       kept for later. Names follow each edition’s translation (Redeted patch, Gemini patch, US *Eternal Punishment*).
