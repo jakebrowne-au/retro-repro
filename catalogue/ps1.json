@@ -242,7 +242,9 @@
     },
     "SLPM-86341": {
       "title": "Baroque",
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "baroque"
     },
     "SLPM-86344": {
       "title": "Side by Side Special 2000",
