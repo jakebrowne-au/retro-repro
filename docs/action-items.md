@@ -3,6 +3,17 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Gaia Seed (PS1, SLPS 00624)
+- [ ] **Pick an edition and a manual** (brief: `research/gaia-seed.md`): Original, in English (recommended) or Seed
+      packet; manual Gaia’s briefing (recommended), Shield Power or Seven tracks.
+- [ ] **600 dpi scans of your copy:** front **without the obi**, back, spine, obi, disc and inlay. The real front scans
+      online are about 500 px; the 1,200 px copy is a fan reconstruction. The back is only 515 px.
+- [ ] **The manual**, every page (none online): story text, controls, the cover illustrator’s credit, and whether the
+      winged woman on the cover is Gaia and the red eyes Uranos.
+- [ ] **Captures:** the English opening narration, title, each of the seven stages and bosses, Intense Fire in use,
+      a Boss Limit running out (the G-Vector), the sound-test track titles, the three endings and the staff roll.
+- [ ] **Check in the game:** boss names (not online), starting lives, continues and difficulty settings.
+
 ## Raiden DX (PS1, SLPS 00728)
 - [x] **Picked** (6 December 2026): Original, in English, with the One long stage manual. The cabinet in a box kept for
       later; the first pass kept as `raiden-dx-thunder`.
