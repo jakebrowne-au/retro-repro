@@ -1,0 +1,229 @@
+{
+ "game": "snowboard-kids-plus",
+ "variant": "Original, in English",
+ "status": "brief",
+ "brief": {
+  "idea": "`games/snowboard-kids-plus-original` · edition name “Original, in English”\n\nAtlus’s 1999 Japanese box (SLPS 01823) as if Atlus had put it out in Europe, with only the words changed. The front is one big action shot: the spiky-haired lead mid-air over a snowy village with the rest of the kids, and the katakana logo (スノボキッズ プラス, with “Snobow Kids Plus” under it) across the bottom. That logo sits where the PAL band goes, so it has to move up anyway: it is re-lettered in English (SNOWBOARD KIDS, the name Atlus used for the series in the West, with the red plus cross and PLUS) in the logo’s own lilac, navy and white, and the Atlus logo comes up above the band. The back keeps its layout: the pink headline and the three speech bubbles are set in English in their own colours, the caution box is the house one, and the Japanese contact block goes. The disc gets the same English title in its one blue.\n\nEvery change below is a row of the change list and an op in `games/snowboard-kids-plus-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- snowboard-kids-plus-original --sheet`.",
+  "palette": "Snow white and sky blue, the logo’s lilac (#8e92e6) with navy and white keylines, headline crimson (#e8306e), bubble inks orange, pink and slate as printed.",
+  "type": "Title and headline: Lilita One (chunky, like the katakana logo). Bubble copy: Fredoka 700 (rounded, like the Japanese maru gothic).",
+  "front": "The Japanese art as printed, the PlayStation corner and the katakana logo lifted; SNOWBOARD KIDS + PLUS lettered over the bricks above the PAL band; the Atlus logo (cut from the disc) bottom right.",
+  "back": "The Japanese back without its legal column: headline and bubbles in English, house caution box, the Japanese contact block and icon row lifted, the Atlus logo kept.",
+  "disc": "The Japanese blue one-colour disc, the logo re-lettered in English in the same blue, the Japanese furniture lifted for the PAL layout.",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Front title: the English re-lettering as built (SNOWBOARD KIDS + PLUS, the Western series name), or the printed Japanese logo kept as it is (it already carries “Snobow Kids Plus”) and just moved up above the PAL band?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back: the headline sits a little higher than on the Japanese box to make room for two English lines (the panel is taller than the scan, so there is white above it). Keep it there, or set it smaller in the original spot?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back, disc at 600 dpi (online: front 640 px, back 730 px, disc 666 px)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-06",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Katakana logo スノボキッズ プラス with “Snobow Kids Plus” under it, across the foot",
+   "change": "Lifted by its own outline; SNOWBOARD KIDS + PLUS lettered in the logo’s lilac, navy and white above the PAL band, the red plus cross kept",
+   "why": "The PAL band covers the logo; English title (q1)",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "Atlus logo, bottom right below the window",
+   "change": "Cut from the disc and set bottom right above the PAL band",
+   "why": "The PAL band covers the foot",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01823 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Headline ショット弾やアイテムでライバル達を攻撃だ!!",
+   "change": "“Blast your rivals with shots and items!!” in the same crimson with white and steel-blue keylines",
+   "why": "English copy (q2)",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Blue bubble: tricks",
+   "change": "“Nail the basic tricks and each character’s own special tricks to leave the rest behind!” in orange with a white halo",
+   "why": "English copy",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Green bubble: courses",
+   "change": "“It may be snowboarding, but it’s not all snowy mountains! There are loads of fun courses, full of variety!” in pink with a white halo",
+   "why": "English copy",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Pink bubble: money, shots and items",
+   "change": "“Pull off tricks and pick up cash on the course to buy shots and items! Get in your rivals’ way and take control of the race!” in slate with a white halo",
+   "why": "English copy",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "URL, Atlus phone line and hours, 株式会社アトラス and the Tokyo address, the No Resale mark",
+   "change": "Lifted; the Atlus logo stays",
+   "why": "Japan-only contact details",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: SNOWBOARD KIDS PLUS",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 01823, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "Katakana logo in the disc blue",
+   "change": "SNOWBOARD KIDS + PLUS re-lettered in the same blue, as on the front",
+   "why": "English title (q1)",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}

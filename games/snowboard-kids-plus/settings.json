@@ -1,0 +1,25 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Snowboard Kids Plus",
+    "serial": "SLPS 01823"
+  },
+  "cover": {
+    "title": "Snowboard Kids Plus",
+    "spine": "Snowboard Kids Plus",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/launchbox/box-front-japan.jpg",
+    "discArt": "art/launchbox/disc-japan.png",
+    "tlogo": "art/launchbox/clear-logo.png",
+    "shots": [
+      "art/launchbox/screenshot-gameplay-japan.jpg",
+      "art/launchbox/screenshot-game-title-japan.png",
+      "art/psxdc/ss1.jpg",
+      "art/psxdc/ss2.jpg"
+    ]
+  }
+}
