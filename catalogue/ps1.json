@@ -240,6 +240,10 @@
         "Racing, Sports and Unusual Simulations"
       ]
     },
+    "SLPM-86341": {
+      "title": "Baroque",
+      "flag": true
+    },
     "SLPM-86344": {
       "title": "Side by Side Special 2000",
       "intake": "ps1-discovery",

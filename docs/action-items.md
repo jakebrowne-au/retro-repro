@@ -18,6 +18,20 @@ items off when they land.
 - [ ] **Check in the game:** controls, Magnetite upkeep, what MG means, and the rest marked ASSUMED in
       `games/soul-hackers/sources.md`.
 
+## Baroque (PS1, SLPM 86341)
+- [x] **Picked** (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.
+- [ ] **Check the built edition** once it lands (`games/baroque`): the English text wall, the back copy (my
+      translations, marked ASSUMED) and the redrawn disc grid.
+- [ ] **600 dpi scans of your copy:** front, back, disc, spine and inlay of the first print. The front matters most:
+      only a 512 px copy exists online, and its text wall needs reading at full size.
+- [ ] **The manual**, every page (none online).
+- [ ] **The front’s text wall:** a clear scan, so the full Japanese monologue can be read and translated (or matched to
+      the fan patch’s wording).
+- [ ] **English-patch captures** (Plissken / Nerve Tower, v1.02): title, the town, a Koriel, a dungeon floor, a
+      Meta-Being, a Consciousness Orb, the Angelic Rifle and the staff roll.
+- [ ] **Crediting the patch team** (Plissken; The Nerve Tower) on the back: happy to name them?
+- [ ] **Do you own the Limited Edition** (SLPM 86328) box or the angel key ring? Only reference so far.
+
 ## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
 - [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is
       kept for later. Names follow each edition’s translation (Redeted patch, Gemini patch, US *Eternal Punishment*).
