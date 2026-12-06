@@ -4,16 +4,20 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
-- [ ] **Pick an edition and a manual** from `research/devil-summoner-soul-hackers.md`: Original, in English
-      (recommended) and a manual (GUMP operating manual recommended; Spookies printout; Welcome to Paradigm X).
-      “Closed beta” is kept for later.
+- [x] **Picked** (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.
+- [ ] **Check the built set** (`npm run sheet -- soul-hackers soul-hackers-disc-2 soul-hackers-disc-3`): the DEVIL SUMMONER
+      brush lettering, the back copy (my translations, marked ASSUMED) and the 24-page manual.
 - [ ] **The 1995 Devil Summoner** was never on PlayStation (Saturn and PSP only). Leave it, or build it on another
       platform later?
-- [ ] **Disc 3** (the *Persona 2: Innocent Sin* preview): no scan exists online. A 600 dpi scan of yours, or say if your
-      copy is a 2-disc reissue.
+- [ ] **Disc 3** (the *Persona 2: Innocent Sin* preview): no scan exists online, so it is built from the Persona set’s
+      *Innocent Sin* disc marked PREVIEW DISC · DISC 3. A 600 dpi scan of yours, or say if your copy is a 2-disc reissue.
 - [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
-- [ ] **Back captures:** keep the Japanese screens (no English PlayStation script exists), or use 3DS English captures?
-- [ ] **Kaneko demon art** for the manual plates, once the manual is picked.
+- [ ] **Back captures:** the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
+      English captures?
+- [ ] **Kaneko demon art** for the 12 registry plates, saved as `games/soul-hackers/art/manual/kaneko/<id>.png` (pixie,
+      jackfrost, pyrojack, nekomata, cuchulainn, yatagarasu, titania, lakshmi, thor, cerberus, garuda, odin).
+- [ ] **Check in the game:** controls, Magnetite upkeep, what MG means, and the rest marked ASSUMED in
+      `games/soul-hackers/sources.md`.
 
 ## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
 - [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is

@@ -78,6 +78,9 @@ In `~/Documents/retro-library/ps1/SLPS-01921/` (fetched 6 December 2026; nothing
 | Screens | `psxdc/ss1–18.jpg` | 320 px | Japanese |
 | **Missing** | Disc 3 (Persona 2 preview), manual, inlay, obi | | |
 
+**Picked (Jake, 6 December 2026):** Original, in English, with the GUMP operating manual. “Closed beta” is kept for
+later. Built as `games/soul-hackers` (+ `-disc-2`, `-disc-3`) by `npm run prep:soul-hackers`.
+
 ## Edition – “Original, in English” (recommended)
 
 The box Atlus printed, as if Atlus had put it out in Europe in 1999, with only the words changed.

@@ -1093,7 +1093,9 @@
       "title": "Devil Summoner: Soul Hackers",
       "flag": true,
       "priority": 1,
-      "note": "Devil Summoner: Soul Hackers set (PS1, 3 discs; disc 3 = Persona 2 Innocent Sin demo)"
+      "note": "Devil Summoner: Soul Hackers set (PS1, 3 discs; disc 3 = Persona 2 Innocent Sin demo)",
+      "state": "started",
+      "slug": "soul-hackers"
     },
     "SLPS-01924": {
       "title": "Super Robot Taisen F Kanketsuhen",
