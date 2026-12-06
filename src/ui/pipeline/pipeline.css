@@ -49,3 +49,19 @@ mark{background:rgba(230,0,126,.35);color:inherit;border-radius:2px}
 .drawer .bar i{display:block;height:100%;background:var(--acc)}
 .drawer pre{background:rgba(255,255,255,.06);padding:6px 8px;border-radius:6px;font-size:12.5px;white-space:pre-wrap;user-select:all;margin:4px 0}
 .drawer .err{color:#ff9aa8}
+
+/* sourcing: the edition checklist, Jake's scans and the brief queue */
+.pill.great{background:#1f6b45;color:#dff5e8}
+.pill.ok{background:#2c5560;color:#dff1f5}
+.pill.low,.pill.missing{background:#6b5a1f;color:#fbf1d0}
+.pill.queued{background:var(--acc);color:#fff}
+.drawer .src{display:grid;gap:6px}
+.drawer .src-row{display:grid;grid-template-columns:86px auto 1fr auto;gap:8px;align-items:center;border:1px dashed var(--line);border-radius:8px;padding:6px 8px;font-size:14px}
+.drawer .src-row.over{border-color:var(--acc);background:rgba(230,0,126,.12)}
+.drawer .src-row .muted{font-size:12.5px}
+.drawer .src-row .add{cursor:pointer;border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:13px}
+.drawer .src-row .add:hover{border-color:var(--acc)}
+.drawer .shots.mine img{height:90px}
+.drawer .shots.mine figcaption button{padding:0 4px;font-size:11px}
+.drawer .queue{margin-top:12px}
+.drawer .queue .primary{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:600}

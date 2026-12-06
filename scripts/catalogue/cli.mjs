@@ -12,13 +12,17 @@
 //   set <system> <serial> key=value…       translation=<patch URL or "none">, state=<backlog|collecting|ready|started|
 //                                          parked>, priority=<n>, note=<text>, launchbox=<id> (fix a wrong match)
 //   ready <system>                         flagged and fetched games ranked by readiness, with what each is missing
+//   queue <system> [--add <serial|search…>] [--drop <serial…>]
+//                                          the brief queue: games Jake queued on the pipeline board for an official
+//                                          edition, oldest first, with what is sourced (his scans or online)
 //   pal <system> [serial|search…]          the PAL check: a summary, or the verdict and evidence for some games
 //                                          (rule on one with: set <system> <serial> pal=eligible palNote="…")
 //
 // Jake's choices go in catalogue/<system>.json (tracked). See catalogue/README.md.
 import { importSystem } from './import.mjs';
 import { runIntake } from './intake.mjs';
-import { platform, catalogue, loadChoices, saveChoices, loadIndex, norm } from './lib.mjs';
+import { platform, catalogue, loadChoices, saveChoices, loadIndex, norm, checklist, readJson, gameDir } from './lib.mjs';
+import path from 'node:path';
 
 const [cmd, pid, ...rest] = process.argv.slice(2);
 const opt = Object.fromEntries(rest.filter(a => a.startsWith('--')).map(a => { const [k, ...v] = a.slice(2).split('='); return [k, v.length ? v.join('=') : true]; }));
@@ -151,6 +155,28 @@ else if (cmd === 'pal') {
     console.log(`PAL check (originals, reissues left out), checked ${base[0]?.pal.checked}:`);
     for (const r of ['jp', 'us']) console.log(`  ${r === 'jp' ? 'Japanese' : 'American'}: ${n(r, 'eligible')} eligible, ${n(r, 'verify')} to verify, ${n(r, 'ineligible')} not eligible`);
     console.log(`  Jake's rulings: ${games.filter(g => g.pal.ruled).length}\n\nTo verify: npm run catalogue -- list ${pid} --pal=verify --all\nOne game:  npm run catalogue -- pal ${pid} <serial|search>`);
+  }
+}
+
+else if (cmd === 'queue') {
+  const games = catalogue(pid);
+  if (opt.add || opt.drop) {
+    const c = loadChoices(pid), today = new Date().toLocaleDateString('en-CA');
+    for (const w of [opt.add, opt.drop, ...words].filter(x => typeof x === 'string')) for (const g of find(games, w)) {
+      const e = c.games[g.serial] ||= { title: g.title };
+      if (opt.add && g.state !== 'started') e.queued ||= today; else delete e.queued;
+      console.log(`${opt.add ? '+' : '-'} ${g.serial}  ${g.title}`);
+    }
+    saveChoices(pid, c);
+  }
+  const P = platform(pid), q = catalogue(pid).filter(g => g.queued && g.state !== 'started').sort((a, b) => a.queued.localeCompare(b.queued) || (a.priority || 9) - (b.priority || 9));
+  if (!q.length) { console.log('The brief queue is empty. Queue games on the pipeline board (Queue for brief).'); process.exit(0); }
+  const word = { great: '600 dpi', ok: '300 dpi', low: 'low', missing: 'none' };
+  console.log(`The brief queue (${q.length}): one official edition each, front, back and disc, no manual. docs/edition-playbook.md\n`);
+  for (const g of q) {
+    const ck = checklist(readJson(path.join(gameDir(pid, g.serial), 'sources.json'), null), P);
+    const parts = Object.entries(ck).map(([k, v]) => `${k} ${v.px ? v.px + ' px ' : ''}${v.optional ? (v.px ? 'have it' : 'none (optional)') : word[v.status]}${v.source === 'owner' ? ' (Jake)' : ''}`);
+    console.log(`${g.queued}  ${cut(g.serial, 11)} ${cut(g.title, 40)} PAL ${g.pal.verdict}${g.note ? ` · note: ${g.note}` : ''}\n             ${parts.join(' · ')}\n             npm run start-edition -- ${pid} ${g.serial} --worktree`);
   }
 }
 

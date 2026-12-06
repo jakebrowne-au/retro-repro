@@ -7,6 +7,7 @@ const BLURB = {
   verifying: 'Catalogue games the PAL check is unsure about. Your own games skip this column.',
   collecting: 'Art fetched, not print-ready yet (readiness under 70).',
   ready: 'Enough art to start: npm run start-game.',
+  queued: 'Waiting for a brief. Open a new Claude session and say “do the queue”.',
   concept: 'Started: research, concepts or a picked direction.',
   building: 'The picked concept is being built.',
   review: 'Waiting on your review in the viewer.',
@@ -108,6 +109,55 @@ async function open(serial) {
 }
 function close() { st.sel = null; $('#drawer').hidden = true; document.querySelectorAll('.card.on').forEach(c => c.classList.remove('on')); writeHash(); }
 
+// ---- sourcing: the edition's checklist, Jake's own scans and the brief queue ----
+const PIECE = { front: 'Front', back: 'Back', disc: 'Disc', logo: 'Clear logo' };
+const STATUSWORD = { great: '600 dpi ✓', ok: '300 dpi', low: 'too small', missing: 'needed' };
+function sourcing(g) {
+  if (g.state === 'started') return '';
+  const ck = g.checklist, mine = g.files.filter(f => f.source === 'owner');
+  const rows = Object.entries(ck).map(([k, v]) => `
+    <div class="src-row" data-drop="${k}">
+      <b>${PIECE[k]}</b>
+      <span class="pill ${v.status}">${v.optional ? (v.status === 'missing' ? 'optional' : 'have it') : STATUSWORD[v.status]}</span>
+      <span class="muted">${v.px ? `${v.px} px${v.need && v.px < v.great ? ` · ${v.need} for print, ${v.great} best` : ''} · ${v.source === 'owner' ? 'yours' : 'online'}` : v.need ? `${v.need} px for print, ${v.great} best` : ''}</span>
+      <label class="add">Add<input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-role="${k}" multiple hidden></label>
+    </div>`).join('');
+  const ready = ['front', 'back', 'disc'].every(k => ['ok', 'great'].includes(ck[k].status));
+  return `
+    <h3>Source for the edition</h3>
+    <p class="muted">Front, back and disc for an official English edition (no manual). Drop a scan on a row or use Add; yours beat anything online.</p>
+    <div class="src">${rows}</div>
+    <p class="muted" id="upmsg"></p>
+    ${mine.length ? `<div class="shots mine">${mine.map(f => `<figure><a href="${esc(f.src)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(f.src)}" alt=""></a><figcaption>${PIECE[f.role] || f.role} · ${f.size.join('×')}${f.name ? `<br>${esc(f.name)}` : ''} <button class="ghost" data-unup="${esc(f.path)}" title="Take this scan out">✕</button></figcaption></figure>`).join('')}</div>` : ''}
+    <div class="acts queue">${g.queued
+      ? `<span class="pill queued">Queued ${esc(g.queued)}</span><button data-act="unqueue" class="ghost">Take off the queue</button><span class="muted">Open a new Claude session and say “do the queue”.</span>`
+      : `<button data-act="queue" class="primary">Queue for brief</button><span class="muted">${ready ? 'Everything prints at 300 dpi or better.' : 'Fine to queue now: Claude uses what is online for anything missing.'}</span>`}</div>`;
+}
+
+async function upload(role, list) {
+  const serial = $('#drawer').dataset.serial; let out = null;
+  for (const [i, f] of [...list].entries()) {
+    $('#upmsg').textContent = `Adding ${f.name}${list.length > 1 ? ` (${i + 1} of ${list.length})` : ''}…`;
+    const r = await fetch(`/api/catalogue/upload?pid=${PID}&serial=${serial}&role=${role}&name=${encodeURIComponent(f.name)}`, { method: 'POST', body: f });
+    out = await r.json();
+    if (!r.ok) { $('#upmsg').innerHTML = `<span class="err">${esc(f.name)}: ${esc(out.error)}</span>`; return; }
+  }
+  if (out) { update(serial, out); $('#upmsg').textContent = `Added to the library (~/Documents/retro-library/${PID}/${serial}/own/).`; }
+}
+async function unupload(path) {
+  const serial = $('#drawer').dataset.serial;
+  const r = await fetch('/api/catalogue/unupload', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ pid: PID, serial, path }) });
+  const out = await r.json();
+  if (!r.ok) { $('#upmsg').innerHTML = `<span class="err">${esc(out.error)}</span>`; return; }
+  update(serial, out); $('#upmsg').textContent = 'Taken out (kept in the library’s _bin folder).';
+}
+function update(serial, out) {
+  const i = games.findIndex(g => g.serial === serial);
+  const { launchbox, info, infoPage, files, fetched, checklist, ...compact } = out;
+  games[i] = { ...compact, _h: haystack(compact) };
+  render(); drawer(out);
+}
+
 function drawer(g) {
   const lb = g.launchbox, r = g.readiness, p = g.pal;
   const own = g.files.filter(f => f.size).sort((a, b) => ['front', 'back', 'disc', 'logo', 'screenshot', 'other'].indexOf(a.role) - ['front', 'back', 'disc', 'logo', 'screenshot', 'other'].indexOf(b.role));
@@ -121,6 +171,7 @@ function drawer(g) {
     ${g.listTitle ? `<p>On your list as “${esc(g.listTitle)}”${g.tags.length ? ` · ${g.tags.map(esc).join(', ')}` : ''}</p>` : g.tags.length ? `<p>${g.tags.map(esc).join(', ')}</p>` : ''}
     ${g.contains ? `<p>Contains: ${g.contains.map(esc).join(', ')}</p>` : ''}
     ${g.intakeNote ? `<p class="muted">${esc(g.intakeNote)}</p>` : ''}
+    ${sourcing(g)}
 
     <h3>PAL check</h3>
     <p><span class="pill ${p.verdict}">${PALWORD[p.verdict]}</span> ${p.ruled ? `your ruling (computed: ${PALWORD[p.computed.verdict]})` : 'computed'}, checked ${esc(p.checked || '–')}</p>
@@ -162,10 +213,7 @@ async function save(set) {
   const r = await fetch('/api/catalogue/set', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ pid: PID, serial, set }) });
   const out = await r.json();
   if (!r.ok) { $('#saved').innerHTML = `<span class="err">${esc(out.error)}</span>`; return; }
-  const i = games.findIndex(g => g.serial === serial);
-  const { launchbox, info, infoPage, files, fetched, ...compact } = out;
-  games[i] = { ...compact, _h: haystack(compact) };
-  render(); drawer(out);
+  update(serial, out);
   $('#saved').textContent = 'Saved to catalogue/ps1.json.';
 }
 
@@ -179,13 +227,23 @@ $('#drawer').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.act === 'close') return close();
   if (b.dataset.act === 'flag') return save({ flag: !b.classList.contains('on') });
+  if (b.dataset.act === 'queue') return save({ queued: true });
+  if (b.dataset.act === 'unqueue') return save({ queued: false });
+  if (b.dataset.unup) return unupload(b.dataset.unup);
   if ('pal' in b.dataset) return save({ pal: b.dataset.pal, palNote: b.dataset.pal ? $('#palnote').value : '' });
 });
 $('#drawer').addEventListener('change', e => {
+  if (e.target.dataset.role) { upload(e.target.dataset.role, e.target.files); e.target.value = ''; return; }
   if (e.target.id === 'prio') save({ priority: e.target.value });
   if (e.target.id === 'state') save({ state: e.target.value });
   if (e.target.id === 'note') save({ note: e.target.value });
 });
+// drag a scan onto a checklist row
+for (const ev of ['dragenter', 'dragover']) $('#drawer').addEventListener(ev, e => { const r = e.target.closest('[data-drop]'); if (!r || !e.dataTransfer.types.includes('Files')) return; e.preventDefault(); r.classList.add('over'); });
+// a scan dropped anywhere else must not open in the tab and lose the page
+for (const ev of ['dragover', 'drop']) window.addEventListener(ev, e => { if (e.dataTransfer?.types.includes('Files') && !e.defaultPrevented) e.preventDefault(); });
+$('#drawer').addEventListener('dragleave', e => e.target.closest('[data-drop]')?.classList.remove('over'));
+$('#drawer').addEventListener('drop', e => { const r = e.target.closest('[data-drop]'); if (!r) return; e.preventDefault(); r.classList.remove('over'); upload(r.dataset.drop, e.dataTransfer.files); });
 let t;
 $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { st.q = e.target.value; limit = {}; render(); }, 120); });
 for (const b of document.querySelectorAll('[data-scope]')) b.addEventListener('click', () => { st.scope = b.dataset.scope; limit = {}; render(); });

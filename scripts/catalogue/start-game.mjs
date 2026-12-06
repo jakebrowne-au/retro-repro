@@ -97,5 +97,6 @@ ${rows.join('\n') || '| – | | | | |'}
 
 const c = loadChoices(pid);
 Object.assign(c.games[g.serial] ||= { title: g.title }, { state: 'started', slug });
+delete c.games[g.serial].queued; // off the brief queue once started
 saveChoices(pid, c);
 console.log(`Started ${g.title} as games/${slug}: settings.json, STATUS.md, sources.md and ${copied} art files.\nNext: /game ${slug}`);

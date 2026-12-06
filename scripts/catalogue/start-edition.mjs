@@ -49,7 +49,8 @@ if (v === 'verify') console.warn(`VERIFY: ${(g.pal.evidence || []).join('; ')}. 
 
 // ---------- 2. fetch and start ----------
 const lib = L.gameDir(pid, g.serial);
-if (!fs.existsSync(path.join(lib, 'sources.json'))) node('scripts/catalogue/fetch.mjs', pid, g.serial);
+// Jake's own scans (added on the pipeline board) can be there before anything was fetched: fetch the rest anyway.
+if (!L.readJson(path.join(lib, 'sources.json'), {})?.fetched) node('scripts/catalogue/fetch.mjs', pid, g.serial);
 const here = path.resolve('.'), inWorktree = here !== main, art = path.join('games', slug, 'art'), mainArt = path.join(main, art);
 if (!fs.existsSync(path.join('games', slug))) node('scripts/catalogue/start-game.mjs', pid, g.serial, slug);
 
@@ -67,7 +68,7 @@ if (inWorktree) {
 // ---------- 4. scans against print size ----------
 const src = L.readJson(path.join(lib, 'sources.json'), { files: [] }), info = L.readJson(path.join(lib, 'info.json'), {}) || {};
 const ok = f => f.size && !/north-america|europe|united-states|fanart|3d|reconstructed/.test(f.path);
-const best = role => (src.files || []).filter(f => f.role === role && ok(f)).sort((a, b) => b.size[0] - a.size[0])[0];
+const best = role => L.bestFile(src, role, ok); // Jake's own scans first
 const need = Object.fromEntries(Object.entries(L.platform(pid).print).map(([k, mm]) => [k, Math.round(mm / 25.4 * 300)])), scans = { front: best('front'), back: best('back'), disc: best('disc'), logo: best('logo') };
 const hires = (src.files || []).some(f => /psxdatacenter\.com\/images\/hires\//.test(f.url || ''));
 console.log(`psxdatacenter: ${hires ? 'hi-res covers' : 'small covers only (no hi-res scan online)'}`);
