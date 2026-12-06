@@ -15,6 +15,7 @@
 //                  manual's blue ink
 // compile.png      COMPILE keyed off the disc and redrawn white with a hard edge (front, back, spine and disc)
 // manual-1986.png  the 1986 cover for the Head to tail manual (the art above the PAL band)
+// manual-2001.png  the Zanac Neo cover for the manual's back page (the front, cut from the top)
 // inlay.png        the tray inlay behind the disc (138 × 122 mm assumed, 300 dpi): the 1986 game, so opening the case
 //                  steps back fifteen years
 // Scan coordinates are pixels of the 548 px LaunchBox back and the 1200 px clear logo.
@@ -169,6 +170,11 @@ export async function build() {
       x.font = `400 ${2.4 * mm}px Z_STM`; LS(x, .5 * mm); x.fillStyle = BLUE; x.textAlign = 'center'; x.fillText('DISK VERSION · ROM VERSION · SPECIAL VERSION', 62.5 * mm, fy + fh + 3.2 * mm);
       x.fillStyle = RED86; x.fillText('TURN THE BOOK OVER FOR ZANAC NEO, 2001', 62.5 * mm, fy + fh + 7.4 * mm);
       R['original/manual-1986.png'] = o.toDataURL('image/png'); }
+
+    // ---- the Zanac Neo cover of the manual (its back page): the front cut to the art above the band from the top, so
+    // the logo is whole and only the tail of the ship is lost ----
+    { const N = 1500, NH = Math.round(N * 101.5 / 125), o = H.canvas(N, NH), x = ctx(o); x.imageSmoothingQuality = 'high'; const F = new Image(); F.src = R['original/front.png']; await F.decode();
+      x.drawImage(F, 0, 0, N, N * F.height / F.width); R['original/manual-2001.png'] = o.toDataURL('image/png'); }
 
     // ---- tray inlay, 138 × 122 mm at 300 dpi: the 1986 game under the disc ----
     { const mm = 300 / 25.4, W = Math.round(144 * mm), Ht = Math.round(128 * mm), o = H.canvas(W, Ht), x = ctx(o); // 3 mm bleed each side

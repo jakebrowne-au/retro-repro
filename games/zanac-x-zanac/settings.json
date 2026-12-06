@@ -53,7 +53,7 @@
       "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
         "neo": "art/original/logo.png",
-        "neo-cover": "art/original/front.png",
+        "neo-cover": "art/original/manual-2001.png",
         "jpfront": "art/launchbox/front.jpg",
         "jpback": "art/launchbox/back.jpg",
         "z86": "art/original/zanac86-blue.png",
@@ -21779,7 +21779,7 @@
             "t": "text",
             "x": 11,
             "y": 25.6,
-            "w": 99,
+            "w": 56,
             "text": "Zanac Neo has a whole cast that the game itself hardly shows. Its three pilots appear only as shadows on the loading screens and in the staff roll:\n\n**Hokuto Yūki**\n**Noa Clonebit**\n**Myctness Ikstess**\n\nTheir story was written for a two-disc Zanac × Zanac that never happened. These are their names as we have them; their faces stay in the dark.",
             "s": 2.45,
             "f": "Archivo,\"Roboto Condensed\",sans-serif",
