@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),
+      literal or punchier back headline.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 1412 px, 800 px and a 1432 px disc photo.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Snowboard Kids Plus – Original, in English (PS1, SLPS 01823; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Snowboard Kids Plus → Original, in English): approve, reject
       or note each row. Two picks in the Q&A: English re-lettered title SNOWBOARD KIDS + PLUS (as built) or the

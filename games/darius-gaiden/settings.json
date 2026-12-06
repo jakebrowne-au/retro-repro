@@ -1,0 +1,25 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Darius Gaiden",
+    "serial": "SLPS 00574"
+  },
+  "cover": {
+    "title": "Darius Gaiden",
+    "spine": "Darius Gaiden",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/launchbox/box-front-japan.jpg",
+    "discArt": "art/launchbox/disc-asia.png",
+    "tlogo": "art/launchbox/clear-logo-japan.png",
+    "shots": [
+      "art/launchbox/screenshot-game-title-japan.png",
+      "art/psxdc/ss1.jpg",
+      "art/psxdc/ss2.jpg",
+      "art/psxdc/ss3.jpg"
+    ]
+  }
+}
