@@ -1,7 +1,13 @@
 # Zanac × Zanac art
 
 Your own image files go here (they are gitignored). `npm run prep:zanac-x-zanac` rebuilds the cut files from the
-Japanese scans. settings.json looks for:
+Japanese scans. settings.json looks for (Original, in English, in `original/`; the first pass, `games/zanac-x-zanac-system`, uses the
+files at the top level):
+
+- `original/`: `front.png`, `back-panel.png`, `disc-art.png`, `logo.png` (the title without its katakana), `compile.png`,
+  `zanac86.png` and `zanac86-blue.png` (the 1986 logo keyed from the back), `manual-1986.png` (the manual's 1986 cover)
+  and `inlay.png`, all made by `scripts/prep/zanac-x-zanac/original.mjs`
+
 
 - `front.png`: the Japanese front (`launchbox/front.jpg`, 1200 px) cropped to the window above the PAL band, with the
   Japanese console logo rebuilt from the space around it and the clear logo laid back in its place
