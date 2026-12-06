@@ -4,10 +4,8 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## DonPachi (PS1 set: DonPachi, DoDonPachi)
-- [ ] **Pick an edition and a manual** from `research/donpachi.md`: Original, in English (recommended) or Curtain fire;
-      manual TATE (recommended), Get Point or Longhena’s file.
-- [ ] **DonPachi front:** 1996 first print (recommended, Cyclone Best art kept as the inlay) or the 2001 Cyclone Best
-      line art?
+- [x] **Picked** (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print
+      front, with the Cyclone Best art as the inlay. Curtain fire kept for later.
 - [ ] **600 dpi scans of your copies:** front **without the obi**, back, spines, obi, disc and inlay of SLPS 00548 and
       SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.
 - [ ] **DoDonPachi retail disc:** not online at all (only the SLPM 80286 demo disc). A flat scan, or a photo.

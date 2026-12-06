@@ -82,6 +82,9 @@ A PAL front needs about 1,400 px across, so **both boxes need Jake’s 600 dpi s
 DonPachi first-print front is the weakest: 500 px with the obi over it. Screenshots: 16 per game from psxdatacenter at
 320×240, and LaunchBox clear logos (DonPachi 2,400 px, DoDonPachi 400 px).
 
+**Picked (Jake, 6 December 2026):** Original, in English, for both, with the TATE manuals; DonPachi uses the 1996
+first-print front with the Cyclone Best art as the inlay. “Curtain fire” is kept for later.
+
 ## Edition per game – “Original, in English” (recommended)
 
 The pattern from Gradius Gaiden, Night Raid, SMT and Persona: the box SPS printed, as if it had come out in Europe the
