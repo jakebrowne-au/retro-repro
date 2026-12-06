@@ -147,7 +147,7 @@ Jake’s scans and stay local.
    Koriel’s charge first, in the town; then controls, the two gauges (HP and Vitality, which drains as you walk),
    items, the Angelic Rifle and its Littles, Consciousness Orbs; then the Meta-Beings; and the last page is the bottom
    floor, the Archangel on the orb. Each page is a shade darker than the one before, from the white of the cover to
-   black. **Folio:** the page number is the **floor**, counting down (1F on page 2, then B1F, B2F … B22F on page 24; the game’s real floor count is to verify),
+   black. **Folio:** the page number is the **floor**, counting down (1F on page 2, then B1F, B2F … B21F on page 23, and the back cover is below the bottom; the game’s real floor count is to verify),
    set in the game’s own floor readout, so turning a page is going down a floor.
 2. **The catechism (20 pages).** The manual is a booklet issued by the Order of Malkuth to those it sends into the
    tower: questions and answers set in solemn numbered verses, a red cross at each head, the rules of play written

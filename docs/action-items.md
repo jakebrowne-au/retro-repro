@@ -47,8 +47,10 @@ items off when they land.
 
 ## Baroque (PS1, SLPM 86341)
 - [x] **Picked** (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.
-- [ ] **Check the built edition** once it lands (`games/baroque`): the English text wall, the back copy (my
-      translations, marked ASSUMED) and the redrawn disc grid.
+- [ ] **Check the built edition** (`npm run sheet -- baroque`; manual in `out/baroque/manual-reading.pdf`): the English
+      text wall, the back copy (ASSUMED translations), the redrawn disc grid and the 24-page manual. The front comes from
+      a 512 px scan, so the figure is soft and its overprinted kana were rebuilt by fill: your scan will sharpen it.
+- [ ] **Check in the game:** the controls page and the floor readout (both ASSUMED), and the names against the fan patch.
 - [ ] **600 dpi scans of your copy:** front, back, disc, spine and inlay of the first print. The front matters most:
       only a 512 px copy exists online, and its text wall needs reading at full size.
 - [ ] **The manual**, every page (none online).
