@@ -1,6 +1,7 @@
 # Zanac × Zanac – research dossier and creative brief
 
-*Last researched 5 December 2026. Links point to the sources; no art is stored in git. “To verify” marks anything
+*Last researched 5 December 2026; brief rewritten 6 December 2026 in the edition-and-manual format used for Baroque and
+DonPachi. Links point to the sources; no art is stored in git. “To verify” marks anything
 I could not confirm from a primary source.*
 
 ## At a glance
@@ -14,7 +15,9 @@ I could not confirm from a primary source.*
 | Serial | SLPS 03354 |
 | Contents | *Zanac* (1986 MSX and Famicom Disk System original, in several versions) and *Zanac Neo* (new) |
 | Genre | Vertical shoot ’em up |
-| Players | 1–2 (to verify: psxdatacenter says 1–2; the games themselves are single-player, so this may be alternating) |
+| Players | 1–2 (to verify: the back says 1–2; the games themselves are single-player, so this may be alternating) |
+| Price (back scan) | ¥4,980 before tax |
+| Back feature boxes | 1–2 players · memory card 1 block · **analogue controller compatible** (アナログコントローラ対応). The first-pass build says “Vibration Function Compatible”: to fix |
 
 Sources: [Japanese Wikipedia](https://ja.wikipedia.org/wiki/ザナック×ザナック) ·
 [English Wikipedia, Zanac](https://en.wikipedia.org/wiki/Zanac) ·
@@ -76,31 +79,137 @@ At 600 dpi a 120 mm front is about 2,830 px; anything under about 1,400 px (300 
 
 How to scan well: see [the scanning guide](README.md#how-to-scan-at-600-dpi).
 
+## More from the press (6 December 2026)
+
+- **Impress Game Watch preview** (21 July 2001, [link](https://game.watch.impress.co.jp/docs/20010721/zanac.htm)):
+  shown at Tokyo Character Show 2001 with a score attack. Development producer **Takayuki Hirono** (広野隆行), who worked
+  on the MSX and Famicom *Zanac*; the Neo team was the original team. *Zanac Neo* runs from **stage 0 to stage 9**
+  (ten stages). The build string on screen read “PROJECT ZANAC ZANAC 02 SCAR-FACE ZANAC NEO”. President Niitani’s pitch
+  was a game that is simply fun to shoot and smash.
+- **Impress Game Watch review** (21 November 2001, [link](https://game.watch.impress.co.jp/docs/20011121/compile.htm)):
+  ¥4,980; Knife-Edge, Scar-Face and Hammer-Duke; the main theme remixed, everything else (graphics, sound, enemy patterns,
+  bosses) new; early stages easy, rank rising with fire rate, power and misses (the ALC carried over); hidden fairy and
+  Lander characters. Its caption calls the 1986 game an immortal classic of the Famicom era.
+- **The pilots** nobody meets: Hokuto Yūki (結城北斗), Noa Clonebit and Myctness Ikstess, seen only in shadow on load
+  screens and in the staff roll ([bgm.tv](https://bgm.tv/subject/259209); spellings to verify in the game).
+- Official site at the time: zanacxzanac.com (on the back). Not checked in the Wayback Machine yet.
+
+## What the Japanese box looks like
+
+- **Front (1200 px, LaunchBox).** Black space, Earth cut off at the left. The logo is the whole top third: ZANAC over a
+  mirrored, upside-down ZANAC in white-and-blue outline capitals, crossed by a **huge red ×** that is the title’s “×”
+  and the X of both words at once. ザナック×ザナック in small black-outlined katakana under it, ™. Below, Knife-Edge
+  (red and white) rushing at you out of a teal light-burst, Scar-Face (blue) and Hammer-Duke (green) streaking in from
+  either side. One of the best shooter fronts on the system.
+- **Back (548 px only).** White. Upper left the 1986 ZANAC logo in pale blue, with a column of Famicom-version captures;
+  upper right the **FC version menu** (DISK, ROM, SPECIAL, SCORE TRIAL) and, in red, 十五年の刻を超え、今、歴史が交わる!!
+  Centre the ZANAC NEO logo (chrome and red), Neo captures below, a big charge-shot capture right. Red handwritten
+  lines: チャージショットで敵を殲滅せよ! and ゲームの原点。 Compile’s address block and logo, the caution box, feature boxes.
+- **Disc (785 px).** Blue print on silver: the logo in blue outline with the red ×, Knife-Edge faint behind the hub,
+  COMPILE at the foot.
+
+**Back copy (ASSUMED, my translations):**
+
+- 十五年の刻を超え、今、歴史が交わる!! → “Across fifteen years, history crosses at last!!”
+- コンパイルシューティング代表作「ZANAC」を完全移植!! → “ZANAC, Compile’s defining shooter, converted in full!!”
+- そして新たに甦る高速スクロールと多彩なサブウェポン! → “And reborn: high-speed scrolling and a host of sub-weapons!”
+- 新旧二作の「ZANAC」を一枚に収録! → “Old and new ZANAC, together on one disc!”
+- チャージショットで敵を殲滅せよ! → “Wipe them out with the Charge Shot!”
+- ゲームの原点。 → “Where games began.”
+
+## The first pass already on main
+
+`games/zanac-x-zanac` (PR 27) is the *system* theme: the JP front cleaned, a starfield back with a chip strip of
+Knife-Edge’s sub-weapons, and a manual written from the sources in `sources.md`. Jake has not reviewed it. Whichever
+edition he picks replaces it as `games/zanac-x-zanac`; the first pass is kept as `games/zanac-x-zanac-system` for
+comparison, the way earlier first passes were kept.
+
 ---
 
-## Creative brief
+## Edition – “Original, in English” (recommended)
 
-**Concept – “×: two eras crossed.”** A big diagonal **×** divides every surface. Two opposite triangles are 1986:
-flat colours, chunky pixels, the MSX/Famicom look. The other two are 2001: glossy CG ships. The × is the title, the
-layout and the idea.
+The Gradius Gaiden, Night Raid, DonPachi and Baroque pattern: the box Compile printed, as if it had come out in Europe
+the same winter, with only the words changed.
 
-**What the box looks like**
-- **Front:** the × runs corner to corner of the art window. Left and right: *Zanac Neo*’s CG ship and space. Top and
-  bottom: the 1986 ship as an enlarged pixel sprite on a flat ’80s colour field. A small foil-style roundel:
-  “15th Anniversary · 1986–2001”.
-- **Back:** a **timeline** strip from 1986 (MSX, Famicom Disk System) to 2001 (PlayStation), then two columns – *Zanac*
-  and *Zanac Neo* – each with its own screenshots and features. A small box explains the ALC: “the game that learns
-  how you play”.
-- **Disc:** an **anniversary pressing**: the × in the centre, one half 8-bit, one half CG, the dates in a ring.
-- **Spine:** standard PAL.
+- **Front:** the Japanese front as printed. The logo stays **large**: it is already English, and the red × is the
+  design. The katakana reading under it goes, rebuilt from the black, and in its place a thin tracked line in the same
+  black-outline style: **THE 15TH ANNIVERSARY OF ZANAC · 1986–2001** (a question: or leave the space clean). Corner
+  PlayStation logo off, standard PAL frame and band; Compile’s name outlined in white in the band’s publisher slot, no
+  plate.
+- **Back:** busy with real content, so **kept and localised** (Gradius rule). Same white ground, same two-logo layout,
+  same captures; the red headline becomes “Across fifteen years, history crosses at last!!” in a heavy red Gothic; the
+  two red handwritten lines become English in a brush hand (“Wipe them out with the Charge Shot!”, “Where games began.”).
+  The FC menu capture stays (it is already English). Compile’s address block becomes the PAL legal and publisher block;
+  the feature boxes become the PAL icons (1–2 players, memory card 1 block, analogue controller). British spelling.
+- **Disc:** the blue-on-silver disc rebuilt at print size: the logo with its red ×, Knife-Edge ghosted behind the hub,
+  COMPILE at the foot, PAL small print in place of the Japanese, the white Sony lettering where the PAL disc carries it.
+- **Spine:** standard PAL, standard spine font, a small red × as the only flourish.
+- **Inlay:** the back of the clear tray carries the 1986 game: the ZANAC logo and the Famicom captures from the back,
+  enlarged, so opening the case is stepping back fifteen years.
 
-**Reference covers to study**
-- *Zanac* (Pony Canyon, Famicom Disk System, 1986) – the original’s identity.
-- *Zanac EX* (Pony Canyon, MSX2, 1987) – the same game, another era of packaging.
-- *Salamander Deluxe Pack Plus* (Konami, Japanese PlayStation, 1997) – how a ’90s compilation framed its arcade
-  heritage.
+**Why recommended:** the front is strong and already English; only the back needs real work, and it is all type.
 
-**The one idea:** the **× is literal** – the box is two boxes from two decades, crossed.
+## Conceptual alternative – “Crossed”
 
-**Assets needed:** the front art and clear logo (you have both); a clean pixel sprite of the 1986 ship (from the
-original’s screenshots); screenshots of each game.
+`games/zanac-x-zanac-crossed`
+
+**The idea:** the red × is the title, the logo and the premise (two games fifteen years apart). So it becomes the
+layout. A red × runs corner to corner of **every surface**, splitting each into four triangles: left and right are 2001,
+top and bottom are 1986.
+
+- **Front:** the × crosses the window from corner to corner, drawn in the logo’s red at the logo’s stroke angle. The
+  side triangles hold the *Zanac Neo* CG: Knife-Edge left, Scar-Face and Hammer-Duke right, cut from the Japanese front.
+  The top and bottom triangles are a flat 1980s field (the Famicom game’s deep blue) holding **enlarged captures** of the
+  1986 game in hard nearest-neighbour pixels, never redrawn. The logo sits on the crossing point.
+- **Back:** the × again, now as a **timeline** read along its two arms: one arm 1986 → 2001 for *Zanac* (MSX, Disk
+  System, cartridge, PlayStation), the other for *Zanac Neo* (ProjectZANAC, the three new ships, ten stages). Copy and
+  captures sit in the four triangles; the ALC gets its own small box: “The game that watches how you play.”
+- **Disc:** the × through the hub, two quarters printed silver-on-blue CG, two quarters flat pixel blue; the years in a
+  ring.
+- **Spine:** standard PAL, the red × at the foot.
+- **The one idea:** two boxes from two decades, crossed into one.
+
+## Manual concepts
+
+The Japanese manual is not online, so these are written from the sources and Jake’s copy when it comes. Each is
+119 × 119 mm, with the standard black PlayStation PAL panel along the foot of the cover (Sony lettering white), and
+runs in the same look as the box. Content in all three: the story and ProjectZANAC, controls, the four ships, the eight
+sub-weapons per ship, charge shot and blast mode, Hit chains, items and cargo, the 1986 versions (Disk, ROM, ROM Plus,
+Special), Score Trial and Edit mode, hints, the staff and a behind-the-scenes page (Compile’s last game, the two-disc
+plan, the pilots who never appear).
+
+1. **Head to tail (recommended, 32 pages).** Two games, so two manuals in one, bound **back to back**: one cover is
+   *Zanac* 1986, turn the book over and upside down and the other cover is *Zanac Neo* 2001. The 1986 half is set like a
+   mid-’80s Japanese computer-game manual: cream stock, two inks (blue and red), squared type, the playfield drawn as a
+   grid; the 2001 half is black and glossy, chrome type, CG ships. The two halves meet, upside down to each other, at the
+   **centre spread**, where the red × crosses the fold and the timeline runs between them. **Folio:** the page numbers
+   are **years**. From either cover, page 1 is 1986 or 2001 and the count runs towards the middle: 1987, 1988… on one
+   side, 2000, 1999… on the other, so both halves reach the centre at the same moment. Each year gets a one-line
+   footnote (Compile’s games, the platforms, the Hit counter’s birth), so the folio tells the fifteen years on its own.
+   Both covers carry the PAL panel.
+2. **Eight chips (24 pages).** *Zanac*’s numbered power chips, 0 to 7, are the game’s grammar, so the manual is in
+   **eight chapters numbered 0 to 7**, each opening on a full-bleed numbered capsule drawn for the book (a plain
+   rounded tile with a numeral, not the sprite). Chapter 0 is the story, 7 is the hints and the staff. The page edges
+   carry **printed tabs** stepping down the fore-edge, one per chapter, so the closed book shows eight coloured bands.
+   **Folio:** the page number sits inside a small chip, and the chip’s **level pips** fill as you read through each
+   chapter, the way a sub-weapon levels when you pick up the same number again. Orange chips for *Zanac Neo*, green for
+   the 1986 game, as the game colours its items.
+3. **The System’s log (20 pages).** The enemy writes the manual. *Zanac*’s ALC watches how you play and answers it; here
+   the System has been watching the reader. Each page is an observation report on the pilot (“Subject favours
+   sub-weapon 0. Recommend: more ground targets.”), set in cold monospace on dark green-black, with the rules given as
+   what the System has learned about you. The pilots’ files (Hokuto Yūki, Noa Clonebit, Myctness Ikstess) are the
+   middle spread, the only place they ever get faces. **Folio:** an **ALC rank meter** along the foot of each page, a
+   bar of segments that climbs as you read, with the rank as the page number (“RANK 07”); it peaks on the hints pages
+   and drops back to calm on the last page, the staff roll, where the System notes: “Subject has stopped. Threat level:
+   nil.”
+
+**Recommendation:** Original, in English, with **Head to tail**. The box is the 2001 game; the inlay and the manual’s
+back-to-back halves carry 1986, so the whole package does the ×.
+
+## Missing scans and questions
+
+All in `docs/action-items.md` under Zanac × Zanac: 600 dpi back (only 548 px online), disc, front, spine, obi and inlay;
+the manual (every page); captures from *Zanac Neo* (title, ship select, a Hit chain, charge shot, blast mode, a boss, the
+staff roll for the pilots’ names and the staff); the katakana-line question; and the 1–2 players claim.
+
+Trademark logos, scans and box art stay in the gitignored `art/` folders; nothing copyrighted is committed.

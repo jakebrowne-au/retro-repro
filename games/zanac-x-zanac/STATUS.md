@@ -2,10 +2,10 @@
 
 Status: review
 Platform: ps1-pal
-Direction: First pass: the system theme, `backStyle: "system"`. The research brief “×: two eras crossed” is a proposal, not yet picked.
+Direction: First pass: the system theme, `backStyle: "system"`. New brief (6 December 2026): Original, in English (recommended) or Crossed, with three manual concepts; waiting on Jake’s pick.
 Brief: research/zanac-x-zanac.md
 PRs: PR 27 merged
-Next: Jake critiques it in the gallery, then picks or rejects the brief for a second pass.
+Next: Jake picks an edition and manual; the pick replaces this build and the first pass moves to `games/zanac-x-zanac-system`.
 
 ## Decisions for this game
 
@@ -13,7 +13,7 @@ Next: Jake critiques it in the gallery, then picks or rejects the brief for a se
 
 ## Waiting on Jake
 
-- Nothing.
+- The edition and manual pick, and the scans in `docs/action-items.md`.
 
 ## Notes
 
