@@ -3,6 +3,20 @@
 One page for a new game's official-style English edition (the Japanese release as if its publisher had put it out
 in PAL, with only the words changed). Read this instead of re-reading the pilot; `docs/recipe.md` is the op reference.
 
+## 0. The brief queue (“do the queue”)
+Jake picks games and sources scans himself on the pipeline board (`src/ui/pipeline/`): each game's panel has a
+**Source for the edition** checklist (front, back and disc against print size, a clear logo optional), takes his scans
+by drag and drop into the library as `own/<role>-<n>.<ext>` (source `owner`, always preferred over fetched art), and
+a **Queue for brief** button. When he says “do the queue” in a fresh session:
+
+```
+npm run catalogue -- queue ps1
+```
+
+lists the queued games, oldest first, with what is sourced. Take them one at a time, each in its own worktree and PR
+(steps 1–5 below): front, back and disc only, no manual. Starting a game takes it off the queue. If a session gets
+long, finish the game in hand, open its PR and tell Jake to start a new session for the rest: long sessions cost more.
+
 ## 1. Start (one command)
 From any up-to-date worktree (the main checkout may be on an old branch):
 

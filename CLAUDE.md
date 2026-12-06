@@ -58,7 +58,8 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 
 Catalogue (see `catalogue/README.md`): `npm run catalogue -- <import|list|show|flag|set|ready|pal|intake> ps1 …`,
 `npm run fetch -- ps1 --flagged`, `npm run start-game -- ps1 <serial>`. A new official edition starts with
-`npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md). Use these to find, collect and size art
+`npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md). “Do the queue” means the games Jake
+queued on the pipeline board: `npm run catalogue -- queue ps1`, one worktree and PR per game, no manual. Use these to find, collect and size art
 instead of downloading and measuring by hand. Check PAL eligibility with `npm run catalogue -- pal ps1 <serial>`
 rather than by web search: the evidence and date are already there, and only “verify” games need a person.
 

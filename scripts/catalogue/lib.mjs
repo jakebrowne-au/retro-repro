@@ -110,6 +110,26 @@ export function imageSize(b) {
   return null;
 }
 
+/** The best file for a role: Jake's own scans first (source "owner", added on the pipeline board), then the widest. */
+export function bestFile(files, role, ok = () => true) {
+  return (files?.files || []).filter(f => f.role === role && f.size && (f.source === 'owner' || ok(f)))
+    .sort((a, b) => (b.source === 'owner') - (a.source === 'owner') || b.size[0] - a.size[0])[0] || null;
+}
+
+/** What an official edition needs sourced (front, back and disc scans at print size; a clear logo helps), for the
+ *  pipeline board's checklist and `catalogue queue`. Each piece: { file, px, need, great, status } where status is
+ *  missing, low (under 300 dpi), ok (300 dpi) or great (600 dpi, what Jake's own scans should be). */
+export function checklist(files, P) {
+  const out = {};
+  for (const [role, mm] of Object.entries(P.print)) {
+    const f = bestFile(files, role), need = Math.round(mm / 25.4 * 300), px = f?.size[0] || 0;
+    out[role] = { file: f?.path || null, source: f?.source || null, px, need, great: need * 2, status: !f ? 'missing' : px >= need * 2 ? 'great' : px >= need ? 'ok' : 'low' };
+  }
+  const logo = bestFile(files, 'logo');
+  out.logo = { file: logo?.path || null, source: logo?.source || null, px: logo?.size[0] || 0, optional: true, status: logo ? 'ok' : 'missing' };
+  return out;
+}
+
 /** Readiness 0–100 from what was fetched: can the front, back and disc print at 300 dpi, and is there enough else.
  *  Returns { score, have: {…}, missing: [...] }. The weights favour the cover art, which can't be made up. */
 export function readiness(files, game, P) {

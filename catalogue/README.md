@@ -34,8 +34,18 @@ npm run catalogue -- set ps1 SCPS-10130 translation=<patch URL or none> state=pa
 npm run fetch -- ps1 --flagged [--limit=10]          download flagged games' art into the library
 npm run catalogue -- ready ps1                       fetched games ranked by readiness, with what is missing
 npm run start-game -- ps1 SCPS-10130                 make games/<slug>/ from the catalogue entry
+npm run catalogue -- queue ps1 [--add|--drop <serial>]   the brief queue (games queued on the pipeline board)
 npm run start-edition -- ps1 SCPS-10130 --worktree   worktree + PAL check + fetch + start + an official-edition scaffold
 ```
+
+## Your scans and the brief queue
+On the pipeline board, a game's panel shows **Source for the edition**: front, back and disc against what prints at
+300 dpi (and 600 dpi, best), and a clear logo. Drop a scan on a row (or Add) and it goes into the library as
+`<serial>/own/<role>-<n>.<ext>`, recorded in `sources.json` with `source: "owner"`; it beats anything fetched, in the
+checklist, the readiness score and `start-edition`. ✕ takes one out again (moved to the library's `_bin`).
+**Queue for brief** puts the game in the Queued column (`queued: <date>` in `catalogue/<system>.json`);
+`npm run catalogue -- queue ps1` lists the queue for Claude (`--add`/`--drop` change it), and starting a game takes it
+off. See docs/edition-playbook.md.
 
 ## PAL check
 Jake's rule: a game qualifies only if that specific PS1 release never had an official PAL PS1 release. PAL releases on
