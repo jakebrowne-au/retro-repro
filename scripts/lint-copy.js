@@ -25,7 +25,7 @@ const styleFile = path.join(root, 'games', slug, 'style.json');
 const style = fs.existsSync(styleFile) ? JSON.parse(fs.readFileSync(styleFile, 'utf8')) : {};
 
 // Fields that hold settings rather than words.
-const NOT_COPY = /^(id|type|layers|platform|schema|accent2?|disc_style|discCol|discInk|backBg|layout|preset|sf|smf|font|.*Col|.*Key|.*Bg|hub|pw|ph|trim|bleed|ean|cat|img.*|images?|icons|scene|parent|a|t|f|c|bc|hf|hc|va|src|aligns|fill|stroke)$/i; // the last few: drawing keys of manual layout blocks
+const NOT_COPY = /^(id|type|layers|platform|schema|theme|backStyle|accent2?|disc_style|discCol|discInk|backBg|layout|preset|sf|smf|font|.*Col|.*Key|.*Bg|hub|pw|ph|trim|bleed|ean|cat|img.*|images?|icons|scene|parent|a|t|f|c|bc|hf|hc|va|src|aligns|fill|stroke)$/i; // the last few: drawing keys of manual layout blocks
 
 const US = {
   color: 'colour', colors: 'colours', colored: 'coloured', colorful: 'colourful', favorite: 'favourite', favorites: 'favourites',

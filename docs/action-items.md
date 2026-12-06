@@ -16,6 +16,20 @@ items off when they land.
       a Boss Limit running out (the G-Vector), the sound-test track titles, the three endings and the staff roll.
 - [ ] **Check in the game:** boss names (not online), starting lives, continues and difficulty settings.
 
+## Sexy Parodius (PS1, SLPM 86009)
+- [x] **Picked** (6 December 2026): Original, in English, with The agency ledger. The Takosuke Agency, GOOD or BAD? and
+      The programme kept for later; the first pass kept as `sexy-parodius-nouveau`.
+- [x] **Reviewed and merged** (6 December 2026): PR 63, on Jake's word (“Looks great”). PR 25 closed (it was inside PR 63).
+- [ ] **600 dpi scans of the PS back and disc:** both are 640 px online. The build works without them (Saturn back
+      layout, disc redrawn), but the disc sprites would be sharper.
+- [ ] **The English SEXY PARODIUS logo:** only 512 px online. A bigger copy, or your OK to rebuild it at print size from
+      that file for the front and disc.
+- [ ] **Obi, inlay and the manual**, every page (none online): the story text, the compatibility chart, staff names.
+- [ ] **Check in the game:** the stage 4A (Warehouse) boss’s name, which buttons fire and which power up (psxdatacenter
+      lists every face button as fire), and whether the Asian arcade version’s title screen shows the English logo.
+- [ ] **Captures:** title, character select, a quota result (met and missed), the GOOD or BAD route screen, the boss
+      parade, and the bad ending if you can bear it.
+
 ## Raiden DX (PS1, SLPS 00728)
 - [x] **Picked** (6 December 2026): Original, in English, with the One long stage manual. The cabinet in a box kept for
       later; the first pass kept as `raiden-dx-thunder`.

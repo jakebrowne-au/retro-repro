@@ -35,6 +35,7 @@
     "prep:persona": "node scripts/prep/persona/index.mjs",
     "prep:soul-hackers": "node scripts/prep/soul-hackers/index.mjs",
     "prep:donpachi": "node scripts/prep/donpachi/index.mjs",
+    "prep:sexy-parodius": "node scripts/prep/sexy-parodius/index.mjs",
     "prep:gaia-seed": "node scripts/prep/gaia-seed/index.mjs"
   },
   "devDependencies": {

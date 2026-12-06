@@ -1,19 +1,20 @@
 # Sexy Parodius
 
-Status: review
+Status: approved
 Platform: ps1-pal · SLPM 86009
-Direction: First pass: the parodius theme, `backStyle: "parodius"`. The research brief “A Takosuke Agency Mystery” is a proposal, not yet picked.
+Direction: Original, in English with The agency ledger manual (Jake's pick, 6 December 2026): the PS front with Konami's English logo on Takosuke's plinth, the Saturn back's picture with its lines in English and the flyer's feature lines on the clouds below, the PS teal disc with the English logo, and a 20-page ledger manual whose folio is the balance carried forward. The first pass is kept as `sexy-parodius-nouveau`.
 Brief: research/sexy-parodius.md
-PRs: PR 25 open (claude/sexy-parodius)
-Next: Jake critiques it, then merges or drops PR 25.
+PRs: PR 63 (brief and build, with PR 25 inside it) merged 6 December 2026; PR 25 closed
+Next: Nothing until scans arrive (docs/action-items.md). The Takosuke Agency, GOOD or BAD? and The programme are kept for later.
 
 ## Decisions for this game
 
-- None yet. Studio-wide rulings are in `DECISIONS.md`.
+- Picked Original, in English and The agency ledger (6 December 2026). The Takosuke Agency, GOOD or BAD? and The
+  programme are kept for later. Studio-wide rulings are in `DECISIONS.md`.
 
 ## Waiting on Jake
 
-- Nothing.
+- The scans listed in docs/action-items.md.
 
 ## Notes
 

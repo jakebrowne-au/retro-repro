@@ -1,0 +1,221 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Sexy Parodius",
+    "serial": "SLPM 86009"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "SEXY PARODIUS",
+    "tag": "This time, Parodius gets sexy!",
+    "pub": "Konami",
+    "cat": "",
+    "feat": "1–2 Players\nMemory Card 1 Block",
+    "foot": "Fan-made reproduction",
+    "legal": "Sexy Parodius © 1996 Konami. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. The PlayStation version was released in Japan only: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "The Parodius gang have opened a detective agency! Takosuke is the boss and Pentarou keeps the books, and no job is too odd: clear out a gang of thieves, pick up dropped cash, rescue a kidnapped beauty. Make a fortune, meet a pretty girl or two, and all for peace in the universe, of course.\n\nEvery stage starts with a mission, and whether you pull it off decides where you go next. Shoot the bells to change their colour, light up the power-up meter and pick from eight crews, two players at once, in Konami’s cheekiest shooter.",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "shotCaps": "Bells and capsules everywhere|A mission before every stage|Out on the town|Bosses that fill the screen",
+    "reproBadge": true,
+    "backStyle": "parodius",
+    "menu": "",
+    "fpubPlate": false,
+    "callouts": "Missions|Branching stages|2 players at once|16 characters",
+    "bellSteps": "Yellow: points|Blue: Super Bomb|Green: giant|White: Alex|Red: Kiku Beam|Purple: All Capsule",
+    "bellNote": "Shoot a bell to change its colour"
+  },
+  "images": {
+    "art": "../sexy-parodius/art/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [
+      "../sexy-parodius/art/psxdc/ss6.jpg",
+      "../sexy-parodius/art/psxdc/ss9.jpg",
+      "../sexy-parodius/art/psxdc/ss15.jpg",
+      "../sexy-parodius/art/psxdc/ss14.jpg"
+    ],
+    "badges": [],
+    "flags": [],
+    "manual": {
+      "cover": "../sexy-parodius/art/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "theme:clouds": "../sexy-parodius/art/clouds.png",
+        "theme:nouveau": "../sexy-parodius/art/nouveau.png",
+        "cover:fpub": "../sexy-parodius/art/konami.png",
+        "story:p1": "../sexy-parodius/art/psxdc/ss1.jpg",
+        "getting-started:p1": "../sexy-parodius/art/psxdc/ss4.jpg",
+        "meter:p1": "../sexy-parodius/art/psxdc/ss7.jpg",
+        "missions:p1": "../sexy-parodius/art/psxdc/ss9.jpg",
+        "missions:p2": "../sexy-parodius/art/psxdc/ss10.jpg",
+        "two-players:p1": "../sexy-parodius/art/psxdc/ss13.jpg",
+        "tips:p1": "../sexy-parodius/art/psxdc/ss18.jpg",
+        "history:p1": "../sexy-parodius/art/launchbox/ps-front.jpg",
+        "history:p2": "../sexy-parodius/art/launchbox/saturn-front.jpg",
+        "back:art": "../sexy-parodius/art/launchbox/clear-logo.png"
+      }
+    },
+    "tlogo": "../sexy-parodius/art/launchbox/clear-logo.png",
+    "bg": "../sexy-parodius/art/clouds-field.png",
+    "discArt": "../sexy-parodius/art/disc-art.png",
+    "fpubL": [],
+    "fpub": "../sexy-parodius/art/konami.png",
+    "pub": "../sexy-parodius/art/konami.png"
+  },
+  "manual": {
+    "title": "Sexy Parodius",
+    "accent": "#ee3f8a",
+    "accent2": "#3a62c4",
+    "theme": "parodius",
+    "serial": "SLPM 86009",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "notes": "",
+    "pages": [
+      {
+        "type": "cover",
+        "title": "Sexy Parodius",
+        "id": "cover"
+      },
+      {
+        "type": "warning",
+        "title": "Before you play",
+        "id": "warning",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "type": "contents",
+        "title": "Contents",
+        "id": "contents"
+      },
+      {
+        "type": "text",
+        "title": "Story",
+        "sub": "The detective agency",
+        "id": "story",
+        "printCaps": "The agency’s staff",
+        "body": "Two years after the hunt for past glory in Gokujou Parodius, Takosuke is back on Earth with nothing to show for it. He has come of age, and he dreams of living like his grandfather, but he has no money and no job.\n\nThen Vic Viper and Pentarou drop by, just as fed up. Word is that TwinBee made a killing in some kingdom and now lives in a fancy villa surrounded by girls. Why not strike it rich too?\n\nSo they hire everyone else who is out of work and open a detective agency, with Takosuke as its head. Clearing out a gang of thieves, picking up dropped cash, rescuing a kidnapped beauty: any job, for a fee."
+      },
+      {
+        "type": "text",
+        "title": "Getting started",
+        "sub": "Pick your crew",
+        "id": "getting-started",
+        "printCaps": "Choosing a character",
+        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen.\n\nChoose one of eight characters. Each has a second player version, so there are sixteen in all, and two players can play at once. The game carries on while a player who has lost a life chooses a character again.\n\nEvery stage begins with a mission. Whether or not you complete it decides which stage comes next. Continues are unlimited.\n\nYour progress can be saved to a memory card, using one block."
+      },
+      {
+        "type": "controls",
+        "title": "Controls",
+        "sub": "Fly, shoot, power up",
+        "id": "controls",
+        "items": "D-pad | Move\nSquare | Shot (and missile, once you have it)\nCross | Power up: take what is lit on the meter\nStart | Pause",
+        "body": "Hold the shot button for a steady stream of fire. Missiles, lasers and Options fire along with your shot once you have them."
+      },
+      {
+        "type": "text",
+        "title": "The power-up meter",
+        "sub": "Capsules",
+        "id": "meter",
+        "scene": "meter",
+        "meterNote": "The power-up meter",
+        "meterSteps": "Speed|Missile|Double|Laser|Option|?",
+        "meterLit": 3,
+        "meterCap": "Each capsule lights the next cell; power up to take it",
+        "body": "Enemies carrying a capsule drop it when shot down. Each capsule you pick up moves the light one cell along the meter at the foot of the screen; power up to take whatever is lit, and the light goes back to the start.\n\nEach character has a meter of their own. Vic Viper’s is Speed up, Missile, Double, Laser, Option and Shield. The last cell, ?, is always the barrier, though no barrier forms while a bell’s power is working.\n\nThe roulette capsule spins through the meter; it stops as the stage changes."
+      },
+      {
+        "type": "text",
+        "title": "Bells",
+        "sub": "Shoot to change",
+        "id": "bells",
+        "scene": "bells",
+        "bellNote": "Shoot a bell to change its colour",
+        "bellSteps": "Yellow: points|Blue: Super Bomb|Green: giant|White: Alex|Red: Kiku Beam|Purple: All Capsule",
+        "body": "Now and then a bell appears when you shoot an enemy carrying a capsule. Bells are yellow and score points, worth more each time you take one in a row: 500, 1,000, 2,500, 5,000 and 10,000. Miss one and it goes back to 500.\n\nEvery five shots that hit a bell change its colour. Shoot it too much and it vanishes.\n\nWhite brings Alex, a round friend who eats enemies, their shots and coins. Each white bell makes him tougher and faster, and yellow bells heal him."
+      },
+      {
+        "type": "text",
+        "title": "Missions",
+        "sub": "Do the job",
+        "id": "missions",
+        "printCaps": "The mission briefing|Collecting coins",
+        "body": "Each stage opens with a mission: collect so many coins, destroy a certain thing or certain enemies. The counter at the top of the screen keeps score.\n\nAfter stages 2 and 3 the road splits: complete the mission and go on to stage A, fail and go to stage B. A surprise stage of boss fights may break in; complete its mission and you go to A after all.\n\nComplete every mission and clear the final stage to reach a very hard special stage."
+      },
+      {
+        "type": "entries",
+        "title": "Characters",
+        "sub": "The agency’s staff",
+        "id": "characters",
+        "icons": "num:1|num:2|num:3|num:4",
+        "items": "Vic Viper | The fighter from Gradius. Speed up, Missile, Double, Laser, Option, Shield. Second player: Lord British.\nIvan | A cyborg rockhopper penguin. Iwatobi Missile, Iwatobi Shot, Bound Shot, penguin Options and the Pentarou X barrier. Second player: Toby.\nHikaru | Carrot Shot, a choice of Hawk Wind or Spread Bomb, Formation Option and Star. Second player: her sister Akane.\nMambo | A sunfish with four lasers to pick from: Control, Screw and Search, after the Bubble Missile. Second player: Samba."
+      },
+      {
+        "type": "entries",
+        "title": "More characters",
+        "sub": "The agency’s staff",
+        "id": "characters-2",
+        "icons": "num:5|num:6|num:7|num:8",
+        "items": "Michael | The pig with Strong Missile, Wave Laser, Round Shot, Grade Up and the Aura barrier. Second player: the grey pig Gabriel.\nKoitsu | The little stick figure, with Koitsu Shot aimed at enemies, Koitsu Way and a bell-shaped barrier. Second player: Aitsu.\nOption | Vic Viper’s Option on its own, changing shape into copies of other characters. Second player: Multiple.\nShooting Star | From TwinBee Yahho!, flown by Ace, with Auto Option, Wide Blast and Spark Laser. Second player: Black Viper."
+      },
+      {
+        "type": "text",
+        "title": "Two players",
+        "sub": "Team up",
+        "id": "two-players",
+        "printCaps": "Flying together",
+        "body": "Two players play at once. Fly close together and energy builds between your two ships, then fires a strong shot of its own.\n\nWhat it fires depends on the pair: purple shots that swirl round the screen, hearts that home in on enemies, or rockets straight ahead. Some characters get on better than others, and some pairs have a combination all their own.\n\nWhen one player loses a life, the other carries on while they choose a character again."
+      },
+      {
+        "type": "text",
+        "title": "Hints and tips",
+        "sub": "Easy money",
+        "id": "tips",
+        "bullets": true,
+        "printCaps": "Over the rainbow",
+        "body": "Read the mission at the start of each stage. Missing it changes your route and keeps you from the special stage.\n\nTake yellow bells one after another for up to 10,000 points each.\n\nCount your shots on a bell: every five hits changes its colour, and too many lose it altogether.\n\nAvoid OH! on the meter: it empties everything you have except the barrier.\n\nStuck? Pause and press Up, Up, Down, Down, L1, R1, L1, R1, Cross, Circle for every power-up."
+      },
+      {
+        "type": "text",
+        "title": "Behind the scenes",
+        "sub": "History",
+        "id": "history",
+        "printCaps": "The Japanese PlayStation cover|The Japanese Saturn cover",
+        "body": "Sexy Parodius reached Japanese arcades in March 1996, the fifth game in Konami’s Parodius series, which sends up Gradius and the company’s other games. It was the first in the series to show a boss’s health and to branch on missions. Game Machine had it as the sixth most popular arcade game in its 15 April 1996 issue.\n\nKonami Computer Entertainment Tokyo ported it to the PlayStation and Sega Saturn, both out in Japan on 1 November 1996, with unlimited continues and the special stage to pick from the title screen once it is earned. It was the first game for programmer Shutaro Iida, later of Aria of Sorrow.\n\nIt never left Japan until Parodius Portable for the PSP in 2007."
+      },
+      {
+        "type": "text",
+        "title": "Translator’s notes",
+        "sub": "Words",
+        "id": "translation",
+        "body": "Sexy Parodius. セクシーパロディウス, shortened by fans to セクパロ, sekuparo.\n\nTakosuke and Pentarou. タコスケ, the octopus who runs the agency, and ペン太郎, the penguin who keeps its books.\n\nMambo. Called Manbou, sunfish, in Gokujou Parodius; renamed, the story goes, because a Moai battleship bit off his tail.\n\nVoices. Every character speaks when powering up. Vic Viper talks in halting Japanese: ハヤクナリマース, hayaku narimaasu, “getting faster”; and on OH!, スッカラカンデース, sukkarakan deesu, “all gone”.\n\nThe tagline. こんどのパロディウスは「セクシー」だ!: this time, Parodius is “sexy”!"
+      },
+      {
+        "type": "back",
+        "title": "Sexy Parodius",
+        "id": "back",
+        "line": "All for peace in the universe, of course!",
+        "body": "Sexy Parodius © 1996 Konami. Fan-made reproduction cover for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. The PlayStation version was released in Japan only: this is an imagined PAL edition."
+      }
+    ]
+  }
+}
