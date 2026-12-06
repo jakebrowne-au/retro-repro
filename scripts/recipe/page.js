@@ -11,13 +11,14 @@ window.RECIPE = (() => {
   const bright = (r, g, b) => Math.min(r, g, b), chroma = (r, g, b) => Math.max(r, g, b) - Math.min(r, g, b);
 
   // ---------- ink tests: which pixels of a lift box are printed matter ----------
-  // light / dark / red / yellow / blue are plain colour tests; brighter / darker compare each pixel with a blurred copy
+  // light / dark / red / green / yellow / blue are plain colour tests; brighter / darker compare each pixel with a blurred copy
   // of the source, so strokes come off a busy picture while the picture's own lights and shadows stay.
   const inks = {
     all: () => true,
     light: (r, g, b, o) => bright(r, g, b) > (o.min ?? 150),
     dark: (r, g, b, o) => Math.max(r, g, b) < (o.max ?? 120),
     red: (r, g, b, o) => r > (o.min ?? 110) && r > g * 1.6 && r > b * 1.6,
+    green: (r, g, b, o) => g > (o.min ?? 150) && g > r * 1.25 && g > b * 1.2,
     yellow: (r, g, b, o) => r > 150 && g > 130 && b < Math.min(r, g) * .6,
     blue: (r, g, b, o) => b > (o.min ?? 90) && b > r * 1.25 && b > g * 1.1,
     brighter: (r, g, b, o, br, bg, bb) => bright(r, g, b) - bright(br, bg, bb) > (o.by ?? 30) && bright(r, g, b) > (o.min ?? 140),
@@ -73,6 +74,23 @@ window.RECIPE = (() => {
     }
     x.putImageData(id, 0, 0);
     return m;
+  }
+
+  // ---------- recolour: change the colour of printed matter in place (a white subtitle to the box's red) ----------
+  // The same rects and ink tests as lift; matched pixels take `colour` (alpha kept). `edge: { px, colour }` paints a
+  // solid ring that wide round them, over anything (transparent ground included), like a printed keyline.
+  function recolour(c, op) {
+    const W = c.width, Ht = c.height, x = c.getContext('2d'), id = x.getImageData(0, 0, W, Ht), d = id.data;
+    const test = inks[op.ink || 'all']; if (!test) throw new Error(`recolour ${op.id}: unknown ink ${op.ink}`);
+    let m = new Uint8Array(W * Ht);
+    for (const [x0, y0, x1, y1] of op.rects) for (let y = clamp(Math.round(y0), 0, Ht); y < clamp(Math.round(y1), 0, Ht); y++) for (let X = clamp(Math.round(x0), 0, W); X < clamp(Math.round(x1), 0, W); X++) {
+      const i = y * W + X, j = i * 4; if (d[j + 3] > (op.alpha ?? 8) && test(d[j], d[j + 1], d[j + 2], op)) m[i] = 1; }
+    if (op.grow) m = H.dil(m, W, Ht, op.grow);
+    const [r, g, b] = hex(op.colour || '#fff');
+    if (op.edge) { const [er, eg, eb] = hex(op.edge.colour || '#fff'), ring = H.dil(m, W, Ht, op.edge.px ?? 3);
+      for (let i = 0; i < W * Ht; i++) if (ring[i] && !m[i]) { d[i * 4] = er; d[i * 4 + 1] = eg; d[i * 4 + 2] = eb; d[i * 4 + 3] = 255; } }
+    for (let i = 0; i < W * Ht; i++) if (m[i]) { d[i * 4] = r; d[i * 4 + 1] = g; d[i * 4 + 2] = b; if (op.edge) d[i * 4 + 3] = 255; }
+    x.putImageData(id, 0, 0);
   }
 
   // ---------- key: a cut-out logo from the source (alpha from ink), trimmed, scaled, optionally outlined ----------
@@ -179,7 +197,7 @@ window.RECIPE = (() => {
     await fontsReady;
     const src = imgs[spec.source], s = H.canvas(src.width, src.height), sx = s.getContext('2d'); sx.drawImage(src, 0, 0);
     const ops = (spec.ops || []).filter(o => !o.skip);
-    for (const op of ops) if (op.op === 'lift') lift(s, op, imgs);
+    for (const op of ops) if (op.op === 'lift') lift(s, op, imgs); else if (op.op === 'recolour') recolour(s, op);
     if (spec.key) return { canvas: key(cropTo(s, spec.crop || [0, 0, s.width, s.height]), spec), boxes: [] };
     const crop = spec.crop === 'disc' ? findDisc(s) : spec.crop || [0, 0, s.width, s.height];
     const [cx0, cy0, cx1, cy1] = crop, cw = cx1 - cx0, ch = cy1 - cy0;
@@ -213,7 +231,7 @@ window.RECIPE = (() => {
     const src = imgs[spec.source], k = Math.min(1, 1600 / src.width), c = H.canvas(Math.round(src.width * k), Math.round(src.height * k)), x = c.getContext('2d');
     x.drawImage(src, 0, 0, c.width, c.height); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 0, c.width, c.height); x.drawImage(src, ...crop.flatMap((v, i) => i < 2 ? [v] : []), crop[2] - crop[0], crop[3] - crop[1], crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k);
     x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeStyle = '#fff'; x.strokeRect(crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k); x.setLineDash([]);
-    const col = { lift: '#ff3b6b', text: '#3bd1ff', image: '#7dff5a', rect: '#ffd23b', gradient: '#ffd23b', caution: '#ffd23b' };
+    const col = { lift: '#ff3b6b', recolour: '#ff8a3b', text: '#3bd1ff', image: '#7dff5a', rect: '#ffd23b', gradient: '#ffd23b', caution: '#ffd23b' };
     for (const op of spec.ops || []) for (const [x0, y0, x1, y1] of op.rects || (op.box ? [op.box] : op.shape ? [op.shape.box] : [])) {
       x.strokeStyle = col[op.op] || '#fff'; x.lineWidth = 3; x.strokeRect(x0 * k, y0 * k, (x1 - x0) * k, (y1 - y0) * k);
       x.font = '700 18px Helvetica'; const t = `${op.id || ''} ${op.op}`; x.fillStyle = 'rgba(0,0,0,.75)'; x.fillRect(x0 * k, y0 * k - 22, x.measureText(t).width + 8, 22); x.fillStyle = col[op.op] || '#fff'; x.fillText(t, x0 * k + 4, y0 * k - 5); }

@@ -1,0 +1,69 @@
+{
+  "about": "Thunder Force V: Perfect System, Original, in English: Technosoft's 1998 Japanese PlayStation box (SLPS 01406) as if Technosoft had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: psxdc/F-ALL.jpg (500 px), psxdc/B-ALL.jpg (678 px), launchbox/disc-japan.png (1000 px), launchbox/clear-logo-world.png (1200 px). Build: npm run recipe -- thunder-force-v-original [--proof]",
+  "art": "thunder-force-v",
+  "fonts": {},
+  "outputs": {
+    "original/title.png": {
+      "source": "launchbox/clear-logo-world.png",
+      "ops": [
+        { "id": "F2", "op": "recolour", "rects": [[495, 234, 985, 323]], "ink": "light", "min": 120, "colour": "#e3202b", "edge": { "px": 5, "colour": "#ffffff" } }
+      ]
+    },
+    "original/tecnosoft.png": {
+      "source": "psxdc/F-ALL.jpg",
+      "crop": [330, 477, 499, 508],
+      "key": { "flood": "dark", "max": 70, "scale": 4 }
+    },
+    "original/medal.png": {
+      "source": "psxdc/F-ALL.jpg",
+      "crop": [431, 82, 493, 177],
+      "key": { "flood": "dark", "max": 60, "scale": 4 }
+    },
+    "original/front.png": {
+      "source": "psxdc/F-ALL.jpg",
+      "crop": [0, 0, 500, 421],
+      "size": [2000],
+      "ops": [
+        { "id": "F1", "op": "lift", "rects": [[423, 0, 500, 80]], "ink": "all", "grain": 4, "soft": 4 },
+        { "id": "F2", "op": "lift", "shape": { "src": "launchbox/clear-logo-world.png", "box": [67, 16, 415, 110], "search": 12 }, "grow": 3, "soft": 3 },
+        { "id": "F2", "op": "lift", "rects": [[118, 19, 222, 33]], "ink": "light", "min": 140, "grow": 2 },
+        { "id": "F2", "op": "lift", "rects": [[196, 76, 360, 106]], "ink": "all", "grain": 4, "soft": 4 },
+        { "id": "F3", "op": "lift", "rects": [[427, 80, 499, 180]], "ink": "all", "grain": 4, "soft": 4 },
+        { "id": "F2", "op": "image", "src": "original/title.png", "box": [106, 12, 492, 116], "align": "top right" },
+        { "id": "F3", "op": "image", "src": "original/medal.png", "box": [430, 124, 492, 219], "align": "top right" },
+        { "id": "F3", "op": "rect", "box": [436, 158, 489, 211], "radius": 26.5, "fill": { "stops": [[0, "#3c74c8"], [1, "#1e4a9a"]] } },
+        { "id": "F3", "op": "text", "text": "USER RANKING", "box": [445, 163, 480, 169], "weight": 800, "fill": "#f4e7a8" },
+        { "id": "F3", "op": "text", "text": "No.1", "box": [440, 171, 485, 194], "weight": 900, "italic": true, "fill": { "stops": [[0, "#fff6c8"], [1, "#e8c45a"]] }, "stroke": [{ "colour": "#7a4a10", "width": 0.06 }] },
+        { "id": "F3", "op": "text", "text": "SIX WEEKS RUNNING", "box": [446, 196, 479, 201], "weight": 800, "fill": "#f4e7a8" },
+        { "id": "F4", "op": "image", "src": "original/tecnosoft.png", "box": [340, 372, 490, 412], "align": "bottom right" }
+      ]
+    },
+    "original/back-panel.png": {
+      "source": "psxdc/B-ALL.jpg",
+      "crop": [53, 0, 515, 512],
+      "size": { "mm": [103, 128], "dpi": 600 },
+      "place": { "x": 1, "y": 0.5, "scale": 1.035 },
+      "ops": [
+        { "id": "B1", "op": "lift", "rects": [[55, 4, 140, 108]], "ink": "all", "texture": [300, 150, 378, 228], "soft": 4 },
+        { "id": "B2", "op": "lift", "rects": [[147, 9, 430, 35]], "ink": "all", "texture": [300, 150, 378, 228], "soft": 4 },
+        { "id": "B3", "op": "lift", "rects": [[146, 35, 512, 129]], "ink": "all", "texture": [300, 150, 378, 228], "soft": 4 },
+        { "id": "B5", "op": "lift", "rects": [[58, 382, 276, 476]], "ink": "all", "texture": [300, 150, 378, 228], "soft": 4 },
+        { "id": "B6", "op": "lift", "rects": [[55, 473, 342, 512]], "ink": "all", "texture": [300, 150, 378, 228], "soft": 4 },
+        { "id": "B2", "op": "text", "text": "The latest in the million-selling Thunder Force series,\npowered up and on PlayStation at last!", "box": [148, 10, 500, 34], "weight": 800, "align": "left", "lineHeight": 1.12, "fill": "#e8202a", "stroke": [{ "colour": "#ffffff", "width": 0.28 }] },
+        { "id": "B3", "op": "text", "text": "Classic 2D shooting controls, with the battle set in 3D space.\nNew opening, ending and other movie scenes.\nNew for PlayStation: Time Attack mode!\nNew: the Digital Viewer, packed with design material!\nAnalog Controller support for even more presence!\nReaders of SoftBank’s Sega Saturn Magazine voted it No. 1 of all\ngames for six weeks running in summer 1997: a true gem!", "box": [148, 36, 500, 128], "weight": 800, "align": "left", "lineHeight": 1.16, "fill": "#ffffff", "stroke": [{ "colour": "#3a4250", "width": 0.26 }] },
+        { "id": "B5", "op": "caution", "box": [78, 372, 278, 452] }
+      ]
+    },
+    "original/disc-art.png": {
+      "source": "launchbox/disc-japan.png",
+      "crop": [0, 0, 1000, 1000],
+      "size": [1400],
+      "ops": [
+        { "id": "D1", "op": "lift", "rects": [[60, 425, 220, 585], [60, 600, 220, 632]], "ink": "all", "grain": 4, "soft": 4 },
+        { "id": "D2", "op": "lift", "rects": [[224, 425, 385, 682]], "ink": "brighter", "min": 90, "by": 20, "grow": 3 },
+        { "id": "D3", "op": "lift", "rects": [[250, 714, 466, 737]], "ink": "green", "min": 155, "grow": 2, "soft": 2 },
+        { "id": "D3", "op": "lift", "rects": [[250, 714, 466, 737]], "ink": "brighter", "min": 35, "by": 12, "blur": 5, "grow": 2, "soft": 2 }
+      ]
+    }
+  }
+}
