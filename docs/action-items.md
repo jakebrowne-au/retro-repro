@@ -3,6 +3,18 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Raiden DX (PS1, SLPS 00728)
+- [ ] **Pick from the brief** (`research/raiden-dx.md`, PR to come): Original, in English (recommended) or The cabinet
+      in a box, and one manual: One long stage (recommended), Strike or Mission Advanced.
+- [ ] **600 dpi scan of the back:** only 638 px online, and it is the piece to localise.
+- [ ] **The 1997 front without the obi** (the big copy online is the 2000 Major Wave reissue), plus spine, obi and inlay.
+- [ ] **The manual**, every page (none online): the story text, controls and any staff names.
+- [ ] **SCPS 45019:** if you know what this print is (same date and publisher, no barcode), say; otherwise ignore.
+- [ ] **Check in the game:** the skill rating's rank names, the option screens (BGM MODE, GAME CONFIG, ARCADE 2–4) and
+      the memory card blocks used (the back says 1–9).
+- [ ] **Captures:** title, course select with the bolt, a boss, the skill rating screen, and Mission Advanced if you
+      can reach it.
+
 ## Zanac × Zanac (PS1, SLPS 03354)
 - [x] **Picked** (6 December 2026): Original, in English, with the Head to tail manual. Crossed kept for later.
 - [ ] **600 dpi scans of your copy:** back (only 548 px online, and it is the piece to localise), disc (785 px), front

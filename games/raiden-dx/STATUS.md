@@ -2,10 +2,10 @@
 
 Status: review
 Platform: ps1-pal · SLPS 00728
-Direction: First pass: the thunder theme, `backStyle: "thunder"`. The research brief “The cabinet in a box” is a proposal, not yet picked.
+Direction: First pass: the thunder theme, `backStyle: "thunder"`. Second-pass brief (6 December 2026) offers Original, in English (recommended) or The cabinet in a box, and three manuals; waiting on Jake's pick. The first pass is kept as `raiden-dx-thunder` when the second is built.
 Brief: research/raiden-dx.md
 PRs: PR 26 merged
-Next: Jake critiques it in the gallery, then picks or rejects the brief for a second pass.
+Next: Jake picks an edition and a manual from research/raiden-dx.md; then build it.
 
 ## Decisions for this game
 
@@ -13,7 +13,7 @@ Next: Jake critiques it in the gallery, then picks or rejects the brief for a se
 
 ## Waiting on Jake
 
-- Nothing.
+- The pick from the brief, and the scans listed in docs/action-items.md.
 
 ## Notes
 
