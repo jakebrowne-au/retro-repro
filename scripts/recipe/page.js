@@ -234,8 +234,8 @@ window.RECIPE = (() => {
   function proof(spec, imgs, crop, frame) {
     const src = imgs[spec.source], k = src.width < 1200 ? 1200 / src.width : Math.min(1, 1600 / src.width), c = H.canvas(Math.round(src.width * k), Math.round(src.height * k)), x = c.getContext('2d');
     x.drawImage(src, 0, 0, c.width, c.height); x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 0, c.width, c.height); x.drawImage(src, ...crop.flatMap((v, i) => i < 2 ? [v] : []), crop[2] - crop[0], crop[3] - crop[1], crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k);
+    if (frame) drawFrame(x, frame, crop, k); // under the op boxes, so their labels stay readable
     x.setLineDash([8, 6]); x.lineWidth = 2; x.strokeStyle = '#fff'; x.strokeRect(crop[0] * k, crop[1] * k, (crop[2] - crop[0]) * k, (crop[3] - crop[1]) * k); x.setLineDash([]);
-    if (frame) drawFrame(x, frame, crop, k);
     const col = { lift: '#ff3b6b', text: '#3bd1ff', image: '#7dff5a', rect: '#ffd23b', gradient: '#ffd23b', caution: '#ffd23b' };
     for (const op of spec.ops || []) for (const [x0, y0, x1, y1] of op.rects || (op.box ? [op.box] : op.shape ? [op.shape.box] : [])) {
       x.strokeStyle = col[op.op] || '#fff'; x.lineWidth = 3; x.strokeRect(x0 * k, y0 * k, (x1 - x0) * k, (y1 - y0) * k);

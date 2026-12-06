@@ -15,11 +15,11 @@ npm run recipe -- <slug> --sheet         proof + render + one contact sheet: out
 npm run look -- <file> --game <slug> --box x0,y0,x1,y1 [--sample]   enlarge a box; --sample suggests a lift ink
 ```
 
-New edition: `npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md).
-
 Pilot: `games/genei-tougi-original/recipe.json`.
 
 ## The loop
+
+A new edition starts with `npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md).
 
 1. **Change list.** Before drawing, write `changes` in the edition's `design.json`: one row per thing the Japanese
    original shows that a localiser would touch (id, piece, original, change, why, status). Settled conventions
