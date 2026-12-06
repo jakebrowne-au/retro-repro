@@ -610,7 +610,9 @@
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
       ],
-      "flag": true
+      "flag": true,
+      "state": "started",
+      "slug": "gaia-seed"
     },
     "SLPS-00641": {
       "title": "Lode Runner Extra",

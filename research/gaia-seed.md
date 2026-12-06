@@ -79,6 +79,8 @@ Area** (caves, desert and the colony’s opening outer wall) and **Uranos Flagsh
 
 The game is already half in English: the logo, the subtitle and the HUD. That decides a lot below.
 
+**Picked (Jake, 6 December 2026):** Original, in English, with the Gaia’s briefing manual. Seed packet is kept for later. In the build the strap line stays off the painting (DECISIONS.md) and goes on the back instead, and the lock-up reads ♣ SIDE-SCROLLING SHOOTER ♣ so it fits.
+
 ## Art inventory
 
 In `~/Documents/retro-library/ps1/SLPS-00624/` (fetched 6 December 2026; nothing in git):

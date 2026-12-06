@@ -4,8 +4,10 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Gaia Seed (PS1, SLPS 00624)
-- [ ] **Pick an edition and a manual** (brief: `research/gaia-seed.md`): Original, in English (recommended) or Seed
-      packet; manual Gaia’s briefing (recommended), Shield Power or Seven tracks.
+- [x] **Picked** (6 December 2026): Original, in English, with the Gaia’s briefing manual. Seed packet kept for later.
+- [ ] **Review the build** (`npm run sheet -- gaia-seed`; manual pages via `npm run diff -- gaia-seed` in out/current/gaia-seed/):
+      the SIDE-SCROLLING SHOOTER lock-up on the front, the localised back (my translations, marked ASSUMED), the redrawn
+      disc and the 20-page manual. Then say “merge PR 64”.
 - [ ] **600 dpi scans of your copy:** front **without the obi**, back, spine, obi, disc and inlay. The real front scans
       online are about 500 px; the 1,200 px copy is a fan reconstruction. The back is only 515 px.
 - [ ] **The manual**, every page (none online): story text, controls, the cover illustrator’s credit, and whether the
