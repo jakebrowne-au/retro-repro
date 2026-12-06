@@ -10,11 +10,16 @@ the scans, run by one shared tool.
 npm run recipe -- <slug>                 build every output into games/<art>/art/
 npm run recipe -- <slug> --only front    only outputs whose name contains "front"
 npm run recipe -- <slug> --proof         also write out/recipe/<slug>/<output>-proof.jpg
+npm run recipe -- <slug> --render        then render the box (build:game, no PSDs)
+npm run recipe -- <slug> --sheet         proof + render + one contact sheet: out/recipe/<slug>/sheet.jpg
+npm run look -- <file> --game <slug> --box x0,y0,x1,y1 [--sample]   enlarge a box; --sample suggests a lift ink
 ```
 
 Pilot: `games/genei-tougi-original/recipe.json`.
 
 ## The loop
+
+A new edition starts with `npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md).
 
 1. **Change list.** Before drawing, write `changes` in the edition's `design.json`: one row per thing the Japanese
    original shows that a localiser would touch (id, piece, original, change, why, status). Settled conventions
@@ -22,7 +27,9 @@ Pilot: `games/genei-tougi-original/recipe.json`.
    when there are alternatives.
 2. **Recipe.** One or more ops per row, each tagged with the row's `id`.
 3. **Build and proof.** `--proof` draws every op's box on the scan (red lift, blue text, green image, yellow panel),
-   labelled with its id. Tune boxes from the proof; the proof's scale is printed in its size (sources over 1600 px
+   labelled with its id. Outputs that feed the box (settings.json `images.art`, `panel`, `discArt`; or `"frame":
+   "front" | "back" | "disc"` on the output) also show the PAL frame from `scripts/recipe/frame.mjs`: the logo box, PAL
+   bar, feature row and disc furniture as white tints, and what the trim cuts off darkened. Tune boxes from the proof; the proof's scale is printed in its size (sources over 1600 px
    wide are shrunk).
 4. **Desk.** The change list shows on the design desk with the proof sheets. Jake sets each row to approved,
    *change it* (with a note) or rejected. The runner skips ops whose row is rejected; notes are for Claude to act on.

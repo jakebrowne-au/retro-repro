@@ -26,7 +26,8 @@ and manual stay marked. The audit lists the front as accepted, not failed.
 ## Official English editions
 Jake's default for every game is an official-style English edition (the Japanese release as if its publisher had put
 it out in PAL, with only the words changed). Build it from an edit recipe, not a new prep script: a change list in
-`design.json`, ops in `games/<slug>/recipe.json`, `npm run recipe -- <slug> --proof`. Read `docs/recipe.md`.
+`design.json`, ops in `games/<slug>/recipe.json`, `npm run recipe -- <slug> --sheet` (one contact sheet per round). Read `docs/edition-playbook.md`, then
+`docs/recipe.md` for the ops; `npm run look` enlarges and samples a box.
 
 ## Resuming a game
 Each game has a status card, `games/<slug>/STATUS.md` (template in `docs/templates/STATUS.md`). Start with
@@ -56,7 +57,8 @@ serial as `SLPS 00498`). Check with `npm run lint:copy -- <slug>`.
 `npm run snap -- <slug…|--all>` (approve the current renders as the baseline), `npm run diff -- <slug…|--all>`.
 
 Catalogue (see `catalogue/README.md`): `npm run catalogue -- <import|list|show|flag|set|ready|pal|intake> ps1 …`,
-`npm run fetch -- ps1 --flagged`, `npm run start-game -- ps1 <serial>`. Use these to find, collect and size art
+`npm run fetch -- ps1 --flagged`, `npm run start-game -- ps1 <serial>`. A new official edition starts with
+`npm run start-edition -- ps1 <serial> --worktree` (docs/edition-playbook.md). Use these to find, collect and size art
 instead of downloading and measuring by hand. Check PAL eligibility with `npm run catalogue -- pal ps1 <serial>`
 rather than by web search: the evidence and date are already there, and only “verify” games need a person.
 
