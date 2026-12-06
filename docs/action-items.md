@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Genei Tougi – Original, in English (PS1, SLPS 00491; edit recipe pilot)
+- [ ] **Go through the change list** on the design desk (Genei Tougi → Original, in English): approve, reject or note
+      each row. Two picks in the Q&A: English title large with the kanji small (as built) or the kanji logo kept
+      large; spine SHADOW STRUGGLE or GENEI TOUGI.
+- [ ] **600 dpi scan of the Japanese manual**, so the official-style manual can be re-set page by page.
+- [ ] **A reader of Japanese** to check the back’s headline and bullets (my translations, marked ASSUMED).
+
 ## Gaia Seed (PS1, SLPS 00624)
 - [x] **Picked** (6 December 2026): Original, in English, with the Gaia’s briefing manual. Seed packet kept for later.
 - [ ] **Review the build** (`npm run sheet -- gaia-seed`; manual pages via `npm run diff -- gaia-seed` in out/current/gaia-seed/):

@@ -11,6 +11,9 @@ Each variant page has:
   count in the sidebar.
 - **Action items**, each owned by Jake or Claude, optionally tied to a piece.
 - **Mood board**: references pinned from the game's reference library, each with a note on what to take from it.
+- **Change list** (official English editions): every change from the Japanese original, one row per step of the edit
+  recipe, with the recipe's proof sheets. Set a row to approved, *change it* (with a note) or rejected; the build skips
+  rejected rows (`docs/recipe.md`).
 - **Pieces**: status and notes per piece, built images from `out/` when there are some, and a Render button per piece
   (nothing is drawn until asked). Box and disc, or the manual, can be copied across from another variant.
 
@@ -35,6 +38,7 @@ Everything is saved as you type to `games/<slug>/design.json` (by `src/server/de
   "actions": [{ "id": "", "text": "", "owner": "jake", "piece": "", "done": false, "at": "", "doneAt": "" }],
   "moodboard": [{ "src": "refs/jp-front.jpg", "note": "" }],   // relative to games/<game>/art/
   "pieces": { "front": { "status": "", "note": "" } },
+  "changes": [{ "id": "F2", "piece": "front", "original": "", "change": "", "why": "", "status": "proposed", "note": "" }],  // edit recipe rows (docs/recipe.md)
   "gameWide": { "notes": "", "research": "research/night-raid.md", "actions": [], "moodboard": [] }  // main folder only
 }
 ```

@@ -1,0 +1,611 @@
+{
+  "about": "Genei Tougi, Original, in English: Banpresto's 1996 Japanese box (SLPS 00491) as if Banpresto had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels of the psxdatacenter hi-res scans. Build: npm run recipe -- genei-tougi-original [--proof]",
+  "art": "genei-tougi",
+  "fonts": {
+    "Lilita One": {
+      "file": "fonts/open/lilita-one-latin-400-normal.woff2",
+      "weight": 400
+    },
+    "Shippori Mincho B1": {
+      "file": "fonts/open/shippori-mincho-b1-latin-800-normal.woff2",
+      "weight": 800
+    }
+  },
+  "outputs": {
+    "original/kanji.png": {
+      "source": "title-logo.png",
+      "crop": [
+        0,
+        0,
+        890,
+        196
+      ]
+    },
+    "original/kanji-core.png": {
+      "source": "title-logo.png",
+      "crop": [
+        0,
+        0,
+        890,
+        196
+      ],
+      "key": {
+        "ink": "light",
+        "range": [
+          170,
+          235
+        ]
+      }
+    },
+    "original/banpresto.png": {
+      "source": "psxdc/F-ALL.jpg",
+      "crop": [
+        1232,
+        1348,
+        1414,
+        1458
+      ],
+      "key": {
+        "flood": "dark",
+        "max": 75,
+        "scale": 3
+      }
+    },
+    "original/front.png": {
+      "source": "psxdc/F-ALL.jpg",
+      "crop": [
+        0,
+        0,
+        1448,
+        1218
+      ],
+      "size": [
+        2000
+      ],
+      "ops": [
+        {
+          "id": "F1",
+          "op": "lift",
+          "rects": [
+            [
+              1220,
+              25,
+              1440,
+              240
+            ]
+          ],
+          "ink": "all",
+          "grain": 5,
+          "soft": 4
+        },
+        {
+          "id": "F2",
+          "op": "lift",
+          "shape": {
+            "src": "title-logo.png",
+            "box": [
+              205,
+              238,
+              1325,
+              560
+            ],
+            "search": 40
+          },
+          "grow": 5,
+          "soft": 3
+        },
+        {
+          "id": "F2",
+          "op": "lift",
+          "rects": [
+            [
+              185,
+              232,
+              352,
+              505
+            ],
+            [
+              1140,
+              232,
+              1345,
+              505
+            ]
+          ],
+          "ink": "light",
+          "min": 150,
+          "grow": 4
+        },
+        {
+          "id": "F2",
+          "op": "lift",
+          "rects": [
+            [
+              185,
+              232,
+              352,
+              505
+            ],
+            [
+              1140,
+              232,
+              1345,
+              505
+            ]
+          ],
+          "ink": "blue",
+          "min": 70,
+          "grow": 4
+        },
+        {
+          "id": "F2",
+          "op": "text",
+          "text": "SHADOW\nSTRUGGLE",
+          "box": [
+            300,
+            205,
+            1230,
+            600
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "fill": {
+            "stops": [
+              [
+                0,
+                "#ffffff"
+              ],
+              [
+                1,
+                "#e4dcff"
+              ]
+            ]
+          },
+          "stroke": [
+            {
+              "colour": "#2338c9",
+              "width": 0.11
+            }
+          ],
+          "shadow": [
+            {
+              "colour": "#3a1470",
+              "x": 0.035,
+              "y": 0.06,
+              "blur": 0,
+              "width": 0.2
+            }
+          ],
+          "lineHeight": 0.92,
+          "fit": "grow"
+        },
+        {
+          "id": "F3",
+          "op": "image",
+          "src": "original/kanji.png",
+          "box": [
+            560,
+            602,
+            890,
+            668
+          ]
+        },
+        {
+          "id": "F4",
+          "op": "image",
+          "src": "original/banpresto.png",
+          "box": [
+            1250,
+            1112,
+            1420,
+            1196
+          ],
+          "align": "bottom right"
+        }
+      ]
+    },
+    "original/back-panel.png": {
+      "source": "psxdc/B-ALL.jpg",
+      "crop": [
+        0,
+        0,
+        1295,
+        1450
+      ],
+      "size": {
+        "mm": [
+          103,
+          128
+        ],
+        "dpi": 600
+      },
+      "ops": [
+        {
+          "id": "B1",
+          "op": "lift",
+          "rects": [
+            [
+              18,
+              18,
+              232,
+              232
+            ]
+          ],
+          "ink": "all",
+          "grain": 4,
+          "soft": 4,
+          "texture": [
+            250,
+            250,
+            1060,
+            292
+          ]
+        },
+        {
+          "id": "B2",
+          "op": "lift",
+          "rects": [
+            [
+              234,
+              294,
+              1094,
+              428
+            ]
+          ],
+          "ink": "all",
+          "texture": [
+            250,
+            250,
+            1060,
+            292
+          ],
+          "soft": 6
+        },
+        {
+          "id": "B3",
+          "op": "lift",
+          "rects": [
+            [
+              270,
+              458,
+              1078,
+              676
+            ]
+          ],
+          "ink": "all",
+          "texture": [
+            250,
+            250,
+            1060,
+            292
+          ],
+          "soft": 6
+        },
+        {
+          "id": "B5",
+          "op": "lift",
+          "rects": [
+            [
+              16,
+              1010,
+              634,
+              1274
+            ]
+          ],
+          "ink": "all"
+        },
+        {
+          "id": "B6",
+          "op": "lift",
+          "rects": [
+            [
+              636,
+              1008,
+              1300,
+              1366
+            ]
+          ],
+          "ink": "all"
+        },
+        {
+          "id": "B7",
+          "op": "lift",
+          "rects": [
+            [
+              12,
+              1372,
+              560,
+              1452
+            ]
+          ],
+          "ink": "all"
+        },
+        {
+          "id": "B2",
+          "op": "text",
+          "text": "The end of the struggle draws near…\n…each fighter keeping their own hopes locked in their heart…",
+          "box": [
+            232,
+            298,
+            1092,
+            412
+          ],
+          "font": "Shippori Mincho B1",
+          "weight": 800,
+          "align": "left",
+          "lineHeight": 1.3,
+          "stroke": [
+            {
+              "colour": "#0b0806",
+              "width": 0.16
+            }
+          ],
+          "shadow": [
+            {
+              "colour": "rgba(0,0,0,.8)",
+              "x": 0.04,
+              "y": 0.05,
+              "blur": 0.05
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "op": "rect",
+          "box": [
+            278,
+            476,
+            306,
+            504
+          ],
+          "radius": 15,
+          "fill": "#e9497c",
+          "stroke": {
+            "colour": "#fff",
+            "width": 3
+          }
+        },
+        {
+          "id": "B3",
+          "op": "text",
+          "text": "Eight fighters rise to unmask POS, the organisation wrapped in darkness!",
+          "wrap": true,
+          "box": [
+            320,
+            462,
+            1080,
+            560
+          ],
+          "weight": 800,
+          "align": "left",
+          "valign": "top",
+          "lineHeight": 1.25,
+          "stroke": [
+            {
+              "colour": "#0b0806",
+              "width": 0.18
+            }
+          ],
+          "size": 46
+        },
+        {
+          "id": "B3",
+          "op": "rect",
+          "box": [
+            278,
+            590,
+            306,
+            618
+          ],
+          "radius": 15,
+          "fill": "#e9497c",
+          "stroke": {
+            "colour": "#fff",
+            "width": 3
+          }
+        },
+        {
+          "id": "B3",
+          "op": "text",
+          "text": "Who will seize the glory at the Power of Solid tournament? You? Him? Or a challenger no one knows?",
+          "wrap": true,
+          "box": [
+            320,
+            576,
+            1080,
+            672
+          ],
+          "weight": 800,
+          "align": "left",
+          "valign": "top",
+          "lineHeight": 1.25,
+          "stroke": [
+            {
+              "colour": "#0b0806",
+              "width": 0.18
+            }
+          ],
+          "size": 46
+        },
+        {
+          "id": "B8",
+          "op": "gradient",
+          "box": [
+            0,
+            1250,
+            1295,
+            1457
+          ],
+          "stops": [
+            [
+              0,
+              "rgba(8,8,10,0)"
+            ],
+            [
+              0.35,
+              "rgba(8,8,10,.85)"
+            ],
+            [
+              1,
+              "rgba(8,8,10,.97)"
+            ]
+          ]
+        },
+        {
+          "id": "B5",
+          "op": "caution",
+          "box": [
+            34,
+            1032,
+            614,
+            1262
+          ]
+        },
+        {
+          "id": "B6",
+          "op": "image",
+          "src": "original/banpresto.png",
+          "box": [
+            700,
+            1050,
+            1000,
+            1150
+          ],
+          "align": "left"
+        },
+        {
+          "id": "B6",
+          "op": "text",
+          "text": "Developed by Banpresto Kikaku\nPublished by Banpresto",
+          "box": [
+            700,
+            1166,
+            1230,
+            1240
+          ],
+          "size": 30,
+          "weight": 700,
+          "align": "left",
+          "valign": "top",
+          "fill": "#e8e4dc"
+        }
+      ]
+    },
+    "original/disc-art.png": {
+      "source": "psxdc/D-ALL.jpg",
+      "crop": "disc",
+      "size": [
+        1400
+      ],
+      "ops": [
+        {
+          "id": "D1",
+          "op": "lift",
+          "rects": [
+            [
+              98,
+              640,
+              326,
+              870
+            ]
+          ],
+          "ink": "all",
+          "grain": 4,
+          "soft": 3
+        },
+        {
+          "id": "D1",
+          "op": "lift",
+          "rects": [
+            [
+              98,
+              896,
+              326,
+              944
+            ]
+          ],
+          "ink": "all",
+          "grain": 4,
+          "soft": 3
+        },
+        {
+          "id": "D2",
+          "op": "lift",
+          "rects": [
+            [
+              330,
+              644,
+              548,
+              842
+            ],
+            [
+              330,
+              874,
+              548,
+              1010
+            ]
+          ],
+          "ink": "brighter",
+          "min": 75,
+          "grow": 3,
+          "by": 16
+        },
+        {
+          "id": "D3",
+          "op": "lift",
+          "rects": [
+            [
+              296,
+              266,
+              1172,
+              450
+            ]
+          ],
+          "ink": "light",
+          "min": 110,
+          "grow": 6
+        },
+        {
+          "id": "D3",
+          "op": "lift",
+          "rects": [
+            [
+              434,
+              460,
+              1008,
+              516
+            ]
+          ],
+          "ink": "light",
+          "min": 110,
+          "grow": 6
+        },
+        {
+          "id": "D3",
+          "op": "text",
+          "text": "SHADOW STRUGGLE",
+          "box": [
+            300,
+            250,
+            1170,
+            400
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "fill": "#dcd6ec"
+        },
+        {
+          "id": "D3",
+          "op": "image",
+          "src": "original/kanji-core.png",
+          "box": [
+            580,
+            412,
+            920,
+            468
+          ],
+          "tint": "#dcd6ec"
+        }
+      ]
+    }
+  }
+}

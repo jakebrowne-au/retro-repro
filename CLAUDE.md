@@ -23,6 +23,11 @@ desk (`docs/design-desk.md`): read it before working on a variant and answer his
 The front repro line is off by Jake's choice (`cover.frontRepro: false`, he marks pieces with stickers); the back, disc
 and manual stay marked. The audit lists the front as accepted, not failed.
 
+## Official English editions
+Jake's default for every game is an official-style English edition (the Japanese release as if its publisher had put
+it out in PAL, with only the words changed). Build it from an edit recipe, not a new prep script: a change list in
+`design.json`, ops in `games/<slug>/recipe.json`, `npm run recipe -- <slug> --proof`. Read `docs/recipe.md`.
+
 ## Resuming a game
 Each game has a status card, `games/<slug>/STATUS.md` (template in `docs/templates/STATUS.md`). Start with
 `/game <slug>` or `npm run status -- <slug>`, and read only what the card points to. **Update the card before you end

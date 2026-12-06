@@ -12,6 +12,8 @@ const api = (p, o = {}) => fetch(`/api/design${p}`, { headers: { 'content-type':
 
 const STATUSES = ['concept', 'picked', 'in progress', 'review', 'approved', 'printed', 'parked'];
 const PIECE_STATUS = ['', 'not started', 'draft', 'review', 'approved', 'not needed'];
+// change list rows (docs/recipe.md): a rejected row is left out of the next build
+const CHANGE_STATUS = ['proposed', 'approved', 'change it', 'rejected'];
 const BRIEF = [
   ['idea', 'The idea', 'What this edition is, in a sentence or two, and why it suits the game.'],
   ['palette', 'Palette and texture', 'Colours, paper, finishes.'],
@@ -79,7 +81,7 @@ async function open(slug) {
   await flush();
   st.slug = slug;
   const r = await api(`/${slug}`);
-  st.design = r.design; st.game = r.game || r.design;
+  st.design = r.design; st.game = r.game || r.design; st.proofs = r.proofs || []; st.recipe = r.recipe;
   drawSide(); drawMain();
 }
 
@@ -113,12 +115,16 @@ function drawMain() {
         <form id="act" class="add row1"><input name="text" placeholder="Add an action item"><select name="owner"><option value="claude">Claude</option><option value="jake">Jake</option></select><select name="piece"><option value="">Any piece</option>${PIECES.map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select><button>Add</button></form></section>
     </div>
   </div>
+  ${d.changes?.length || st.recipe ? `<section class="card"><h3>Change list</h3>
+    <p class="muted">Every change from the Japanese original, piece by piece. Each row is one step of the edit recipe (<code>games/${st.slug}/recipe.json</code>): mark a row <em>rejected</em> and the next build leaves it out; <em>change it</em> with a note and Claude adjusts it.</p>
+    <div id="changes"></div>
+    ${st.proofs.length ? `<p class="muted">Proof sheets: every box the recipe touches, on the scan.</p><div class="proofs">${st.proofs.map(u => `<a href="${u}" target="_blank"><img src="${u}?v=${Date.now()}" alt=""></a>`).join('')}</div>` : ''}</section>` : ''}
   <section class="card"><h3>Mood board <button class="mini" data-add-ref="design">Add references</button></h3><div id="mood" class="mood"></div></section>
   <section class="card"><h3>Pieces</h3><p class="muted">Nothing is drawn until you press Render, one piece at a time. Built images from <code>out/</code> show when there are some.</p>
     <div class="copy">Copy from another variant: <select id="cp-from">${(gameOf(st.slug)?.variants || []).filter(x => x.slug !== st.slug).map(x => `<option value="${x.slug}">${esc(x.variant)}</option>`).join('')}</select>
       <button data-copy="cover">Copy box and disc</button><button data-copy="manual">Copy manual</button></div>
     <div id="pieces" class="pieces"></div></section>`;
-  drawQA(); drawActs(); drawMood(st.design, '#mood'); drawPieces();
+  drawQA(); drawActs(); drawMood(st.design, '#mood'); drawPieces(); drawChanges();
 }
 
 function drawGame() {
@@ -135,6 +141,16 @@ function drawGame() {
   </div>
   <section class="card"><h3>Reference library <button class="mini" data-add-ref="game">Add references</button></h3><p class="muted">Japanese and NTSC scans, artbook pages, adverts: every variant can pin from here.</p><div id="mood" class="mood"></div></section>`;
   drawActs(w.actions, 'game'); drawMood(w, '#mood', 'game');
+}
+
+// ---------- change list ----------
+function drawChanges() {
+  const el = $('#changes'); if (!el) return;
+  const rows = st.design.changes || [];
+  el.innerHTML = rows.length ? `<table class="changes"><thead><tr><th></th><th>Japanese original</th><th>Change</th><th>Why</th><th>Status and note</th></tr></thead><tbody>${rows.map(c => `
+    <tr class="ch-${(c.status || 'proposed').replace(' ', '-')}"><td><strong>${esc(c.id)}</strong><br><span class="muted">${esc(c.piece)}</span></td><td>${esc(c.original)}</td><td>${esc(c.change)}</td><td class="muted">${esc(c.why)}</td>
+      <td><select data-cstatus="${esc(c.id)}">${CHANGE_STATUS.map(v => `<option ${v === (c.status || 'proposed') ? 'selected' : ''}>${v}</option>`).join('')}</select>
+      <textarea data-cnote="${esc(c.id)}" rows="2" placeholder="Note">${esc(c.note || '')}</textarea></td></tr>`).join('')}</tbody></table>` : '<p class="muted">No change list yet.</p>';
 }
 
 // ---------- Q&A ----------
@@ -189,6 +205,8 @@ document.addEventListener('input', e => {
   if (t.id === 'filter') { st.filter = t.value; return drawSide(); }
   if (t.dataset.k) { d[t.dataset.k] = t.value; return save(); }
   if (t.dataset.brief) { d.brief[t.dataset.brief] = t.value; return save(); }
+  if (t.dataset.cnote) { d.changes.find(c => c.id === t.dataset.cnote).note = t.value; return save(); }
+  if (t.dataset.cstatus) { d.changes.find(c => c.id === t.dataset.cstatus).status = t.value; save(); return drawChanges(); }
   if (t.dataset.ans) { const q = d.qa.find(x => x.id === t.dataset.ans); q.a = t.value; q.answeredAt = q.a ? today() : ''; return save(); }
   if (t.dataset.pnote) { (d.pieces[t.dataset.pnote] ||= {}).note = t.value; return save(); }
   if (t.dataset.pstatus) { (d.pieces[t.dataset.pstatus] ||= {}).status = t.value; return save(); }

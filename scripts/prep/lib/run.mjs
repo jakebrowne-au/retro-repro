@@ -3,7 +3,7 @@
 import { chromium } from 'playwright';
 import fs from 'fs';
 const mime = f => /\.png$/i.test(f) ? 'image/png' : 'image/jpeg';
-const HELPERS = `window.H={
+export const HELPERS = `window.H={
   load:s=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.src=s}),
   canvas:(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c},
   dil:(src,W,H,rad)=>{const o=new Uint8Array(W*H);for(let y=0;y<H;y++)for(let X=0;X<W;X++){if(!src[y*W+X])continue;for(let dy=-rad;dy<=rad;dy++)for(let dx=-rad;dx<=rad;dx++){const yy=y+dy,xx=X+dx;if(yy>=0&&yy<H&&xx>=0&&xx<W)o[yy*W+xx]=1}}return o},

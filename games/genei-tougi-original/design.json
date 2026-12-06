@@ -1,0 +1,265 @@
+{
+  "game": "genei-tougi",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/genei-tougi-original` · edition name “Original, in English”\n\nBanpresto’s 1996 Japanese box (SLPS 00491) as if Banpresto had put it out in Europe that winter, with only the words changed. Ryōji Minagawa’s masked fighter in the neon street, the portrait strip and wood-grain back, the blue silhouette disc. Every change is one a 1996 localiser would have made.\n\n**The pilot of the edit recipe** (docs/recipe.md): every change below is a row of the change list and an op in `games/genei-tougi-original/recipe.json`. Mark a row *rejected* and the build leaves that change out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- genei-tougi-original --proof`; the proof sheets in `out/recipe/genei-tougi-original/` show every box on the scan.",
+    "palette": "",
+    "type": "Title: Lilita One, white with the kanji logo’s blue edge and purple shadow. Back headline: Shippori Mincho B1 ExtraBold. Bullets: Helvetica Neue Bold with a dark edge.",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "No manual yet: an official-style manual is re-set page by page from the Japanese manual, which we have no scan of (action item).",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/genei-tougi.md · first pass: PR 23 (claude/genei-tougi)"
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Front title: English large with the kanji small (as built), or keep the kanji logo large and only enlarge the English line under it?",
+      "a": "",
+      "at": "2026-12-06",
+      "answeredAt": ""
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Spine: SHADOW STRUGGLE (as built) or GENEI TOUGI?",
+      "a": "",
+      "at": "2026-12-06",
+      "answeredAt": ""
+    }
+  ],
+  "actions": [
+    {
+      "id": "a1",
+      "text": "Scan the Japanese manual (600 dpi) so the official-style manual can be re-set page by page",
+      "owner": "jake",
+      "piece": "manual",
+      "done": false,
+      "at": "2026-12-06",
+      "doneAt": ""
+    },
+    {
+      "id": "a2",
+      "text": "Have the back’s two translations checked by a reader of Japanese",
+      "owner": "jake",
+      "piece": "back",
+      "done": false,
+      "at": "2026-12-06",
+      "doneAt": ""
+    },
+    {
+      "id": "a3",
+      "text": "Soften the leftover blur where the kanji’s first character stood, left of SHADOW",
+      "owner": "claude",
+      "piece": "front",
+      "done": false,
+      "at": "2026-12-06",
+      "doneAt": ""
+    }
+  ],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "review",
+      "note": ""
+    },
+    "back": {
+      "status": "review",
+      "note": ""
+    },
+    "disc": {
+      "status": "review",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10,
+  "changes": [
+    {
+      "id": "F1",
+      "piece": "front",
+      "original": "PlayStation logo on a black plate, top right",
+      "change": "Lifted; the PAL frame puts its own logo box top left",
+      "why": "Every PAL front",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "F2",
+      "piece": "front",
+      "original": "The kanji logo 幻影闘技, white with a blue edge and a purple shadow, across the bandana",
+      "change": "Lifted by its own shape and replaced by SHADOW STRUGGLE on two lines, in the logo’s white, blue edge and purple shadow (Lilita One)",
+      "why": "A PAL buyer reads the English title first; the game’s own English name was already on the box",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "F3",
+      "piece": "front",
+      "original": "SHADOW STRUGGLE in green under the kanji",
+      "change": "Swapped with the kanji: 幻影闘技 kept small where the green line stood",
+      "why": "Keeps the Japanese mark as an accent, as on the Shin Megami Tensei Original (Jake liked it there)",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "F4",
+      "piece": "front",
+      "original": "BANPRESTO mark bottom right, below the PAL band’s line",
+      "change": "Cut off the dark ground (its own white shield, no added plate) and moved up into the window’s bottom right corner",
+      "why": "Publisher mark in the window, as on PAL fronts",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "F5",
+      "piece": "front",
+      "original": "©バンプレ企画 1996 ©BANPRESTO 1996 and the serial along the foot",
+      "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+      "why": "The PAL band covers the foot",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B1",
+      "piece": "back",
+      "original": "PlayStation logo box, top left",
+      "change": "Lifted, the wood rebuilt",
+      "why": "The PAL right column carries the logos",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B2",
+      "piece": "back",
+      "original": "Two-line headline in white Mincho: 闘いの終止符はまもなく打たれようとしている… それぞれの想いをその胸の内に秘めて…",
+      "change": "“The end of the struggle draws near… …each fighter keeping their own hopes locked in their heart…” set where it stood, in a bold serif (Shippori Mincho B1)",
+      "why": "Translation by Claude, ASSUMED until a reader checks it",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "B3",
+      "piece": "back",
+      "original": "Two pink bullets of copy (POS; the Power of Solid tournament)",
+      "change": "Set in English where they stood: “Eight fighters rise to unmask POS, the organisation wrapped in darkness!” and “Who will seize the glory at the Power of Solid tournament? You? Him? Or a challenger no one knows?”",
+      "why": "Translation by Claude, ASSUMED until checked; wording follows PR 23’s sources",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "B4",
+      "piece": "back",
+      "original": "Seven portraits, Marry and Chiaki, the fight capture and the Arena shop menu",
+      "change": "Kept as printed (the shop menu stays in Japanese: it is the game’s own screen)",
+      "why": "Game content, busy is good (DECISIONS.md)",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B5",
+      "piece": "back",
+      "original": "注意 caution box in Japanese",
+      "change": "The house English caution box in the same yellow-headed frame",
+      "why": "Every Original edition",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B6",
+      "piece": "back",
+      "original": "《おことわり》 notice, 企画・開発 / 発売元 credits, the Banpresto logo and the Matsudo address",
+      "change": "Lifted; BANPRESTO mark with “Developed by Banpresto Kikaku / Published by Banpresto”",
+      "why": "A PAL back credits the publisher, not a Japanese address",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "B7",
+      "piece": "back",
+      "original": "For Japan Only, players and memory card icons",
+      "change": "Lifted; the PAL frame draws the feature boxes",
+      "why": "Every PAL back",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B8",
+      "piece": "back",
+      "original": "—",
+      "change": "The foot darkened under the feature boxes",
+      "why": "So the PAL feature row reads",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "B9",
+      "piece": "back",
+      "original": "Legal column, NTSC J, price, barcode",
+      "change": "Dropped; the PAL right column replaces it",
+      "why": "Every PAL back",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "S1",
+      "piece": "spine",
+      "original": "Japanese spine card",
+      "change": "Standard PAL spine lettering: SHADOW STRUGGLE",
+      "why": "DECISIONS.md: standard PAL spine, always. Alternative: GENEI TOUGI",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "D1",
+      "piece": "disc",
+      "original": "PlayStation plate and the NTSC J box",
+      "change": "Lifted; the PAL disc layout sets its own",
+      "why": "Every PAL disc",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "D2",
+      "piece": "disc",
+      "original": "SLPS 00491, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+      "change": "Lifted; the PAL disc layout sets them",
+      "why": "Every PAL disc",
+      "status": "approved",
+      "note": ""
+    },
+    {
+      "id": "D3",
+      "piece": "disc",
+      "original": "幻影闘技 large in lilac, SHADOW STRUGGLE under it",
+      "change": "As on the front: SHADOW STRUGGLE large in the disc’s lilac, the kanji small beneath",
+      "why": "Front and disc match",
+      "status": "proposed",
+      "note": ""
+    },
+    {
+      "id": "D4",
+      "piece": "disc",
+      "original": "BANPRESTO plate and the two © lines, right of the hole",
+      "change": "Kept as printed",
+      "why": "Faithful disc",
+      "status": "approved",
+      "note": ""
+    }
+  ]
+}
