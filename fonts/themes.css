@@ -24,3 +24,6 @@
 /* Permanent Marker (Apache 2.0): Devil Summoner: Soul Hackers, DEVIL SUMMONER brushed over the red katakana (used by
    scripts/prep/soul-hackers/1-box.mjs). */
 @font-face{font-family:'Permanent Marker';font-style:normal;font-weight:400;font-display:block;src:url(./open/permanent-marker-latin-400-normal.woff2) format('woff2')}
+/* Fredoka: the parodius theme (Sexy Parodius), round and bouncy like the game's own lettering. */
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:600;font-display:block;src:url(./open/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Fredoka';font-style:normal;font-weight:700;font-display:block;src:url(./open/fredoka-latin-700-normal.woff2) format('woff2')}

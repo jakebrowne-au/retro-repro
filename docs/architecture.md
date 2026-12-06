@@ -227,6 +227,26 @@ side by side with a match score. Saving writes `assets/logos/<platform>/traced/<
 (`POST /api/assets/trace`), never committed.
 Data from `/api/assets/game/<slug>` and `/api/assets/shared` (`src/server/assets.js`).
 
+## Parodius theme (Sexy Parodius)
+`manual.theme: "parodius"` (`src/render/manual/parodius.js`) follows Sexy Parodius's own look: pale peach pages over
+the clouds and stars of the Japanese box back (`manual.pages["theme:clouds"]`), a title band of the blue Art Nouveau
+scrollwork from the top of the front (`["theme:nouveau"]`, both made by `npm run prep:sexy-parodius`) with the page
+title in round red letters outlined in white over a dark red shadow (Fredoka, `fonts/themes.css`) and the subtitle
+(`sub`) on a pink pill, little hearts down the outer edge, the pink band of the PlayStation front at the foot,
+pictures tipped in green edges as on the box back, and the folio as the power-up meter, its lit cell moving page by
+page, with the number in a yellow bell. Extras per page:
+- `scene: "meter"` (a capsule lighting the meter, from `meterNote`, `meterSteps`, `meterLit` and `meterCap`) or
+  `scene: "bells"` (the bells in the order they change colour, from `bellNote` and `bellSteps`).
+- `icons`: `bell-yellow`, `bell-blue`, `bell-green`, `bell-white`, `bell-red`, `bell-purple`, `capsule`, `coin`,
+  `heart`, `star`, `mission`, `num:<n>` or `img:<key>`. `<id>:p1` to `p3` with `printCaps`, and `footPrints` on
+  entries pages, as in the other themes.
+- The back page takes `line` and `back:art` (the title logo) over the clouds.
+
+`cover.backStyle: "parodius"` on the PS1 PAL back (on `images.bg`, the clouds) sets the tagline in the title
+lettering, four screenshots tipped in green edges with `shotCaps` on pink, the blurb on a cream panel edged in pink,
+the bells diagram (`cover.bellSteps`, `cover.bellNote`) and a row of `cover.callouts` pills in yellow and pink when
+there is room.
+
 ## Logos over art, discs and light backs
 - `scripts/outline-logo.mjs <in> <out>` adds a white outline round a logo so it can sit on the art without a plate.
   `cover.fpubBox` (off by default) instead puts a white plate behind the right-hand front logo and the disc's.
