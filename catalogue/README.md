@@ -34,6 +34,7 @@ npm run catalogue -- set ps1 SCPS-10130 translation=<patch URL or none> state=pa
 npm run fetch -- ps1 --flagged [--limit=10]          download flagged games' art into the library
 npm run catalogue -- ready ps1                       fetched games ranked by readiness, with what is missing
 npm run start-game -- ps1 SCPS-10130                 make games/<slug>/ from the catalogue entry
+npm run start-edition -- ps1 SCPS-10130 --worktree   worktree + PAL check + fetch + start + an official-edition scaffold
 ```
 
 ## PAL check
