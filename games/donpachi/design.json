@@ -1,0 +1,118 @@
+{
+  "game": "donpachi",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "The pattern from Gradius Gaiden, Night Raid, SMT and Persona: the box SPS printed, as if it had come out in Europe the\nsame year, with only the words changed. Both built as one set.\n\n**Common to both**\n\n- Standard PAL frame, band at the foot, standard spine in the standard spine font, with a **series mark** on the spine:\n  a small hexagon holding 1 and 2 (the honeycomb from the DonPachi disc), so the two sit together on a shelf. The corner\n  PlayStation logo goes; SPS stays in its corner, outlined, no plate.\n- The titles stay as printed. Both fronts already carry their English name (*DonPachi* script; *DODONPACHI* chrome), so\n  the kanji logos stay **large**: they are the design.\n- Japanese lines become English in the same place and the same weight. Backs are kept and localised: same layout, same\n  screenshots, English copy in the same blocks, PAL legal lines and barcode area, in British spelling.\n- Manual covers carry the **standard black PlayStation PAL panel along the bottom**; the Sony lettering is white.\n\n| | DonPachi | DoDonPachi |\n|---|---|---|\n| Front | **1996 first print** (gold mech, three fighters, black). The obi’s line becomes a small strap under the title: “The legendary shooter returns.” | White front as printed; the vertical katakana becomes **ARCADE-PERFECT CONVERSION!!** set vertically down the left in the same heavy black |\n| Back (ASSUMED copy) | The JP back is thin (a pale blue wash, four screens, one option block), so by the Linda³ rule it is **redesigned in the front’s look**: black, gold mech edge, the three fighters as a Type A/B/C panel, more screens. Headlines kept: “The vertical shooter that set the arcades alight is back, on PlayStation!!” and “Score big: Get Point within 0.5 seconds!!”; the Option block becomes an English list of the display modes and four difficulty levels | The JP back is busy with game content, so it is **kept and localised** (Gradius rule). “Super slow-motion! Easy Kids Mode! Every explosion pattern reproduced!” set vertically as on the scan; badges: “Choose from three fighters”, “Multi-bomber system”, “Get Point system”; middle line “More thrills than you can count, and the speed to match: the legendary shooter awakens.” |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/donpachi.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "DonPachi",
+  "gameWide": {
+    "notes": "",
+    "research": "research/donpachi.md",
+    "actions": [
+      {
+        "id": "iccar4c",
+        "text": "Picked (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print front, with the Cyclone Best art as the inlay. Curtain fire kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "9qko4ua",
+        "text": "Review the build (`npm run sheet -- donpachi dodonpachi`, manual pages via `npm run diff -- donpachi dodonpachi` in out/current/): boxes, discs and both 20-page TATE manuals. Back copy and button layouts are ASSUMED. The Cyclone Best art sits on the DonPachi back (no inlay piece in the renderer yet).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "l0080hl",
+        "text": "600 dpi scans of your copies: front without the obi, back, spines, obi, disc and inlay of SLPS 00548 and SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "nga8oi9",
+        "text": "DoDonPachi retail disc: not online at all (only the SLPM 80286 demo disc). A flat scan, or a photo.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "5p71dc7",
+        "text": "Both manuals, every page (none online), for the story text, controls and stage names.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "kjv7bjn",
+        "text": "Cyclone Best (SLPM 86855), if you own it: front, back and disc at 600 dpi.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "jcfzmxx",
+        "text": "Check in the game: fighter colours for Types A, B and C; the option screens (English or Japanese?); the slow-motion and Kids Mode settings in DoDonPachi.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "hg80dqu",
+        "text": "Captures: title screens, ship select, a Get Point chain, slow motion in use, a boss in each game, and the staff roll.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Repro design desk</title>
+<link rel="stylesheet" href="../../../fonts/cover.css">
+<link rel="stylesheet" href="../gallery/viewer.css">
+<link rel="stylesheet" href="./desk.css">
+<body>
+<header class="top">
+  <h1>Design desk</h1>
+  <input id="filter" type="search" placeholder="Find a game" aria-label="Find a game">
+  <label class="chk"><input id="mine" type="checkbox"> Only what's waiting on Jake</label>
+  <span id="saved" class="muted" aria-live="polite"></span>
+  <a href="../gallery/index.html" style="margin-left:auto">Viewer</a>
+  <a href="../book/index.html">Manuals</a>
+  <a href="../assets/index.html">Assets</a>
+  <a href="../pipeline/index.html">Pipeline</a>
+  <a href="../../../index.html">Studio home</a>
+</header>
+<div class="layout">
+  <aside id="side" aria-label="Games and variants"></aside>
+  <main id="main"><p class="muted">Loading…</p></main>
+</div>
+<dialog id="picker">
+  <h2>Add references</h2>
+  <p class="muted">Drop scans here (Japanese or NTSC releases, artbooks, adverts), or pick from the game's art folder. Uploads go to <code id="pk-dir"></code> and stay out of git.</p>
+  <div id="drop" class="drop">Drop images here, or <label class="link">choose files<input id="files" type="file" accept="image/*" multiple hidden></label></div>
+  <input id="pk-filter" type="search" placeholder="Filter the art folder">
+  <div id="pk-grid" class="pk-grid"></div>
+  <form method="dialog"><button>Done</button></form>
+</dialog>
+<script type="module" src="./desk.js"></script>
+</body>
+</html>

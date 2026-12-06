@@ -1,0 +1,94 @@
+{
+  "game": "shin-megami-tensei-ii",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/shin-megami-tensei.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "set": "Shin Megami Tensei",
+  "gameWide": {
+    "notes": "",
+    "research": "research/shin-megami-tensei.md",
+    "actions": [
+      {
+        "id": "kwwtws8",
+        "text": "Review both (`games/shin-megami-tensei-ii`, `games/shin-megami-tensei-if`): front, back, disc and the 24-page Devil Analyze vol. 2 and vol. 3.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "bbd8xd8",
+        "text": "if… serial: the scans print SLPM 87153 (the 50th Anniversary Pack in the catalogue); the standard release is SLPM 87154. Which is your copy?",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "wrrkm3q",
+        "text": "Kaneko demon art, saved as `games/<slug>/art/manual/kaneko/<name>.png`. II: satan, metatron, amaterasu, freyja, lakshmi, garuda, arda, vairocana, thor, barong, genbu, byakko, unicorn. if…: michael, gabriel, uriel, amaterasu, tsukuyomi, houou, norn, parvati, kalki, barong, pabilsag, apis, phoenix.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "e6h65p0",
+        "text": "600 dpi scans of front, back and disc for both (the discs are rebuilt from 1,200 px scans and print soft).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "otdkffl",
+        "text": "Check in the game: controls, statistics, the moon, the Jakyou Manor; for if…, guardians (marked ASSUMED).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

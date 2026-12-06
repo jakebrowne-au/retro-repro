@@ -1,0 +1,125 @@
+{
+  "game": "baroque",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/baroque`\n\nThe pattern from Linda³ Again, Gradius Gaiden, SMT and Persona: the box Sting printed, as if Sting had put it out in\nEurope in 1999, with only the words changed. It suits Baroque better than most, because **the first-print front is\nalready made of words**.\n\n- **Front:** Kitō’s figure kept exactly. The text wall behind it is **reset in English**, in a large grey book serif\n  matched to the Mincho, at the same size, line length and greyness, so it still reads as texture first and words\n  second. The words are the same monologue, taken from the fan patch where it appears in the game, or translated\n  (ASSUMED) where it does not. The red BAROQUE stays small on the figure’s head, with *Distorted Delusions* set as\n  a hairline caption under it where バロック sits. PlayStation corner logo goes; PAL band at the foot; Sting logo slot\n  only on the back and disc, as on the original.\n- **Back:** kept and localised (the brief is that a back busy with game content stays). Same render and captures, the\n  three paragraphs in English, English-patch captures in place of the five Japanese screens, PAL legal block and\n  barcode area. The questionnaire line goes, and the tagline **“How can our sins be healed?”** takes its place.\n- **Disc:** the buckled grid redrawn at print size in white on black, red BAROQUE and *Distorted Delusions*, Sony\n  mark to the right of the hole in white.\n- **Spine:** standard PAL lettering, BAROQUE.\n- **Credits:** the back’s small print can say the English text follows the Plissken / Nerve Tower translation, if\n  Jake is happy to name them.\n\n**The one idea:** the delusions are written on the wall behind him, and now you can read them.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/baroque.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "gameWide": {
+    "notes": "",
+    "research": "research/baroque.md",
+    "actions": [
+      {
+        "id": "yhxeo7o",
+        "text": "Picked (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ytc3zz5",
+        "text": "Check the built edition (`npm run sheet -- baroque`; manual in `out/baroque/manual-reading.pdf`): the English text wall, the back copy (ASSUMED translations), the redrawn disc grid and the 24-page manual. The front comes from a 512 px scan, so the figure is soft and its overprinted kana were rebuilt by fill: your scan will sharpen it.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "0p8fvcm",
+        "text": "Check in the game: the controls page and the floor readout (both ASSUMED), and the names against the fan patch.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "fxdv7ma",
+        "text": "600 dpi scans of your copy: front, back, disc, spine and inlay of the first print. The front matters most: only a 512 px copy exists online, and its text wall needs reading at full size.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "l4m6rcq",
+        "text": "The manual, every page (none online).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "5cj8u2x",
+        "text": "The front’s text wall: a clear scan, so the full Japanese monologue can be read and translated (or matched to the fan patch’s wording).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ekavroi",
+        "text": "English-patch captures (Plissken / Nerve Tower, v1.02): title, the town, a Koriel, a dungeon floor, a Meta-Being, a Consciousness Orb, the Angelic Rifle and the staff roll.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "fygua0r",
+        "text": "Crediting the patch team (Plissken; The Nerve Tower) on the back: happy to name them?",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "sk0lxm7",
+        "text": "Do you own the Limited Edition (SLPM 86328) box or the angel key ring? Only reference so far.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

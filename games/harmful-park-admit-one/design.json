@@ -1,0 +1,47 @@
+{
+  "game": "harmful-park",
+  "variant": "Admit One",
+  "status": "concept",
+  "brief": {
+    "idea": "**The idea:** the box is a **souvenir from the park** on the day Dr. Tequila took it over.\n- **Front:** the plate photograph as the park café’s poster, framed by a ticket-booth arch of light bulbs, with a\n  “TODAY ONLY” sash.\n- **Back:** a fold-out **park map**. The six attractions are numbered stops, each with a screenshot “photo spot” and\n  its gag (the crying swinging boat, the vomiting whale, the drive-in boss). The Starlight Dome is “Closed for\n  maintenance”. The score rules go on a “Ride rules” sign: ×16 multiplier, 500,000 for an extra life.\n- **Disc:** an **admission ticket**: perforated edge, a ticket number for the serial, “ADMIT ONE”.\n- *Why:* the most worldbuilding. *Risk:* it moves furthest from the gingham he loves, and the front frame is the\n  weakest part.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/harmful-park.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 30
+}

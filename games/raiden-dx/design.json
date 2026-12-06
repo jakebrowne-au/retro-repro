@@ -1,0 +1,118 @@
+{
+  "game": "raiden-dx",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/raiden-dx` (rebuilds the first pass)\n\nThe pattern from Gradius Gaiden, Night Raid, DonPachi and Zanac × Zanac: the box Nihon System printed, as if it had\ncome out in Europe in 1997, with only the words changed. The first pass already does the front this way; the back\nand manual change.\n\n- **Front:** the 1997 painting in the PAL window, standard band at the foot. The title stays as printed: 雷電 and the\n  chrome DX are the design. The katakana bar ディー・エックス becomes **RAIDEN DX** in the same yellow italic on the\n  same red bar, so the reading is on the box without touching the kanji. Nothing else is added to the painting (the\n  obi’s line goes on the back, where the Japanese box already carries it). Seibu Kaihatsu stays bottom right,\n  outlined, no plate; the corner PlayStation logo goes into the band.\n- **Back (copy ASSUMED until checked against the scan):** the Japanese layout, kept. Lavender ground, the huge pale\n  RAIDEN DX behind, the cockpit panel at the foot. Red bar: “Raiden keeps on evolving!” Bullets: “Three courses,\n  each with its own stages and play: Training, Novice and Expert, yours to choose.” · “A skill rating at the end of\n  every course.” · “Secrets and bonus features scattered through all three courses, to keep you flying long after the\n  last level.” The two screenshots and the course select panel stay where they are. The Japanese caution box becomes\n  the PAL health line; players and memory card icons, barcode area and legal lines in the PAL places, British spelling.\n- **Disc:** the pink duotone, rebuilt at print size (the first pass’s `disc-art.png`), with the title logo kept and\n  the PAL disc furniture.\n- **Spine:** standard PAL, standard spine font, RAIDEN DX.\n- **Manual:** one of the three concepts below; the cover carries the standard black PlayStation PAL panel along the\n  bottom, Sony lettering white.\n\nThis replaces the “thunder” back from the first pass, which was a themed ground rather than the real back. The first\npass is kept as a variant, `games/raiden-dx-thunder`, so nothing you already have is lost.",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/raiden-dx.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10,
+  "gameWide": {
+    "notes": "",
+    "research": "research/raiden-dx.md",
+    "actions": [
+      {
+        "id": "pjv5a0m",
+        "text": "Picked (6 December 2026): Original, in English, with the One long stage manual. The cabinet in a box kept for later; the first pass kept as `raiden-dx-thunder`.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "xwr6mwa",
+        "text": "Review the build (`npm run sheet -- raiden-dx`; manual pages via `npm run diff -- raiden-dx` in out/current/): the RAIDEN DX bar on the front and disc, the localised back (my translations, marked ASSUMED), and the 16-panel concertina manual. Then say “merge PR 62”.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "f3oeg3b",
+        "text": "600 dpi scan of the back: only 638 px online, and it is the piece to localise.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "td66t95",
+        "text": "The 1997 front without the obi (the big copy online is the 2000 Major Wave reissue), plus spine, obi and inlay.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "xp61u52",
+        "text": "The manual, every page (none online): the story text, controls and any staff names.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "yxk8fzo",
+        "text": "SCPS 45019: if you know what this print is (same date and publisher, no barcode), say; otherwise ignore.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "1f9uqz3",
+        "text": "Check in the game: how long the Training course takes (the manual's mission clock assumes about 15 minutes), the skill rating's rank names, the option screens (BGM MODE, GAME CONFIG, ARCADE 2–4) and the memory card blocks used (the back says 1–9).",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "ofh7moh",
+        "text": "Captures: title, course select with the bolt, a boss, the skill rating screen, and Mission Advanced if you can reach it.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

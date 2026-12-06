@@ -1,0 +1,86 @@
+{
+  "game": "gradius-gaiden",
+  "variant": "First pass",
+  "status": "parked",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/gradius-gaiden.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 90,
+  "gameWide": {
+    "notes": "",
+    "research": "research/gradius-gaiden.md",
+    "actions": [
+      {
+        "id": "8c7biez",
+        "text": "Pick an edition: Original, in English, with the Flight manual (6 December 2026). Four kits in one box kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "m7lhyqd",
+        "text": "Review the Original edition (`games/gradius-gaiden-original`): front, back, disc and the 20-page Flight manual.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "wsubcl2",
+        "text": "600 dpi scans of your copy: the manual (every page, none online), then front, back, both inlay pages, disc, spine and obi. Say where the neon ship-blueprint page sits in the case.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "d8aa0ay",
+        "text": "Captures: fighter select, barrier select and Gauge Edit screens, and one shot of each of the nine stages.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}

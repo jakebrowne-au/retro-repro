@@ -1,0 +1,47 @@
+{
+  "game": "linda-cube-again",
+  "variant": "Original, in English",
+  "status": "review",
+  "brief": {
+    "idea": "`games/linda-cube-again-original` · edition name “Original, in English”\n\n**The idea:** the box, disc and booklet Sony Computer Entertainment Japan printed in 1997, as if SCEE had released it\nin Europe that winter with only the words changed. Same red, same handprints, same Tanaka collage. Nothing redesigned:\nevery change is one a 1997 localiser would have made. It follows the Little Ralph “Original manual, in English”\nedition (PR 44): the original scan with its Japanese lifted and English set where the Japanese stood.\n\n**What the Japanese release looks like** (from `art/psxdc/`, read 6 December 2026)\n\n| Piece | Japanese original | PAL localisation |\n|---|---|---|\n| Front | Flat red ground; two white handprints side by side; “A G A I N” spaced across the fingertips; the black italic **Linda³** logo with ™; small katakana リンダキューブ (“Linda Cube”) over “Linda” and アゲイン (“Again”) over the ³; PlayStation logo top right; SCPS 10039 bottom left | Keep the red, the handprints, “A G A I N” and the logo. Replace the two katakana captions with **LINDA CUBE** and **AGAIN** in a small, light, widely spaced sans at the same size and place. Lift the corner PlayStation logo and the serial; the standard PAL band goes along the foot. No front repro line (`cover.frontRepro: false`). |\n| Back | Full-bleed Tanaka cast collage in dark reds and browns; three scenario panels, already in English: **Scenario A “Merry Xmas”**, **Scenario B “Happy Child”**, **Scenario C “Astro Ark”**; a vertical white tagline 今までにないRPGを求める人に。; a yellow 注意 caution box; 1 player and 2 memory-card blocks; Sony block, NTSC J, barcode | Keep the collage and the three panels as printed. Set the tagline in English, running vertically as the original does: **“For those who want an RPG like nothing before.”** The caution box becomes an English notice in the same yellow frame: **“This game contains scenes of violence and grotesque imagery.”** Player and memory-card icons with English labels (“1 Player”, “Memory Card: 2 blocks”). Legal lines in English (below). PAL bar, PAL barcode area, white Sony lettering. |\n…",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/linda-cube-again.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 10
+}

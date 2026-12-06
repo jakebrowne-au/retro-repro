@@ -1,0 +1,94 @@
+{
+  "game": "night-raid",
+  "variant": "Raid (first pass)",
+  "status": "parked",
+  "brief": {
+    "idea": "",
+    "palette": "",
+    "type": "",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "",
+    "references": "Research dossier: research/night-raid.md"
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {
+    "front": {
+      "status": "",
+      "note": ""
+    },
+    "back": {
+      "status": "",
+      "note": ""
+    },
+    "disc": {
+      "status": "",
+      "note": ""
+    },
+    "manual": {
+      "status": "",
+      "note": ""
+    },
+    "poster": {
+      "status": "",
+      "note": ""
+    },
+    "inlay": {
+      "status": "",
+      "note": ""
+    }
+  },
+  "order": 90,
+  "gameWide": {
+    "notes": "",
+    "research": "research/night-raid.md",
+    "actions": [
+      {
+        "id": "v4uz3uk",
+        "text": "Pick an edition: Original, in English, with The Thermo manual (6 December 2026). Near Zero kept for later.",
+        "owner": "jake",
+        "piece": "",
+        "done": true,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "tag61od",
+        "text": "Review the Original edition (`games/night-raid-original`): front, new back, disc and the 20-page Thermo manual.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "v1co6kv",
+        "text": "600 dpi scans of your copy: the manual (every page, none online; it may hold the staff list), then front, back, spine card, story inlay and disc. Say where the story page sits in the case.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "exnn4m3",
+        "text": "Check the obi translation (緊急司令 and its order), which heads the new back.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      },
+      {
+        "id": "3hltwis",
+        "text": "Captures: the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.",
+        "owner": "jake",
+        "piece": "",
+        "done": false,
+        "at": "from docs/action-items.md"
+      }
+    ],
+    "moodboard": []
+  }
+}
