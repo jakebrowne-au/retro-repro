@@ -16,6 +16,35 @@ items off when they land.
 - [ ] **Captures:** title screens, ship select, a Get Point chain, slow motion in use, a boss in each game, and the
       staff roll.
 
+## Devil Summoner: Soul Hackers (PS1, SLPS 01921–3)
+- [x] **Picked** (6 December 2026): Original, in English, with the GUMP operating manual. “Closed beta” kept for later.
+- [x] **Checked the built set** (6 December 2026): “Looks great”, merged as PR 56.
+- [ ] **The 1995 Devil Summoner** was never on PlayStation (Saturn and PSP only). Leave it, or build it on another
+      platform later?
+- [x] **Disc 3** (the *Persona 2: Innocent Sin* preview): kept as built from the Persona set’s *Innocent Sin* disc
+      marked PREVIEW DISC · DISC 3; you won’t chase a scan (6 December 2026).
+- [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
+- [ ] **Back captures:** the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
+      English captures?
+- [ ] **Kaneko demon art** for the 12 registry plates, saved as `games/soul-hackers/art/manual/kaneko/<id>.png` (pixie,
+      jackfrost, pyrojack, nekomata, cuchulainn, yatagarasu, titania, lakshmi, thor, cerberus, garuda, odin).
+- [ ] **Check in the game:** controls, Magnetite upkeep, what MG means, and the rest marked ASSUMED in
+      `games/soul-hackers/sources.md`.
+
+## Baroque (PS1, SLPM 86341)
+- [x] **Picked** (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.
+- [ ] **Check the built edition** once it lands (`games/baroque`): the English text wall, the back copy (my
+      translations, marked ASSUMED) and the redrawn disc grid.
+- [ ] **600 dpi scans of your copy:** front, back, disc, spine and inlay of the first print. The front matters most:
+      only a 512 px copy exists online, and its text wall needs reading at full size.
+- [ ] **The manual**, every page (none online).
+- [ ] **The front’s text wall:** a clear scan, so the full Japanese monologue can be read and translated (or matched to
+      the fan patch’s wording).
+- [ ] **English-patch captures** (Plissken / Nerve Tower, v1.02): title, the town, a Koriel, a dungeon floor, a
+      Meta-Being, a Consciousness Orb, the Angelic Rifle and the staff roll.
+- [ ] **Crediting the patch team** (Plissken; The Nerve Tower) on the back: happy to name them?
+- [ ] **Do you own the Limited Edition** (SLPM 86328) box or the angel key ring? Only reference so far.
+
 ## Persona (PS1 set: Persona, Persona 2 Innocent Sin, Persona 2 Eternal Punishment)
 - [x] **Picked** (6 December 2026): Original, in English, with The Velvet Room register manuals. “Upright and reversed” is
       kept for later. Names follow each edition’s translation (Redeted patch, Gemini patch, US *Eternal Punishment*).
