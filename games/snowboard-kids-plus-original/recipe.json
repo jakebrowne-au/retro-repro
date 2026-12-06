@@ -1,0 +1,714 @@
+{
+  "about": "Snowboard Kids Plus, Original, in English: Atlus's 1999 Japanese box (SLPS 01823) as if Atlus had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (730 px), launchbox/disc-japan.png (666 px), launchbox/clear-logo.png (410 px). Build: npm run recipe -- snowboard-kids-plus-original --sheet",
+  "art": "snowboard-kids-plus",
+  "fonts": {
+    "Lilita One": {
+      "file": "fonts/open/lilita-one-latin-400-normal.woff2",
+      "weight": 400
+    },
+    "Fredoka": {
+      "file": "fonts/open/fredoka-latin-700-normal.woff2",
+      "weight": 700
+    }
+  },
+  "outputs": {
+    "original/atlus.png": {
+      "source": "launchbox/disc-japan.png",
+      "crop": [
+        484,
+        304,
+        626,
+        348
+      ],
+      "key": {
+        "ink": "dark",
+        "range": [
+          120,
+          200
+        ],
+        "scale": 4,
+        "colour": "#1f3f9a",
+        "outline": {
+          "px": 6,
+          "colour": "#ffffff"
+        }
+      }
+    },
+    "original/front.png": {
+      "source": "launchbox/box-front-japan.jpg",
+      "crop": [
+        0,
+        0,
+        640,
+        539
+      ],
+      "size": [
+        2000
+      ],
+      "ops": [
+        {
+          "id": "F1",
+          "op": "lift",
+          "rects": [
+            [
+              538,
+              0,
+              640,
+              106
+            ]
+          ],
+          "ink": "all",
+          "grain": 4,
+          "soft": 4
+        },
+        {
+          "id": "F2",
+          "op": "lift",
+          "shape": {
+            "src": "launchbox/clear-logo.png",
+            "box": [
+              215,
+              445,
+              640,
+              600
+            ],
+            "search": 14
+          },
+          "grow": 3,
+          "soft": 3
+        },
+        {
+          "id": "F2",
+          "op": "text",
+          "text": "SNOWBOARD",
+          "box": [
+            190,
+            404,
+            540,
+            462
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#8e92e6",
+          "stroke": [
+            {
+              "colour": "#262c78",
+              "width": 0.16
+            },
+            {
+              "colour": "#ffffff",
+              "width": 0.34
+            }
+          ],
+          "shadow": [
+            {
+              "colour": "rgba(40,50,120,0.45)",
+              "x": 0.03,
+              "y": 0.06,
+              "blur": 0.06,
+              "width": 0.34
+            }
+          ]
+        },
+        {
+          "id": "F2",
+          "op": "text",
+          "text": "KIDS",
+          "box": [
+            268,
+            456,
+            462,
+            524
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#8e92e6",
+          "stroke": [
+            {
+              "colour": "#262c78",
+              "width": 0.16
+            },
+            {
+              "colour": "#ffffff",
+              "width": 0.34
+            }
+          ],
+          "shadow": [
+            {
+              "colour": "rgba(40,50,120,0.45)",
+              "x": 0.03,
+              "y": 0.06,
+              "blur": 0.06,
+              "width": 0.34
+            }
+          ]
+        },
+        {
+          "id": "F2",
+          "op": "rect",
+          "box": [
+            491,
+            452,
+            519,
+            524
+          ],
+          "radius": 4,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "F2",
+          "op": "rect",
+          "box": [
+            469,
+            474,
+            541,
+            502
+          ],
+          "radius": 4,
+          "fill": "#ffffff"
+        },
+        {
+          "id": "F2",
+          "op": "rect",
+          "box": [
+            495,
+            456,
+            515,
+            520
+          ],
+          "radius": 2,
+          "fill": "#e8203a"
+        },
+        {
+          "id": "F2",
+          "op": "rect",
+          "box": [
+            473,
+            478,
+            537,
+            498
+          ],
+          "radius": 2,
+          "fill": "#e8203a"
+        },
+        {
+          "id": "F2",
+          "op": "text",
+          "text": "PLUS",
+          "box": [
+            540,
+            450,
+            616,
+            480
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#f04a8a",
+          "stroke": [
+            {
+              "colour": "#ffffff",
+              "width": 0.3
+            }
+          ]
+        },
+        {
+          "id": "F4",
+          "op": "image",
+          "src": "original/atlus.png",
+          "box": [
+            560,
+            507,
+            634,
+            534
+          ],
+          "align": "bottom right"
+        }
+      ]
+    },
+    "original/back-panel.png": {
+      "source": "launchbox/box-back-japan.jpg",
+      "crop": [
+        0,
+        0,
+        586,
+        650
+      ],
+      "size": {
+        "mm": [
+          103,
+          128
+        ],
+        "dpi": 600
+      },
+      "place": {
+        "x": 0.5,
+        "y": 1
+      },
+      "ops": [
+        {
+          "id": "B1",
+          "op": "lift",
+          "rects": [
+            [
+              12,
+              14,
+              102,
+              104
+            ]
+          ],
+          "ink": "all",
+          "grain": 3,
+          "soft": 4
+        },
+        {
+          "id": "B2",
+          "op": "lift",
+          "rects": [
+            [
+              104,
+              12,
+              452,
+              124
+            ]
+          ],
+          "ink": "all",
+          "grain": 3,
+          "soft": 4,
+          "grow": 0
+        },
+        {
+          "id": "B3",
+          "op": "lift",
+          "rects": [
+            [
+              274,
+              135,
+              439,
+              190
+            ]
+          ],
+          "ink": "all",
+          "grain": 3,
+          "soft": 3
+        },
+        {
+          "id": "B4",
+          "op": "lift",
+          "rects": [
+            [
+              17,
+              293,
+              257,
+              348
+            ]
+          ],
+          "ink": "all",
+          "grain": 2,
+          "soft": 3
+        },
+        {
+          "id": "B7",
+          "op": "lift",
+          "rects": [
+            [
+              349,
+              399,
+              489,
+              514
+            ]
+          ],
+          "ink": "all",
+          "grain": 2,
+          "soft": 3
+        },
+        {
+          "id": "B5",
+          "op": "lift",
+          "rects": [
+            [
+              8,
+              494,
+              282,
+              607
+            ]
+          ],
+          "ink": "all",
+          "grain": 2,
+          "soft": 4
+        },
+        {
+          "id": "B8",
+          "op": "lift",
+          "rects": [
+            [
+              283,
+              500,
+              346,
+              568
+            ],
+            [
+              346,
+              518,
+              586,
+              568
+            ],
+            [
+              283,
+              568,
+              469,
+              616
+            ]
+          ],
+          "ink": "all",
+          "grain": 2,
+          "soft": 4
+        },
+        {
+          "id": "B6",
+          "op": "lift",
+          "rects": [
+            [
+              0,
+              607,
+              586,
+              650
+            ]
+          ],
+          "ink": "all",
+          "grain": 2,
+          "soft": 4
+        },
+        {
+          "id": "B2",
+          "op": "rect",
+          "box": [
+            -6,
+            -90,
+            600,
+            9
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B2",
+          "op": "rect",
+          "box": [
+            100,
+            9,
+            450,
+            124
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B8",
+          "op": "rect",
+          "box": [
+            283,
+            500,
+            346,
+            519
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B8",
+          "op": "rect",
+          "box": [
+            283,
+            519,
+            588,
+            566
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B8",
+          "op": "rect",
+          "box": [
+            283,
+            566,
+            468,
+            652
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B6",
+          "op": "rect",
+          "box": [
+            -4,
+            606,
+            588,
+            656
+          ],
+          "fill": "#fdfdfd"
+        },
+        {
+          "id": "B2",
+          "op": "text",
+          "text": "Blast your rivals\nwith shots and items!!",
+          "box": [
+            104,
+            -66,
+            452,
+            112
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lineHeight": 1,
+          "fill": "#e8306e",
+          "stroke": [
+            {
+              "colour": "#ffffff",
+              "width": 0.16
+            },
+            {
+              "colour": "#6f8fb2",
+              "width": 0.3
+            }
+          ]
+        },
+        {
+          "id": "B3",
+          "op": "text",
+          "text": "Nail the basic tricks and\neach character’s own special\ntricks to leave the rest behind!",
+          "box": [
+            278,
+            138,
+            436,
+            187
+          ],
+          "font": "Fredoka",
+          "weight": 700,
+          "align": "left",
+          "lineHeight": 1.1,
+          "fill": "#f06a3a",
+          "stroke": [
+            {
+              "colour": "#ffffff",
+              "width": 0.32
+            }
+          ]
+        },
+        {
+          "id": "B4",
+          "op": "text",
+          "text": "It may be snowboarding, but it’s not all snowy\nmountains! There are loads of fun courses,\nfull of variety!",
+          "box": [
+            22,
+            296,
+            253,
+            345
+          ],
+          "font": "Fredoka",
+          "weight": 700,
+          "align": "left",
+          "lineHeight": 1.1,
+          "fill": "#e2689e",
+          "stroke": [
+            {
+              "colour": "#ffffff",
+              "width": 0.32
+            }
+          ]
+        },
+        {
+          "id": "B7",
+          "op": "text",
+          "text": "Pull off tricks and pick\nup cash on the course\nto buy shots and items!\nGet in your rivals’ way\nand take control\nof the race!",
+          "box": [
+            353,
+            402,
+            486,
+            511
+          ],
+          "font": "Fredoka",
+          "weight": 700,
+          "align": "left",
+          "lineHeight": 1.1,
+          "fill": "#3e4a6e",
+          "stroke": [
+            {
+              "colour": "#ffffff",
+              "width": 0.32
+            }
+          ]
+        },
+        {
+          "id": "B5",
+          "op": "caution",
+          "box": [
+            12,
+            486,
+            282,
+            564
+          ]
+        }
+      ]
+    },
+    "original/disc-art.png": {
+      "source": "launchbox/disc-japan.png",
+      "crop": [
+        0,
+        0,
+        666,
+        662
+      ],
+      "size": [
+        1400
+      ],
+      "ops": [
+        {
+          "id": "D1",
+          "op": "lift",
+          "rects": [
+            [
+              40,
+              283,
+              147,
+              390
+            ],
+            [
+              42,
+              402,
+              149,
+              422
+            ]
+          ],
+          "ink": "all",
+          "grain": 3,
+          "soft": 4
+        },
+        {
+          "id": "D2",
+          "op": "lift",
+          "rects": [
+            [
+              150,
+              281,
+              262,
+              364
+            ],
+            [
+              152,
+              388,
+              257,
+              454
+            ]
+          ],
+          "ink": "blue",
+          "min": 90,
+          "grow": 3,
+          "soft": 2
+        },
+        {
+          "id": "D3",
+          "op": "lift",
+          "rects": [
+            [
+              98,
+              80,
+              582,
+              234
+            ]
+          ],
+          "ink": "blue",
+          "min": 90,
+          "grow": 3,
+          "soft": 2
+        },
+        {
+          "id": "D3",
+          "op": "text",
+          "text": "SNOWBOARD",
+          "box": [
+            112,
+            96,
+            470,
+            165
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#e4e6ec",
+          "stroke": [
+            {
+              "colour": "#2c58c0",
+              "width": 0.2
+            }
+          ]
+        },
+        {
+          "id": "D3",
+          "op": "text",
+          "text": "KIDS",
+          "box": [
+            204,
+            160,
+            386,
+            226
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#e4e6ec",
+          "stroke": [
+            {
+              "colour": "#2c58c0",
+              "width": 0.2
+            }
+          ]
+        },
+        {
+          "id": "D3",
+          "op": "rect",
+          "box": [
+            427,
+            150,
+            453,
+            228
+          ],
+          "radius": 3,
+          "fill": "#2c58c0"
+        },
+        {
+          "id": "D3",
+          "op": "rect",
+          "box": [
+            402,
+            176,
+            478,
+            202
+          ],
+          "radius": 3,
+          "fill": "#2c58c0"
+        },
+        {
+          "id": "D3",
+          "op": "text",
+          "text": "PLUS",
+          "box": [
+            482,
+            170,
+            562,
+            202
+          ],
+          "font": "Lilita One",
+          "weight": 400,
+          "lean": -0.12,
+          "rotate": -4,
+          "fill": "#2c58c0"
+        }
+      ]
+    }
+  }
+}
