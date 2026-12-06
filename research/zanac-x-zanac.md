@@ -101,7 +101,7 @@ How to scan well: see [the scanning guide](README.md#how-to-scan-at-600-dpi).
   and the X of both words at once. ザナック×ザナック in small black-outlined katakana under it, ™. Below, Knife-Edge
   (red and white) rushing at you out of a teal light-burst, Scar-Face (blue) and Hammer-Duke (green) streaking in from
   either side. One of the best shooter fronts on the system.
-- **Back (548 px only).** White. Upper left the 1986 ZANAC logo in pale blue, with a column of Famicom-version captures;
+- **Back (548 px only).** Black. Upper left the 1986 ZANAC logo in pale blue, with a column of Famicom-version captures;
   upper right the **FC version menu** (DISK, ROM, SPECIAL, SCORE TRIAL) and, in red, 十五年の刻を超え、今、歴史が交わる!!
   Centre the ZANAC NEO logo (chrome and red), Neo captures below, a big charge-shot capture right. Red handwritten
   lines: チャージショットで敵を殲滅せよ! and ゲームの原点。 Compile’s address block and logo, the caution box, feature boxes.
@@ -139,7 +139,7 @@ the same winter, with only the words changed.
   black-outline style: **THE 15TH ANNIVERSARY OF ZANAC · 1986–2001** (a question: or leave the space clean). Corner
   PlayStation logo off, standard PAL frame and band; Compile’s name outlined in white in the band’s publisher slot, no
   plate.
-- **Back:** busy with real content, so **kept and localised** (Gradius rule). Same white ground, same two-logo layout,
+- **Back:** busy with real content, so **kept and localised** (Gradius rule). Same black ground, same two-logo layout,
   same captures; the red headline becomes “Across fifteen years, history crosses at last!!” in a heavy red Gothic; the
   two red handwritten lines become English in a brush hand (“Wipe them out with the Charge Shot!”, “Where games began.”).
   The FC menu capture stays (it is already English). Compile’s address block becomes the PAL legal and publisher block;
