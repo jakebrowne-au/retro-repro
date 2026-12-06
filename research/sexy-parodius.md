@@ -111,6 +111,8 @@ In `games/sexy-parodius/art/` (local, gitignored) and on LaunchBox and psxdatace
 | First-pass art | `front.png`, `disc-art.png`, `clouds*.png`, `konami.png`, `nouveau.png` | Reused by the kept variant |
 | Obi, inlay, manual | — | — | **Not online** |
 
+**Picked (Jake, 6 December 2026):** Original, in English, with The agency ledger. The Takosuke Agency is kept for later.
+
 ## Edition – “Original, in English” (recommended)
 
 `games/sexy-parodius` (the build keeps the first pass as `games/sexy-parodius-nouveau`)

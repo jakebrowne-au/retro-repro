@@ -2,18 +2,19 @@
 
 Status: review
 Platform: ps1-pal · SLPM 86009
-Direction: Second-pass brief (6 December 2026) awaiting Jake's pick: Original, in English (recommended; PS front with Konami's English logo, Saturn back localised, PS teal disc) or The Takosuke Agency; manuals The agency ledger (recommended), GOOD or BAD?, The programme. The first pass (PR 25, parodius theme) becomes `sexy-parodius-nouveau`.
+Direction: Original, in English with The agency ledger manual (Jake's pick, 6 December 2026): the PS front with Konami's English logo on Takosuke's plinth, the Saturn back's picture with its lines in English and the flyer's feature lines on the clouds below, the PS teal disc with the English logo, and a 20-page ledger manual whose folio is the balance carried forward. The first pass is kept as `sexy-parodius-nouveau`.
 Brief: research/sexy-parodius.md
-PRs: PR 25 open (first pass, claude/sexy-parodius); brief PR on claude/sexy-parodius-brief
-Next: Jake picks an edition and a manual; then build on the brief branch, taking PR 25 in as the nouveau variant.
+PRs: PR 25 (first pass) taken into PR 63; PR 63 (brief and build) open
+Next: Jake reviews the build (`npm run sheet -- sexy-parodius`; manual pages via `npm run diff -- sexy-parodius` in out/current/sexy-parodius/), then says “merge PR 63”, and PR 25 can be closed.
 
 ## Decisions for this game
 
-- None yet. Studio-wide rulings are in `DECISIONS.md`.
+- Picked Original, in English and The agency ledger (6 December 2026). The Takosuke Agency, GOOD or BAD? and The
+  programme are kept for later. Studio-wide rulings are in `DECISIONS.md`.
 
 ## Waiting on Jake
 
-- His pick from the brief, and the scans in docs/action-items.md.
+- A look at the build, and the scans listed in docs/action-items.md.
 
 ## Notes
 

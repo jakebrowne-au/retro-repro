@@ -1,7 +1,13 @@
 # Sexy Parodius art
 
 Your own image files go here (they are gitignored). `npm run prep:sexy-parodius` rebuilds the cut files from the
-Japanese scans. settings.json looks for:
+Japanese scans. `games/sexy-parodius` (Original, in English) uses `original/` and the screenshots;
+`games/sexy-parodius-nouveau` (the first pass) uses the rest. Files:
+
+- `original/` (scripts/prep/sexy-parodius/original.mjs): `logo-en.png` (the English logo, `launchbox/clear-logo-eu.png`,
+  re-keyed at 4×; a stand-in until a bigger copy turns up), `front.png` (front.png below with the katakana title
+  replaced by the English logo), `back-panel.png` (the Saturn back's picture with its lines in English, the clouds and
+  the flyer's feature lines below) and `disc-art.png` (the PS teal disc at 1,600 px with the English logo)
 
 - `front.png`: the PlayStation front (`launchbox/ps-front.jpg`, 1600 px) cropped to the window above the PAL band,
   with the publisher’s plate rebuilt from the mirror-image Art Nouveau frame and the console logo replaced by the same

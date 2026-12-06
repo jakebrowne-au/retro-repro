@@ -4,122 +4,134 @@ Every gameplay claim on the back of the box and in the manual needs a source her
 ASSUMED until it has been checked in the game. One section per manual page, named exactly as the
 page title. `npm run audit -- sexy-parodius` reads this file.
 
-This edition is the Japanese PlayStation release (SLPM 86009) as an imagined PAL edition. The front is the
-PlayStation front; the disc picture, the clouds and the patch behind the console logo come from the Japanese Saturn
-scans, which are larger. Screenshots are from the Japanese PlayStation release.
+This is the Original, in English edition (Jake's pick, 6 December 2026): the Japanese PlayStation release (SLPM 86009)
+as an imagined PAL edition, with only the words changed. The first pass is kept as `games/sexy-parodius-nouveau`, with
+its own sources file. Box art is made by `scripts/prep/sexy-parodius/original.mjs`; the manual by `manual-ledger.mjs`.
+Screenshots are from the Japanese PlayStation release (psxdatacenter); the three on the box back are the Saturn back's own.
 
 Main sources:
-- psxdatacenter, SLPM-86009 (Konami, 1 November 1996, 1–2 players, memory card 1 block, digital controller only, no
-  vibration, the eight characters and their second players, missions and branching, simultaneous two-player play,
-  the fire buttons and Start, the all-power-ups code, screenshots ss1–18):
-  https://psxdatacenter.com/games/J/S/SLPM-86009.html
-- Japanese Wikipedia, セクシーパロディウス (arcade March 1996, fifth in the series, missions and branching after stages 2
-  and 3, the surprise boss stage, the special stage, the boss health gauge, the story of the detective agency, each
-  character’s power-up meter, voices and second player, OH! and ?, the roulette capsule, the bells, their colours and
-  order, yellow bell scores, Alex, the two-player combination shot and pairings, Mambo’s renaming, セクパロ):
-  https://ja.wikipedia.org/wiki/セクシーパロディウス
-- English Wikipedia, Sexy Parodius (Takosuke and Pentarou’s agency, the characters, missions, two-player combination
-  shots, the game carrying on while a player chooses, Konami Computer Entertainment Tokyo, 1 November 1996, unlimited
-  continues, the special stage on the title screen, Shutaro Iida, Parodius Portable, Game Machine 15 April 1996):
-  https://en.wikipedia.org/wiki/Sexy_Parodius
-- LaunchBox Games Database, Sexy Parodius on PlayStation (20690) and Saturn (17091): fronts, backs, discs and clear
-  logos. https://gamesdb.launchbox-app.com/games/details/20690 · https://gamesdb.launchbox-app.com/games/details/17091
+- psxdatacenter, SLPM-86009 (Konami, 1 November 1996, 1–2 players, memory card 1 block, digital controller, the eight
+  characters and their second players, missions and branching, the fire buttons and Start, the all-power-ups code,
+  screenshots ss1–18): https://psxdatacenter.com/games/J/S/SLPM-86009.html
+- Japanese Wikipedia, セクシーパロディウス (the agency story, Takosuke 所長 and Pentarou 会計, the stage table with each
+  quota and boss, the branch after stages 2 and 3, the boss parade and its bosses, stage 6's 200 seconds and the flying
+  pigs, the bad ending on a time-out, the special stage and how it opens, 1,000,000 per life left, the meter, ? and OH!,
+  the roulette capsule, the bells, their colours and scores, Alex, the two-player shot and pairings, the Japanese
+  manual's compatibility chart, セクパロ): https://ja.wikipedia.org/wiki/セクシーパロディウス
+- English Wikipedia, Sexy Parodius (arcade March 1996, Konami Computer Entertainment Tokyo, 1 November 1996, the game
+  carrying on while a player chooses, unlimited continues, the special stage on the title screen, Parodius Portable,
+  Game Machine 15 April 1996, the two-player shots): https://en.wikipedia.org/wiki/Sexy_Parodius
+- LaunchBox Games Database, Sexy Parodius on PlayStation (20690) and Saturn (17091): fronts, backs, discs, the flyer and
+  the clear logos, including the English logo. https://gamesdb.launchbox-app.com/games/details/20690 ·
+  https://gamesdb.launchbox-app.com/games/details/17091
+- The Japanese PS and Saturn back covers and the flyer (LaunchBox): the headline, the lines under it, the blurb and the
+  flyer's five feature lines, translated by Claude (ASSUMED until checked by a reader of Japanese).
 
 ## Back of box
-- Serial SLPM 86009, © 1996 Konami: the Japanese PlayStation front and back. Japan only: psxdatacenter (NTSC-J);
-  English Wikipedia (Parodius Portable the only later release).
-- Tagline “This time, Parodius gets sexy!”: the Japanese back cover (こんどのパロディウスは「セクシー」だ!).
-- Blurb: the agency, Takosuke the boss, Pentarou the books, the jobs: ja Wikipedia (story). “Make a fortune, meet a
-  pretty girl… all for peace in the universe, of course”: the Japanese back cover (がっぽり儲けて、キレイなおね〜ちゃんと
-  ♥…ムフフ イエイエ、もちろん全宇宙の平和のためです。). Missions and branching, bells, the meter, eight characters,
-  two players at once: psxdatacenter; ja Wikipedia.
-- Screenshot captions: psxdatacenter ss6 (bells and capsules), ss9 (MISSION 2), ss15 (a neon town) and ss14 (a boss).
-- The bells diagram: ja Wikipedia (ベル).
-- 1–2 Players, Memory Card 1 Block: psxdatacenter; the Japanese back (プレイヤー 1〜2人, メモリーカード 1ブロック).
-- Links: https://psxdatacenter.com/games/J/S/SLPM-86009.html · https://ja.wikipedia.org/wiki/セクシーパロディウス · https://en.wikipedia.org/wiki/Sexy_Parodius
+The Saturn back's picture kept across the top with its lines set again in English; the flyer's feature lines below.
+- Serial SLPM 86009, © 1996 Konami: the Japanese front and back. Never released in Europe: English Wikipedia.
+- “This time, Parodius gets “sexy”!”: こんどのパロディウスは「セクシー」だ! on both backs.
+- “The arcade hit that had everyone laughing and blushing is finally on PlayStation!!”: アーケードを爆笑と官能の渦に巻き
+  込んだ話題作、ついにプレイステーションに登場!! (PS back; the Saturn back says SS). ASSUMED translation.
+- The blurb: パロディウス軍団、探偵事務所設立!! どんな事件も解決しまっせ、お礼もはずんでもらいまっせ。がっぽり儲けて、
+  キレイなおね〜ちゃんと♥…ムフフ イエイエ、もちろん全宇宙の平和のためです。ハイ。 ASSUMED translation.
+- Feature lines, from the flyer: プレイヤーキャラは全16人(?) · 2人同時プレイ可能、使うキャラクターたちの相性により、
+  変化する2人同時攻撃! · GOOD or BAD? ステージ・ノルマ制を採用 · 割り込みステージは…ボス・オン・パレード · エンディング
+  終了後に何かが起こる!? ASSUMED translations; the boss parade and the quota branches: ja Wikipedia.
+- 1–2 Players, Memory Card 1 Block: psxdatacenter.
+- Links: https://psxdatacenter.com/games/J/S/SLPM-86009.html · https://ja.wikipedia.org/wiki/セクシーパロディウス · https://gamesdb.launchbox-app.com/games/details/17091
 
-## Before you play
-- House health and disc-care notice, as in the other manuals.
+## Notice to all staff
+- House health and disc-care notice, as in the other manuals. Takosuke's “Not for long!” is a margin joke.
 
-## Contents
+## Index of accounts
 - Built from the page titles.
 
-## Story
-- Two years after Gokujou Parodius, Takosuke back on Earth with nothing, wanting to live like his grandfather, no
-  money or job, Vic Viper and Pentarou, the TwinBee rumour, the agency and its jobs: ja Wikipedia (あらすじ).
-- Picture: psxdatacenter ss1 (the opening).
+## Opening the books
+- Two years after Gokujou Parodius, Takosuke back on Earth with nothing, wanting to live like his grandfather, Vic Viper
+  and Pentarou, the TwinBee rumour, the agency, Takosuke its head and Pentarou its bookkeeper (所長, 会計), the jobs:
+  ja Wikipedia (あらすじ). The rent and “rich by Friday” are margin jokes, not the game's.
+- Picture: psxdatacenter ss1.
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
 
-## Getting started
+## Taking on staff
 - Eight characters, sixteen with the second players, two players at once: ja Wikipedia; psxdatacenter.
-- The game carrying on while a player chooses: English Wikipedia.
-- Missions deciding the next stage: psxdatacenter; ja Wikipedia. Unlimited continues: English Wikipedia.
-- Memory card, one block: psxdatacenter.
-- Picture: psxdatacenter ss4 (the select screen).
+- The game carrying on while a player chooses, unlimited continues: English Wikipedia.
+- A quota on every stage deciding the next: ja Wikipedia. Memory card, one block: psxdatacenter.
+- Picture: psxdatacenter ss4.
 - Links: https://psxdatacenter.com/games/J/S/SLPM-86009.html · https://en.wikipedia.org/wiki/Sexy_Parodius
 
-## Controls
+## Office equipment
 - D-pad to move, Start to pause: psxdatacenter.
-- psxdatacenter lists Square, Circle, Triangle and Cross all as fire. Square for shot and Cross for power up, and
-  holding for a stream of fire: ASSUMED; check on the disc.
-- Missiles, lasers and options firing with the shot: the series’ rule (ja Wikipedia, each character’s weapons).
+- Square for shot and Cross for power up, and holding for a stream of fire: ASSUMED (psxdatacenter lists every face
+  button as fire); the page says so.
+- Missiles, lasers and Options firing with the shot: the series' rule (ja Wikipedia, each character's weapons).
 - Links: https://psxdatacenter.com/games/J/S/SLPM-86009.html
 
-## The power-up meter
-- Capsules, the light moving along the meter and taking what is lit: ja Wikipedia (the meters listed per character;
-  the roulette capsule). Capsule enemies: ja Wikipedia (ベル: カプセルを所持する敵).
-- Vic Viper’s meter: ja Wikipedia. ? is the barrier and none forms while a bell’s power works: ja Wikipedia (共通事項).
-- The roulette capsule stopping as the stage changes: ja Wikipedia.
+## Requisitions
+- Capsules, the light moving along the meter, taking what is lit, a meter for each character, Vic Viper's meter, ? as
+  the barrier and no barrier while a bell works, the roulette capsule stopping as the stage changes, OH! emptying all
+  but the barrier: ja Wikipedia (共通事項, each character). The meter drawing is a diagram made for the manual.
 - Picture: psxdatacenter ss7.
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
 
-## Bells
-- Bells from capsule enemies, yellow for points, the scores in a row and back to 500, colour every five shots,
-  vanishing if shot too much, the order and names (Super Bomb, Big, Alex, Kiku Beam, All Capsule), Alex and his
-  health: ja Wikipedia (ベル). “Giant” is the Japanese 巨大化無敵, shown as “Big” on screen.
+## Sundry income
+- Bells from capsule enemies, yellow scores 500, 1,000, 2,500, 5,000, 10,000 in a row and back to 500 on a miss, a
+  colour change every five hits, vanishing if shot too much, the colours and powers, Alex: ja Wikipedia (ベル).
+  “Giant” is 巨大化無敵, shown as Big on screen. The bell drawings are diagrams made for the manual.
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
 
-## Missions
-- Missions per stage, their kinds, the branch after stages 2 and 3 to A or B, the surprise boss stage, all missions
-  and the final stage leading to the special stage: ja Wikipedia (ステージ紹介); English Wikipedia; psxdatacenter.
-- The mission counter at the top of the screen: psxdatacenter screenshots (ss10–16, a coin counter beside the score).
-- Pictures: psxdatacenter ss9 (MISSION 2) and ss10.
+## The jobs book
+- Stages 1, 2, 5 and 6 with their quotas and bosses, the counter, the results screen after every stage, stage 6's 200
+  seconds, the flying pigs adding time, the time-out ending the stage with the bad ending, the boss parade and its five
+  bosses, the special stage, how it opens and 1,000,000 per life left: ja Wikipedia (ステージ紹介).
+- Pictures: psxdatacenter ss9 and ss10. “In the black at last!!” and the coins scrawl are margin jokes.
+- Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
+
+## Profit and loss
+- The branch after stages 2 and 3, 3A, 3B, 4A and 4B with their quotas and bosses, Medusa's gaze, the boss parade
+  counting as a quota met, the special stage needing every quota: ja Wikipedia (ステージ紹介). The 4A boss's name is
+  not legible on the page: to check in the game (docs/action-items.md).
+- Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
+
+## The payroll
+- The eight characters, their weapons and second players: ja Wikipedia (each character); psxdatacenter (the pairs);
+  Shooting Star from TwinBee Yahho! flown by Ace: English Wikipedia. Wages are a margin joke.
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス · https://en.wikipedia.org/wiki/Sexy_Parodius
 
-## Characters
-- Vic Viper (Gradius, its meter, Lord British), Ivan (cyborg rockhopper penguin, his weapons, Toby), Hikaru (her
-  weapons, Akane), Mambo (the sunfish’s weapons, Samba): ja Wikipedia; psxdatacenter (the pairs).
-- Links: https://ja.wikipedia.org/wiki/セクシーパロディウス · https://psxdatacenter.com/games/J/S/SLPM-86009.html
-
-## More characters
-- Michael (a pig; weapons; the grey pig Gabriel), Koitsu (weapons, the bell-shaped barrier, Aitsu), Option (Vic
-  Viper’s option, changing shape, Multiple), Shooting Star (TwinBee Yahho!, Ace, weapons, Black Viper): ja
-  Wikipedia; English Wikipedia.
-- Links: https://ja.wikipedia.org/wiki/セクシーパロディウス · https://en.wikipedia.org/wiki/Sexy_Parodius
-
-## Two players
-- Energy building between close ships and its shot, purple swirling shots, homing hearts, rockets: English
-  Wikipedia. Pairings and special combinations: ja Wikipedia (相性). Carrying on while a player chooses: English
-  Wikipedia.
-- Picture: psxdatacenter ss13.
+## The staff rota
+- Energy building between close ships and its shot, purple swirling shots, homing hearts, rockets: English Wikipedia.
+  Pairings and special combinations: ja Wikipedia (相性). The grid is left blank for the player: the Japanese manual's
+  chart is not online.
 - Links: https://en.wikipedia.org/wiki/Sexy_Parodius · https://ja.wikipedia.org/wiki/セクシーパロディウス
 
-## Hints and tips
-- Drawn from the rules above (ja Wikipedia). OH! empties everything but the barrier: ja Wikipedia (共通事項).
-- The all-power-ups code: psxdatacenter (misc codes).
+## Economies
+- Drawn from the rules above (ja Wikipedia). OH!: ja Wikipedia (共通事項). The all-power-ups code: psxdatacenter (misc
+  codes).
 - Picture: psxdatacenter ss18.
 - Links: https://psxdatacenter.com/games/J/S/SLPM-86009.html · https://ja.wikipedia.org/wiki/セクシーパロディウス
 
-## Behind the scenes
-- March 1996 arcades, fifth in the series, first with a boss health gauge and mission branching: ja Wikipedia.
-  Parody of Gradius and other Konami games, Game Machine 15 April 1996 sixth place, KCET ports out 1 November 1996,
-  unlimited continues and the special stage on the title screen, Shutaro Iida and Aria of Sorrow, Parodius Portable:
-  English Wikipedia. Parodius Portable in January 2007: ja Wikipedia.
-- Pictures: the Japanese PlayStation and Saturn fronts (LaunchBox).
+## Company history
+- March 1996 arcades, fifth in the series, first with a boss health gauge and branching: ja Wikipedia. Parody of
+  Gradius, Game Machine 15 April 1996 sixth place, KCET ports out 1 November 1996, unlimited continues and the special
+  stage on the title screen, Parodius Portable in 2007: English Wikipedia.
+- Picture: the Japanese PlayStation front (LaunchBox).
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス · https://en.wikipedia.org/wiki/Sexy_Parodius
 
 ## Translator’s notes
-- セクパロ, Takosuke as head, Pentarou as the books, Mambo’s renaming and the Moai battleship, Vic Viper’s voice lines
-  and OH!: ja Wikipedia. The tagline: the Japanese back cover. Takosuke an octopus and Pentarou a penguin: ASSUMED
-  from the series and the cover art.
+- セクパロ, 所長 and 会計, ノルマ: ja Wikipedia. The tagline: the Japanese back. The money in the book is the agency's
+  joke; the game scores in points.
+- Links: https://ja.wikipedia.org/wiki/セクシーパロディウス
+
+## Closing the books
+- Stage 6's time limit, the bad ending on a time-out, the special stage after every quota and stage 6: ja Wikipedia.
+  Takosuke making off with the money in the bad ending: Sega Retro and HardcoreGaming101 as summarised in search
+  results (ASSUMED until seen in the game). The closing balances are the book's joke.
+- Links: https://segaretro.org/Sexy_Parodius · https://ja.wikipedia.org/wiki/セクシーパロディウス
+
+## Your own accounts
+- A blank page for the player's own scores.
+
+## Back cover
+- Serial and legal lines, as on the box. “Any job! Any fee!”: the agency's line, from the story (ja Wikipedia).
 - Links: https://ja.wikipedia.org/wiki/セクシーパロディウス

@@ -4,9 +4,11 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Sexy Parodius (PS1, SLPM 86009)
-- [ ] **Pick** from `research/sexy-parodius.md`: an edition (Original, in English is recommended; The Takosuke Agency
-      is the alternative) and a manual (The agency ledger is recommended; GOOD or BAD? and The programme are the
-      others). The first pass (PR 25) is kept as `sexy-parodius-nouveau` either way.
+- [x] **Picked** (6 December 2026): Original, in English, with The agency ledger. The Takosuke Agency, GOOD or BAD? and
+      The programme kept for later; the first pass kept as `sexy-parodius-nouveau`.
+- [ ] **Review the build** (`npm run sheet -- sexy-parodius`; manual pages via `npm run diff -- sexy-parodius` in
+      out/current/): the English logo on the front and disc, the back (my translations, marked ASSUMED) and the 20-page
+      ledger. Then say “merge PR 63”, and close PR 25 (it is inside PR 63).
 - [ ] **600 dpi scans of the PS back and disc:** both are 640 px online. The build works without them (Saturn back
       layout, disc redrawn), but the disc sprites would be sharper.
 - [ ] **The English SEXY PARODIUS logo:** only 512 px online. A bigger copy, or your OK to rebuild it at print size from
