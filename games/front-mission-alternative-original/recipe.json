@@ -1,0 +1,189 @@
+{
+ "about": "Front Mission Alternative, Original, in English: Square's 1997 Japanese box (SLPS 00953, the first print; the catalogue lists the 2006 reissue SLPM 87398) as if Squaresoft had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (808 px), launchbox/box-back-japan.jpg (500 px, below print size), launchbox/disc-japan.png (500 px). Build: npm run recipe -- front-mission-alternative-original --sheet",
+ "art": "front-mission-alternative",
+ "fonts": {},
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    63,
+    808,
+    743
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       679,
+       0,
+       808,
+       140
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.jpg",
+   "crop": [
+    78,
+    0,
+    422,
+    427
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       0,
+       0,
+       80,
+       150
+      ]
+     ],
+     "ink": "light",
+     "soft": 3,
+     "min": 50,
+     "grow": 3
+    },
+    {
+     "id": "B9",
+     "op": "lift",
+     "rects": [
+      [
+       396,
+       0,
+       427,
+       427
+      ]
+     ],
+     "ink": "light",
+     "soft": 3,
+     "min": 50,
+     "grow": 3
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       74,
+       398,
+       240,
+       427
+      ]
+     ],
+     "ink": "light",
+     "soft": 3,
+     "min": 50,
+     "grow": 3
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       240,
+       398,
+       336,
+       427
+      ]
+     ],
+     "ink": "light",
+     "min": 50,
+     "grow": 3,
+     "soft": 3
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       74,
+       310,
+       200,
+       399
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      84,
+      298,
+      271,
+      374
+     ]
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-japan.png",
+   "crop": [
+    0,
+    0,
+    500,
+    500
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       68,
+       196,
+       154,
+       306
+      ]
+     ],
+     "ink": "light",
+     "soft": 3,
+     "min": 50,
+     "grow": 3
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       334,
+       236,
+       416,
+       364
+      ]
+     ],
+     "ink": "light",
+     "soft": 3,
+     "min": 50,
+     "grow": 3
+    }
+   ]
+  }
+ }
+}
