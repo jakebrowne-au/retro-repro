@@ -143,7 +143,7 @@ export function build(slug) {
       ...(k === 0 ? [-.45, -.22, 0, .22, .45].map(a => line(cx, 82, cx + Math.sin(a) * 40, 82 - Math.cos(a) * 50, P.acc, .5, { dash: [1.2, 1.4] })) : [box(cx - 1.4, 31, 2.8, 50, { fill: P.hot, r: 1.4 }), box(cx - .6, 31, 1.2, 50, { fill: '#ffffff', r: .6 })]),
       { t: 'poly', pts: [[cx, 81], [cx + 3, 87], [cx - 3, 87]], fill: P.ink }, Tx(x, 91.4, 14, k ? 'HOLD' : 'TAP', { f: COND, wt: 800, s: 2.6, c: P.acc, a: 'center' })]; })]));
   // 8 bombs
-  Pg.push(page(8, 'Bombs', [...head('Bombs', 'Spread or laser'), Tx(L, 27, CW, T.bombs, { s: 2.4, h: 44 }), ...shot('ss8', L, 74, 44, 'A bomb going off'), ...shot('ss7', L + 48, 74, 44)]));
+  Pg.push(page(8, 'Bombs', [...head('Bombs', 'Spread or laser'), Tx(L, 27, CW, T.bombs, { s: 2.4, h: 44 }), ...(V.shot.ar < 1 ? [...shot('ss8', L, 72, 22, 'A bomb going off'), ...shot('ss7', L + 26, 72, 22)] : [...shot('ss8', L, 74, 44, 'A bomb going off'), ...shot('ss7', L + 48, 74, 44)])]));
   // 9–10 the centre spread, read TATE as one tall screen: the upper page counts the chain, the lower explains it
   // DonPachi's window is half a second; DoDonPachi's is looser and unpublished, so its upper page counts the chain instead
   const big = slug === 'donpachi' ? ['0.5', 'SECONDS BETWEEN KILLS', 'Each kill inside the window adds to the chain. The chain runs on to the next page.']
