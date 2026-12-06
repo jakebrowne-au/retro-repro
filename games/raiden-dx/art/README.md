@@ -16,5 +16,10 @@ Japanese scans. settings.json looks for:
 - `psxdc/`: screenshots ss1–20 and the 500 px front and back (`F-500.jpg`, `B-500.jpg`) of SLPS-00728 from
   psxdatacenter
 
+- `original/`: the Original, in English edition (`original.mjs`, `strip.mjs`): `front.png` (RAIDEN DX on the red bar in
+  place of the katakana), `back-panel.png` (the Japanese back localised), `disc-art.png` (the disc's katakana replaced),
+  `seibu.png` (SEIBU KAIHATSU in white) and `strip.png` (the stage drawn for the One long stage manual, 841 × 127 mm)
+- The first pass (`front.png`, `disc-art.png`, `back-ground.png`) is used by `games/raiden-dx-thunder`.
+
 Any file that is missing is simply left out. Logos come from `assets/logos/ps1-pal/`. The tall letters use Anton
 (`fonts/open/`).

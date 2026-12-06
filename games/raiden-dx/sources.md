@@ -24,16 +24,19 @@ Main sources:
 - The Japanese back cover (LaunchBox): the slogan 雷電は進化し続ける!, “1〜9ブロック” on the memory card.
 
 ## Back of box
+The Original, in English edition keeps the Japanese back (the scan's layout, art, captures and course select screen)
+and sets its lines again in English (scripts/prep/raiden-dx/original.mjs).
 - Serial SLPS 00728, © 1997 Seibu Kaihatsu, Nihon System: psxdatacenter; the Japanese disc.
 - 1–2 players: psxdatacenter; ja Wikipedia (2人同時プレイ). Memory card 1–9 blocks: the Japanese back (psxdatacenter
-  says 1 block; the back’s range is used).
-- “Raiden keeps on evolving!”: the Japanese back’s slogan, 雷電は進化し続ける!, translated.
-- The story (the Crystals returning, the Raiden Mk-II built from their technology): ASSUMED from the series’ story as
-  told on the Japanese back; the fighter’s name is from ja Wikipedia.
-- Three courses, Training one long stage, Novice five stages, Expert eight reworked stages and a hidden ninth, the
-  skill rating: ja Wikipedia.
-- Power-up items (Vulcan, Laser, Plasma, Nuclear, Homing): ja Wikipedia.
-- Captions: the screenshots themselves.
+  says 1 block; the back's range is used).
+- “RAIDEN keeps on evolving!”: the Japanese back's headline, 雷電は進化し続ける!, translated.
+- The three bullets: the Japanese back's three lines (the three courses with different stages and play, freely chosen;
+  the skill rating on each course; many secrets and bonus features across all three, for long play after every level is
+  cleared), translated by Claude: ASSUMED until checked by a reader of Japanese.
+- The caution box: the Japanese back's 注意 box (read this manual and the console's manual before use; young children
+  with an adult), translated.
+- SEIBU KAIHATSU, published in Japan by Nihon System: the back's セイブ開発 and 発売元:(株)日本システム.
+- The front's RAIDEN DX bar: the romanised title in place of the katakana reading ディー・エックス (the front scan).
 
 ## Story
 - The Raiden Mk-II, 超高空戦闘爆撃機 (super high-altitude fighter-bomber): ja Wikipedia.
@@ -41,7 +44,14 @@ Main sources:
   against the PlayStation game’s own text).
 - A new version of Raiden II, rebalanced, three courses: ja Wikipedia; en Wikipedia.
 
+## Take-off
+- Training as one stage about three times the usual length, played to its end: ja Wikipedia. “About fifteen minutes”:
+  ASSUMED, a round figure for the mission clock (not found in a source; to time in the game). The map of the stage (airbase, fields, coast, sea, city, fortress) is drawn for the manual
+  and is not the game's own route.
+
 ## Getting started
+- BGM MODE and NEW RELEASE, Viper Phase 1 after one play, ARCADE 2–4 under GAME CONFIG, replay and gallery: ja Wikipedia
+  (移植版, citing PlayStation Magazine Support Technic, May 1997).
 - Start, the three courses: ja Wikipedia.
 - The lightning bolt flashing yellow and red, its colour choosing the first bombs: ja Wikipedia (稲妻マーク).
 - Player 1 red, player 2 blue, the skill rating at the end: ja Wikipedia.
@@ -62,6 +72,12 @@ Main sources:
 - 2,000,000 points on one credit in the PlayStation version: ja Wikipedia (移植版).
 - Source: https://ja.wikipedia.org/wiki/雷電DX
 
+## Shots
+- Shot items changing colour, eight levels, switching, Vulcan, Laser, Plasma: as Weapons below.
+
+## Missiles
+- Missiles four levels, Nuclear and Homing, 5,000 for a full-power pick-up of its own colour: ja Wikipedia.
+
 ## Weapons
 - Shot items changing as they drift, eight levels, switching on another colour: ja Wikipedia (アイテム; eight levels
   from en Wikipedia, Raiden II).
@@ -74,6 +90,9 @@ Main sources:
 - Medal 500 falling as it dulls, 3,000 when it flashes; Blue Medal 3,000 falling, 10,000 when it flashes: ja Wikipedia.
 - Full Power (P), 1UP in certain stages: ja Wikipedia.
 - Source: https://ja.wikipedia.org/wiki/雷電DX
+
+## The skill rating
+- The rating when the game ends (腕前判定), and the Mission Advanced conditions: as Mission Advanced below.
 
 ## Mission Advanced
 - The four conditions, the buzzer during the rating, the harder Novice and then Expert that follow: ja Wikipedia.
@@ -106,6 +125,9 @@ Main sources:
 - Nihon System, 11 April 1997, new soundtrack, Viper Phase 1, arcade original, harder settings, replays and gallery:
   psxdatacenter; ja and en Wikipedia. Hamster’s reissue in 2000: en Wikipedia.
 - Never released in Europe: psxdatacenter lists only the Japanese releases.
+
+## Behind the scenes · Translator’s notes
+- As Behind the scenes and Translator’s notes.
 
 ## Translator’s notes
 - 雷電 (thunder and lightning), 練習 / 初級 / 上級, 腕前判定, 超高空戦闘爆撃機・雷電マークII: ja Wikipedia.

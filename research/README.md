@@ -34,7 +34,7 @@ No two boxes borrow the same kind of object, so the set never repeats itself.
 | [Genei Tougi](genei-tougi.md) | “Fight night poster” | Ink, newsprint and wood type | Letterpress fight bill | Undercard bracket | Championship medal |
 | [Silhouette Mirage](silhouette-mirage.md) | “Turn it around” | A reversible cover | Blue side / pink side | Facing diagram | Two-tone split |
 | [Sexy Parodius](sexy-parodius.md) | “A Takosuke Agency Mystery” | A pulp paperback, told straight | Pulp cover | Paperback back | 7-inch single label |
-| [Raiden DX](raiden-dx.md) | “The cabinet in a box” | Made of cabinet parts | Backlit marquee | Instruction card | Coin door |
+| [Raiden DX](raiden-dx.md) | “Original, in English”; alternative “The cabinet in a box” | Made of cabinet parts | Backlit instruction card | Power-up chart | Coin door |
 | [Zanac × Zanac](zanac-x-zanac.md) | “×: two eras crossed” | The × is literal | 1986 and 2001 crossed | Timeline | Anniversary pressing |
 | [Panzer Bandit](panzer-bandit.md) | “Two planes” | Depth, in layers | Cut-paper diorama | Stage cross-section | Stacked paper rings |
 | [Dragon Quest IV](dragon-warrior-iv.md) | “The Book of Chapters” | Chapters and a mini medal | Toriyama with ribbon bookmarks | Chapter index | Mini medal |
