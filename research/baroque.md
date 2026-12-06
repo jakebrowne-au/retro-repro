@@ -86,6 +86,9 @@ In `~/Documents/retro-library/ps1/SLPM-86341/` and `SLPM-86328/` (fetched 6 Dece
 
 Missing online: the manual, the inlay, the standard SLPM 86341 disc, the key ring.
 
+**Picked (Jake, 6 December 2026):** Original, in English, with The descent manual. “The misshapen pearl” is kept for
+later.
+
 ## Edition – “Original, in English” (recommended)
 
 `games/baroque`

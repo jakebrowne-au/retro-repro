@@ -4,8 +4,9 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Baroque (PS1, SLPM 86341)
-- [ ] **Pick the edition and the manual** (`research/baroque.md`): Original, in English (recommended) or The misshapen
-      pearl; and a manual: The descent (recommended), The catechism or The warping grid.
+- [x] **Picked** (6 December 2026): Original, in English, with The descent manual. The misshapen pearl is kept for later.
+- [ ] **Check the built edition** once it lands (`games/baroque`): the English text wall, the back copy (my
+      translations, marked ASSUMED) and the redrawn disc grid.
 - [ ] **600 dpi scans of your copy:** front, back, disc, spine and inlay of the first print. The front matters most:
       only a 512 px copy exists online, and its text wall needs reading at full size.
 - [ ] **The manual**, every page (none online).
