@@ -3,6 +3,15 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Thunder Force V: Perfect System – Original, in English (PS1, SLPS 01406; edit recipe)
+- [ ] **Go through the change list** on the design desk (Thunder Force V → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: title treatment (logo moved right of the PAL box, as built), keep or drop the
+      Saturn magazine medal, whether the North American release should guide the English, spine wording, picture source.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 500 px, 678 px and a 1000 px disc photo,
+      so the print is soft and the disc keeps a few soft patches.
+- [ ] **A reader of Japanese** to check the back’s headline, six bullets and the front medal (my translations, marked
+      ASSUMED).
+
 ## Genei Tougi – Original, in English (PS1, SLPS 00491; edit recipe pilot)
 - [ ] **Go through the change list** on the design desk (Genei Tougi → Original, in English): approve, reject or note
       each row. Two picks in the Q&A: English title large with the kanji small (as built) or the kanji logo kept
