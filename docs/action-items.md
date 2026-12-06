@@ -4,7 +4,7 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Raiden DX (PS1, SLPS 00728)
-- [ ] **Pick from the brief** (`research/raiden-dx.md`, PR to come): Original, in English (recommended) or The cabinet
+- [ ] **Pick from the brief** (`research/raiden-dx.md`, PR 62): Original, in English (recommended) or The cabinet
       in a box, and one manual: One long stage (recommended), Strike or Mission Advanced.
 - [ ] **600 dpi scan of the back:** only 638 px online, and it is the piece to localise.
 - [ ] **The 1997 front without the obi** (the big copy online is the 2000 Major Wave reissue), plus spine, obi and inlay.
