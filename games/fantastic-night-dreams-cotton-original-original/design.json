@@ -1,0 +1,254 @@
+{
+ "game": "fantastic-night-dreams-cotton-original",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/fantastic-night-dreams-cotton-original-original` · edition name “Original, in English”\n\nSuccess’s 1999 Japanese box (SLPS 02034) as if Success had put it out in Europe, with only the words changed. The front is one painting: Cotton, Silk and the fairy queen by a moonlit lake, with the FANTASTIC NIGHT DREAMS / COTTON / ORIGINAL logo already in English and set low over the sand, so the only words to go are the katakana line and the © foot. The catch is the shape: the Japanese front is nearly square and the PAL window is shorter, so the crop moves down 125 px to keep ORIGINAL clear of the black band, trimming the top of the queen’s hair. The back is busy (headline, four screenshots in frames, a big blurred Cotton) so it is kept and only localised (Gradius Gaiden ruling); the SUCCESS logo and its web address stay, the Tokyo address goes. The disc is pale grey with pink line art; only the Japanese furniture and the katakana on the ribbon go. Online scans are below print size (back 654 px, about a third), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/fantastic-night-dreams-cotton-original-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- fantastic-night-dreams-cotton-original-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Front crop: moved down 125 px so the ORIGINAL line clears the PAL band (the top of the fairy queen’s hair and the PlayStation corner go), or keep the top and re-set the logo higher from the clear logo? Built: moved down.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Spine: COTTON ORIGINAL as on the Japanese spine (as built), or the full FANTASTIC NIGHT DREAMS COTTON ORIGINAL?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Back: the panel is cropped to the PAL shape at the right (only blurred art and the web address bar go). Keep it so, or keep the full width and let the top edge stretch into the bleed?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q4",
+   "from": "claude",
+   "q": "Back headline: “Cotton and her fairy sidekick Silk star in a rip-roaring, smash-’em-up fantasy shooter!” (as built, close to 痛快バカボコ), or plainer: “A thrilling fantasy shooter starring Cotton and her fairy companion Silk”?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: front 1385 px, back 654 px, disc a 1500 px photo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted (the moon below it kept); the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Katakana line コットンオリジナル under the logo",
+   "change": "Lifted, the sand rebuilt; the crop now ends just under ORIGINAL, so the band never shows it",
+   "why": "The English name is already in the logo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Square Japanese front",
+   "change": "Cropped to the PAL window from 125 px down, so the whole logo and the SUCCESS mark stay above the band",
+   "why": "The logo sits low; a top-aligned crop cuts ORIGINAL off",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "©SUCCESS 1991,1999 along the foot",
+   "change": "Dropped with the strip below the crop; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "SUCCESS logo right of COTTON",
+   "change": "Kept as printed",
+   "why": "The publisher’s own mark, already in English",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "White headline コットンとお供の妖精シルクが繰り広げる、痛快バカボコファンタジーシューティング",
+   "change": "“Cotton and her fairy sidekick Silk star in a rip-roaring, smash-’em-up fantasy shooter!” in white with a dark keyline and the pink drop",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Four white captions under the screenshots",
+   "change": "“Take charge of Cotton, the tomboy witch, and send the monsters packing!”, “Collect seven WILLOWs and win the big, the great WILLOW!”, “Hordes of monsters lie in wait on every stage.”, “Magic: Fire Dragon!”",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame, a little shorter so it clears the PAL feature row",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "株式会社サクセス, the Tokyo address, phone and fax, and the http://www.success-corp.co.jp bar",
+   "change": "Lifted with the red web address bar (it falls outside the PAL panel crop); the SUCCESS logo stays",
+   "why": "A PAL back carries no Japanese address; © line in the legal column",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: COTTON ORIGINAL, as the Japanese spine reads",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 02034, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "Katakana line コットンオリジナル on the ribbon under the disc logo",
+   "change": "Lifted; the pink ribbon rebuilt",
+   "why": "As on the front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "SUCCESS logo right of the hole",
+   "change": "Kept as printed",
+   "why": "The publisher’s own mark",
+   "status": "approved",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "about": "Fantastic Night Dreams: Cotton Original, Original, in English: Success's 1999 Japanese box (SLPS 02034) as if Success had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (1385 px), psxdc/B-ALL.jpg (654 px, about a third of print size), launchbox/disc-japan.png (1500 px). Build: npm run recipe -- fantastic-night-dreams-cotton-original-original --sheet",
+ "art": "fantastic-night-dreams-cotton-original",
+ "fonts": {
+  "M PLUS Rounded 1c": [
+   {
+    "file": "fonts/open/m-plus-rounded-1c-latin-800-normal.woff2",
+    "weight": 800
+   },
+   {
+    "file": "fonts/open/m-plus-rounded-1c-latin-700-normal.woff2",
+    "weight": 700
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    125,
+    1385,
+    1290
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       1180,
+       0,
+       1385,
+       212
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       436,
+       1286,
+       934,
+       1360
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/B-ALL.jpg",
+   "crop": [
+    26,
+    0,
+    458,
+    512
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       34,
+       10,
+       110,
+       86
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       112,
+       4,
+       498,
+       60
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       34,
+       193,
+       172,
+       225
+      ],
+      [
+       177,
+       193,
+       327,
+       237
+      ],
+      [
+       34,
+       347,
+       177,
+       380
+      ],
+      [
+       178,
+       346,
+       268,
+       367
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       385,
+       398,
+       512,
+       420
+      ],
+      [
+       262,
+       421,
+       502,
+       452
+      ],
+      [
+       260,
+       453,
+       492,
+       476
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       28,
+       481,
+       352,
+       512
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "Cotton and her fairy sidekick Silk star in\na rip-roaring, smash-'em-up fantasy shooter!",
+     "box": [
+      40,
+      13,
+      450,
+      62
+     ],
+     "font": "M PLUS Rounded 1c",
+     "weight": 800,
+     "align": "left",
+     "lineHeight": 1.08,
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#2a1030",
+       "width": 0.26
+      }
+     ],
+     "shadow": [
+      {
+       "colour": "rgba(240,150,200,0.9)",
+       "x": 0.04,
+       "y": 0.06,
+       "blur": 0
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Take charge of Cotton, the\ntomboy witch, and beat\nthe monsters!",
+     "box": [
+      36,
+      195,
+      172,
+      228
+     ],
+     "font": "M PLUS Rounded 1c",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.12,
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#1a0d24",
+       "width": 0.28
+      }
+     ],
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Collect seven WILLOWs and win\nthe big, the great WILLOW!",
+     "box": [
+      179,
+      195,
+      325,
+      224
+     ],
+     "font": "M PLUS Rounded 1c",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.12,
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#1a0d24",
+       "width": 0.28
+      }
+     ],
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Hordes of monsters lie in wait\non every stage.",
+     "box": [
+      36,
+      349,
+      175,
+      378
+     ],
+     "font": "M PLUS Rounded 1c",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.12,
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#1a0d24",
+       "width": 0.28
+      }
+     ],
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Magic: Fire Dragon!",
+     "box": [
+      180,
+      348,
+      266,
+      365
+     ],
+     "font": "M PLUS Rounded 1c",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.12,
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#1a0d24",
+       "width": 0.28
+      }
+     ],
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       31,
+       379,
+       261,
+       476
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      33,
+      381,
+      259,
+      455
+     ]
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-japan.png",
+   "crop": [
+    0,
+    0,
+    1500,
+    1500
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       90,
+       592,
+       322,
+       845
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       96,
+       878,
+       324,
+       932
+      ]
+     ],
+     "ink": "dark",
+     "max": 192,
+     "grow": 7,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       326,
+       596,
+       505,
+       652
+      ]
+     ],
+     "ink": "dark",
+     "max": 207,
+     "grow": 7,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       326,
+       664,
+       514,
+       702
+      ]
+     ],
+     "ink": "dark",
+     "max": 207,
+     "grow": 6,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       332,
+       850,
+       540,
+       917
+      ],
+      [
+       540,
+       850,
+       560,
+       917
+      ]
+     ],
+     "ink": "dark",
+     "max": 180,
+     "grow": 5,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       336,
+       920,
+       478,
+       997
+      ]
+     ],
+     "ink": "dark",
+     "max": 202,
+     "grow": 7,
+     "soft": 4
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       592,
+       1352,
+       892,
+       1408
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       514,
+       664,
+       548,
+       702
+      ]
+     ],
+     "ink": "dark",
+     "max": 190,
+     "grow": 3,
+     "soft": 3
+    }
+   ]
+  }
+ }
+}
