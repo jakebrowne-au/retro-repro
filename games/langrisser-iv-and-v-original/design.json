@@ -1,0 +1,201 @@
+{
+ "game": "langrisser-iv-and-v",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/langrisser-iv-and-v-original` · edition name “Original, in English”\n\nMasaya’s 1999 Japanese box (SLPS 01818〜9, two discs) as if Masaya had put it out in Europe, with only the words changed. The only online front is a 500 px scan with the obi still on, so the front is cropped from 80 px in: the painting of the three heroes under a red moon, with the LANGRISSER IV & V / FINAL EDITION logo already in English. The back (character painting, three screenshots, a vertical yellow headline) is kept and only localised (Gradius Gaiden ruling). No disc scan is online, so the disc is a placeholder on the front art. This round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/langrisser-iv-and-v-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- langrisser-iv-and-v-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Disc: no scan online. Can you scan Disc 1 (or both discs), or should I make a plain disc in the box’s look for now? Built: placeholder on the front art.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back headline: set vertically as on the Japanese back (as built), or horizontally across the top of the art?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Front: the online scan has the obi on; a scan without the obi would give the full painting on the left. Do you have the box to scan?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front (without the obi), back and Disc 1 at 600 dpi (online: front 500 px with obi, back 500 px, no disc)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F0",
+   "piece": "front",
+   "original": "Obi down the left (PlayStation logo, NTSC J, 封入特典 bonus trading cards, SLPS 01818〜9 and price) and the PlayStation-pattern strip along the foot",
+   "change": "Cropped off: the front is the painting from 80 px in, cropped to the PAL window from the top",
+   "why": "A PAL box has no obi; the art runs on under it",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "LANGRISSER IV & V / FINAL EDITION logo, top",
+   "change": "Kept as printed; the PAL logo box sits just left of the L",
+   "why": "Already in English",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Vertical yellow headline 1999の年、解きあかされし光と闇の運命。",
+   "change": "“1999: THE FATE OF LIGHT AND DARKNESS IS REVEALED” set vertically in yellow serif capitals where it stood",
+   "why": "The back’s pitch",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Three screenshot captions (Langrisser IV remade, Langrisser V difficulty, anime movies)",
+   "change": "Set in English under the same screenshots",
+   "why": "Feature captions",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "PlayStation-pattern strip, For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "日本コンピュータシステム株式会社 and the Tokyo address under the MASAYA logo",
+   "change": "Lifted; the MASAYA and NCS marks kept",
+   "why": "Japanese contact details",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: LANGRISSER IV & V",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "No disc scan online",
+   "change": "Placeholder: the PAL disc drawn on the front art until Jake scans Disc 1",
+   "why": "Nothing to localise yet",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}
