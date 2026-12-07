@@ -76,12 +76,13 @@ items off when they land.
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 640 px, 730 px and a 666 px disc photo.
 - [ ] **A reader of Japanese** to check the back’s headline and three bubbles (my translations, marked ASSUMED).
 
-## Thunder Force V: Perfect System – Original, in English (PS1, SLPS 01406; edit recipe)
+## Thunder Force V: Perfect System – Original, in English (PS1, SLPS 01406; edit recipe, second pass 7 December 2026)
 - [ ] **Go through the change list** on the design desk (Thunder Force V → Original, in English): approve, reject or
-      note each row. Picks in the Q&A: title treatment (logo moved right of the PAL box, as built), keep or drop the
-      Saturn magazine medal, whether the North American release should guide the English, spine wording, picture source.
-- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 500 px, 678 px and a 1000 px disc photo,
-      so the print is soft and the disc keeps a few soft patches.
+      note each row. The second pass rebuilt the front from the US magazine advert (rows F0, F2, F6) and redrew the
+      medal (F3). Still open in the Q&A: whether the North American release should guide the English, spine wording.
+- [ ] **600 dpi scans of the Japanese back and disc:** online they are 678 px and a 1000 px disc photo. A flat disc scan
+      would clear the last faint green specks where the katakana crossed the wireframe. The front now comes from the
+      2392 px US advert, so a front scan is only needed if you want the Japanese framing back.
 - [ ] **A reader of Japanese** to check the back’s headline, six bullets and the front medal (my translations, marked
       ASSUMED).
 

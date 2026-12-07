@@ -6,6 +6,7 @@ change list in `design.json`. `npm run audit -- thunder-force-v-original` reads 
 
 ## Back of box
 - Japanese front and back: psxdatacenter covers (500 and 678 px; no hi-res scan exists for this serial), https://psxdatacenter.com/games/J/T/SLPS-01406.html. Disc: LaunchBox (disc, Japan, 1000 px photo), https://gamesdb.launchbox-app.com/games/details/12570. Clear logo: LaunchBox (Clear Logo, World, 1200 px). All kept in ../thunder-force-v/art/, never in git.
+- Front picture (second pass, 7 December 2026): the US magazine advert for the Working Designs release, psxdatacenter hi-res scan SLUS-00727-A-ALL.jpg (2392 × 3248 px, 300 dpi), https://psxdatacenter.com/images/hires/U/T/SLUS-00727/SLUS-00727-A-ALL.html. Same Technosoft painting as the Japanese box, uncropped; kept as art/psxdc/advert-us.jpg, never in git.
 - PAL check: the catalogue (`npm run catalogue -- pal ps1 SLPS-01406`, eligible, checked 5 December 2026): no PAL release in Redump, psxdatacenter’s PAL list or LaunchBox. The North American release is SLUS 00727 (Working Designs / SPAZ, 1998), https://psxdatacenter.com/games/U/T/SLUS-00727.html.
 - Headline, from the Japanese back, translated by Claude (6 December 2026), ASSUMED until checked by a reader of Japanese:
   - ミリオンセラー「Thunder Force」シリーズの最新作がパワーアップしてついにプレイステーションで登場！ → “The latest in the million-selling Thunder Force series, powered up and on PlayStation at last!”

@@ -93,6 +93,23 @@ window.RECIPE = (() => {
     x.putImageData(id, 0, 0);
   }
 
+  // ---------- patch: clone real print over a hole, as a retoucher would, instead of a smooth fill ----------
+  // `from: [x0, y0, x1, y1]` (in `src`'s px, default this source) is drawn at `to: [x, y]` (or into `to: [x0, y0, x1, y1]`,
+  // scaled), `flip: "x" | "y" | "xy"`, with its edge feathered over `feather` px so the seam disappears.
+  function patch(c, op, imgs) {
+    const src = op.src ? imgs[op.src] : c; if (!src) throw new Error(`patch ${op.id}: ${op.src} not loaded`);
+    const [fx0, fy0, fx1, fy1] = op.from, fw = fx1 - fx0, fh = fy1 - fy0;
+    const [tx, ty, tx1, ty1] = op.to, tw = tx1 != null ? tx1 - tx : fw, th = ty1 != null ? ty1 - ty : fh;
+    const t = H.canvas(Math.round(tw), Math.round(th)), x = t.getContext('2d'); x.imageSmoothingQuality = 'high';
+    const fl = op.flip || ''; x.save(); x.translate(fl.includes('x') ? t.width : 0, fl.includes('y') ? t.height : 0); x.scale(fl.includes('x') ? -1 : 1, fl.includes('y') ? -1 : 1);
+    x.drawImage(src, fx0, fy0, fw, fh, 0, 0, t.width, t.height); x.restore();
+    const f = op.feather ?? 12; if (f > 0) { // alpha ramp from each edge
+      const id = x.getImageData(0, 0, t.width, t.height), d = id.data;
+      for (let y = 0; y < t.height; y++) for (let X = 0; X < t.width; X++) { const e = Math.min(X, y, t.width - 1 - X, t.height - 1 - y); if (e < f) { const a = (e + .5) / f; d[(y * t.width + X) * 4 + 3] *= a * a * (3 - 2 * a); } }
+      x.putImageData(id, 0, 0); }
+    c.getContext('2d').drawImage(t, tx, ty);
+  }
+
   // ---------- key: a cut-out logo from the source (alpha from ink), trimmed, scaled, optionally outlined ----------
   function key(c, spec) {
     const k = spec.key, W = c.width, Ht = c.height, x = c.getContext('2d'), id = x.getImageData(0, 0, W, Ht), d = id.data;
@@ -197,7 +214,7 @@ window.RECIPE = (() => {
     await fontsReady;
     const src = imgs[spec.source], s = H.canvas(src.width, src.height), sx = s.getContext('2d'); sx.drawImage(src, 0, 0);
     const ops = (spec.ops || []).filter(o => !o.skip);
-    for (const op of ops) if (op.op === 'lift') lift(s, op, imgs); else if (op.op === 'recolour') recolour(s, op);
+    for (const op of ops) if (op.op === 'lift') lift(s, op, imgs); else if (op.op === 'recolour') recolour(s, op); else if (op.op === 'patch') patch(s, op, imgs);
     if (spec.key) return { canvas: key(cropTo(s, spec.crop || [0, 0, s.width, s.height]), spec), boxes: [] };
     const crop = spec.crop === 'disc' ? findDisc(s) : spec.crop || [0, 0, s.width, s.height];
     const [cx0, cy0, cx1, cy1] = crop, cw = cx1 - cx0, ch = cy1 - cy0;
@@ -220,9 +237,19 @@ window.RECIPE = (() => {
       else if (op.op === 'rect') rect(x, op);
       else if (op.op === 'gradient') rect(x, { box: op.box, fill: { stops: op.stops, dir: op.dir } });
       else if (op.op === 'caution') caution(x, op);
+      else if (op.op === 'glow') glow(x, op);
     }
     x.setTransform(1, 0, 0, 1, 0, 0);
     return { canvas: o, crop, sc, dx, dy };
+  }
+  // glow: a soft airbrushed ellipse (the halo printed behind a title), `box`, `colour`, `alpha` (centre), `core` (0–1:
+  // how far out the centre's strength holds before it fades to nothing at the box's edge)
+  function glow(x, op) {
+    const [x0, y0, x1, y1] = op.box, [r, g, b] = hex(op.colour || '#ffffff'), a = op.alpha ?? .8, k = op.core ?? .35;
+    x.save(); x.translate((x0 + x1) / 2, (y0 + y1) / 2); x.scale((x1 - x0) / 2, (y1 - y0) / 2);
+    const gr = x.createRadialGradient(0, 0, 0, 0, 0, 1); gr.addColorStop(0, `rgba(${r},${g},${b},${a})`); gr.addColorStop(k, `rgba(${r},${g},${b},${a})`);
+    gr.addColorStop(k + (1 - k) * .5, `rgba(${r},${g},${b},${a * .35})`); gr.addColorStop(1, `rgba(${r},${g},${b},0)`);
+    x.fillStyle = gr; x.beginPath(); x.arc(0, 0, 1, 0, Math.PI * 2); x.fill(); x.restore();
   }
   const cropTo = (c, [x0, y0, x1, y1]) => { const o = H.canvas(x1 - x0, y1 - y0); o.getContext('2d').drawImage(c, -x0, -y0); return o; };
 

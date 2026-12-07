@@ -12,7 +12,7 @@
   "manual": "No manual in this edition.",
   "poster": "",
   "extras": "",
-  "references": "North American release: SLUS 00727 (Working Designs / SPAZ); its front and back are in art/launchbox/."
+  "references": "North American release: SLUS 00727 (Working Designs / SPAZ); its front and back are in art/launchbox/. Second pass (7 December 2026): the front is built from the US magazine advert (art/psxdc/advert-us.jpg, 2392 × 3248 at 300 dpi, from PSX Data Center)."
  },
  "qa": [
   {
@@ -27,9 +27,9 @@
    "id": "q2",
    "from": "claude",
    "q": "The medal cites a Sega Saturn magazine ranking. Keep it in English (as built) or drop it, as a PAL PlayStation publisher might have?",
-   "a": "",
+   "a": "Redraw it in English (Jake, 7 December 2026)",
    "at": "2026-12-06",
-   "answeredAt": ""
+   "answeredAt": "2026-12-07"
   },
   {
    "id": "q3",
@@ -51,9 +51,9 @@
    "id": "q5",
    "from": "claude",
    "q": "Picture source: the Japanese scan (500 px, full width, as built) or the North American front (about twice the resolution, but cropped on the left and needing the ESRB, Working Designs and SPAZ marks lifted)? Best of all is your own 600 dpi scan.",
-   "a": "",
+   "a": "The US magazine advert (Jake approved the second-pass plan, 7 December 2026)",
    "at": "2026-12-06",
-   "answeredAt": ""
+   "answeredAt": "2026-12-07"
   }
  ],
  "actions": [
@@ -77,12 +77,12 @@
   },
   {
    "id": "a3",
-   "text": "Once a flat disc scan lands, re-tune D1–D3 to clear the soft patches where the plate, legal lines and katakana crossed the wireframe",
+   "text": "Once a flat disc scan lands, re-tune D1–D3 to clear the soft patches where the plate, legal lines and katakana crossed the wireframe (second pass: lifts tightened and filled flat, no blur)",
    "owner": "claude",
    "piece": "disc",
-   "done": false,
+   "done": true,
    "at": "2026-12-06",
-   "doneAt": ""
+   "doneAt": "2026-12-07"
   }
  ],
  "moodboard": [],
@@ -115,6 +115,15 @@
  "order": 10,
  "changes": [
   {
+   "id": "F0",
+   "piece": "front",
+   "original": "Picture: the 500 px Japanese scan, blown up four times",
+   "change": "Rebuilt from the US magazine advert (psxdc SLUS-00727-A-ALL, 2392 px at 300 dpi): the same Technosoft painting, about five times the detail, with no PlayStation plate, medal or katakana printed on it",
+   "why": "Jake’s second-pass brief, approved 7 December 2026. The advert’s framing is a little tighter than the Japanese box",
+   "status": "approved",
+   "note": ""
+  },
+  {
    "id": "F1",
    "piece": "front",
    "original": "PlayStation logo on a black plate, top right",
@@ -127,8 +136,8 @@
    "id": "F2",
    "piece": "front",
    "original": "THUNDER FORCE V logo top left, with サンダーフォースV in small katakana above it and Perfect System in red script",
-   "change": "Lifted by its own shape and set again from the 1200 px clear logo, right of the PAL logo box (it sat where the box goes), with Perfect System recoloured to the box’s red with a white edge; the katakana dropped",
-   "why": "The logo is already English; it has to clear the PAL logo box, as Working Designs moved it for the North American front. The katakana reading is for Japanese buyers",
+   "change": "Lifted by its own shape off the US advert's painting and set again from the 1200 px clear logo, right of the PAL logo box, with Perfect System recoloured to the box’s red with a white edge. The ground it leaves is airbrushed into a soft lilac halo, as the advert and the Japanese box both glow behind the title, so no smear shows",
+   "why": "The logo is already English; it has to clear the PAL logo box, as Working Designs moved it for the North American front. Second pass (7 December 2026): Jake found the first front’s patches tacky; the halo replaces them",
    "status": "proposed",
    "note": ""
   },
@@ -136,9 +145,9 @@
    "id": "F3",
    "piece": "front",
    "original": "Gold medal: ユーザーランキング 第1位 (user ranking No. 1), right side",
-   "change": "Moved down so the logo’s V clears its ribbon, and set in English: USER RANKING / No.1 / SIX WEEKS RUNNING",
-   "why": "Keeps the box’s boast in English. The bottom arc is unreadable at 500 px, so its line comes from the back’s last bullet (ASSUMED). Alternative: drop the medal, as it cites a Sega Saturn magazine",
-   "status": "proposed",
+   "change": "Redrawn cleanly in English (red and gold ribbon, gold rim, blue face): USER RANKING / No.1 / SIX WEEKS RUNNING",
+   "why": "Keeps the box’s boast in English. The first pass enlarged a 62 px cut-out with a dark box round it; Jake was happy for it to be redrawn (7 December 2026). The bottom arc’s line comes from the back’s last bullet (ASSUMED)",
+   "status": "approved",
    "note": ""
   },
   {
@@ -156,6 +165,15 @@
    "original": "SLPS 01406 along the foot",
    "change": "Dropped with the strip below the window",
    "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F6",
+   "piece": "front",
+   "original": "(US advert only) WIN $10,000 contest block and sponsor logos, bottom left",
+   "change": "Lifted and shaded into a dark corner that runs into the PAL band",
+   "why": "The new picture source is the US magazine advert; its contest copy was never on a box",
    "status": "approved",
    "note": ""
   },
@@ -217,7 +235,7 @@
    "id": "B7",
    "piece": "back",
    "original": "Tecno Soft logo, bottom right",
-   "change": "Kept as printed",
+   "change": "Lifted from the foot, where the trim cut it in half, and set again just above it, right of the feature row",
    "why": "Publisher mark, as on the North American back",
    "status": "approved",
    "note": ""
@@ -244,7 +262,7 @@
    "id": "D1",
    "piece": "disc",
    "original": "Green PlayStation plate and the NTSC J box",
-   "change": "Lifted; the PAL disc layout sets its own",
+   "change": "Lifted tight to the plate and box, filled flat from the disc’s own teal (no grain), so nothing blurs round the PAL logo",
    "why": "Every PAL disc",
    "status": "approved",
    "note": ""
@@ -253,7 +271,7 @@
    "id": "D2",
    "piece": "disc",
    "original": "SLPS 01406, © and legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
-   "change": "Lifted; the PAL disc layout sets them",
+   "change": "Lifted block by block, filled flat from the disc’s teal; the wireframe struts beside them are kept",
    "why": "Every PAL disc",
    "status": "approved",
    "note": ""
@@ -262,7 +280,7 @@
    "id": "D3",
    "piece": "disc",
    "original": "サンダーフォースV in small katakana over the logo",
-   "change": "Lifted, as on the front",
+   "change": "Lifted by its green ink only, so the cream struts it crosses stay",
    "why": "Front and disc match",
    "status": "proposed",
    "note": ""

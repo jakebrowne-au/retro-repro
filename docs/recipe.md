@@ -77,6 +77,10 @@ Source pass (on the scan at its own size, before scaling):
   ground. Use it on a clean logo whose subtitle is printed in another colour on the box (Thunder Force V: the clear
   logo's white “Perfect System” set in the Japanese box's red with a white edge).
 
+- `patch` – clone real print over a hole instead of a smooth fill: `from` (a rect in `src`'s px; `src` defaults to
+  this source) drawn at `to` (`[x, y]`, or a rect to scale into), `flip` (`x`, `y`, `xy`), `feather` (px, default 12).
+  Ops run in order, so a patch after a lift covers the lift's fill with real detail.
+
 Draw pass (on the output, but still in source pixels):
 
 - `text` – `text` (`\n` for lines), `box`, `font`, `weight`, `italic`, `size` (else fitted to the box), `fit`
@@ -86,6 +90,8 @@ Draw pass (on the output, but still in source pixels):
 - `image` – `src` (art file or an earlier output), `box`, `align`, `fit`, `tint` (one ink, keeping alpha), `opacity`,
   `blend`, `shadow`.
 - `rect` – `box`, `fill`, `radius`, `stroke`. `gradient` – `box`, `stops`, `dir`.
+- `glow` – a soft airbrushed ellipse, like the halo printed behind a title: `box`, `colour`, `alpha`, `core` (how far
+  out the centre's strength holds). Draw it over a lifted logo's ground before the new title goes on.
 - `caution` – the house English caution box in the Japanese yellow-headed frame; `box`, optional `text`.
 
 Keys (`key` on an output): `{ "ink": "light" | "dark", "range": [lo, hi] }` takes alpha from brightness;
