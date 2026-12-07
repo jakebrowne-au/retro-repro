@@ -1,59 +1,213 @@
 {
- "schema": 3,
- "platform": "ps1-pal",
- "specOverrides": {},
- "game": {
-  "title": "Darius Gaiden",
-  "serial": "SLPS 00574",
-  "edition": "Original, in English",
-  "parent": "darius-gaiden"
- },
- "cover": {
-  "layers": [],
-  "spine": "DARIUS GAIDEN",
-  "tag": "",
-  "pub": "Interbec",
-  "cat": "",
-  "feat": "1–2 Players",
-  "foot": "Fan-made reproduction",
-  "legal": "Darius Gaiden © 1996 Bec. Licensed from Taito Corp. Published in Japan by Interbec. Fan-made reproduction of the 1996 Japanese release, localised into English. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released only in Japan: this is an imagined PAL edition.",
-  "warn": "",
-  "frontDigits": false,
-  "frontRepro": false,
-  "wmRight": 8,
-  "cdScale": 1.4,
-  "disc_style": "art",
-  "discInk": "light",
-  "discFpub": false,
-  "discFootY": 111.4,
-  "rcBlack": true,
-  "backBg": "art",
-  "blurb": "",
-  "chKey": "none",
-  "tlKey": "none",
-  "showTitle": false,
-  "tlS": 1,
-  "reproBadge": true,
-  "backStyle": "",
-  "menu": "",
-  "fpubPlate": false
- },
- "images": {
-  "art": "../darius-gaiden/art/original/front.png",
-  "logo": "../../assets/logos/ps1-pal/console-logo.svg",
-  "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
-  "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
-  "shots": [],
-  "badges": [],
-  "flags": [],
-  "tlogo": "",
-  "bg": "",
-  "discArt": "../darius-gaiden/art/original/disc-art.png",
-  "fpubL": [],
-  "fpub": "",
-  "pub": "",
-  "discPub": "",
-  "panel": "../darius-gaiden/art/original/back-panel.png",
-  "discFpub": ""
- }
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Darius Gaiden",
+    "serial": "SLPS 00574",
+    "edition": "Original, in English",
+    "parent": "darius-gaiden"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "DARIUS GAIDEN",
+    "tag": "",
+    "pub": "Interbec",
+    "cat": "",
+    "feat": "1–2 Players",
+    "foot": "Fan-made reproduction",
+    "legal": "Darius Gaiden © 1996 Bec. Licensed from Taito Corp. Published in Japan by Interbec. Fan-made reproduction of the 1996 Japanese release, localised into English. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released only in Japan: this is an imagined PAL edition.",
+    "warn": "",
+    "frontDigits": false,
+    "frontRepro": false,
+    "wmRight": 8,
+    "cdScale": 1.4,
+    "disc_style": "art",
+    "discInk": "light",
+    "discFpub": false,
+    "discFootY": 111.4,
+    "rcBlack": true,
+    "backBg": "art",
+    "blurb": "",
+    "chKey": "none",
+    "tlKey": "none",
+    "showTitle": false,
+    "tlS": 1,
+    "reproBadge": true,
+    "backStyle": "",
+    "menu": "",
+    "fpubPlate": false
+  },
+  "images": {
+    "art": "../darius-gaiden/art/original/front.png",
+    "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+    "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+    "cd": "../../assets/logos/ps1-pal/compact-disc-white.png",
+    "shots": [],
+    "badges": [],
+    "flags": [],
+    "tlogo": "",
+    "bg": "",
+    "discArt": "../darius-gaiden/art/original/disc-art.png",
+    "fpubL": [],
+    "fpub": "",
+    "pub": "",
+    "discPub": "",
+    "panel": "../darius-gaiden/art/original/back-panel.png",
+    "discFpub": "",
+    "manual": {
+      "cover": "../darius-gaiden/art/original/front.png",
+      "logo": "../../assets/logos/ps1-pal/console-logo.svg",
+      "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
+      "pages": {
+        "story:p1": "../darius-gaiden/art/psxdc/ss2.jpg",
+        "getting-started:p1": "../darius-gaiden/art/psxdc/ss3.jpg",
+        "powerups:p1": "../darius-gaiden/art/psxdc/ss6.jpg",
+        "bomb:p1": "../darius-gaiden/art/psxdc/ss19.jpg",
+        "capture:p1": "../darius-gaiden/art/psxdc/ss10.jpg",
+        "zones:p1": "../darius-gaiden/art/psxdc/ss4.jpg",
+        "zones:p2": "../darius-gaiden/art/psxdc/ss9.jpg",
+        "battleships:p1": "../darius-gaiden/art/psxdc/ss5.jpg",
+        "battleships:p2": "../darius-gaiden/art/psxdc/ss14.jpg",
+        "battleships:p3": "../darius-gaiden/art/psxdc/ss18.jpg",
+        "two-players:p1": "../darius-gaiden/art/psxdc/ss7.jpg",
+        "tips:p1": "../darius-gaiden/art/psxdc/ss16.jpg",
+        "edition:p1": "../darius-gaiden/art/psxdc/ss1.jpg",
+        "back:art": "../darius-gaiden/art/psxdc/ss11.jpg"
+      }
+    }
+  },
+  "manual": {
+    "title": "Darius Gaiden",
+    "serial": "SLPS 00574",
+    "theme": "blueprint",
+    "pw": "119",
+    "ph": "119",
+    "trim": true,
+    "accent": "#3fc8f2",
+    "accent2": "#0b1030",
+    "notes": "",
+    "pages": [
+      {
+        "id": "cover",
+        "type": "cover",
+        "title": "Darius Gaiden",
+        "palCover": true
+      },
+      {
+        "id": "warning",
+        "type": "warning",
+        "title": "Before you play",
+        "body": "A very small number of people may have seizures when they see certain flashing lights or patterns, including those in video games, even with no history of epilepsy. If you or anyone in your family has an epileptic condition, speak to a doctor before playing.\n\nStop playing at once and see a doctor if you feel dizzy, notice changes in your vision, muscle twitching, confusion or any involuntary movement.\n\nPlay in a well-lit room, sit well back from the screen and take a 15-minute break every hour.\n\nHold the disc by its edges, keep it clean and out of direct sunlight, and put it back in its case after use."
+      },
+      {
+        "id": "contents",
+        "type": "contents",
+        "title": "Contents"
+      },
+      {
+        "id": "story",
+        "type": "text",
+        "title": "Story",
+        "tone": "cyan",
+        "body": "This is a side story, set between Darius II and the first Darius.\n\nThe Belsar empire has come back out of the deep. Its battleships, built in the shapes of the creatures of the sea, are closing in on planet Darius and on what is left of humanity there.\n\nOne fighter is sent to meet them: the Silver Hawk. Its pilot must break through the Belsar lines zone by zone and carve a new legend in the depths.",
+        "printCaps": "Enemy appearance – from the opening film"
+      },
+      {
+        "id": "getting-started",
+        "type": "text",
+        "title": "Getting started",
+        "tone": "pink",
+        "body": "Insert the disc, close the disc cover and switch the console on. Press Start at the title screen.\n\nChoose a one-player or two-player game. A second player can join at any time by pressing Start on controller 2.\n\nIn Options you can change the difficulty, the number of ships and the button settings.",
+        "printCaps": "Planet Vadis – from the opening film"
+      },
+      {
+        "id": "controls",
+        "type": "controls",
+        "title": "Controls",
+        "tone": "green",
+        "items": "D-pad | Fly the Silver Hawk\nCross | Shoot (missiles fire with it)\nCircle | Black hole bomb\nSquare | Rapid fire\nStart | Pause",
+        "body": "These are the standard settings. Change them in Options."
+      },
+      {
+        "id": "powerups",
+        "type": "entries",
+        "title": "Power-up orbs",
+        "tone": "lavender",
+        "icons": "num:R|num:G|num:B",
+        "items": "Red orb | Lengthens and strengthens your main shot. Keep collecting them and the shot grows into a wide laser.\nGreen orb | Adds missiles, and later missiles that fire forwards and backwards.\nBlue orb | A shield round the Silver Hawk that takes hits for you. More blue orbs make it stronger.",
+        "printCaps": "Orbs come from enemies of the same colour"
+      },
+      {
+        "id": "bomb",
+        "type": "text",
+        "title": "Black hole bomb",
+        "tone": "cyan",
+        "body": "You start with three black hole bombs. Set one off and a vortex opens in front of you, pulling in enemies and their bullets, then lightning strikes everything caught in it.\n\nKeep one in hand for a boss’s heaviest attack.",
+        "printCaps": "Black holes in the outer zones"
+      },
+      {
+        "id": "capture",
+        "type": "text",
+        "title": "Capturing mid-bosses",
+        "tone": "pink",
+        "body": "Halfway through a zone a mid-boss appears with an energy orb on its head.\n\nShoot the orb off and fly into it: the mid-boss is yours. It fights alongside you for a while, then destroys itself.",
+        "printCaps": "A starfish mid-boss"
+      },
+      {
+        "id": "zones",
+        "type": "text",
+        "title": "The zone map",
+        "tone": "green",
+        "body": "Darius Gaiden has 28 zones, laid out as a branching map. Each zone ends at a fork: choose the upper or lower path to pick the next.\n\nA run is 7 zones long, so every flight takes a different route through the Belsar lines, and each final zone leads to its own ending.",
+        "printCaps": "Zone A|Zone D"
+      },
+      {
+        "id": "battleships",
+        "type": "entries",
+        "title": "Battleships",
+        "tone": "lavender",
+        "icons": "num:1|num:2|num:3",
+        "items": "Golden Ogre | The first battleship you meet: a golden hulk that fills the screen.\nKing Fossil | A coelacanth from the oldest days of the war, back in the Belsar fleet.\nVermilion Coronatus | One of the battleships waiting further along the map.\nWeak spots | Every battleship has one, usually its head or its mouth. Hit it there.",
+        "printCaps": "Golden Ogre|King Fossil|Deep in the map"
+      },
+      {
+        "id": "two-players",
+        "type": "text",
+        "title": "Two players",
+        "tone": "cyan",
+        "body": "Two Silver Hawks can fly at once, as in the arcade. Player 2 joins at any time by pressing Start.\n\nEach player collects their own orbs and keeps their own bombs. Fly in formation and the second ship can cover the first while it powers up.",
+        "printCaps": "Two Silver Hawks over the clouds"
+      },
+      {
+        "id": "tips",
+        "type": "text",
+        "title": "Hints and tips",
+        "tone": "pink",
+        "bullets": true,
+        "body": "Learn the forks: an easier route can carry a strong ship to a harder final zone.\n\nA captured mid-boss soaks up bullets. Fly behind it when the screen fills.\n\nA bomb clears bullets as well as enemies. Use it before you are cornered, not after.\n\nLosing a ship costs power. Collect the orbs that follow quickly to rebuild your shot.",
+        "printCaps": "A crowded zone"
+      },
+      {
+        "id": "edition",
+        "type": "text",
+        "title": "About this edition",
+        "tone": "green",
+        "body": "Darius Gaiden first appeared in arcades in 1994, on Taito’s F3 System. It was planned as Darius III, and renamed when the story moved between the earlier games.\n\nThe PlayStation version came out in Japan on 20 December 1996, published by Interbec and developed by Bec, with new CG movies for the opening and the endings.\n\nIt was never released in Europe. This booklet imagines the PAL edition that never was.",
+        "printCaps": "Transport ships – from the opening film"
+      },
+      {
+        "id": "credits",
+        "type": "credits",
+        "title": "Credits",
+        "body": "Arcade original (Taito, 1994)\nProducer: Hidehiro Fujiwara\nDesign and art: Hirokazu Kato\nProgramming: Akira Kurabayashi\nMusic: Zuntata\nMusic director: Hisayoshi Ogura\nSound effects: Katsuhisa Ishikawa\n\nPlayStation version: Bec, published by Interbec"
+      },
+      {
+        "id": "back",
+        "type": "back",
+        "title": "Darius Gaiden",
+        "body": "Darius Gaiden © 1994 Taito Corp., © 1996 Bec. Fan-made reproduction booklet for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. This PlayStation version was released only in Japan: this is an imagined PAL edition."
+      }
+    ]
+  }
 }

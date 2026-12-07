@@ -59,7 +59,13 @@
      ],
      "ink": "all",
      "grain": 4,
-     "soft": 4
+     "soft": 4,
+     "texture": [
+      1080,
+      180,
+      1180,
+      280
+     ]
     },
     {
      "id": "F2",
@@ -75,7 +81,13 @@
      "ink": "light",
      "grow": 3,
      "soft": 3,
-     "grain": 4
+     "grain": 4,
+     "texture": [
+      400,
+      1090,
+      632,
+      1112
+     ]
     },
     {
      "id": "F4",
@@ -96,7 +108,7 @@
    "crop": [
     0,
     0,
-    645,
+    584,
     691
    ],
    "size": {
@@ -112,10 +124,10 @@
      "op": "lift",
      "rects": [
       [
-       12,
-       14,
-       112,
-       104
+       8,
+       10,
+       118,
+       134
       ]
      ],
      "ink": "all",
@@ -139,9 +151,9 @@
        236
       ]
      ],
-     "ink": "all",
-     "grain": 3,
-     "soft": 4
+     "ink": "blue",
+     "soft": 3,
+     "grow": 3
     },
     {
      "id": "B3",
@@ -154,9 +166,9 @@
        320
       ]
      ],
-     "ink": "all",
-     "grain": 3,
-     "soft": 4
+     "ink": "red",
+     "soft": 3,
+     "grow": 4
     },
     {
      "id": "B4",
@@ -176,8 +188,8 @@
       ]
      ],
      "ink": "all",
-     "grain": 3,
-     "soft": 4
+     "soft": 4,
+     "grain": 3
     },
     {
      "id": "B7",
@@ -213,7 +225,13 @@
      ],
      "ink": "all",
      "grain": 3,
-     "soft": 4
+     "soft": 4,
+     "texture": [
+      470,
+      470,
+      560,
+      540
+     ]
     },
     {
      "id": "B6",
@@ -228,7 +246,13 @@
      ],
      "ink": "all",
      "grain": 3,
-     "soft": 4
+     "soft": 4,
+     "texture": [
+      190,
+      650,
+      310,
+      690
+     ]
     },
     {
      "id": "B2",
@@ -284,7 +308,7 @@
      "box": [
       96,
       240,
-      580,
+      568,
       316
      ],
      "font": "Barlow Condensed",
@@ -329,7 +353,7 @@
     {
      "id": "B4",
      "op": "text",
-     "text": "● All the thrills of the arcade.\n2 players at once, join in\nat any time.",
+     "text": "● Arcade thrills: 2 players\nat once, join in any time.",
      "box": [
       198,
       432,
@@ -414,9 +438,67 @@
      "op": "caution",
      "box": [
       12,
-      483,
+      506,
       303,
-      598
+      621
+     ]
+    },
+    {
+     "id": "B10",
+     "op": "image",
+     "src": "original/logo-outlined.png",
+     "box": [
+      10,
+      14,
+      190,
+      76
+     ],
+     "align": "left"
+    },
+    {
+     "id": "B11",
+     "op": "rect",
+     "box": [
+      321,
+      551,
+      443,
+      643
+     ],
+     "fill": "#ffffff",
+     "radius": 1
+    },
+    {
+     "id": "B11",
+     "op": "image",
+     "src": "psxdc/ss14.jpg",
+     "box": [
+      323,
+      553,
+      441,
+      641
+     ],
+     "fit": "cover"
+    },
+    {
+     "id": "B11",
+     "op": "text",
+     "text": "● King Fossil\nand the Belsar\nfleet return.",
+     "box": [
+      448,
+      556,
+      520,
+      606
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#14204a",
+     "stroke": [
+      {
+       "colour": "rgba(255,255,255,0.85)",
+       "width": 0.3
+      }
      ]
     }
    ]
@@ -465,10 +547,10 @@
        944
       ]
      ],
-     "ink": "dark",
-     "max": 110,
-     "grow": 3,
-     "soft": 3
+     "ink": "darker",
+     "grow": 2,
+     "soft": 2,
+     "by": 18
     },
     {
      "id": "D3",

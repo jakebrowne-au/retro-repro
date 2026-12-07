@@ -8,6 +8,9 @@ this file wins unless Jake says otherwise for that game.
 - **Every game gets an official-style English edition by default**: the Japanese release as if its publisher had
   released it in PAL, with only the words changed. It is built from a change list and an edit recipe
   (`docs/recipe.md`); creative editions are extras on top (6 December 2026).
+- **One edition per game: the English “Original” localisation.** No second main/conceptual variant unless he asks. One
+  brief covers front, back, disc and manual together, so they share one concept; the manual is built in the same PR
+  (Darius Gaiden, 7 December 2026).
 - **Research first, then 2–3 concepts, then render the one he picks.** No rendering before the pick
   (Little Ralph, 5 December 2026). Concepts live in `research/<slug>.md`.
 - **Keep the version he already has as a variant** when doing a second pass. Don't overwrite it (Harmful Park,

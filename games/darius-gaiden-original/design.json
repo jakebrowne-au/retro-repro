@@ -3,13 +3,13 @@
  "variant": "Original, in English",
  "status": "review",
  "brief": {
-  "idea": "`games/darius-gaiden-original` · edition name “Original, in English”\n\nInterbec (Bec)’s 1996 Japanese box (SLPS 00574) as if Interbec (Bec) had put it out in Europe, with only the words changed. The front is all painting: a mechanical coelacanth in a coral reef, with the chrome DARIUS logo low in the middle and only the katakana line and the Interbec foot to deal with. The back is strong and busy (CG still, two screenshots, the boss’s open jaws behind red and blue Japanese copy), so it is kept and only localised (Gradius Gaiden ruling). The disc is grey with red line art and the logo in grey; only the katakana and the Japanese furniture go. Online scans are below print size (back 800 px), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/darius-gaiden-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- darius-gaiden-original --sheet`.",
+  "idea": "`games/darius-gaiden-original` · edition name “Original, in English”\n\nInterbec (Bec)’s 1996 Japanese box (SLPS 00574) as if Interbec (Bec) had put it out in Europe, with only the words changed. The front is all painting: a mechanical coelacanth in a coral reef, with the chrome DARIUS logo low in the middle and only the katakana line and the Interbec foot to deal with. The back is strong and busy (CG still, two screenshots, the boss’s open jaws behind red and blue Japanese copy), so it is kept and only localised (Gradius Gaiden ruling). The disc is grey with red line art and the logo in grey; only the katakana and the Japanese furniture go. Online scans are below print size (back 800 px), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/darius-gaiden-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- darius-gaiden-original --sheet`.\n\n**Round 2 (7 December 2026), one brief for all four pieces.** Interbec’s own deep-sea box, released in PAL: the reef painting on the front, the boss’s open jaws on the back, the red line art on the disc and a field-guide manual tell one story. Round 1’s back read as unfinished because every lift was filled with a soft blur and nothing went back, the back had no title, the crop was wider than the PAL panel (art squeezed, smeared top edge) and the scan is 800 px.",
   "palette": "",
   "type": "",
-  "front": "",
-  "back": "",
-  "disc": "",
-  "manual": "No manual in this edition yet.",
+  "front": "Kept: the strongest piece. Round 2 only rebuilds the pale square left by the PlayStation logo (F1, now textured from the water) and the smear beside GAIDEN (F2).",
+  "back": "Kept and localised, then finished: crop set to the PAL shape, the title logo top left where a PAL back carries it (B10), a third real screenshot (King Fossil) in the old address block (B11), the headline and blue heading lifted by their own ink instead of a blur, the right caption cut to two lines, the caution box centred in its space.",
+  "disc": "Kept. Round 2 lifts the Japanese small print by its strokes (D2, darker than its ground) so the red line art round the hub stays sharp, with no red smudge.",
+  "manual": "16 A5 pages in the blueprint theme on the black PlayStation PAL cover panel, with the front painting. A Silver Hawk field guide: story, getting started, controls, power-up orbs, black hole bomb, capturing mid-bosses, the 28-zone map, battleships, two players, hints, about this edition, credits. Pictures are real screenshots (psxdc). No Japanese manual scan: controls and tips are ASSUMED until checked.",
   "poster": "",
   "extras": "",
   "references": ""
@@ -38,6 +38,14 @@
    "a": "",
    "at": "2026-12-07",
    "answeredAt": ""
+  },
+  {
+   "id": "q4",
+   "from": "claude",
+   "q": "Manual: the blueprint (Silver Hawk field guide) look as built, or a deep-sea look closer to the front painting? Built: blueprint.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
   }
  ],
  "actions": [
@@ -55,6 +63,15 @@
    "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
    "owner": "jake",
    "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a3",
+   "text": "Check the manual’s controls, Options and tips in the game, or find a scan of the Japanese manual (all ASSUMED in sources.md)",
+   "owner": "jake",
+   "piece": "manual",
    "done": false,
    "at": "2026-12-07",
    "doneAt": ""
@@ -147,7 +164,7 @@
    "id": "B3",
    "piece": "back",
    "original": "Red headline 更なる進化、加速する世界観。この深海に新たなる伝説を刻むのは、今だ。",
-   "change": "“Evolving further. A world gathering speed. / Now is the time to carve a new legend in these depths.” in the same red with a white keyline",
+   "change": "“Evolving further. A world gathering speed. / Now is the time to carve a new legend in these depths.” in the same red with a white keyline; round 2 lifts the Japanese by its red ink, not a blur",
    "why": "Translation, ASSUMED",
    "status": "proposed",
    "note": ""
@@ -156,7 +173,7 @@
    "id": "B4",
    "piece": "back",
    "original": "Captions under the two screenshots",
-   "change": "“Pick 7 stages from 28 zones in all, with multiple endings.” and “All the thrills of the arcade. 2 players at once, join in at any time.”",
+   "change": "“Pick 7 stages from 28 zones in all, with multiple endings.” and “Arcade thrills: 2 players at once, join in any time.” (cut to two lines in round 2)",
    "why": "Translation, ASSUMED",
    "status": "proposed",
    "note": ""
@@ -239,6 +256,24 @@
    "original": "Katakana line ダライアス外伝 under the disc logo",
    "change": "Lifted; the grey and red line art rebuilt",
    "why": "As on the front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B10",
+   "piece": "back",
+   "original": "No title on the back (the PlayStation logo box top left)",
+   "change": "The DARIUS 外伝 GAIDEN logo, outlined in white, top left where a PAL back carries its title",
+   "why": "Round 2: the back read as unfinished",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B11",
+   "piece": "back",
+   "original": "Interbec address block, bottom right",
+   "change": "A third screenshot (King Fossil, zone D) with “King Fossil and the Belsar fleet return.”",
+   "why": "Round 2: the lifted address left an empty blur",
    "status": "proposed",
    "note": ""
   }
