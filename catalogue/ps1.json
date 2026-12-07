@@ -595,7 +595,9 @@
       "listTitle": "Darius Gaiden",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "state": "started",
+      "slug": "darius-gaiden"
     },
     "SLPS-00609": {
       "title": "Time Bokan Series: Bokan to Ippatsu! Doronbo",
