@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Brigandine: Grand Edition – Original, in English (PS1, SLPS 02661; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Brigandine: Grand Edition → Original, in English): approve,
+      reject or note each row. Picks in the Q&A: front crop moved down to keep GRAND EDITION (as built), Atlus’s
+      English names (as built), E3 Staff logo on the disc (kept), one disc or two.
+- [ ] **600 dpi scans of the Japanese front, back and Disc 1:** online they are 680 px, 765 px and 1000 px.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
       note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),
