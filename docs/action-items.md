@@ -4,9 +4,9 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Meremanoid – Original, in English (PS1, SLPS 01664; brief only, research/meremanoid.md)
-- [ ] **Pick the answers** to the three questions in the brief (prophecy headline, 24 pp manual, keep 深海伝説).
+- [x] **Pick the answers** to the three questions: recommendations taken 2026-12-07.
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 512 px and 654 px, and there is no disc scan.
-- [ ] **Scan the Japanese manual** at 600 dpi.
+- [ ] **Scan the Japanese manual** at 600 dpi (you said you'll get this one).
 - [ ] **Soundtrack sleeve** (マーメノイド オリジナル・サウンドトラック, VGMdb 7067): a scan or a hi-res image, for the key painting.
 - [ ] **Patch extras:** download Chapu's v1.0.1 patch and drop its extras folder (manual, guide, cut-content notes) into the art folder.
 - [ ] **Captures from the patched game:** reef, sand, swamp, volcano, ice cap, a temple wall, a special-move battle, the opening.

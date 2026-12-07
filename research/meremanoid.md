@@ -43,7 +43,10 @@ Solemn, a little liturgical, never purple. Sentences are short, as if carved. On
 6. **1999 magazine adverts** (Dengeki PlayStation, Famitsu, Aug 1999). Retromags or archive.org scans if they exist. Unverified.
 7. **Named captures from the patched game (Jake):** one per region (reef, sand, swamp, volcano, ice cap), a temple wall for texture, a battle with a special move, and the opening light-shaft scene if there is one.
 
-## Shaping questions
+## Decisions (locked 2026-12-07)
+Jake: "I'll get a scan of the manual, go ahead." All three recommendations stand: prophecy back headline, 24 pp manual, small 深海伝説 kept above the English logo. Holding for scans; no build until they land.
+
+## Shaping questions (answered)
 1. **Back headline: the prophecy line, or a plain pitch?** I recommend the prophecy. It's the hook of the story and sells the codex idea. Wording comes from the patch.
 2. **Manual length: 24 pp, or 16 pp?** I recommend 24 pp. The descent needs room, and five regions plus characters fill 16 pp too fast.
 3. **Keep 深海伝説 on the front?** I recommend keeping it small as the "temple script" above the English logo. It's part of the real title and the deep-sea idea.
