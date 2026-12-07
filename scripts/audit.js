@@ -88,6 +88,11 @@ const minRev = (piece, texts, spec) => {
   }
 };
 
+if (cover?.unsupported) {
+  add('warning', 'cover', 'platform', `the trim and layout checks are PS1-only so far; check the ${platform} pieces by eye in the viewer`);
+  cover = null;
+}
+if (/status:\s*'provisional'/.test(fs.existsSync(specFile) ? fs.readFileSync(specFile, 'utf8') : '')) add('warning', 'spec', 'measurements', `platforms/${platform}/spec.js is provisional (assumed sizes): measure a real box before a final print`);
 if (cover) {
   const { spec, pieces, settings: S, geometry: g } = cover;
   const hard = spec.safe.trimHard ?? spec.safe.trim;

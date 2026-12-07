@@ -23,10 +23,16 @@ const BRIEF = [
   ['poster', 'Poster', ''], ['extras', 'Extras', 'Reversible inlay, stickers, registration card…'],
   ['references', 'References and rulings', 'Sources, research notes, decisions already made.'],
 ];
-const PIECES = [
+const PS1_PIECES = [
   ['front', 'Front cover', 'front'], ['back', 'Back and spine', 'back'], ['disc', 'Disc', 'disc'],
   ['manual', 'Manual', 'manual-01'], ['poster', 'Poster', null], ['inlay', 'Inlay', null],
 ];
+// Game Boy and Game Boy Color: a cardboard box printed flat as one dieline (platforms/gb-pal), a cart label later.
+const GB_PIECES = [
+  ['box', 'Box dieline', 'dieline'], ['front', 'Front of box', 'front'], ['back', 'Back of box', 'back'],
+  ['cart', 'Cart label', null], ['manual', 'Manual', 'manual-01'], ['poster', 'Poster', null],
+];
+let PIECES = PS1_PIECES;
 
 const st = { tree: [], slug: null, tab: 'variant', design: null, game: null, studio: {}, filter: '', mine: false };
 const flat = () => st.tree.flatMap(s => s.games);
@@ -82,6 +88,8 @@ async function open(slug) {
   st.slug = slug;
   const r = await api(`/${slug}`);
   st.design = r.design; st.game = r.game || r.design; st.proofs = r.proofs || []; st.recipe = r.recipe;
+  const v = flat().flatMap(g => g.variants.flatMap(x => [x, ...x.discs])).find(x => x.slug === slug);
+  PIECES = /^gbc?-/.test(v?.platform || '') ? GB_PIECES : PS1_PIECES;
   drawSide(); drawMain();
 }
 

@@ -1,0 +1,26 @@
+{
+  "schema": 3,
+  "platform": "gb-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Box Template",
+    "serial": "DMG-XXXX-EUR",
+    "parent": "game-boy-template",
+    "edition": "Game Boy"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "BOX TEMPLATE",
+    "tag": "A placeholder game to check the box template.",
+    "blurb": "This box is a template demo. The art, screenshots and logo slots are empty on purpose: each one takes a file from your own scans when a real game is built on this platform.\n\nThe panel layout, flaps and folds come from the platform spec, so one change there moves every Game Boy game.",
+    "feat": "1 Player\nBattery save",
+    "foot": "Fan-made reproduction",
+    "legal": "Box template demo. Fan-made reproduction packaging for display and personal use. Not an official release and not affiliated with the original publisher or platform holder. Game and artwork belong to their respective owners.",
+    "ean": "200000000001",
+    "showTitle": true,
+    "frontRepro": false,
+    "bleed": true,
+    "showSlots": true
+  },
+  "images": {}
+}

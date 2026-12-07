@@ -5,6 +5,7 @@ legacy/                 the two original prototypes, untouched; the visual tests
 platforms/<id>/         everything console-specific: spec.js (measurements in mm) and the frame renderers
   ps1-pal/              back.js (back inlay and spines), front.js, disc.js, manual.js (manual cover), index.js
   ps1-jewel/            the PAL frames on a jewel case size
+  gb-pal/ gbc-pal/      Game Boy and Game Boy Color cardboard box: flat dieline plus front and back (docs/game-boy.md)
 src/platforms.js        registry: id → { spec, frames, manual }, plus resolveSpec(id, overrides)
 src/render/             shared drawing code: text, colour, patterns, barcode, images, icons
   cover/  manual/       renderer state (bound before drawing) and shared pieces
