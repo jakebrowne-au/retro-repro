@@ -73,45 +73,65 @@ export function frontPanel(c, x, y, prev, e = {}) {
   c.restore();
 }
 
+// The back as on the reference boxes (spec back; every position a share of w or h): no header strip, title logo top
+// left, tagline and blurb under it, the age-warning box and screenshots down the right, then the footer: product code
+// over the barcode panel, the seal and its wording, the Nintendo oval with the legal lines and the fan-made line.
+// Game Boy Color (spec back.head) adds a top row with “ONLY FOR” and the wordmark badge, and captions the shots.
 export function backPanel(c, x, y, prev, e = {}) {
-  const { w, h } = P.box, bk = P.back, sf = P.safe.trim, inner = w - 2 * sf;
+  const { w, h } = P.box, bk = P.back, X = f => x + w * f, Y = f => y + h * f, ink = backInk();
   c.save(); clipTo(c, x, y, w, h, e);
   c.fillStyle = backCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
   if (IMG.bg) { c.save(); c.globalAlpha = S.bgAlpha != null ? +S.bgAlpha : 1; cover(c, IMG.bg, x, y, w, h); c.restore(); }
-  // Header strip: title logo or title on the left, console logo slot on the right.
-  const hh = bk.head.h; c.fillStyle = bandCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), hh + (e.t || 0));
-  const lw = bk.head.logoW, tw = inner - lw - 3;
-  slot(c, IMG.mark || IMG.logo, x + w - sf - lw, y + 2.5, lw, hh - 5, 'console logo', prev, lightBand());
-  if (IMG.tlogo) containC(c, IMG.tlogo, x + sf, y + 2, tw, hh - 4);
-  else { const sz = fitFont(c, S.title, 800, SF(), 9, 4, tw, 1); c.font = `800 ${sz}px ${SF()}`; c.fillStyle = ink(); c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(S.title, x + sf, y + hh / 2, tw); }
-  let cy = y + hh + 3;
-  // Tagline.
-  if (S.tag) { c.fillStyle = backInk(); const sz = fitFont(c, S.tag, 700, SF(), 4.2, 2.6, inner, 2); c.font = `700 ${sz}px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'top';
-    for (const l of wrap(c, S.tag, inner)) { c.fillText(l, x + sf, cy); cy += sz * 1.1; } cy += 1.5; }
-  // Screenshots in Game Boy proportions.
-  const n = bk.shots.n, g = bk.shots.gap, sw = (inner - g * (n - 1)) / n, sh = sw / bk.shots.aspect;
-  for (let i = 0; i < n; i++) { const sx = x + sf + i * (sw + g), im = IMG.shots && IMG.shots[i];
-    c.fillStyle = '#000'; c.fillRect(sx - .5, cy - .5, sw + 1, sh + 1);
-    if (im) cover(c, im, sx, cy, sw, sh); else { placeholder(c, sx, cy, sw, sh); if (prev) dashed(c, sx, cy, sw, sh, 'screenshot'); } }
-  cy += sh + 3;
-  // Blurb: fitted to the room above the footer.
-  const foot = y + h - sf - bk.legalH - 2, room = foot - cy;
-  if (S.blurb && room > 6) { let sz = 2.9; c.textAlign = 'left'; c.textBaseline = 'top';
-    for (; sz > 1.9; sz -= .1) { c.font = `400 ${sz}px ${B}`; if (wrap(c, S.blurb, inner).length * sz * 1.28 <= room) break; }
-    c.font = `400 ${sz}px ${B}`; c.fillStyle = backInk(); wrap(c, S.blurb, inner).forEach((l, i) => { if (cy + (i + 1) * sz * 1.28 <= foot + .5) c.fillText(l, x + sf, cy + i * sz * 1.28); }); }
-  // Footer: features and legal text on the left, publisher slot, barcode panel on the right, repro line at the foot.
-  const bc = bk.barcode, bx = x + w - bc.right - bc.w, by = y + h - bc.bottom - bc.h, lx = x + sf, lwid = bx - 3 - lx;
-  c.fillStyle = '#fff'; c.fillRect(bx, by, bc.w, bc.h);
-  if (S.ean) ean13(c, S.ean, bx + 1.5, by + 1.5, bc.w - 3, bc.h - 5.2, SMF());
-  c.fillStyle = '#000'; c.font = `500 1.9px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'alphabetic'; c.fillText(S.serial || '', bx + bc.w / 2, by + bc.h - .9, bc.w - 2);
-  const fy = y + h - bc.bottom - bc.h;
-  if (IMG.pub || prev || S.showSlots) slot(c, IMG.pub, lx, fy, 18, 7, 'publisher', prev, true);
-  const feats = String(S.feat || '').split('\n').filter(Boolean);
-  c.font = `600 2px ${SMF()}`; c.fillStyle = backInk(); c.textAlign = 'left'; c.textBaseline = 'top';
-  let ly = fy + ((IMG.pub || prev || S.showSlots) ? 8.2 : 0); if (feats.length) { c.fillText(feats.join('  ·  '), lx, ly, lwid); ly += 2.8; }
-  c.font = `400 1.55px ${SMF()}`; c.fillStyle = backInk();
-  for (const l of wrap(c, S.legal || '', lwid)) { if (ly > y + h - sf - 3.2) break; c.fillText(l, lx, ly); ly += 1.9; }
-  c.font = `700 1.8px ${SMF()}`; c.textBaseline = 'alphabetic'; c.fillText(S.foot || 'Fan-made reproduction', lx, y + h - sf, lwid);
+  const lines = (txt, font, lx, ly, lw, lead, max = Infinity) => { c.font = font; c.textAlign = 'left'; c.textBaseline = 'top';
+    let n = 0; for (const para of String(txt || '').split('\n')) for (const l of wrap(c, para, lw)) { if (ly + lead > max) return ly; c.fillText(l, lx, ly); ly += lead; n++; } return ly; };
+  c.fillStyle = ink;
+  // Title logo, else the set title, top left.
+  const t = bk.title;
+  if (IMG.tlogo) containC(c, IMG.tlogo, X(t.x), Y(t.y), w * t.w, h * t.h);
+  else if (S.title) { const sz = fitFont(c, S.title, 800, SF(), Math.min(h * t.h * .45, 12), 3, w * t.w, 2); c.font = `800 ${sz}px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'top';
+    wrap(c, S.title, w * t.w).slice(0, 2).forEach((l, i) => c.fillText(l, X(t.x), Y(t.y) + i * sz * 1.02)); }
+  // Game Boy Color top row: “ONLY FOR” and the console wordmark on a pale badge.
+  if (bk.head) { const hd = bk.head, hy = Y(hd.y), hh = h * hd.h;
+    c.font = `600 ${hh * .3}px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = ink; c.fillText('ONLY FOR', X(hd.only.x + hd.only.w / 2), hy + hh * .3, w * hd.only.w);
+    c.lineWidth = .3; c.strokeStyle = ink; c.beginPath(); const ay = hy + hh * .72, ax0 = X(hd.only.x + hd.only.w * .15), ax1 = X(hd.only.x + hd.only.w * .9);
+    c.moveTo(ax0, hy + hh * .5); c.lineTo(ax0, ay); c.lineTo(ax1, ay); c.moveTo(ax1 - 1.2, ay - .9); c.lineTo(ax1, ay); c.lineTo(ax1 - 1.2, ay + .9); c.stroke();
+    const bx = X(hd.badge.x), bw = w * hd.badge.w; c.fillStyle = '#eef0f2'; rr(c, bx, hy, bw, hh, 1); c.fill();
+    slot(c, IMG.logo, bx + 1, hy + 1, bw - 2, hh - 2, 'console logo', prev, true); }
+  // Tagline and blurb, fitted to the left column.
+  const tx = bk.text, lx = X(tx.x), lw = w * tx.w, bottom = Y(tx.bottom); let cy = Y(tx.y);
+  c.fillStyle = ink;
+  if (S.tag) { const sz = fitFont(c, S.tag, 700, SF(), 4.2, 2.6, lw, 2); c.font = `700 ${sz}px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'top';
+    for (const l of wrap(c, S.tag, lw)) { c.fillText(l, lx, cy); cy += sz * 1.12; } cy += 1; }
+  if (S.blurb) { const room = bottom - cy; let sz = 3.6;
+    const count = s2 => { c.font = `400 ${s2}px ${B}`; return String(S.blurb).split('\n').reduce((n, p2) => n + Math.max(1, wrap(c, p2, lw).length), 0); };
+    for (; sz > 1.9; sz -= .1) if (count(sz) * sz * 1.22 <= room) break;
+    lines(S.blurb, `400 ${sz}px ${B}`, lx, cy, lw, sz * 1.22, bottom + .5); }
+  // Age-warning box: CE slot on the left, the Nintendo oval and cover.ceText on the right.
+  if (bk.ce) { const b2 = bk.ce, bx = X(b2.x), by = Y(b2.y), bw = w * b2.w, bh = h * b2.h;
+    c.strokeStyle = ink; c.lineWidth = .25; c.strokeRect(bx, by, bw, bh);
+    slot(c, IMG.ce, bx + 1, by + bh * .22, bw * .26, bh * .56, 'CE', prev, true);
+    slot(c, IMG.mark, bx + bw * .32, by + 1, bw * .4, bh * .2, 'Nintendo', prev, true);
+    c.fillStyle = ink; lines(S.ceText, `400 1.9px ${SMF()}`, bx + bw * .32, by + 1.4 + bh * .2, bw * .66, 2.25, by + bh - .4); }
+  // Screenshots down the right, framed, with optional captions (Game Boy Color).
+  const sh = bk.shots, sw = w * sh.w, shh = sw / sh.aspect, cap = h * (sh.caption || 0);
+  for (let i = 0; i < sh.n; i++) { const sx = X(sh.x), sy = Y(sh.y) + i * (shh + cap + h * sh.gap), im = IMG.shots && IMG.shots[i];
+    c.fillStyle = '#111'; c.fillRect(sx - .35, sy - .35, sw + .7, shh + .7);
+    if (im) cover(c, im, sx, sy, sw, shh); else { placeholder(c, sx, sy, sw, shh); if (prev) dashed(c, sx, sy, sw, shh, 'screenshot'); }
+    if (cap && S.shotCaption) { c.fillStyle = ink; c.font = `italic 600 ${cap * .55}px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(S.shotCaption, sx + sw / 2, sy + shh + cap / 2, sw); } }
+  // “For use with” line under the screenshots.
+  if (bk.note && S.backNote) { c.fillStyle = ink; lines(S.backNote, `italic 700 2.35px ${SF()}`, X(bk.note.x), Y(bk.note.y), w * bk.note.w, 2.8, Y(bk.note.y) + 9); }
+  // Footer, left: product code over the white barcode panel.
+  const bc = bk.barcode, bx = X(bc.x), by = Y(bc.y), bw = w * bc.w, bh = h * bc.h;
+  c.fillStyle = ink; c.font = `700 2.6px ${SMF()}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText(S.backCode || S.serial || '', X(bk.serial.x), Y(bk.serial.y) + 1.8, bw);
+  c.fillStyle = '#fff'; c.fillRect(bx, by, bw, bh);
+  if (S.ean) ean13(c, S.ean, bx + 2, by + 1.5, bw - 4, bh - 3, SMF());
+  // Seal and its wording.
+  const sl = bk.seal; slot(c, IMG.seal, X(sl.x), Y(sl.y), w * sl.w, w * sl.w, 'seal', prev, true);
+  c.fillStyle = ink; lines(String(S.sealText || '').toUpperCase(), `500 1.45px ${SMF()}`, X(bk.sealText.x), Y(bk.sealText.y), w * bk.sealText.w, 1.66, y + h - 1.2);
+  // Nintendo oval, the legal lines, and the fan-made line, which always prints.
+  const ov = bk.oval; slot(c, IMG.mark, X(ov.x), Y(ov.y), w * ov.w, h * ov.h, 'Nintendo', prev, true);
+  c.fillStyle = ink; const lg = bk.legal, ly = lines(S.legal, `400 1.95px ${SMF()}`, X(lg.x), Y(lg.y), w * lg.w, 2.3, y + h - 3.4);
+  c.font = `700 1.95px ${SMF()}`; c.textAlign = 'left'; c.textBaseline = 'top'; c.fillText(S.foot || 'Fan-made reproduction', X(lg.x), Math.min(ly + .3, y + h - 3), w * lg.w);
   c.restore();
 }
 

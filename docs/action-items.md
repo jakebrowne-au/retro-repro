@@ -14,8 +14,9 @@ items off when they land.
       `gbc-pal/` (untracked), wired into the two template games.
 - [ ] **The licence seal file** for `images.seal` (your own scan of the Original Nintendo Seal of Quality, or leave
       the slot empty), and the “ORIGINAL GAME BOY GAME PAK” badge if you want it on fronts (no slot yet).
-- [ ] **Say if you want the back redone to match the real boxes:** they have no header strip; the title logo sits top
-      left, screenshots in a column on the right, barcode bottom left, Nintendo oval bottom right, seal in between.
+- [x] Back redone to match the real PAL backs (Kirby's Dream Land UK, Link's Awakening UK; Game Boy Color from
+      Super Mario Bros. Deluxe EU).
+- [ ] **A CE mark file** for the back's age-warning box (`images.ce`), from your own scan, or leave the slot empty.
 - [ ] **Pick the first real Game Boy game** to build on the template (then the cart label and manual come next).
 
 ## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
