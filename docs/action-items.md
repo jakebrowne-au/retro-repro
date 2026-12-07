@@ -3,6 +3,21 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Soukyugurentai: Oubushutsugeki (PS1, SLPS 01172; brief only, research/soukyugurentai.md)
+- [ ] **Answer the three brief questions:** Terra Diver or Soukyugurentai on the box, deadpan corporate or straight
+      military, PS1 painting or arcade/Saturn painting.
+- [ ] **600 dpi scans of the PS1 front, back, disc and manual:** online only the front (940 px) and back exist.
+- [ ] **Captures:** the arcade’s English Terra Diver title screen (MAME, export region) and the PS1 opening, navigator,
+      ship select and lock-on web.
+- [ ] **Optional finds:** the Soukyugurentai OST CD cover, the arcade flyer and the Saturn box by hand from Sega Retro.
+
+## Tiny Bullets (PS1, SCPS 10130; brief only, research/tiny-bullets.md)
+- [ ] **Answer the three brief questions:** names from the patch, notebook or tribe guidebook, disc motif.
+- [ ] **600 dpi scans of the front, back, spine, disc and manual:** online the front is only 512 px and there’s no manual.
+- [ ] **Captures of the English-patched game (v1.2):** title screen, name screens, cutscene stills, each area, the four
+      pillar pieces, the slingshot.
+- [ ] **Optional finds:** a spring 2000 magazine advert or the old Sony site on the Wayback Machine for a bigger painting.
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
