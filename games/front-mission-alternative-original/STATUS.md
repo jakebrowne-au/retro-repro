@@ -3,7 +3,7 @@
 Status: review (round 1 built)
 Platform: ps1-pal · SLPS 00953 (catalogue entry SLPM 87398, the 2006 reissue)
 Direction: Square’s 1997 Japanese box as if Squaresoft had released it in PAL, with only the words changed. Built from the edit recipe (docs/recipe.md).
-Brief: games/front-mission-alternative-original/design.json (change list, Q&A q1–q3)
+Brief: research/front-mission-alternative.md (themed replan with manual, 7 December 2026); round 1 change list in games/front-mission-alternative-original/design.json
 PRs: see the claude/front-mission-alternative branch
 Next: Jake goes through the change list on the desk; then adjust the recipe and rebuild with `npm run recipe -- front-mission-alternative-original --sheet`.
 
