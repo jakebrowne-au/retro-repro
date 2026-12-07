@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## 70’s Robot Anime: Geppy-X – Original, in English (PS1, SLPS 01995; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (70’s Robot Anime: Geppy-X → Original, in English): approve,
+      reject or note each row. Picks in the Q&A: disc logo (built: English clear logo in colour), spine wording, aroma
+      mark on the front (built: lifted with the foot), the lyricist’s reading, one disc or all four.
+- [ ] **600 dpi scans of the Japanese front, back and Disc 1:** online they are 640 px, 640 px and a 722 px disc photo.
+- [ ] **A reader of Japanese** to check the back copy and the romanised credits (marked ASSUMED).
+
 ## Front Mission 2 – Original, in English (PS1, SLPS 01000; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Front Mission 2 → Original, in English): approve, reject or
       note each row. Picks in the Q&A: follow the 2023 Remake’s English names (as built), back headline wording,
