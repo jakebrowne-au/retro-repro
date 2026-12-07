@@ -3,6 +3,20 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Ganbare Goemon: Ōedo Daikaiten – Original, in English (PS1, SLPM 86774; brief only, research/ganbare-goemon-oedo-daikaiten.md)
+- [ ] **Answer the three questions** in the brief: front logo (patch’s English logo if the title screen has one, else
+      keep the katakana), disc (zeni coin recommended), manual length (24 pp recommended).
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 650 px and 830 px, and there’s no disc
+      scan at all.
+- [ ] **Scan the Japanese manual** at 600 dpi (nothing online).
+- [ ] **Patched captures** (v1.3 patch): title screen, each of the four heroes, a Goemon Impact fight, Oedo Castle, the
+      Recycle King, each of the Steel Five, two or three returning bosses, a town mini-game, the overworld map, and
+      close-ups of signboards, shōji and paper for the back’s paper stock.
+- [ ] **Check names in the patched game:** who is kidnapped (the box says the Lord and Princess Yuki; Wikipedia says
+      Omitsu), and the patch’s spellings of the Recycle King, the Steel Five and Oedo. Keep the patch’s readme.
+- [ ] **Optional:** a 2001 strategy guide or shop flyer, if you spot one; it would carry the CGI renders larger.
+- [ ] **A reader of Japanese** to check the box-copy translations (marked ASSUMED).
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
