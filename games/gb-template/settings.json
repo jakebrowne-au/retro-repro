@@ -22,5 +22,9 @@
     "bleed": true,
     "showSlots": true
   },
-  "images": {}
+  "images": {
+    "logo": "../../assets/logos/gb-pal/game-boy-wordmark-box-navy.svg",
+    "mark": "../../assets/logos/gb-pal/nintendo-red.svg",
+    "fpub": "../../assets/logos/gb-pal/nintendo-red.svg"
+  }
 }

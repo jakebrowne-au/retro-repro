@@ -22,5 +22,9 @@
     "bleed": true,
     "showSlots": true
   },
-  "images": {}
+  "images": {
+    "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
+    "mark": "../../assets/logos/gbc-pal/nintendo-red.svg",
+    "fpub": "../../assets/logos/gbc-pal/nintendo-red.svg"
+  }
 }

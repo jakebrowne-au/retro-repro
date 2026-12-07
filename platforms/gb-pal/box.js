@@ -22,6 +22,18 @@ function clipTo(c, x, y, w, h, e = {}) {
 }
 // cover.showSlots draws the empty slots in exports too (the template demo uses it, so the viewer shows them).
 const slot = (c, img, x, y, w, h, label, prev, dk) => { if (img) containC(c, img, x, y, w, h); else if (prev || S.showSlots) dashed(c, x, y, w, h, label, dk); };
+// A slot whose image is turned rot degrees inside the upright frame x, y, w, h (a horizontal logo file reading up or
+// down a band). The empty slot shows as the upright frame.
+function rotSlot(c, img, x, y, w, h, rot, label, prev, dk) {
+  if (!img || !rot) return slot(c, img, x, y, w, h, label, prev, dk);
+  const q = Math.abs(rot) % 180 === 90, fw = q ? h : w, fh = q ? w : h;
+  c.save(); c.translate(x + w / 2, y + h / 2); c.rotate(rot * Math.PI / 180); containC(c, img, -fw / 2, -fh / 2, fw, fh); c.restore();
+}
+// The band's fill: flat colour, or a left-to-right sheen standing in for the silver foil.
+function bandFill(c, x, w) {
+  const bd = P.front.band; if (S.gbBand || !bd.sheen) return bandCol();
+  const g = c.createLinearGradient(x, 0, x + w, 0); g.addColorStop(0, bd.sheen[0]); g.addColorStop(1, bd.sheen[1]); return g;
+}
 
 // ---------- panels (drawn at 1 unit = 1 mm, top-left at x, y) ----------
 
@@ -31,16 +43,21 @@ export function frontPanel(c, x, y, prev, e = {}) {
   // Art fills the panel right of the band (and the bleed above, below and right).
   art(c, x + bw, y - (e.t || 0), w - bw + (e.r || 0), h + (e.t || 0) + (e.b || 0));
   if (prev && !IMG.art) { c.fillStyle = 'rgba(255,255,255,.6)'; c.font = `600 4px ${B}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('Drop front art here', x + bw + (w - bw) / 2, y + h / 2); }
-  // Band down the left edge with the console logo slot and the PAL strip.
-  c.fillStyle = bandCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), bw + (e.l || 0), h + (e.t || 0) + (e.b || 0));
-  const lp = bw * f.logo.pad;
-  slot(c, IMG.logo, x + lp, y + h * f.logo.y, bw - 2 * lp, h * f.logo.h, 'console logo', prev, lightBand());
-  const ph = f.pal.h, py = y + h - f.pal.bottom - ph;
-  c.fillStyle = '#fff'; c.fillRect(x + lp, py, bw - 2 * lp, ph);
-  if (lightBand()) { c.strokeStyle = '#000'; c.lineWidth = .15; c.strokeRect(x + lp, py, bw - 2 * lp, ph); }
-  c.fillStyle = '#000'; c.font = `700 ${ph * .7}px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('PAL VERSION', x + bw / 2, py + ph / 2 + .1, bw - 2 * lp - .6);
+  // Band down the left edge: the Nintendo oval at the top (images.mark), the console wordmark turned to read up the
+  // band (images.logo), and an optional PAL strip at the foot (spec front.pal; the reference boxes have none).
+  c.fillStyle = bandFill(c, x - (e.l || 0), bw + (e.l || 0)); c.fillRect(x - (e.l || 0), y - (e.t || 0), bw + (e.l || 0), h + (e.t || 0) + (e.b || 0));
+  const mk = f.mark, lg = f.logo;
+  if (mk) slot(c, IMG.mark, x + w * mk.x, y + h * mk.y, w * mk.w, h * mk.h, 'Nintendo', prev, lightBand());
+  rotSlot(c, IMG.logo, x + w * lg.x, y + h * lg.y, w * lg.w, h * lg.h, lg.rot, 'console logo', prev, lightBand());
+  let py = y + h;
+  if (f.pal) {
+    const lp = bw * .12, ph = f.pal.h; py = y + h - f.pal.bottom - ph;
+    c.fillStyle = '#fff'; c.fillRect(x + lp, py, bw - 2 * lp, ph);
+    if (lightBand()) { c.strokeStyle = '#000'; c.lineWidth = .15; c.strokeRect(x + lp, py, bw - 2 * lp, ph); }
+    c.fillStyle = '#000'; c.font = `700 ${ph * .7}px ${SMF()}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('PAL VERSION', x + bw / 2, py + ph / 2 + .1, bw - 2 * lp - .6);
+  }
   // The front repro line is optional (cover.frontRepro false: the owner marks pieces with stickers).
-  if (S.frontRepro !== false && S.repro) vtext(c, S.repro, x + bw / 2, py - 3, `400 1.8px ${SMF()}`, 'rgba(255,255,255,.75)', -Math.PI / 2);
+  if (S.frontRepro !== false && S.repro) vtext(c, S.repro, x + bw / 2, py - 3, `400 1.8px ${SMF()}`, lightBand() ? 'rgba(0,0,0,.6)' : 'rgba(255,255,255,.75)', -Math.PI / 2);
   const ax = x + bw, aw = w - bw;
   // Title logo (images.tlogo) or set title across the top of the art.
   const t = f.title, tx = ax + aw * t.x, tw = aw * t.w;
@@ -98,17 +115,21 @@ export function backPanel(c, x, y, prev, e = {}) {
   c.restore();
 }
 
-// A side panel d wide and h tall: console logo near the top, the title reading bottom to top, serial at the foot.
+// A side panel d wide and h tall, as on the reference boxes: the back's colour, the title reading top to bottom from
+// the top, and the Nintendo oval (images.mark) turned the same way at the foot. The serial stays on the back.
 export function sidePanel(c, x, y, prev, e = {}) {
-  const { h, d } = P.box, sd = P.side;
+  const { h, d } = P.box, sd = P.side, t = title();
   c.save(); clipTo(c, x, y, d, h, e);
-  c.fillStyle = bandCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), d + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
-  const lw = d * sd.logo.h; slot(c, IMG.mark || IMG.logo, x + (d - lw) / 2, y + sd.logo.top, lw, lw * .9, 'logo', prev, lightBand());
-  const ss = Math.min(2.4, d * .1); c.font = `500 ${ss}px ${SMF()}`; const sl = S.serial ? c.measureText(S.serial).width + 3 : 0;
-  const top = y + sd.logo.top + lw * .9 + 4, bottom = y + h - 4 - sl, len = bottom - top, t = title();
-  let sz = Math.min(d * sd.titleShare, 11); c.font = `800 ${sz}px ${SF()}`; while (c.measureText(t).width > len && sz > 3) c.font = `800 ${sz -= .2}px ${SF()}`;
-  c.save(); c.translate(x + d / 2, bottom); c.rotate(-Math.PI / 2); c.fillStyle = ink(); c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(t, 0, .2); c.restore();
-  if (S.serial) vtext(c, S.serial, x + d / 2, y + h - 3.5, `500 ${ss}px ${SMF()}`, ink(), -Math.PI / 2);
+  c.fillStyle = backCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), d + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
+  // Title: the title logo turned 90° into the top of the side, else set type.
+  const tt = y + h * sd.title.top, tl = h * sd.title.len, th = d * sd.title.h;
+  if (IMG.tlogo) rotSlot(c, IMG.tlogo, x + (d - th) / 2, tt, th, tl, 90, 'title', prev, true);
+  else {
+    let sz = Math.min(th, 11); c.font = `800 ${sz}px ${SF()}`; while (c.measureText(t).width > tl && sz > 3) c.font = `800 ${sz -= .2}px ${SF()}`;
+    c.save(); c.translate(x + d / 2, tt); c.rotate(Math.PI / 2); c.fillStyle = backInk(); c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(t, 0, .2); c.restore();
+  }
+  const m = sd.mark, ml = h * m.len, mh = d * m.h;
+  rotSlot(c, IMG.mark, x + d * m.x, y + h - h * m.bottom - ml, mh, ml, 90, 'Nintendo', prev, true);
   c.restore();
 }
 
