@@ -1,0 +1,449 @@
+{
+ "about": "Front Mission 2, Original, in English: Squaresoft's 1997 Japanese box (SLPS 01000) as if Squaresoft had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (1400 px), launchbox/box-back-japan.jpg (1620 px, below print size), launchbox/disc-japan.png (1480 px). Boxes read off a 25 px grid. Build: npm run recipe -- front-mission-2-original --sheet",
+ "art": "front-mission-2",
+ "fonts": {
+  "Shippori Mincho B1": {
+   "file": "fonts/open/shippori-mincho-b1-latin-800-normal.woff2",
+   "weight": 800
+  },
+  "Libre Franklin": {
+   "file": "fonts/open/libre-franklin-latin-600-normal.woff2",
+   "weight": 600
+  }
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    229,
+    1400,
+    1407
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       1176,
+       0,
+       1400,
+       231
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      940,
+      0,
+      1164,
+      231
+     ]
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       486,
+       842,
+       980,
+       896
+      ]
+     ],
+     "ink": "light",
+     "min": 150,
+     "grow": 3,
+     "soft": 3,
+     "grain": 4
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.jpg",
+   "crop": [
+    0,
+    0,
+    1310,
+    1382
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "place": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 1
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       26,
+       26,
+       222,
+       222
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      232,
+      26,
+      428,
+      222
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       78,
+       298,
+       678,
+       358
+      ]
+     ],
+     "ink": "red",
+     "min": 110,
+     "grow": 4,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       72,
+       372,
+       684,
+       684
+      ]
+     ],
+     "ink": "light",
+     "min": 150,
+     "grow": 3,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       982,
+       690,
+       1278,
+       724
+      ],
+      [
+       980,
+       996,
+       1156,
+       1054
+      ],
+      [
+       658,
+       1201,
+       978,
+       1234
+      ],
+      [
+       994,
+       1312,
+       1292,
+       1348
+      ]
+     ],
+     "ink": "light",
+     "min": 150,
+     "grow": 3,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       10,
+       1288,
+       536,
+       1358
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "The front line burns again.",
+     "box": [
+      80,
+      300,
+      676,
+      356
+     ],
+     "font": "Shippori Mincho B1",
+     "weight": 800,
+     "align": "left",
+     "fill": "#e5272b",
+     "stroke": [
+      {
+       "colour": "rgba(30,10,10,0.75)",
+       "width": 0.12
+      }
+     ],
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.7)",
+       "x": 0.03,
+       "y": 0.04,
+       "blur": 0.06
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Just twelve years after the Second Huffman Conflict,\nthe flames of a coup rise again in the poverty-stricken\nOCU People’s Republic of Alordesh.\nA vast conspiracy swirls across the battlefield,\nand mystery follows mystery. The long-awaited sequel to\nFront Mission, a drama pushed to the limit, begins at last.\nOnce again, mankind repeats its tragedy.",
+     "box": [
+      76,
+      376,
+      608,
+      680
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "lineHeight": 1.32,
+     "fill": "#f4f2ee",
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.85)",
+       "x": 0.04,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "A thrilling, epic drama unfolds.",
+     "box": [
+      984,
+      692,
+      1276,
+      722
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#f4f2ee",
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.85)",
+       "x": 0.04,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Battle scenes to rival\nthe movies.",
+     "box": [
+      982,
+      998,
+      1276,
+      1052
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#f4f2ee",
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.85)",
+       "x": 0.04,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Now in 3D, and more tactical than ever.",
+     "box": [
+      660,
+      1203,
+      976,
+      1232
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#f4f2ee",
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.85)",
+       "x": 0.04,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Machine setup, deeper and richer.",
+     "box": [
+      996,
+      1314,
+      1290,
+      1346
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#f4f2ee",
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.85)",
+       "x": 0.04,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       14,
+       1012,
+       628,
+       1276
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      20,
+      1018,
+      622,
+      1270
+     ]
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-japan.png",
+   "crop": [
+    0,
+    0,
+    1480,
+    1461
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       104,
+       614,
+       336,
+       912
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      104,
+      1260,
+      336,
+      1300
+     ]
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       344,
+       614,
+       570,
+       840
+      ],
+      [
+       108,
+       930,
+       252,
+       1004
+      ],
+      [
+       990,
+       731,
+       1150,
+       762
+      ]
+     ],
+     "ink": "light",
+     "min": 90,
+     "grow": 3,
+     "soft": 3
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       528,
+       1177,
+       950,
+       1230
+      ]
+     ],
+     "ink": "light",
+     "min": 90,
+     "grow": 3,
+     "soft": 3
+    }
+   ]
+  }
+ }
+}
