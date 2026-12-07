@@ -1,6 +1,6 @@
 # Tiny Bullets – design brief (PS1)
 
-Status: brief only, nothing built, no art fetched. Written 2026-12-07. No earlier pass exists on main or any branch;
+Status: picks locked 7 December 2026 (Jake: “take your best recommendations”); waiting on Jake’s scans and captures before building. Written 2026-12-07. No earlier pass exists on main or any branch;
 the catalogue entry is SCPS-10130, flagged on the December 2026 asset survey for weak art online.
 One edition only: the English “Original” (DECISIONS.md, 2026-12-07 rule), named after the fan translation.
 
@@ -58,8 +58,8 @@ Online art is weak: the front is 512 px. Scans matter more here than for any rec
 8. **The patch’s banner and trailer** by Etokapa (Rom Hack Plaza, YouTube 0td_3Zk31UM): fan work, so reference for the
    English logo treatment only, and ask before reusing anything.
 
-## Shaping questions for Jake
+## Shaping questions (locked 7 December 2026)
 1. **Names:** can you capture the patched game’s name screens (hero, tower, tribe)? The manual is written in the hero’s
-   voice, so it has to use the patch’s exact names.
-2. **Manual voice:** the hero’s notebook (as above), or a guidebook to the tower written for him by his tribe?
-3. **Disc:** the four pillar pieces, or a single slingshot shot at life size in the middle of a blank disc?
+   voice, so it has to use the patch’s exact names. **Still needed:** this one only Jake can answer, by capturing the screens (docs/action-items.md).
+2. **Manual voice:** the hero’s notebook (as above), or a guidebook to the tower written for him by his tribe? **Locked:** the hero’s notebook.
+3. **Disc:** the four pillar pieces, or a single slingshot shot at life size in the middle of a blank disc? **Locked:** the four pillar pieces, from captures.

@@ -1,7 +1,7 @@
 # Soukyugurentai: Oubushutsugeki – design brief (PS1)
 
-Status: brief only, nothing built, no art fetched. Written 2026-12-07. No earlier pass exists on main or any branch;
-the catalogue entry is SLPS-01172 (ps1-discovery intake, no edition folder yet).
+Status: picks locked and built, round 1 (games/soukyugurentai-original). Written 2026-12-07; no earlier pass existed.
+Jake (7 December 2026): “take your best recommendations”, so the picks below are mine.
 One edition only: the English “Original” (DECISIONS.md, 2026-12-07 rule).
 
 ## The game on PS1
@@ -72,8 +72,14 @@ mode where it names things, otherwise the readings above, checked.
    web, Special Mode’s last stage.
 9. The 2003 MajorWave reissue box (SLPM 87255) for motifs only; it’s a different, plainer print.
 
-## Shaping questions for Jake
+## Shaping questions (locked 7 December 2026, Jake: “take your best recommendations”)
 1. **Title on the box:** *Terra Diver* (the real English arcade name) with 蒼穹紅蓮隊 kept small, or keep the
-   *Soukyugurentai* logo with “Terra Diver” as an English subtitle? I’d lead with Terra Diver: it’s the English Original.
-2. **Tone:** deadpan corporate (dispatch order, staff ID cards) as above, or a straighter military briefing?
-3. **Front painting:** the PS1 box art, or the arcade flyer/Saturn painting if it turns out bigger and cleaner?
+   *Soukyugurentai* logo with “Terra Diver” as an English subtitle? **Locked:** TERRA DIVER · OUBU SORTIE in English under the kanji logo, which stays because no printable English logo exists (the arcade’s English title screen is only a 320 px capture).
+2. **Tone:** deadpan corporate (dispatch order, staff ID cards) as above, or a straighter military briefing? **Locked:** deadpan corporate.
+3. **Front painting:** the PS1 box art, or the arcade flyer/Saturn painting if it turns out bigger and cleaner? **Locked:** the PS1 box painting (940 px). The advert is bigger but rearranges the craft; LaunchBox only serves 281 px thumbnails of the Saturn box and flyers to scripts now.
+
+## As built (round 1)
+- Front: the PS1 front, PlayStation corner logo cloned over, the kana reading replaced by TERRA DIVER · OUBU SORTIE between the same rules, and a three-line sortie order in terminal green; art to the foot (early PAL style).
+- Back: localised where it stands (headline, ship types, pilot staff records, caution box, Data East block), FOOTAGE ON FILE on the Oubu photo.
+- Disc: N.A.L.S. radar sweep in Oubu yellow, kanji logo, English title (no disc scan online).
+- Manual: Soukyugurentai Squadron Operating Manual, 16 pages, `scripts/prep/soukyugurentai/manual-dispatch.mjs`.
