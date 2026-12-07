@@ -1,0 +1,294 @@
+{
+ "about": "Langrisser IV & V, Original, in English: Masaya (NCS)'s 1999 Japanese box (SLPS 01818) as if Masaya (NCS) had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: psxdc/F-ALL.jpg (500 px), psxdc/B-ALL.jpg (500 px); no disc scan online. Build: npm run recipe -- langrisser-iv-and-v-original --sheet",
+ "art": "langrisser-iv-and-v",
+ "fonts": {
+  "Cinzel": [
+   {
+    "file": "fonts/open/cinzel-latin-800-normal.woff2",
+    "weight": 800
+   }
+  ],
+  "Libre Franklin": [
+   {
+    "file": "fonts/open/libre-franklin-latin-600-normal.woff2",
+    "weight": 600
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "psxdc/F-ALL.jpg",
+   "crop": [
+    80,
+    0,
+    500,
+    353
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       428,
+       0,
+       500,
+       68
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/B-ALL.jpg",
+   "crop": [
+    4,
+    0,
+    394,
+    443
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       10,
+       2,
+       76,
+       66
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       195,
+       4,
+       219,
+       320
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       224,
+       92,
+       380,
+       118
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 150,
+     "grow": 1
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       224,
+       209,
+       364,
+       233
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 150,
+     "grow": 1
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       224,
+       323,
+       347,
+       338
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 150,
+     "grow": 1
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      8,
+      335,
+      188,
+      407
+     ],
+     "text": "Read this manual and your PlayStation instruction manual before use. Children should have an adult read them."
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       242,
+       369,
+       352,
+       378
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 110,
+     "grow": 1
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       224,
+       378,
+       356,
+       412
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       0,
+       412,
+       394,
+       443
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "1999: THE FATE OF LIGHT AND DARKNESS IS REVEALED",
+     "box": [
+      52,
+      198,
+      362,
+      216
+     ],
+     "font": "Cinzel",
+     "weight": 800,
+     "align": "center",
+     "fill": "#f3d21a",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ],
+     "rotate": 90,
+     "tracking": 0.04
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Langrisser IV, remade with the\nseries’ finest game system",
+     "box": [
+      227,
+      95,
+      377,
+      117
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ],
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Langrisser V, now with a choice\nof difficulty",
+     "box": [
+      227,
+      212,
+      362,
+      232
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ],
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Anime movies, sharper than ever",
+     "box": [
+      227,
+      325,
+      345,
+      336
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

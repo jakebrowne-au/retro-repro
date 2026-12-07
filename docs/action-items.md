@@ -3,6 +3,14 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Langrisser IV & V – Original, in English (PS1, SLPS 01818; edit recipe, from the brief queue)
+- [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi
+      (both discs if you want both).
+- [ ] **Go through the change list** on the design desk (Langrisser IV & V → Original, in English): approve, reject
+      or note each row. Picks in the Q&A: disc, back headline vertical (as built) or across, a front scan without the obi.
+- [ ] **600 dpi scans of the Japanese front (without the obi) and back:** online they are 500 px, the front with its obi.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
       note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),

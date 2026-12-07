@@ -1082,7 +1082,9 @@
       "tags": [
         "Tactical RPGs and Strategy"
       ],
-      "intakeNote": "on PS1 only as the two-disc Langrisser IV & V"
+      "intakeNote": "on PS1 only as the two-disc Langrisser IV & V",
+      "state": "started",
+      "slug": "langrisser-iv-and-v"
     },
     "SLPS-01823": {
       "title": "Snowboard Kids Plus",
