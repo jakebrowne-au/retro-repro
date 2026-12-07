@@ -1,0 +1,255 @@
+{
+ "game": "silent-mobius-genei-no-datenshi",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/silent-mobius-genei-no-datenshi-original` · edition name “Original, in English”\n\nBandai Visual’s 1998 Japanese box (SLPS 01803〜4, Emotion label) as if Bandai Visual had put it out in Europe, with only the words changed. The front is a crowd of the A.M.P. officers over a blue cityscape with a big silver katakana logo at the foot; there is no English logo, so the katakana stays with its own SILENT MÖBIUS line, the crop moves down to keep it all above the PAL band, and only the genre line and the subtitle go into English. The back is busy (four systems with screenshots, a story paragraph, the bundled Patlabor demo) so it is kept and only localised (Gradius Gaiden ruling). No disc scan is online, so the disc is a placeholder on the front art. Online scans are 501–631 px, so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/silent-mobius-genei-no-datenshi-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- silent-mobius-genei-no-datenshi-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Front logo: keep the silver katakana with its SILENT MÖBIUS line (as built), or make an English SILENT MÖBIUS wordmark in the same silver style once there is a 600 dpi scan?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "幻影の堕天使: “The Fallen Angel of Illusion” (as built) or “Fallen Angel of Phantoms”?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Disc: no scan online. Can you scan Disc 1, or should I make a plain disc in the box’s look for now? Built: placeholder on the front art.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and Disc 1 at 600 dpi (online: front 501 px, back 631 px, no disc)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Red 武器成長型RPG above the logo",
+   "change": "Lifted; “WEAPON-GROWTH RPG” in red with a white edge",
+   "why": "The genre line in English",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Silver katakana logo サイレントメビウス with SILENT MÖBIUS under it",
+   "change": "Kept as printed; the crop moves down 66 px so the whole logo and SILENT MÖBIUS clear the PAL band (the tops of the heads go)",
+   "why": "No English logo exists; re-lettering it from a 501 px scan would look worse than the original",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "幻影の堕天使 beside SILENT MÖBIUS",
+   "change": "Lifted; “THE FALLEN ANGEL OF ILLUSION” in silver serif capitals",
+   "why": "The subtitle in English",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01803〜4 along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Headline 迫力の『サイレントメビウス』ワールドを生み出す4大システム!!",
+   "change": "“Four great systems bring the world of Silent Möbius to life!!”",
+   "why": "The back’s pitch",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Four green screenshot labels (weapon growth, AI-plus battle, variable character select, pointer navigation)",
+   "change": "Set in English in the same places",
+   "why": "Feature labels",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Red box: original story and all-new opening animation",
+   "change": "“A deluxe edition with an original story and an all-new opening animation!” in red",
+   "why": "Feature callout",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "Story paragraph (A.M.P., the Lucifer Hawks, Precinct 00)",
+   "change": "Set in English in the same place, names as in the English anime",
+   "why": "The back’s description",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "Yellow Patlabor header: the bundled Patlabor demo",
+   "change": "“Patlabor arrives on PlayStation at last! The AV-98 Ingram races through Tokyo in 3D polygons!”",
+   "why": "The bonus demo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B10",
+   "piece": "back",
+   "original": "Red 特別体験版付! badge",
+   "change": "“SPECIAL DEMO INCLUDED!” in the same red badge",
+   "why": "The bonus demo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Japanese back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card / analog icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Bandai Visual contact address beside the EMOTION mark",
+   "change": "Lifted; the EMOTION mark kept",
+   "why": "Japanese contact details",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B11",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: SILENT MÖBIUS",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "No disc scan online",
+   "change": "Placeholder: the PAL disc drawn on the front art until Jake scans Disc 1",
+   "why": "Nothing to localise yet",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}
