@@ -76,7 +76,7 @@
    "id": "F1",
    "piece": "front",
    "original": "PlayStation logo, top right",
-   "change": "Lifted; the sky it sat on is put back from the clean sky beside it, so no smudge shows. The PAL frame puts its own logo box top left",
+   "change": "Gone: the painting now comes from the soundtrack cover, which has no PlayStation logo. The PAL frame puts its own logo box top left",
    "why": "Every PAL front",
    "status": "approved",
    "note": ""
@@ -85,8 +85,8 @@
    "id": "F2",
    "piece": "front",
    "original": "Katakana logo スノボキッズ プラス with “Snobow Kids Plus” under it, across the foot",
-   "change": "Lifted by its own outline and covered by the real English logo from the 1998 N64 Snowboard Kids (Atlus USA), sized to the old logo’s footprint so no patched ground shows, with the Japanese logo’s red cross kept and lettered PLUS",
-   "why": "Second pass (Jake, 7 December 2026): the first pass’s plain type left the old logo’s spot blurred, which Jake found tacky. Names follow the English series title",
+   "change": "The painting is rebuilt from the Original Soundtrack cover (the same art at about 1.8× the box scan’s resolution), framed to match the Japanese front and cropped above the soundtrack’s own logo so no patching is needed. The real English logo from the 1998 N64 Snowboard Kids (Atlus USA) sits in the old logo’s footprint, with the Japanese logo’s red cross kept and lettered PLUS",
+   "why": "Second pass (Jake, 7 December 2026): the first pass’s plain type left the old logo’s spot blurred, which Jake found tacky. Names follow the English series title. Third pass (Jake, 7 December 2026): the 640 px box scan still looked blurry, so the art moved to the sharper soundtrack cover",
    "status": "proposed",
    "note": ""
   },
