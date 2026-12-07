@@ -55,12 +55,39 @@ export default {
   },
 
   back: {
-    // Header strip with the title logo or title, and the console logo slot on the right. Assumed.
-    head: { h: 18, logoW: 30 },
-    shots: { n: 3, gap: 3, aspect: 160 / 144 },  // Game Boy screen is 160 x 144 pixels
-    // Footer: barcode panel bottom right, legal text bottom left. Assumed.
-    barcode: { w: 30, h: 17, bottom: 4, right: 4 },
-    legalH: 17,
+    // PAL Game Boy back (1992–98 artwork), measured from the reference scans in docs/game-boy.md: Kirby's Dream Land
+    // UK and Link's Awakening UK share one layout (Super Mario Land EU, 1990, is an earlier bilingual one). Every
+    // value is a share of the back's width (x, w) or height (y, h); averaged where the two boxes differ.
+    // No header strip: the title logo sits top left on the back colour. Kirby x 0.04–0.51, y 0.04–0.28; Zelda
+    // x 0.02–0.42, y 0.02–0.21.
+    title: { x: 0.035, y: 0.03, w: 0.5, h: 0.22 },
+    // Tagline and blurb under the title, left column. Kirby text x 0.04–0.57, y 0.31–0.72; Zelda x 0.02–0.58,
+    // y 0.24–0.70.
+    text: { x: 0.035, y: 0.26, w: 0.55, bottom: 0.72 },
+    // Right column, top: the outlined age-warning box (CE slot images.ce, Nintendo oval, cover.ceText). Kirby
+    // x 0.62–0.92, y 0.05–0.18; Zelda x 0.60–0.88, y 0.05–0.19.
+    ce: { x: 0.61, y: 0.05, w: 0.29, h: 0.135 },
+    head: null,
+    // Screenshots stacked down the right column (Game Boy screen 160 × 144). Kirby x 0.62–0.87, y 0.21–0.44 and
+    // 0.47–0.69; Zelda x 0.60–0.875, y 0.21–0.43 and 0.46–0.69.
+    shots: { n: 2, x: 0.61, y: 0.21, w: 0.26, gap: 0.025, aspect: 160 / 144, caption: 0 },
+    // Bold italic “for use with” line under the screenshots (cover.backNote). Kirby and Zelda y 0.725–0.79.
+    note: { x: 0.61, y: 0.725, w: 0.28 },
+    // Product code above the barcode (cover.backCode, else the serial; y is the middle of the line). Kirby y 0.765,
+    // Zelda y 0.775.
+    serial: { x: 0.035, y: 0.77 },
+    // White barcode panel bottom left. Kirby x 0.04–0.31, y 0.79–0.98; Zelda x 0.01–0.28, y 0.79–0.98.
+    barcode: { x: 0.035, y: 0.79, w: 0.27, h: 0.19 },
+    // Seal slot (images.seal). Kirby x 0.405–0.49, y 0.73–0.82; Zelda x 0.32–0.41, y 0.74–0.83.
+    seal: { x: 0.36, y: 0.735, w: 0.09 },
+    // Seal wording in capitals under it (cover.sealText). Kirby x 0.34–0.55, y 0.86–0.975; Zelda x 0.31–0.52,
+    // y 0.87–0.98.
+    sealText: { x: 0.33, y: 0.865, w: 0.22 },
+    // Nintendo oval (images.mark) bottom right. Kirby x 0.62–0.88, y 0.82–0.88; Zelda x 0.60–0.82, y 0.87–0.92.
+    oval: { x: 0.61, y: 0.83, w: 0.25, h: 0.055 },
+    // Trademark and copyright lines (cover.legal), then the fan-made line (cover.foot), under the oval. Kirby
+    // y 0.895–0.97; Zelda y 0.94–0.98.
+    legal: { x: 0.61, y: 0.9, w: 0.3 },
   },
 
   side: {

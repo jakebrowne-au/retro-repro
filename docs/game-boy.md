@@ -31,8 +31,16 @@ assumed, and `npm run audit` warns until a box is measured.
 - Sides (measured from scans): the back's colour, the title logo or title reading top to bottom from the top, the
   Nintendo oval turned the same way at the foot. Ends (assumed): logo slot and title; the top end is printed upside
   down on the flat so it reads from the front once folded.
-- Back (assumed, not yet matched to the real boxes): real PAL backs have no header strip; the title logo sits top left,
-  screenshots run down the right, the barcode is bottom left, the Nintendo oval bottom right and the seal between.
+- Back (measured from scans, spec `back`): no header strip. Game Boy (Kirby's Dream Land UK and Link's Awakening UK
+  share the layout): title logo or title top left; tagline and blurb in the left column; down the right an outlined
+  age-warning box (`images.ce`, the Nintendo oval and `cover.ceText`), two screenshots in Game Boy proportions
+  (`images.shots`) and the bold italic “for use with” line (`cover.backNote`). Footer: product code (`cover.backCode`,
+  else the serial) over the white EAN-13 panel bottom left, the seal (`images.seal`) with its wording in capitals
+  (`cover.sealText`) in the middle, the Nintendo oval (`images.mark`) bottom right with the legal lines
+  (`cover.legal`) and the fan-made line (`cover.foot`), which always prints. Game Boy Color (Super Mario Bros. Deluxe
+  EU): a top row with a small title, “ONLY FOR” and the wordmark badge (`images.logo`); text across 0.69 of the width;
+  three captioned screenshots down the right (`cover.shotCaption`); no age-warning box; the same footer. Colours:
+  `cover.gbBack` and `cover.gbBackInk` (the reference backs use a game colour with white or dark lettering).
 - Colours: `cover.gbBand` and `cover.gbInk` (band and lettering), `cover.gbBack` and `cover.gbBackInk` (back panel),
   `images.bg` behind the back.
 
@@ -62,11 +70,15 @@ Online scans saved to `reference/gb-pal/` (gitignored), from the LaunchBox Games
 | Super Mario Bros. Deluxe (GBC), EU front (1477 px) | 0.193 | 0.017–0.170, 0.023–0.062 | 0.050–0.150, 0.090–0.985 |
 | Wario Land 3 (GBC), EU front (1477 px) | – | 0.030–0.170, 0.035–0.065 | 0.055–0.150, 0.090–0.985 |
 
+Backs (shares of the back's width and height; the spec comments carry every number): Kirby's Dream Land UK and
+Link's Awakening UK for the Game Boy layout (title, text column, age box, two shots, note, barcode, seal, oval, legal),
+Super Mario Bros. Deluxe EU for the Game Boy Color one, Super Mario Land EU (1990, bilingual, one screenshot) looked
+at as the earlier style.
+
 Seal and publisher slot: Super Mario Land EU front (seal x 0.845–0.980, y 0.860–0.985; Nintendo oval x 0.220–0.373,
 y 0.938–0.985). Sides: Link's Awakening EU side (title 0.05–0.37 of the height, oval 0.82–0.985) and Kirby's Dream
 Land EU side (title 0.03–0.35); their widths (264/1456, 275/1465 and Super Mario Bros. Deluxe 271/1476 of the height)
-give a depth of 23.4–24.2 mm at 129 mm, which backs the assumed 24 mm. Backs looked at: Super Mario Land EU, Kirby UK,
-Link's Awakening UK, Super Mario Bros. Deluxe EU. Scans are flattened online copies with trimmed edges, so a ruler on
+give a depth of 23.4–24.2 mm at 129 mm, which backs the assumed 24 mm. Scans are flattened online copies with trimmed edges, so a ruler on
 a real box still decides the final numbers.
 
 ## Where the size comes from

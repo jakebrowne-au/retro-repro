@@ -20,7 +20,13 @@
     "showTitle": true,
     "frontRepro": false,
     "bleed": true,
-    "showSlots": true
+    "showSlots": true,
+    "backCode": "DMG P XX",
+    "backNote": "This game pak for use with the Game Boy compact video game system.",
+    "ceText": "Age and safety wording from the real box goes here (cover.ceText).",
+    "sealText": "The wording printed under the seal on the real box goes here (cover.sealText).",
+    "gbBack": "#1f8fd1",
+    "gbBackInk": "#ffffff"
   },
   "images": {
     "logo": "../../assets/logos/gb-pal/game-boy-wordmark-box-navy.svg",
