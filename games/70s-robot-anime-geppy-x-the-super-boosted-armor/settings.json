@@ -1,0 +1,25 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "70's Robot Anime: Geppy-X: The Super Boosted Armor",
+    "serial": "SLPS 01995"
+  },
+  "cover": {
+    "title": "70's Robot Anime: Geppy-X: The Super Boosted Armor",
+    "spine": "70's Robot Anime: Geppy-X: The Super Boosted Armor",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/launchbox/box-front-japan.jpg",
+    "discArt": "art/launchbox/disc-japan.png",
+    "tlogo": "art/launchbox/clear-logo-japan-2.png",
+    "shots": [
+      "art/launchbox/screenshot-gameplay.jpg",
+      "art/launchbox/screenshot-gameplay-2.jpg",
+      "art/launchbox/screenshot-game-title-japan.png",
+      "art/psxdc/ss1.jpg"
+    ]
+  }
+}
