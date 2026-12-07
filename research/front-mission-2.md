@@ -76,7 +76,16 @@ programme that built the first wanzers).
 | 6 | **English captures** | Manual prints with English on screen | Jake, from the 2026 English Extended patch on his own copy, or the Remake | Optional |
 | 7 | **Remake press art** | Reference for English names and logo spelling only | Forever Entertainment press kit | Reference, not printed |
 
-### Questions for Jake
+### Answers (Jake, 7 December 2026)
+
+**“Absolutely they should. Get the same manual.”** The two manuals are one system: same trim, grid, type and series line, with the steel field manual for 2 and the black classified file for Alternative as its two skins. The other questions take my recommendations:
+
+2. **Names:** the 2023 Remake’s English (recommended, taken).
+3. **Bullet-hole folio:** one hole per section (recommended, taken).
+
+**Hold:** no build until Jake’s scans arrive (he is getting them).
+
+### Questions as asked
 
 1. **The pair:** give Front Mission 2 and Alternative matching manuals (the steel field manual here, the black
    classified file there)? I recommend yes.

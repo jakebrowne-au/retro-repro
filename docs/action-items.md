@@ -4,12 +4,12 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Front Mission 2 and Front Mission Alternative – replanned as a pair (briefs only, research/front-mission-2.md and research/front-mission-alternative.md)
-- [ ] **Answer the brief questions:** matching manuals for the pair (steel field manual / black classified file);
-      Remake English names for 2; bullet-hole folio; redesigned Alternative back; which Alternative print you own.
-- [ ] **600 dpi scans:** Alternative back first (online 500 px), then both fronts and discs and the 2 back (more margin
-      at the top fixes the stretched sky).
-- [ ] **Both Japanese manuals, every page** (none online).
-
+- [x] **Brief questions answered (7 December 2026):** matching manuals (“Get the same manual”); Remake English names
+      for 2, bullet-hole folio and the redesigned Alternative back taken as recommended. Build waits for the scans.
+- [ ] **600 dpi scans (Jake is getting them):** Alternative back first (online 500 px), then both fronts, both discs
+      and the Front Mission 2 back (more margin at the top fixes the stretched sky). The Alternative scans also settle
+      which print you own (1997 SLPS 00953 or 2006 SLPM 87398).
+- [ ] **Both Japanese manuals, every page** (none online), for the controls and facts.
 ## Silhouette Mirage – Original, in English (PS1, SLPS 01449; brief only, research/silhouette-mirage.md)
 - [ ] **Answer the three brief questions:** JP PlayStation or Saturn front; Working Designs names and the
       *Reprogrammed Hope* subtitle; mirrored “Edo System Restoration Guide” manual, and whether this replaces PR 24.

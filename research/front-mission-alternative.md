@@ -76,7 +76,16 @@ here, so the two read as two ends of one war.
 | 5 | **Screenshots, larger** | The back’s evidence photos and the manual | psxdatacenter (have, 320 px, native); [Hardcore Gaming 101](https://www.hardcoregaming101.net/front-mission-alternative/) | Native size is fine |
 | 6 | **Soundtrack, guidebook, flyers** | Any wanzer or character art for the personnel files | Magazine scans on [archive.org](https://archive.org/search?query=Front+Mission+Alternative); OST to verify | To find |
 
-### Questions for Jake
+### Answers (Jake, 7 December 2026)
+
+**“Absolutely they should. Get the same manual.”** The two manuals are one system: same trim, grid, type and series line, with the steel field manual for 2 and the black classified file for Alternative as its two skins. The other questions take my recommendations:
+
+1. **The back:** redesigned as the black situation report (recommended, taken).
+2. **Which print:** open; Jake’s scans will show it, and the build follows them.
+
+**Hold:** no build until Jake’s scans arrive (he is getting them).
+
+### Questions as asked
 
 1. **The back:** redesign it as the black situation report with four framed screenshots (recommended, the original is
    nearly empty), or keep it as bare as the Japanese one?
