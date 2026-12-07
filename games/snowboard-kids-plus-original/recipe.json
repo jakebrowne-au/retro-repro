@@ -1,5 +1,5 @@
 {
-  "about": "Snowboard Kids Plus, Original, in English: Atlus's 1999 Japanese box (SLPS 01823) as if Atlus had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (730 px), launchbox/disc-japan.png (666 px), launchbox/clear-logo.png (410 px), launchbox/clear-logo-n64-world.png (the English Snowboard Kids logo from the 1998 N64 release, 3840 px). Build: npm run recipe -- snowboard-kids-plus-original --sheet",
+  "about": "Snowboard Kids Plus, Original, in English: Atlus's 1999 Japanese box (SLPS 01823) as if Atlus had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: original/ost-cover.png (the Snowboard Kids Plus Original Soundtrack cover, 1500 px, the same painting at about 1.8× the box scan; its own logo sits below the front crop), launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (730 px), launchbox/disc-japan.png (666 px), launchbox/clear-logo.png (410 px), launchbox/clear-logo-n64-world.png (the English Snowboard Kids logo from the 1998 N64 release, 3840 px). Build: npm run recipe -- snowboard-kids-plus-original --sheet",
   "art": "snowboard-kids-plus",
   "fonts": {
     "Lilita One": {
@@ -47,74 +47,26 @@
       ]
     },
     "original/front.png": {
-      "source": "launchbox/box-front-japan.jpg",
+      "source": "original/ost-cover.png",
       "crop": [
+        172,
         0,
-        0,
-        640,
-        539
+        1330,
+        976
       ],
       "size": [
         2000
       ],
       "ops": [
         {
-          "id": "F1",
-          "op": "lift",
-          "rects": [
-            [
-              539,
-              12,
-              631,
-              102
-            ]
-          ],
-          "ink": "all",
-          "grain": 2,
-          "soft": 3
-        },
-        {
-          "id": "F1",
-          "op": "patch",
-          "from": [
-            505,
-            40,
-            540,
-            96
-          ],
-          "to": [
-            530,
-            0,
-            640,
-            90
-          ],
-          "feather": 14
-        },
-        {
-          "id": "F2",
-          "op": "lift",
-          "shape": {
-            "src": "launchbox/clear-logo.png",
-            "box": [
-              215,
-              445,
-              640,
-              600
-            ],
-            "search": 14
-          },
-          "grow": 3,
-          "soft": 3
-        },
-        {
           "id": "F2",
           "op": "image",
           "src": "original/logo-en.png",
           "box": [
-            188,
-            418,
-            562,
-            540
+            512,
+            757,
+            1189,
+            977
           ],
           "align": "bottom left"
         },
@@ -122,48 +74,48 @@
           "id": "F2",
           "op": "rect",
           "box": [
-            584,
-            433,
-            612,
-            517
+            1229,
+            784,
+            1280,
+            936
           ],
-          "radius": 5,
+          "radius": 9,
           "fill": "#ffffff"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            561,
-            455,
-            635,
-            483
+            1187,
+            824,
+            1321,
+            874
           ],
-          "radius": 5,
+          "radius": 9,
           "fill": "#ffffff"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            588,
-            437,
-            608,
-            513
+            1236,
+            791,
+            1272,
+            929
           ],
-          "radius": 2,
+          "radius": 4,
           "fill": "#e8203a"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            565,
-            459,
-            631,
-            479
+            1195,
+            831,
+            1314,
+            867
           ],
-          "radius": 2,
+          "radius": 4,
           "fill": "#e8203a"
         },
         {
@@ -171,10 +123,10 @@
           "op": "text",
           "text": "PLUS",
           "box": [
-            570,
-            462,
-            626,
-            476
+            1204,
+            836,
+            1305,
+            862
           ],
           "font": "Lilita One",
           "weight": 400,
@@ -185,10 +137,10 @@
           "op": "image",
           "src": "original/atlus.png",
           "box": [
-            560,
-            507,
-            634,
-            534
+            1186,
+            918,
+            1320,
+            967
           ],
           "align": "bottom right"
         }
