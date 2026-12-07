@@ -1,0 +1,25 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Fantastic Night Dreams: Cotton Original",
+    "serial": "SLPS 02034"
+  },
+  "cover": {
+    "title": "Fantastic Night Dreams: Cotton Original",
+    "spine": "Fantastic Night Dreams: Cotton Original",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/launchbox/box-front-japan.jpg",
+    "discArt": "art/launchbox/disc-japan.png",
+    "tlogo": "art/launchbox/clear-logo-japan.png",
+    "shots": [
+      "art/launchbox/screenshot-gameplay-japan.png",
+      "art/launchbox/screenshot-game-title-japan.png",
+      "art/psxdc/ss1.jpg",
+      "art/psxdc/ss2.jpg"
+    ]
+  }
+}
