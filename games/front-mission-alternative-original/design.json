@@ -1,0 +1,183 @@
+{
+ "game": "front-mission-alternative",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/front-mission-alternative-original` · edition name “Original, in English”\n\nSquare’s 1997 Japanese box (SLPS 00953) as if Squaresoft had put it out in Europe, with only the words changed. The box is all black: the front carries only the boxed FRONT MISSION | ALTERNATIVE logo, already in English, and the corner PlayStation logo; the back only the boxed FA mark, the caution box and the icon row; the disc the FA mark, the title in English and the Japanese furniture. So the edition is mostly the PAL frame on a black ground: nothing needs translating except the caution box and the feature line. The online scans are the 1997 first print, while the catalogue lists the 2006 reissue (SLPM 87398): built as the 1997 box (q1). Scans are well below print size (back 500 px), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/front-mission-alternative-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- front-mission-alternative-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Which release? The online scans are the 1997 first print (SLPS 00953, ©1997 Square); the catalogue entry is the 2006 reissue SLPM 87398. Built as the 1997 box, with SLPS 00953 on the spines and disc. Keep that, or build the reissue (it needs its own scans)?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back: the FA mark sat in the middle of the whole Japanese back, legal column included. Recentred in the PAL panel (as built), or left where it was (off to the right of the panel)?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Front: the Japanese front has no publisher logo. Keep it bare (as built), or add the SQUARESOFT logo, cut from the back, above the PAL band?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: front 808 px, back 500 px, disc 500 px; those are the 1997 SLPS 00953 print)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "The square Japanese front (808 × 800 px, nothing printed along the foot)",
+   "change": "Cropped to the PAL shape around the logo, which stays centred; the © line is in the back’s legal column",
+   "why": "The PAL front is shorter than the Japanese one",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "The boxed FA mark, centred on the whole back",
+   "change": "Kept, and the panel cropped so the mark sits in the middle of the PAL panel",
+   "why": "The PAL right column takes the place of the legal column",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame, raised to clear the feature row",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card / mouse icons",
+   "change": "Lifted; the PAL frame draws the feature boxes: 1 Player, Memory Card 1 Block, Mouse Compatible",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "スクウェア・ユーザーサポート and its Tokyo phone number",
+   "change": "Lifted",
+   "why": "A PAL back carries no Japanese support line",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column: Compact Disc mark, NTSC J, ©1997 スクウェア, price, barcode, SQUARESOFT logo and the Tokyo address",
+   "change": "Dropped; the PAL right column and spines replace them, with the © line and publisher there",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: FRONT MISSION ALTERNATIVE",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 00953, ©1997 スクウェア, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them. The FA mark, FRONT MISSION ALTERNATIVE and the SQUARESOFT logo stay",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  }
+ ]
+}
