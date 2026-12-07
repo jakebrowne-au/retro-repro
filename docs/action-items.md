@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Märchen Adventure Cotton 100% – Original, in English (PS1, SLPM 87211; brief only, research/cotton-100.md)
+- [ ] **600 dpi scans of the PS1 front, back, disc and manual** (SuperLite 1500 box).
+- [ ] **The 1994 Super Famicom box at 600 dpi**, if you have it or can find a large scan: the PS1 box probably
+      reuses its painting.
+- [ ] **Native-resolution captures:** Willow pickups, bosses, any tea scenes (for the sweet-jar back and manual).
+- [ ] Optional: the Cotton Fantasy (2022) or Rock ’n’ Roll (2021) art books, if they print the box art large.
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
