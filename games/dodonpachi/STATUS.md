@@ -4,7 +4,7 @@ Status: review
 Platform: ps1-pal · SLPS 01364
 Direction: Original, in English (SPS box localised) with the TATE manual; set of two with donpachi.
 Brief: research/donpachi.md (Edition per game; Manual concepts 1)
-PRs: 58 (brief), 61 (build), front rework (this branch)
+PRs: 58 (brief), 61 (build), 81 (front rework)
 Next: Jake reviews the boxes and manual; swap in his 600 dpi scans.
 
 ## Decisions for this game
