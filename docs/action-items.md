@@ -4,14 +4,15 @@ Things only you can do: scans, captures and choices. Claude adds to this list wh
 items off when they land.
 
 ## Racing Lagoon – Original, in English (PS1, SLPS 02038; brief only, research/racing-lagoon.md)
-- [ ] **Pick the shaping questions** in the brief: magazine or tune-shop concept, how much Lagoon-go on the box, disc.
+- [x] Shaping questions agreed: magazine, one Lagoon-go line front and back, tachometer disc.
 - [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are about 500 px and the
       inside cover and manual aren’t online at all.
 - [ ] **The soundtrack (DigiCube SSCX-10032) cover and booklet** at 600 dpi, if you can get it: may hold the key art larger.
 - [ ] **The 1999 guidebook** (ISBN 978-4-925075-55-8), for car renders, maps and character art.
 - [ ] **1999 magazine adverts or previews**, if you find any scans.
 - [ ] **Captures from the patched game** at native resolution: loading-screen quotes, city map, Tuneshop and Bodyshop,
-      GS Mileage sign, the tacho, FMV stills.
+      GS Mileage sign, the in-game tacho (the disc is modelled on it), FMV stills,
+      and any two Lagoon-go lines you'd like on the box.
 
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.

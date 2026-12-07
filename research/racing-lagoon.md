@@ -1,6 +1,6 @@
 # Racing Lagoon – design brief (PS1)
 
-Status: brief only, not started. In the catalogue (SLPS-02038, intake ps1-discovery) with no edition folder yet;
+Status: brief agreed with Jake 2026-12-07, not started. In the catalogue (SLPS-02038, intake ps1-discovery) with no edition folder yet;
 nothing built, no art fetched. Written 2026-12-07. One edition only: the English “Original” (DECISIONS.md,
 2026-12-07 rule).
 
@@ -80,14 +80,12 @@ brands or models named, since the game’s cars are unlicensed.
 7. **LaunchBox** images (clear logo, box) for logo reference.
    [LaunchBox](https://gamesdb.launchbox-app.com/games/details/79050-racing-lagoon)
 
-## Questions for Jake
-1. **Magazine or tune shop?** The 1999 tuning magazine above, or a tighter version: the manual as a Tuneshop parts
-   catalogue and work order, with the box as the shop’s paperwork. I recommend the magazine: it has room for the
-   map, the teams and the Lagoon-go quotes.
-2. **How much Lagoon-go on the box?** Recommended: one quoted line on the front and one on the back, the rest
-   plain. Or go all in and write the whole back blurb in the patch’s voice.
-3. **Disc:** tachometer (recommended), or the box painting cropped to the disc as on the original?
+## Decisions (agreed with Jake, 2026-12-07)
+1. **Concept:** the *LAGOON* 1999 tuning magazine, not the Tuneshop parts-catalogue alternative.
+2. **Lagoon-go on the box:** one quoted line from Hilltop's patch on the front (the cover line) and one on the back
+   (the feature-spread headline); all other box copy in the plain magazine voice.
+3. **Disc:** the tachometer face, modelled on the in-game HUD dial (needs a capture of it).
 
 ## Next
-After Jake picks, run `npm run start-edition -- ps1 SLPS-02038 --worktree` and build one piece at a time once he
-has the scans and captures.
+Hold for Jake's scans and captures (docs/action-items.md). Then run `npm run start-edition -- ps1 SLPS-02038 --worktree` and build one piece at a
+time.
