@@ -1,0 +1,25 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Front Mission Alternative",
+    "serial": "SLPM 87398"
+  },
+  "cover": {
+    "title": "Front Mission Alternative",
+    "spine": "Front Mission Alternative",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/launchbox/box-front-japan.jpg",
+    "discArt": "art/launchbox/disc-japan.png",
+    "tlogo": "art/launchbox/clear-logo-japan.png",
+    "shots": [
+      "art/launchbox/screenshot-game-title-japan.png",
+      "art/launchbox/screenshot-gameplay-japan.png",
+      "art/launchbox/screenshot-gameplay-japan-2.png",
+      "art/psxdc/ss1.jpg"
+    ]
+  }
+}

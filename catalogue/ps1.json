@@ -415,7 +415,9 @@
       "listTitle": "Front Mission Alternative",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "state": "started",
+      "slug": "front-mission-alternative"
     },
     "SLPS-00004": {
       "title": "A Ressha de Ikou 4: Evolution",
@@ -593,7 +595,9 @@
       "listTitle": "Darius Gaiden",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "state": "started",
+      "slug": "darius-gaiden"
     },
     "SLPS-00609": {
       "title": "Time Bokan Series: Bokan to Ippatsu! Doronbo",
@@ -1170,7 +1174,9 @@
       "listTitle": "Cotton Original",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "state": "started",
+      "slug": "fantastic-night-dreams-cotton-original"
     },
     "SLPS-02038": {
       "title": "Racing Lagoon",

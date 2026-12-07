@@ -1,0 +1,492 @@
+{
+ "about": "Darius Gaiden, Original, in English: Interbec (Bec)'s 1996 Japanese box (SLPS 00574) as if Interbec (Bec) had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (1412 px), launchbox/box-back-japan.jpg (800 px, below print size), launchbox/disc-asia.png (1432 px). Build: npm run recipe -- darius-gaiden-original --sheet",
+ "art": "darius-gaiden",
+ "fonts": {
+  "Barlow Condensed": {
+   "file": "fonts/open/barlow-condensed-latin-800-normal.woff2",
+   "weight": 800
+  },
+  "Libre Franklin": {
+   "file": "fonts/open/libre-franklin-latin-700-normal.woff2",
+   "weight": 700
+  }
+ },
+ "outputs": {
+  "original/interbec.png": {
+   "source": "launchbox/disc-asia.png",
+   "crop": [
+    996,
+    668,
+    1312,
+    726
+   ],
+   "key": {
+    "ink": "dark",
+    "range": [
+     60,
+     150
+    ],
+    "scale": 4,
+    "colour": "#1b1b1f",
+    "outline": {
+     "px": 6,
+     "colour": "#ffffff"
+    }
+   }
+  },
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    0,
+    1412,
+    1188
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       1186,
+       0,
+       1412,
+       233
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       400,
+       1038,
+       632,
+       1084
+      ]
+     ],
+     "ink": "light",
+     "grow": 3,
+     "soft": 3,
+     "grain": 4
+    },
+    {
+     "id": "F4",
+     "op": "image",
+     "src": "original/interbec.png",
+     "box": [
+      1150,
+      1112,
+      1396,
+      1160
+     ],
+     "align": "right"
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.jpg",
+   "crop": [
+    0,
+    0,
+    645,
+    691
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       14,
+       112,
+       104
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       196,
+       138,
+       312,
+       190
+      ],
+      [
+       200,
+       200,
+       376,
+       236
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       94,
+       236,
+       582,
+       320
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       16,
+       430,
+       166,
+       477
+      ],
+      [
+       196,
+       430,
+       333,
+       477
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       340,
+       326,
+       452,
+       400
+      ],
+      [
+       340,
+       400,
+       452,
+       472
+      ]
+     ],
+     "ink": "blue",
+     "grow": 3,
+     "soft": 3
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       316,
+       546,
+       500,
+       646
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       4,
+       646,
+       180,
+       691
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "Stunning\nCG movies",
+     "box": [
+      198,
+      140,
+      312,
+      188
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "italic": true,
+     "lean": -0.14,
+     "rotate": -8,
+     "align": "left",
+     "lineHeight": 0.95,
+     "fill": "#1d3f9a",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.22
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "● Beautiful new CG movies for\nthe opening and the endings!",
+     "box": [
+      202,
+      201,
+      376,
+      235
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#14204a",
+     "stroke": [
+      {
+       "colour": "rgba(255,255,255,0.85)",
+       "width": 0.3
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Evolving further. A world gathering speed.\nNow is the time to carve a new legend in these depths.",
+     "box": [
+      96,
+      240,
+      580,
+      316
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "italic": true,
+     "lean": -0.12,
+     "lineHeight": 1.05,
+     "fill": "#e3242b",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.22
+      },
+      {
+       "colour": "rgba(60,20,20,0.55)",
+       "width": 0.3
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "● Pick 7 stages from 28 zones\nin all, with multiple endings.",
+     "box": [
+      18,
+      432,
+      166,
+      475
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#14204a",
+     "stroke": [
+      {
+       "colour": "rgba(255,255,255,0.85)",
+       "width": 0.3
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "● All the thrills of the arcade.\n2 players at once, join in\nat any time.",
+     "box": [
+      198,
+      432,
+      333,
+      475
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "lineHeight": 1.1,
+     "fill": "#14204a",
+     "stroke": [
+      {
+       "colour": "rgba(255,255,255,0.85)",
+       "width": 0.3
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Giant bosses,\none after another",
+     "box": [
+      340,
+      330,
+      452,
+      398
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "lean": -0.14,
+     "rotate": -12,
+     "lineHeight": 0.95,
+     "fill": "#1d3f9a",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.22
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Arcade-perfect\nconversion",
+     "box": [
+      340,
+      404,
+      452,
+      470
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "lean": -0.14,
+     "rotate": -12,
+     "lineHeight": 0.95,
+     "fill": "#1d3f9a",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.22
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       480,
+       308,
+       646
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      12,
+      483,
+      303,
+      598
+     ]
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-asia.png",
+   "crop": [
+    0,
+    0,
+    1432,
+    1461
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       96,
+       614,
+       322,
+       918
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       336,
+       614,
+       548,
+       876
+      ],
+      [
+       334,
+       872,
+       472,
+       944
+      ]
+     ],
+     "ink": "dark",
+     "max": 110,
+     "grow": 3,
+     "soft": 3
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       328,
+       1206,
+       568,
+       1258
+      ]
+     ],
+     "ink": "dark",
+     "max": 110,
+     "grow": 3,
+     "soft": 3
+    }
+   ]
+  }
+ }
+}

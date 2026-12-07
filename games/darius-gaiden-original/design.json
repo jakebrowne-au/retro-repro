@@ -1,0 +1,246 @@
+{
+ "game": "darius-gaiden",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/darius-gaiden-original` · edition name “Original, in English”\n\nInterbec (Bec)’s 1996 Japanese box (SLPS 00574) as if Interbec (Bec) had put it out in Europe, with only the words changed. The front is all painting: a mechanical coelacanth in a coral reef, with the chrome DARIUS logo low in the middle and only the katakana line and the Interbec foot to deal with. The back is strong and busy (CG still, two screenshots, the boss’s open jaws behind red and blue Japanese copy), so it is kept and only localised (Gradius Gaiden ruling). The disc is grey with red line art and the logo in grey; only the katakana and the Japanese furniture go. Online scans are below print size (back 800 px), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/darius-gaiden-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- darius-gaiden-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Front: keep the logo’s own 外伝 kanji (it is part of the printed logo, with GAIDEN under it), or set the logo again from the clear logo so the title reads DARIUS GAIDEN alone? Built: kept.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Front: the Interbec logo bottom right above the PAL band (as built, cut from the disc), or no publisher on the front?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Back headline: the literal two lines as built, or a punchier English line such as “The evolution continues. A new legend awaits in the deep.”?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: front 1412 px, back 800 px, disc a 1432 px photo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Katakana line ダライアス外伝 under the logo",
+   "change": "Lifted; the water rebuilt. The logo’s own 外伝 and GAIDEN stay, as on every Darius Gaiden box",
+   "why": "The English name is already in the logo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "Interbec logo and “Licensed from Taito Corp. ©BEC”, below the window",
+   "change": "The logo cut from the disc and set bottom right above the PAL band; the licence line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 00574 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "迫力のCGムービー heading and its caption",
+   "change": "“Stunning CG movies” in the same blue italic; “Beautiful new CG movies for the opening and the endings!”",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Red headline 更なる進化、加速する世界観。この深海に新たなる伝説を刻むのは、今だ。",
+   "change": "“Evolving further. A world gathering speed. / Now is the time to carve a new legend in these depths.” in the same red with a white keyline",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Captions under the two screenshots",
+   "change": "“Pick 7 stages from 28 zones in all, with multiple endings.” and “All the thrills of the arcade. 2 players at once, join in at any time.”",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Blue slanted lines 次々と現れる巨大ボス群 and アーケード版完全移植 over the jaws",
+   "change": "“Giant bosses, one after another” and “Arcade-perfect conversion”, same blue and slant",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "株式会社ベック, the Tokyo address and phone, ベックはバンダイグループの一社です",
+   "change": "Lifted; the Interbec logo stays",
+   "why": "A PAL back carries no Japanese address; © line in the legal column",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: DARIUS GAIDEN",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 00574, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "Katakana line ダライアス外伝 under the disc logo",
+   "change": "Lifted; the grey and red line art rebuilt",
+   "why": "As on the front",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}

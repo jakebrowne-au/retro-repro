@@ -9,6 +9,26 @@ items off when they land.
       mark on the front (built: lifted with the foot), the lyricist’s reading, one disc or all four.
 - [ ] **600 dpi scans of the Japanese front, back and Disc 1:** online they are 640 px, 640 px and a 722 px disc photo.
 - [ ] **A reader of Japanese** to check the back copy and the romanised credits (marked ASSUMED).
+## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),
+      literal or punchier back headline.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 1412 px, 800 px and a 1432 px disc photo.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
+## Fantastic Night Dreams: Cotton Original – Original, in English (PS1, SLPS 02034; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Fantastic Night Dreams: Cotton Original → Original, in English):
+      approve, reject or note each row. Picks in the Q&A: front crop moved down to keep ORIGINAL (as built), spine
+      COTTON ORIGINAL (as built), back cropped to the PAL shape with the web address lifted (as built), headline wording.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 1385 px, 654 px and a 1500 px disc photo.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
+## Front Mission Alternative – Original, in English (PS1, SLPS 00953; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Front Mission Alternative → Original, in English): approve,
+      reject or note each row. Picks in the Q&A: which release (the online scans are the 1997 SLPS 00953 print, the
+      catalogue lists the 2006 reissue SLPM 87398; built as 1997), FA mark recentred on the back (as built), SQUARESOFT
+      logo on the front (built: none, as on the Japanese front).
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 808 px, 500 px and 500 px.
 
 ## Front Mission 2 – Original, in English (PS1, SLPS 01000; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Front Mission 2 → Original, in English): approve, reject or
