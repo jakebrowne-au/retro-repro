@@ -3,6 +3,14 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (Brave Prove → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: Shina or Sheena; button inputs in the back’s margins (needs the manual); a title logo
+      on the back or none (as built, like the Japanese back).
+- [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452 and 1428 px
+      (usable); the manual isn’t online. Photograph the disc too (holographic logo).
+- [ ] **Keep the patch’s readme** (aishsha, January 2020) and check the names in the game.
+
 ## PoPoLoCrois – Original, in English (PS1, SCPS 10023; edit recipe, round 1: front, back, disc)
 - [ ] **Go through the change list** on the design desk (PoPoLoCrois → Original, in English): approve, reject or note
       each row. Picks in the Q&A: STORY under the logo (as built) or the patch’s own subtitle; the back’s story lines
