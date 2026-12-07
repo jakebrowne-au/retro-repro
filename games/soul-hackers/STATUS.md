@@ -1,13 +1,16 @@
 # Devil Summoner: Soul Hackers
 
-Status: done
+Status: review
 Platform: ps1-pal · SLPS 01921–3
 Direction: Original, in English (the Japanese three-disc release localised as a PAL one) with the GUMP operating manual.
 Brief: research/devil-summoner-soul-hackers.md
-PR: 56 (brief and build, merged)
-Next: scans, Kaneko art and in-game checks (docs/action-items.md); "Closed beta" kept for later.
+PRs: 56 (brief and build, merged); round 2 (lockup, lifts, GUMP green, manual additions) on claude/soul-hackers-round-2
+Next: Jake reviews round 2 (front, back, discs 1–2, manual pages 4, 8, 10, 13, 17, 19), then scans, Kaneko art and in-game checks.
 
 ## Decisions for this game
+
+- Round 2 (Jake, 7 December 2026, “Whatever you recommend”): DEVIL SUMMONER above the logo, not across it; Japanese
+  captures kept on the back; the manual gains Nemissa’s pink asides and the Paradigm X login page.
 
 - Only Soul Hackers is on PlayStation; the 1995 Devil Summoner is Saturn and PSP only (brief, 6 December 2026).
 - Original, in English and the GUMP operating manual picked by Jake (6 December 2026). “Closed beta” kept for later.

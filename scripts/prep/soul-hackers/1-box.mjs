@@ -22,6 +22,7 @@ const font = f => 'data:font/woff2;base64,' + fs.readFileSync(`fonts/open/${f}.w
 const FONTS = { BRUSH: font('permanent-marker-latin-400-normal'), SERIF: font('shippori-mincho-b1-latin-800-normal') };
 export const A = 'games/soul-hackers/art/';
 export const FILES = { F: 'psxdc/hires-F-ALL.jpg', B: 'psxdc/hires-B-ALL.jpg', D: 'psxdc/D-ALL.jpg', D2: 'psxdc/D2-ALL.jpg' };
+const GUMP = '#8ff25e';   // the manual's GUMP green (manual-gump.mjs C.accent)
 const IS_DISC = process.env.HOME + '/Documents/claude/retro-repro/games/persona-2-innocent-sin/art/original/disc-art.png';
 
 const CAUTION = 'Read this manual and your PlayStation instruction manual before use. Young children should have an adult read them first.';
@@ -46,14 +47,33 @@ export async function build() {
       all: () => true, white: (r, g, b) => Math.min(r, g, b) > 130, bright: (r, g, b) => lum(r, g, b) > 120,
       red: (r, g, b) => r > 60 && r > g * 1.3 && r > b * 1.15,
       reddish: (r, g, b) => r > 40 && r > g * 1.15 && r > b * .8,
+      kana: (r, g, b) => g > r + 22 && g > 95,
       silver: (r, g, b) => Math.min(r, g, b) > 120 && Math.max(r, g, b) - Math.min(r, g, b) < 60,
     };
-    const lift = (x, W, Ht, rects, { grow = 2, grain = 5, soft = 3 } = {}) => { const id = x.getImageData(0, 0, W, Ht), d = id.data; let m = new Uint8Array(W * Ht);
+    const lift = (x, W, Ht, rects, { grow = 2, grain = 5, soft = 3, vert = false, flat = false } = {}) => { const id = x.getImageData(0, 0, W, Ht), d = id.data; let m = new Uint8Array(W * Ht);
       for (const [tn, x0, y0, x1, y1] of rects) { if (tn === 'all') continue; const t = TESTS[tn];
         for (let y = Math.max(0, y0); y < Math.min(Ht, y1); y++) for (let X = Math.max(0, x0); X < Math.min(W, x1); X++) { const i = y * W + X; if (t(d[i * 4], d[i * 4 + 1], d[i * 4 + 2])) m[i] = 1; } }
       if (grow) m = H.dil(m, W, Ht, grow);
       for (const [tn, x0, y0, x1, y1] of rects) if (tn === 'all') for (let y = Math.max(0, y0); y < Math.min(Ht, y1); y++) for (let X = Math.max(0, x0); X < Math.min(W, x1); X++) m[y * W + X] = 1;
-      H.fill(d, W, Ht, m, { grain, soft }); x.putImageData(id, 0, 0); };
+      if (vert) vfill(d, W, Ht, m, grain); else if (flat) ffill(d, W, Ht, m, grain); else H.fill(d, W, Ht, m, { grain, soft });
+      x.putImageData(id, 0, 0); };
+    // round 2 (7 December 2026): lettering over the logos is rebuilt column by column from the pixels just above and
+    // below it, so the logos' upright strokes stay sharp instead of blurring; lettering on the plain black of a disc is
+    // refilled with that black (the median of the unmasked dark pixels round it) and its own grain, not pulled from the
+    // coloured print nearby.
+    let seed = 5; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647 - .5; };
+    const vfill = (d, W, Ht, m, grain) => { for (let X = 0; X < W; X++) for (let y = 0; y < Ht; y++) { if (!m[y * W + X]) continue;
+      let y1 = y; while (y1 < Ht && m[y1 * W + X]) y1++; const a = Math.max(0, y - 1), b = Math.min(Ht - 1, y1);
+      for (let yy = y; yy < y1; yy++) { const t = (yy - a) / Math.max(1, b - a), g = rnd() * grain * 2;
+        for (let ch = 0; ch < 3; ch++) d[(yy * W + X) * 4 + ch] = d[(a * W + X) * 4 + ch] * (1 - t) + d[(b * W + X) * 4 + ch] * t + g; }
+      y = y1; } };
+    const ffill = (d, W, Ht, m, grain) => { const ring = H.dil(m, W, Ht, 4), vals = [[], [], []];
+      for (let i = 0; i < W * Ht; i++) if (ring[i] && !m[i] && lum(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) < 70) for (let ch = 0; ch < 3; ch++) vals[ch].push(d[i * 4 + ch]);
+      const med = vals.map(v => { v.sort((p, q) => p - q); return v.length ? v[v.length >> 1] : 12; });
+      for (let i = 0; i < W * Ht; i++) if (m[i]) { const g = rnd() * grain * 2; for (let ch = 0; ch < 3; ch++) d[i * 4 + ch] = med[ch] + g; }
+      const out = new Uint8Array(W * Ht); for (let i = 0; i < W * Ht; i++) out[i] = m[i] ? 0 : 1;            // feather the edge into the photo's own black
+      const near = H.dil(out, W, Ht, 6), band = new Uint8Array(W * Ht); for (let i = 0; i < W * Ht; i++) band[i] = m[i] && near[i] ? 1 : 0;
+      H.fill(d, W, Ht, band, { grain, soft: 4 }); };
     // DEVIL SUMMONER in the brush face: centred on cx, baseline by, width w; dry-brush streaks knocked out of the ink
     const brush = (x, cx, by, w, col, { glow, tilt = -.025, seed = 3, bold = 0 } = {}) => {
       const T = 'DEVIL SUMMONER'; x.save(); x.font = '400 100px S_BRUSH'; const fs = 100 * w / x.measureText(T).width;
@@ -74,10 +94,11 @@ export async function build() {
       const f = ([t, a, b, c2, d2]) => [t, a - X0, b, c2 - X0, d2];
       lift(sx, FW, SH, [['all', 1082, 32, 1244, 198]].map(f), { grow: 0, soft: 4 });              // PlayStation logo
       lift(sx, FW, SH, [['all', 58, 1008, 262, 1052]].map(f), { grow: 0, soft: 4 });              // serial
-      lift(sx, FW, SH, [['red', 105, 380, 850, 528], ['reddish', 105, 380, 850, 528]].map(f), { grow: 6, soft: 3 }); // デビルサマナー and its dim dakuten
+      lift(sx, FW, SH, [['red', 105, 380, 850, 528], ['reddish', 105, 380, 850, 528]].map(f), { grow: 6, grain: 3, vert: true }); // デビルサマナー and its dim dakuten
       const Y0 = 13, OW = 2000, k = OW / FW, OH = Math.round(OW * 103.5 / 123), o = H.canvas(OW, OH), x = o.getContext('2d'); x.imageSmoothingQuality = 'high';
       x.drawImage(s, 0, Y0, FW, OH / k, 0, 0, OW, OH);
-      brush(x, (478 - X0) * k, (502 - Y0) * k, 690 * k, '#e2522a', { glow: 'rgba(0,0,0,.9)', bold: .035 });
+      // round 2: DEVIL SUMMONER stacked above the logo (as the English 3DS logo stacks it), right-aligned over HACKERS, clear of the PAL logo in the top-left corner
+      brush(x, (845 - X0) * k, (262 - Y0) * k, 620 * k, '#e2522a', { glow: 'rgba(0,0,0,.9)', bold: .035 });
       R['original/front.png'] = o.toDataURL('image/png');
     }
 
@@ -98,6 +119,14 @@ export async function build() {
       x.imageSmoothingQuality = 'high'; x.drawImage(row(8), 0, 0, 48, 1, 0, 0, SW * sc, top + 2);
       x.drawImage(row(SH - 4), 0, 0, 48, 1, 0, bot - 2, SW * sc, Ht - bot + 2);
       x.drawImage(s, 0, 8, SW, SH - 11, 0, top, SW * sc, (SH - 11) * sc);
+      { // round 2: the beam the headline sat on, lit again: a soft white glow from the top over the healed headline, and
+        // the corner where the PlayStation box stood taken down into the dark it sits in
+        const bx0 = (420 - X0) * sc, by0 = Y0 + 70 * sc;
+        x.save(); x.globalCompositeOperation = 'screen'; x.translate(bx0, by0); x.scale(1.5, 1);
+        const g = x.createRadialGradient(0, 0, 0, 0, 0, 560); g.addColorStop(0, 'rgba(255,250,236,.62)'); g.addColorStop(.45, 'rgba(255,246,226,.3)'); g.addColorStop(1, 'rgba(255,246,226,0)');
+        x.fillStyle = g; x.fillRect(-700, -700, 1400, 1400); x.restore();
+        const cx0 = (150 - X0) * sc, cy0 = Y0 + 100 * sc, v = x.createRadialGradient(cx0, cy0, 0, cx0, cy0, 330);
+        v.addColorStop(0, 'rgba(6,5,8,.9)'); v.addColorStop(.6, 'rgba(6,5,8,.6)'); v.addColorStop(1, 'rgba(6,5,8,0)'); x.fillStyle = v; x.fillRect(0, 0, cx0 + 400, cy0 + 400); }
       { const g = x.createLinearGradient(0, Y(104), 0, Ht); g.addColorStop(0, 'rgba(6,5,8,0)'); g.addColorStop(.4, 'rgba(6,5,8,.8)'); g.addColorStop(1, 'rgba(6,5,8,.96)'); x.fillStyle = g; x.fillRect(0, Y(104), W, Ht); }
       for (const b of BACK) { let s2 = b.s, lh = b.lh, ls; const wt = b.wt || 800;
         for (;;) { x.font = `${wt} ${M(s2)}px ${SANS}`; ls = wrap(x, b.t, M(b.w)); if (ls.length * lh <= b.h + .01 || s2 < b.s * .7) break; s2 *= .97; lh *= .97; }
@@ -106,7 +135,7 @@ export async function build() {
         ls.forEach((l, i) => { const parts = l.split('**'), lw = x.measureText(l.replace(/\*\*/g, '')).width; let cx = b.a === 'right' ? M(b.w) - lw : b.a === 'center' ? (M(b.w) - lw) / 2 : 0;
           parts.forEach((p, j) => { if (j) hl = !hl;
             if (b.stroke) { x.strokeStyle = b.stroke; x.lineWidth = M(.9); x.strokeText(p, cx, M(i * lh)); } else { x.strokeStyle = 'rgba(0,0,0,.92)'; x.lineWidth = M(.55); x.strokeText(p, cx, M(i * lh)); }
-            x.fillStyle = hl ? '#ffe23a' : (b.col || '#fff'); x.fillText(p, cx, M(i * lh)); cx += x.measureText(p).width; }); });
+            x.fillStyle = hl ? GUMP : (b.col || '#fff'); x.fillText(p, cx, M(i * lh)); cx += x.measureText(p).width; }); });
         x.restore(); }
       { // the caution box, in English, in the original's yellow-headed frame
         const bx = M(1.6), by = Y(88.6), bw = M(47.6), bh = M(19.6), rad = M(1.6), z = M;
@@ -126,11 +155,18 @@ export async function build() {
       let l = 0, r2 = W - 1, t = 0, b = Ht - 1; const my = Ht >> 1, mx = W >> 1;
       while (l < W && bg(my * W + l)) l++; while (r2 > 0 && bg(my * W + r2)) r2--; while (t < Ht && bg(t * W + mx)) t++; while (b > 0 && bg(b * W + mx)) b--;
       const cx = (l + r2) / 2, cy = (t + b) / 2, R0 = (r2 - l + b - t) / 4;
-      lift(sx, W, Ht, [['silver', 132, 150, 398, 238]], { grow: 2, grain: 4, soft: 2 });                   // デビルサマナー, ソウルハッカーズ
-      lift(sx, W, Ht, [['all', 38, 286, 154, 400], ['all', 42, 398, 154, 430], ['all', 138, 244, 262, 452], ['all', 250, 512, 298, 590]], { grow: 0, grain: 4, soft: 3 }); // PlayStation plate, NTSC J, serial and legal, CD, rating
+      lift(sx, W, Ht, [['silver', 132, 150, 372, 238], ['kana', 132, 150, 372, 238]], { grow: 2, grain: 3, vert: true }); // デビルサマナー, ソウルハッカーズ
+      // the brush crossed the logo's first S through its middle, so rebuilding it by column loses the S's curve; the last S
+      // is the same letter, clear of the brush, so its middle band is copied in (both discs print the logo in one place)
+      { const S = H.canvas(33, 47), q = S.getContext('2d'); q.drawImage(s, 439, 153, 33, 47, 0, 0, 33, 47);
+        q.globalCompositeOperation = 'destination-in'; const g = q.createLinearGradient(0, 0, 0, 47);
+        g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(.14, '#000'); g.addColorStop(.86, '#000'); g.addColorStop(1, 'rgba(0,0,0,0)'); q.fillStyle = g; q.fillRect(0, 0, 33, 47);
+        sx.drawImage(S, 144, 165); }
+      lift(sx, W, Ht, [['all', 38, 286, 154, 400], ['all', 42, 398, 154, 430], ['all', 138, 244, 262, 452], ['all', 250, 512, 306, 590]], { grow: 0, grain: 3, flat: true }); // PlayStation plate, NTSC J, serial and legal, CD, rating
       const N = 1400, o = H.canvas(N, N), x = o.getContext('2d'), k = N / (2 * R0); x.imageSmoothingQuality = 'high';
       x.drawImage(s, cx - R0, cy - R0, 2 * R0, 2 * R0, 0, 0, N, N);
-      brush(x, (266 - cx) * k + N / 2, (204 - cy) * k + N / 2, 290 * k, '#eef2ee', { glow: 'rgba(0,0,0,.95)', seed: 11, bold: .03 });
+      // round 2: DEVIL SUMMONER above the logo, as on the front
+      brush(x, (305 - cx) * k + N / 2, (112 - cy) * k + N / 2, 240 * k, '#eef2ee', { glow: 'rgba(0,0,0,.95)', seed: 11, bold: .03 });
       // DISC 1 / DISC 2 in the print's cream serif, moved up out of the PAL PlayStation logo's corner
       { const mm = N / 120; x.fillStyle = '#ebe4c4'; x.font = `800 ${3.4 * mm}px S_SERIF`; x.textAlign = 'left'; x.textBaseline = 'alphabetic'; x.fillText(no, 35.5 * mm, 43 * mm); }
       R[out] = o.toDataURL('image/png'); };
@@ -146,7 +182,7 @@ export async function build() {
       R['original/disc3-art.png'] = o.toDataURL('image/png');
     }
     return R;
-  }, { FONTS, CAUTION, BACK });
+  }, { FONTS, CAUTION, BACK, GUMP });
   fs.rmSync(A + 'original/is-disc.png');
 }
 

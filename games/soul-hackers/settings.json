@@ -3222,6 +3222,17 @@
             "ls": 0.08
           },
           {
+            "t": "note",
+            "x": 64,
+            "y": 96.6,
+            "text": "Hitomi says hi. I’m more fun.",
+            "s": 3,
+            "c": "#ff6fae",
+            "rot": -4,
+            "alpha": 0.95,
+            "w": 46
+          },
+          {
             "t": "box",
             "x": 76,
             "y": 106.2,
@@ -6514,6 +6525,17 @@
             "ls": 0.08
           },
           {
+            "t": "note",
+            "x": 71,
+            "y": 96.4,
+            "text": "If it bores you, fuse it.",
+            "s": 3.3,
+            "c": "#ff6fae",
+            "rot": -4,
+            "alpha": 0.95,
+            "w": 38
+          },
+          {
             "t": "box",
             "x": 76,
             "y": 106.2,
@@ -8261,6 +8283,16 @@
             "bc": "#8ff25e",
             "ls": 0.08,
             "a": "right"
+          },
+          {
+            "t": "note",
+            "x": 74,
+            "y": 19.6,
+            "text": "Feed me, then.",
+            "s": 3.3,
+            "c": "#ff6fae",
+            "rot": -4,
+            "alpha": 0.95
           },
           {
             "t": "box",
@@ -10948,6 +10980,17 @@
             "wt": 400,
             "bc": "#8ff25e",
             "ls": 0.08
+          },
+          {
+            "t": "note",
+            "x": 60,
+            "y": 61.5,
+            "text": "Two dull ones make one less dull one.",
+            "s": 3,
+            "c": "#ff6fae",
+            "rot": -4,
+            "alpha": 0.95,
+            "w": 50
           },
           {
             "t": "box",
@@ -15150,6 +15193,16 @@
             "bc": "#8ff25e",
             "ls": 0.08,
             "a": "left"
+          },
+          {
+            "t": "note",
+            "x": 80,
+            "y": 106.6,
+            "text": "Worth every drop.",
+            "s": 3,
+            "c": "#ff6fae",
+            "rot": -4,
+            "alpha": 0.95
           }
         ]
       },
@@ -16668,86 +16721,356 @@
             "ls": 0
           },
           {
+            "t": "box",
+            "x": 10,
+            "y": 20,
+            "w": 100,
+            "h": 40,
+            "fill": "#050806",
+            "stroke": "#8ff25e",
+            "lw": 0.3,
+            "r": 1
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                12,
+                59.6
+              ],
+              [
+                32,
+                45.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                31,
+                59.6
+              ],
+              [
+                51,
+                47.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                50,
+                59.6
+              ],
+              [
+                70,
+                49.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                69,
+                59.6
+              ],
+              [
+                89,
+                45.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                88,
+                59.6
+              ],
+              [
+                108,
+                47.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                107,
+                59.6
+              ],
+              [
+                127,
+                49.6
+              ]
+            ],
+            "c": "#26402c",
+            "lw": 0.18
+          },
+          {
+            "t": "line",
+            "pts": [
+              [
+                12,
+                58
+              ],
+              [
+                19,
+                58
+              ],
+              [
+                19,
+                50
+              ],
+              [
+                25,
+                50
+              ],
+              [
+                25,
+                54
+              ],
+              [
+                31,
+                54
+              ],
+              [
+                31,
+                46
+              ],
+              [
+                36,
+                46
+              ],
+              [
+                36,
+                53
+              ],
+              [
+                43,
+                53
+              ],
+              [
+                43,
+                48
+              ],
+              [
+                49,
+                48
+              ],
+              [
+                49,
+                56
+              ],
+              [
+                56,
+                56
+              ],
+              [
+                56,
+                44
+              ],
+              [
+                60,
+                44
+              ],
+              [
+                60,
+                52
+              ],
+              [
+                68,
+                52
+              ],
+              [
+                68,
+                49
+              ],
+              [
+                75,
+                49
+              ],
+              [
+                75,
+                55
+              ],
+              [
+                82,
+                55
+              ],
+              [
+                82,
+                47
+              ],
+              [
+                87,
+                47
+              ],
+              [
+                87,
+                53
+              ],
+              [
+                96,
+                53
+              ],
+              [
+                96,
+                50
+              ],
+              [
+                103,
+                50
+              ],
+              [
+                103,
+                57
+              ],
+              [
+                108,
+                57
+              ],
+              [
+                108,
+                58
+              ]
+            ],
+            "c": "#8ff25e",
+            "lw": 0.25,
+            "alpha": 0.55
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 22.6,
+            "w": 92,
+            "text": "PARADIGM X · CLOSED BETA · LOG IN",
+            "s": 1.7,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#8ff25e",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 28,
+            "w": 40,
+            "text": "ID:",
+            "s": 3,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#eaf3e6",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08
+          },
+          {
+            "t": "box",
+            "x": 26,
+            "y": 27.4,
+            "w": 44,
+            "h": 4.6,
+            "fill": "#16261a",
+            "stroke": "#26402c",
+            "lw": 0.2
+          },
+          {
+            "t": "text",
+            "x": 27.4,
+            "y": 28.2,
+            "w": 40,
+            "text": "_",
+            "s": 3,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#8ff25e",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08
+          },
+          {
+            "t": "text",
+            "x": 14,
+            "y": 35,
+            "w": 40,
+            "text": "PASS:",
+            "s": 3,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#eaf3e6",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08
+          },
+          {
+            "t": "box",
+            "x": 26,
+            "y": 34.4,
+            "w": 44,
+            "h": 4.6,
+            "fill": "#16261a",
+            "stroke": "#26402c",
+            "lw": 0.2
+          },
+          {
+            "t": "text",
+            "x": 27.4,
+            "y": 35.2,
+            "w": 40,
+            "text": "********",
+            "s": 3,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#8ff25e",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08
+          },
+          {
+            "t": "text",
+            "x": 74,
+            "y": 30.4,
+            "w": 32,
+            "text": "ACCESS PENDING",
+            "s": 1.8,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#f2b23a",
+            "lh": 1.42,
+            "wt": 400,
+            "bc": "#8ff25e",
+            "ls": 0.08,
+            "a": "right"
+          },
+          {
             "t": "text",
             "x": 10,
-            "y": 21.6,
-            "w": 58,
+            "y": 63,
+            "w": 100,
             "text": "Paradigm X is a city inside the network, with streets, shops and a forum hall, open to anyone with a login. Algon Soft promises it will bring Amami together.\n\nAt times the GUMP shows you another person’s memories: a **Vision Quest**. You live a part of their life, and the story grows deeper for it.\n\n**Save often.** In a city that feeds on souls, the way out is never as short as it looks.",
-            "s": 2.4,
+            "s": 2.35,
             "f": "Barlow,\"Libre Franklin\",sans-serif",
             "c": "#cfdccb",
             "lh": 1.43,
             "wt": 400,
             "bc": "#8ff25e",
-            "h": 80
-          },
-          {
-            "t": "box",
-            "x": 70.2,
-            "y": 22.2,
-            "w": 40.6,
-            "h": 30.6,
-            "fill": "#16261a",
-            "stroke": "#26402c",
-            "lw": 0.25,
-            "r": 0.6
-          },
-          {
-            "t": "img",
-            "src": "ss7",
-            "x": 71,
-            "y": 23,
-            "w": 39,
-            "h": 29,
-            "fit": "cover"
-          },
-          {
-            "t": "text",
-            "x": 71,
-            "y": 53.4,
-            "w": 39,
-            "text": "INSIDE PARADIGM X",
-            "s": 1.5,
-            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
-            "c": "#88a088",
-            "lh": 1.42,
-            "wt": 400,
-            "bc": "#8ff25e",
-            "ls": 0.08
-          },
-          {
-            "t": "box",
-            "x": 70.2,
-            "y": 61.2,
-            "w": 40.6,
-            "h": 30.6,
-            "fill": "#16261a",
-            "stroke": "#26402c",
-            "lw": 0.25,
-            "r": 0.6
-          },
-          {
-            "t": "img",
-            "src": "ss8",
-            "x": 71,
-            "y": 62,
-            "w": 39,
-            "h": 29,
-            "fit": "cover"
-          },
-          {
-            "t": "text",
-            "x": 71,
-            "y": 92.4,
-            "w": 39,
-            "text": "A BOUTIQUE IN THE VIRTUAL CITY",
-            "s": 1.5,
-            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
-            "c": "#88a088",
-            "lh": 1.42,
-            "wt": 400,
-            "bc": "#8ff25e",
-            "ls": 0.08
+            "h": 38
           },
           {
             "t": "box",
@@ -18187,7 +18510,7 @@
             "x": 10,
             "y": 21.6,
             "w": 100,
-            "text": "This is a fan-made reproduction: the Japanese release of 1999 as it might have appeared in Europe, with the words in English. It is not an official release.\n\nThe box keeps Atlus’s cover. SOUL HACKERS was already in English; DEVIL SUMMONER is brushed over the red katakana it replaces. The back copy is translated from the Japanese box.\n\nNames follow the 2013 English release. Demon figures come from community data for the Japanese game; anything marked “to check” has not yet been checked in the game.\n\nThe screens are from the Japanese disc.",
+            "text": "This is a fan-made reproduction: the Japanese release of 1999 as it might have appeared in Europe, with the words in English. It is not an official release.\n\nThe box keeps Atlus’s cover. SOUL HACKERS was already in English; DEVIL SUMMONER is brushed in above the logo, in place of the red katakana that crossed it. The back copy is translated from the Japanese box.\n\nNames follow the 2013 English release. Demon figures come from community data for the Japanese game; anything marked “to check” has not yet been checked in the game.\n\nThe screens are from the Japanese disc.",
             "s": 2.4,
             "f": "Barlow,\"Libre Franklin\",sans-serif",
             "c": "#cfdccb",

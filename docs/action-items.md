@@ -176,7 +176,7 @@ items off when they land.
 - [x] **Disc 3** (the *Persona 2: Innocent Sin* preview): kept as built from the Persona set’s *Innocent Sin* disc
       marked PREVIEW DISC · DISC 3; you won’t chase a scan (6 December 2026).
 - [ ] **600 dpi scans of your copy:** front, back, discs 1–2, spine, obi, and the manual (every page, none online).
-- [ ] **Back captures:** the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
+- [x] **Back captures:** kept Japanese (round 2, 7 December 2026). Was: the Japanese screens are kept (no English PlayStation script exists). Keep them, or use 3DS
       English captures?
 - [ ] **Kaneko demon art** for the 12 registry plates, saved as `games/soul-hackers/art/manual/kaneko/<id>.png` (pixie,
       jackfrost, pyrojack, nekomata, cuchulainn, yatagarasu, titania, lakshmi, thor, cerberus, garuda, odin).
