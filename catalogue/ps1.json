@@ -19,6 +19,11 @@
         "Platformers and Colourful Arcade Games"
       ]
     },
+    "SCPS-10023": {
+      "title": "Popolocrois",
+      "state": "started",
+      "slug": "popolocrois"
+    },
     "SCPS-10030": {
       "title": "Rurouni Kenshin - Meiji Kenkyaku Romantan - Ishin Gekitouhen",
       "intake": "ps1-discovery",
@@ -854,6 +859,11 @@
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
       ]
+    },
+    "SLPS-01316": {
+      "title": "Brave Prove",
+      "state": "started",
+      "slug": "brave-prove"
     },
     "SLPS-01318": {
       "title": "Advanced V.G. 2",

@@ -3,28 +3,6 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
-## PoPoLoCrois Monogatari – Original, in English (PS1, SCPS 10023; brief only, research/popolocrois.md)
-- [ ] **Answer the three questions** in the brief: English subtitle in the patch’s wording (recommended), a quiet
-      line for Yohsuke Tamori on the manual’s inside back cover (recommended), the patch’s manual text as the base
-      (recommended).
-- [ ] **Keep the patch’s translated manual and readme** (v1.5, needs a Rev 1 disc). They’re the manual text and the names.
-- [ ] **600 dpi scans of the Japanese front, back, disc and manual:** online they are 1444, 1921 and 1448 px (usable),
-      and the manual isn’t online.
-- [ ] **Patched captures:** title screen, the castle, Pietro’s birthday scene, each companion, the Ice Demon, a battle,
-      the world map, two cutscene stills.
-- [ ] **Optional:** the soundtrack sleeve or a Tamori art book, for a bigger copy of the cover watercolour.
-
-## Brave Prove – Original, in English (PS1, SLPS 01316; brief only, research/brave-prove.md)
-- [ ] **Answer the three questions** in the brief: the box’s coming-of-age line as the back headline (recommended),
-      lift ブレイヴ・プローヴ under the logo (recommended), 20 pp manual (recommended).
-- [ ] **Keep the patch’s readme** (aishsha, Jan 2020) and note its version, the team, and whether it has a manual.
-- [ ] **Check names in the patched game:** Shina or Sheena, the fairy, the dragon, the mouse, the blue-haired woman,
-      the band of thieves, the Elementals (how many, and their names).
-- [ ] **600 dpi scans of the Japanese front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452
-      and 1428 px (usable); the manual isn’t online. Photograph the disc too (holographic logo).
-- [ ] **Patched captures:** title screen, a combo mid-hit, a special, each Elemental, a bomb wall, a block puzzle,
-      the Rock of the Two Elements, the fire demon, the town, each companion.
-
 ## Ganbare Goemon: Ōedo Daikaiten – Original, in English (PS1, SLPM 86774; brief only, research/ganbare-goemon-oedo-daikaiten.md)
 - [x] **Answer the three questions:** locked on your word 2026-12-07 (patch’s English logo if it exists, zeni-coin
       disc, 24 pp manual). Holding for the scans and captures below.
@@ -38,6 +16,26 @@ items off when they land.
       Omitsu), and the patch’s spellings of the Recycle King, the Steel Five and Oedo. Keep the patch’s readme.
 - [ ] **Optional:** a 2001 strategy guide or shop flyer, if you spot one; it would carry the CGI renders larger.
 - [ ] **A reader of Japanese** to check the box-copy translations (marked ASSUMED).
+
+## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (Brave Prove → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: Shina or Sheena; button inputs in the back’s margins (needs the manual); a title logo
+      on the back or none (as built, like the Japanese back).
+- [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452 and 1428 px
+      (usable); the manual isn’t online. Photograph the disc too (holographic logo).
+- [ ] **Keep the patch’s readme** (aishsha, January 2020) and check the names in the game.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
+## PoPoLoCrois – Original, in English (PS1, SCPS 10023; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (PoPoLoCrois → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: STORY under the logo (as built) or the patch’s own subtitle; the back’s story lines
+      from the Japanese box (as built) or the patch’s wording; the picture-book manual with the Tamori dedication.
+- [ ] **Keep the patch’s translated manual pages and readme** (v1.5): they are the manual’s text, next round.
+- [ ] **Scan the Japanese manual at 600 dpi** (nothing online), and the front, back and disc if you want print polish
+      (online they are 1444, 1921 and 1448 px, usable).
+- [ ] **Check the patched title screen** for its subtitle wording and the names (Pietro, Narcia, GamiGami Devil, Kai,
+      White Knight, Sania, Ice Demon).
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
 
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.

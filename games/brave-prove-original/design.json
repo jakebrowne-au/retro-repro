@@ -1,0 +1,255 @@
+{
+ "game": "brave-prove",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/brave-prove-original` · edition name “Original, in English”\n\nData West’s 1998 Japanese box (SLPS 01316) as if Data West had put it out in Europe, framed as the technique book of Ars’s band of thieves (research/brave-prove.md; Jake picked the recommendations, 7 December 2026). The front and disc already carry the English logo, so only the katakana goes; the back keeps its torn parchment and becomes a page of the book: the box’s own coming-of-age headline, and one entry for each of the four things it names.\n\nEvery change below is a row of the change list and an op in `games/brave-prove-original/recipe.json`. Build with `npm run recipe -- brave-prove-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "Key art and BRAVE PROVE logo kept; ブレイヴ・プローヴ lifted. Data West moves to the back’s feature row and the disc.",
+  "back": "The box headline in English, then Courage, Wisdom, Friendship and Love as four technique entries in the parchment’s left column (where the vertical Japanese copy was); the closing line along the foot of the parchment; the screenshots and art kept.",
+  "disc": "The real disc kept (its torn horizon reads as the Rock of the Two Elements); katakana and the Japanese furniture lifted; Data West right of the hole from the front’s wordmark.",
+  "manual": "Next round: the book of techniques (20 pp), from a 600 dpi scan of the Japanese manual and the patch’s readme.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Heroine’s name: Shina (as built, from psxdatacenter) or Sheena (Wikipedia)? The patch decides; check it in the game.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back: the four entries as built, or add button inputs in the margins (needs the Japanese manual’s combo lists)?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Back: no title logo, as on the Japanese back (as built), or the BRAVE PROVE logo added above the headline?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back, disc and inside cover at 600 dpi (online 1400, 1500, 1452, 1428 px); photograph the disc too (holographic logo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "Scan the Japanese manual at 600 dpi, and keep the patch’s readme (team, version, any English manual)",
+   "owner": "jake",
+   "piece": "manual",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a3",
+   "text": "Check names in the patched game: Shina/Sheena, the fairy, dragon, mouse, blue-haired woman, the band of thieves, the Elementals",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01316 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "ブレイヴ・プローヴ under the logo",
+   "change": "Lifted; the BRAVE PROVE logo stands alone",
+   "why": "The logo is already English",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "DATA WEST® along the foot",
+   "change": "Dropped with the strip below the window; the wordmark moves to the back’s feature row and the disc",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: BRAVE PROVE",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own (filled with the disc’s flat black)",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 01316, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them (filled with the disc’s flat black)",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "少年は勇気、知恵、友情、愛にふれ いつしかたくましく育っていった…",
+   "change": "“Courage, wisdom, friendship and love – and before he knew it, the boy had grown strong…” in the same yellow on black",
+   "why": "The box’s own headline (brief q1)",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Four vertical lines of Japanese copy on the parchment",
+   "change": "Lifted; four entries in the left column: Courage (combo action), Wisdom (puzzles and bombs), Friendship (the fairy and Elementals), Love (Shina’s stolen power)",
+   "why": "The book-of-techniques concept; Wisdom, Friendship and Love are sourced from psxdatacenter and Wikipedia",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "正統派アクションロールプレイングゲーム、今ここに発動!!",
+   "change": "“A classic action RPG, unleashed here and now!” in black with a white edge, as printed",
+   "why": "Closing line",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "Data West name and Osaka address, bottom",
+   "change": "Lifted; the Data West wordmark (cut from the front) sits at the end of the PAL feature row",
+   "why": "The PAL right column carries the legal",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "DATA WEST® right of the hole",
+   "change": "Lifted; the wordmark from the front set in the developer slot",
+   "why": "The PAL disc layout",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "ブレイヴ・プローヴ under the logo",
+   "change": "Lifted",
+   "why": "As the front",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}
