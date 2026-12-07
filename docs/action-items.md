@@ -3,6 +3,15 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Meremanoid – Original, in English (PS1, SLPS 01664; brief only, research/meremanoid.md)
+- [ ] **Pick the answers** to the three questions in the brief (prophecy headline, 24 pp manual, keep 深海伝説).
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 512 px and 654 px, and there is no disc scan.
+- [ ] **Scan the Japanese manual** at 600 dpi.
+- [ ] **Soundtrack sleeve** (マーメノイド オリジナル・サウンドトラック, VGMdb 7067): a scan or a hi-res image, for the key painting.
+- [ ] **Patch extras:** download Chapu's v1.0.1 patch and drop its extras folder (manual, guide, cut-content notes) into the art folder.
+- [ ] **Captures from the patched game:** reef, sand, swamp, volcano, ice cap, a temple wall, a special-move battle, the opening.
+- [ ] **Optional:** an Akihiro Yamada art book with Meremanoid plates, and any August 1999 magazine adverts.
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
