@@ -1,5 +1,5 @@
 {
-  "about": "Snowboard Kids Plus, Original, in English: Atlus's 1999 Japanese box (SLPS 01823) as if Atlus had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (730 px), launchbox/disc-japan.png (666 px), launchbox/clear-logo.png (410 px). Build: npm run recipe -- snowboard-kids-plus-original --sheet",
+  "about": "Snowboard Kids Plus, Original, in English: Atlus's 1999 Japanese box (SLPS 01823) as if Atlus had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels: launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (730 px), launchbox/disc-japan.png (666 px), launchbox/clear-logo.png (410 px), launchbox/clear-logo-n64-world.png (the English Snowboard Kids logo from the 1998 N64 release, 3840 px). Build: npm run recipe -- snowboard-kids-plus-original --sheet",
   "art": "snowboard-kids-plus",
   "fonts": {
     "Lilita One": {
@@ -34,6 +34,18 @@
         }
       }
     },
+    "original/logo-en.png": {
+      "source": "launchbox/clear-logo-n64-world.png",
+      "crop": [
+        0,
+        462,
+        3840,
+        1698
+      ],
+      "size": [
+        1600
+      ]
+    },
     "original/front.png": {
       "source": "launchbox/box-front-japan.jpg",
       "crop": [
@@ -51,15 +63,32 @@
           "op": "lift",
           "rects": [
             [
-              538,
-              0,
-              640,
-              106
+              539,
+              12,
+              631,
+              102
             ]
           ],
           "ink": "all",
-          "grain": 4,
-          "soft": 4
+          "grain": 2,
+          "soft": 3
+        },
+        {
+          "id": "F1",
+          "op": "patch",
+          "from": [
+            505,
+            40,
+            540,
+            96
+          ],
+          "to": [
+            530,
+            0,
+            640,
+            90
+          ],
+          "feather": 14
         },
         {
           "id": "F2",
@@ -79,106 +108,48 @@
         },
         {
           "id": "F2",
-          "op": "text",
-          "text": "SNOWBOARD",
+          "op": "image",
+          "src": "original/logo-en.png",
           "box": [
-            190,
-            404,
-            540,
-            462
+            188,
+            418,
+            562,
+            540
           ],
-          "font": "Lilita One",
-          "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#8e92e6",
-          "stroke": [
-            {
-              "colour": "#262c78",
-              "width": 0.16
-            },
-            {
-              "colour": "#ffffff",
-              "width": 0.34
-            }
-          ],
-          "shadow": [
-            {
-              "colour": "rgba(40,50,120,0.45)",
-              "x": 0.03,
-              "y": 0.06,
-              "blur": 0.06,
-              "width": 0.34
-            }
-          ]
-        },
-        {
-          "id": "F2",
-          "op": "text",
-          "text": "KIDS",
-          "box": [
-            268,
-            456,
-            462,
-            524
-          ],
-          "font": "Lilita One",
-          "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#8e92e6",
-          "stroke": [
-            {
-              "colour": "#262c78",
-              "width": 0.16
-            },
-            {
-              "colour": "#ffffff",
-              "width": 0.34
-            }
-          ],
-          "shadow": [
-            {
-              "colour": "rgba(40,50,120,0.45)",
-              "x": 0.03,
-              "y": 0.06,
-              "blur": 0.06,
-              "width": 0.34
-            }
-          ]
+          "align": "bottom left"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            491,
-            452,
-            519,
-            524
+            584,
+            433,
+            612,
+            517
           ],
-          "radius": 4,
+          "radius": 5,
           "fill": "#ffffff"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            469,
-            474,
-            541,
-            502
+            561,
+            455,
+            635,
+            483
           ],
-          "radius": 4,
+          "radius": 5,
           "fill": "#ffffff"
         },
         {
           "id": "F2",
           "op": "rect",
           "box": [
-            495,
-            456,
-            515,
-            520
+            588,
+            437,
+            608,
+            513
           ],
           "radius": 2,
           "fill": "#e8203a"
@@ -187,10 +158,10 @@
           "id": "F2",
           "op": "rect",
           "box": [
-            473,
-            478,
-            537,
-            498
+            565,
+            459,
+            631,
+            479
           ],
           "radius": 2,
           "fill": "#e8203a"
@@ -200,22 +171,14 @@
           "op": "text",
           "text": "PLUS",
           "box": [
-            540,
-            450,
-            616,
-            480
+            570,
+            462,
+            626,
+            476
           ],
           "font": "Lilita One",
           "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#f04a8a",
-          "stroke": [
-            {
-              "colour": "#ffffff",
-              "width": 0.3
-            }
-          ]
+          "fill": "#ffffff"
         },
         {
           "id": "F4",
@@ -256,76 +219,87 @@
           "op": "lift",
           "rects": [
             [
+              10,
               12,
-              14,
-              102,
-              104
+              104,
+              106
             ]
           ],
           "ink": "all",
-          "grain": 3,
-          "soft": 4
+          "grain": 0,
+          "soft": 2
         },
         {
           "id": "B2",
           "op": "lift",
           "rects": [
             [
-              104,
+              106,
               12,
-              452,
-              124
+              444,
+              118
             ]
           ],
           "ink": "all",
-          "grain": 3,
-          "soft": 4,
-          "grow": 0
+          "grain": 0,
+          "soft": 2
         },
         {
           "id": "B3",
           "op": "lift",
           "rects": [
             [
-              274,
-              135,
-              439,
-              190
+              272,
+              133,
+              437,
+              189
             ]
           ],
           "ink": "all",
-          "grain": 3,
-          "soft": 3
+          "grain": 1,
+          "soft": 2
         },
         {
           "id": "B4",
           "op": "lift",
           "rects": [
             [
-              17,
-              293,
-              257,
-              348
+              19,
+              292,
+              251,
+              345
             ]
           ],
           "ink": "all",
-          "grain": 2,
-          "soft": 3
+          "grain": 1,
+          "soft": 2
         },
         {
           "id": "B7",
           "op": "lift",
           "rects": [
             [
-              349,
-              399,
+              348,
+              398,
               489,
-              514
+              437
+            ],
+            [
+              348,
+              437,
+              489,
+              505
+            ],
+            [
+              348,
+              505,
+              470,
+              512
             ]
           ],
           "ink": "all",
-          "grain": 2,
-          "soft": 3
+          "grain": 1,
+          "soft": 2
         },
         {
           "id": "B5",
@@ -339,35 +313,8 @@
             ]
           ],
           "ink": "all",
-          "grain": 2,
-          "soft": 4
-        },
-        {
-          "id": "B8",
-          "op": "lift",
-          "rects": [
-            [
-              283,
-              500,
-              346,
-              568
-            ],
-            [
-              346,
-              518,
-              586,
-              568
-            ],
-            [
-              283,
-              568,
-              469,
-              616
-            ]
-          ],
-          "ink": "all",
-          "grain": 2,
-          "soft": 4
+          "grain": 0,
+          "soft": 3
         },
         {
           "id": "B6",
@@ -375,14 +322,59 @@
           "rects": [
             [
               0,
-              607,
+              612,
               586,
               650
             ]
           ],
           "ink": "all",
-          "grain": 2,
-          "soft": 4
+          "grain": 0,
+          "soft": 2
+        },
+        {
+          "id": "B8",
+          "op": "lift",
+          "rects": [
+            [
+              284,
+              500,
+              352,
+              574
+            ]
+          ],
+          "ink": "all",
+          "grain": 0,
+          "soft": 2
+        },
+        {
+          "id": "B8",
+          "op": "lift",
+          "rects": [
+            [
+              352,
+              517,
+              584,
+              574
+            ]
+          ],
+          "ink": "all",
+          "grain": 0,
+          "soft": 2
+        },
+        {
+          "id": "B8",
+          "op": "lift",
+          "rects": [
+            [
+              284,
+              573,
+              584,
+              613
+            ]
+          ],
+          "ink": "all",
+          "grain": 0,
+          "soft": 2
         },
         {
           "id": "B2",
@@ -390,65 +382,21 @@
           "box": [
             -6,
             -90,
-            600,
-            9
+            442,
+            121
           ],
-          "fill": "#fdfdfd"
+          "fill": "#fcfdfe"
         },
         {
           "id": "B2",
           "op": "rect",
           "box": [
-            100,
-            9,
-            450,
-            124
+            440,
+            -90,
+            600,
+            9
           ],
-          "fill": "#fdfdfd"
-        },
-        {
-          "id": "B8",
-          "op": "rect",
-          "box": [
-            283,
-            500,
-            346,
-            519
-          ],
-          "fill": "#fdfdfd"
-        },
-        {
-          "id": "B8",
-          "op": "rect",
-          "box": [
-            283,
-            519,
-            588,
-            566
-          ],
-          "fill": "#fdfdfd"
-        },
-        {
-          "id": "B8",
-          "op": "rect",
-          "box": [
-            283,
-            566,
-            468,
-            652
-          ],
-          "fill": "#fdfdfd"
-        },
-        {
-          "id": "B6",
-          "op": "rect",
-          "box": [
-            -4,
-            606,
-            588,
-            656
-          ],
-          "fill": "#fdfdfd"
+          "fill": "#fcfdfe"
         },
         {
           "id": "B2",
@@ -550,6 +498,47 @@
             282,
             564
           ]
+        },
+        {
+          "id": "B8",
+          "op": "image",
+          "src": "original/atlus.png",
+          "box": [
+            466,
+            574,
+            584,
+            612
+          ],
+          "align": "right"
+        }
+      ]
+    },
+    "original/logo-disc.png": {
+      "source": "launchbox/clear-logo-n64-world.png",
+      "crop": [
+        0,
+        462,
+        3840,
+        1698
+      ],
+      "size": [
+        1600
+      ],
+      "ops": [
+        {
+          "id": "D3",
+          "op": "recolour",
+          "rects": [
+            [
+              0,
+              0,
+              3840,
+              2160
+            ]
+          ],
+          "ink": "inked",
+          "max": 200,
+          "colour": "#2c58c0"
         }
       ]
     },
@@ -570,21 +559,21 @@
           "op": "lift",
           "rects": [
             [
-              40,
-              283,
-              147,
-              390
+              38,
+              281,
+              149,
+              392
             ],
             [
-              42,
-              402,
-              149,
-              422
+              40,
+              400,
+              151,
+              424
             ]
           ],
           "ink": "all",
-          "grain": 3,
-          "soft": 4
+          "grain": 0,
+          "soft": 2
         },
         {
           "id": "D2",
@@ -592,20 +581,19 @@
           "rects": [
             [
               150,
-              281,
-              262,
-              364
+              279,
+              264,
+              367
             ],
             [
-              152,
-              388,
-              257,
-              454
+              150,
+              386,
+              252,
+              453
             ]
           ],
-          "ink": "blue",
-          "min": 90,
-          "grow": 3,
+          "ink": "all",
+          "grain": 0,
           "soft": 2
         },
         {
@@ -613,69 +601,38 @@
           "op": "lift",
           "rects": [
             [
-              98,
-              80,
-              582,
-              234
+              96,
+              60,
+              586,
+              238
             ]
           ],
           "ink": "blue",
-          "min": 90,
+          "min": 60,
           "grow": 3,
+          "grain": 0,
           "soft": 2
         },
         {
           "id": "D3",
-          "op": "text",
-          "text": "SNOWBOARD",
+          "op": "image",
+          "src": "original/logo-disc.png",
           "box": [
-            112,
             96,
-            470,
-            165
+            98,
+            500,
+            228
           ],
-          "font": "Lilita One",
-          "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#e4e6ec",
-          "stroke": [
-            {
-              "colour": "#2c58c0",
-              "width": 0.2
-            }
-          ]
-        },
-        {
-          "id": "D3",
-          "op": "text",
-          "text": "KIDS",
-          "box": [
-            204,
-            160,
-            386,
-            226
-          ],
-          "font": "Lilita One",
-          "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#e4e6ec",
-          "stroke": [
-            {
-              "colour": "#2c58c0",
-              "width": 0.2
-            }
-          ]
+          "align": "center"
         },
         {
           "id": "D3",
           "op": "rect",
           "box": [
-            427,
-            150,
-            453,
-            228
+            527,
+            138,
+            549,
+            210
           ],
           "radius": 3,
           "fill": "#2c58c0"
@@ -684,10 +641,10 @@
           "id": "D3",
           "op": "rect",
           "box": [
-            402,
-            176,
-            478,
-            202
+            504,
+            163,
+            572,
+            185
           ],
           "radius": 3,
           "fill": "#2c58c0"
@@ -697,16 +654,14 @@
           "op": "text",
           "text": "PLUS",
           "box": [
-            482,
-            170,
-            562,
-            202
+            509,
+            166,
+            567,
+            182
           ],
           "font": "Lilita One",
           "weight": 400,
-          "lean": -0.12,
-          "rotate": -4,
-          "fill": "#2c58c0"
+          "fill": "#ffffff"
         }
       ]
     }

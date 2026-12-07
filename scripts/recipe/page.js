@@ -15,6 +15,7 @@ window.RECIPE = (() => {
   // of the source, so strokes come off a busy picture while the picture's own lights and shadows stay.
   const inks = {
     all: () => true,
+    inked: (r, g, b, o) => bright(r, g, b) < (o.max ?? 200), // anything that is not paper-white
     light: (r, g, b, o) => bright(r, g, b) > (o.min ?? 150),
     dark: (r, g, b, o) => Math.max(r, g, b) < (o.max ?? 120),
     red: (r, g, b, o) => r > (o.min ?? 110) && r > g * 1.6 && r > b * 1.6,

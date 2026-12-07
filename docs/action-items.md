@@ -71,8 +71,8 @@ items off when they land.
 
 ## Snowboard Kids Plus – Original, in English (PS1, SLPS 01823; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Snowboard Kids Plus → Original, in English): approve, reject
-      or note each row. Two picks in the Q&A: English re-lettered title SNOWBOARD KIDS + PLUS (as built) or the
-      Japanese logo kept and moved up; back headline position.
+      or note each row. Second pass (7 December 2026): the title is now the real English N64 logo with PLUS on the
+      red cross, and the blurred patches are gone. Still open in the Q&A: back headline position.
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 640 px, 730 px and a 666 px disc photo.
 - [ ] **A reader of Japanese** to check the back’s headline and three bubbles (my translations, marked ASSUMED).
 

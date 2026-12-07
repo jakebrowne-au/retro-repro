@@ -62,7 +62,8 @@ Every box is in **source pixels** of the output's source, read straight off the 
 Source pass (on the scan at its own size, before scaling):
 
 - `lift` – take printed matter off and rebuild the print around it.
-  - `rects`, `ink`: which pixels in the boxes are the printing. `all` (the whole box), `light`/`dark` (`min`/`max`),
+  - `rects`, `ink`: which pixels in the boxes are the printing. `all` (the whole box), `light`/`dark` (`min`/`max`), `inked` (anything not paper-white: a full-colour logo turned
+    one-colour for a disc),
     `red`, `green`, `yellow`, `blue`, `brighter`/`darker` (than a blurred copy, by `by`: strokes on a busy picture).
   - `shape: { src, box, search }` instead of rects: lift a printed logo by its own outline. `src` is a clean cut-out
     of the same logo (often lifted off the disc), `box` roughly where it sits; the runner finds the exact position and
