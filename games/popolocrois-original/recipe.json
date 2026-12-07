@@ -1,0 +1,681 @@
+{
+ "about": "PoPoLoCrois, Original, in English: Sony Computer Entertainment's 1996 Japanese box (SCPS 10023) as if SCE had released it in PAL with only the words changed, framed as the picture book Pietro is read on his tenth birthday (research/popolocrois.md). Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: psxdc/F-ALL.jpg (1444 px), psxdc/B-ALL.jpg (1921 px), psxdc/D-ALL.jpg (1448 px), psxdatacenter hi-res. Build: npm run recipe -- popolocrois-original --sheet",
+ "art": "popolocrois",
+ "fonts": {
+  "EB Garamond": [
+   {
+    "file": "fonts/open/eb-garamond-latin-600-normal.woff2",
+    "weight": 600
+   }
+  ],
+  "Cinzel": [
+   {
+    "file": "fonts/open/cinzel-latin-800-normal.woff2",
+    "weight": 800
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "psxdc/F-ALL.jpg",
+   "crop": [
+    0,
+    0,
+    1444,
+    1215
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       1205,
+       15,
+       1444,
+       235
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      1000,
+      20,
+      1180,
+      80
+     ]
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       392,
+       262,
+       925,
+       368
+      ],
+      [
+       392,
+       234,
+       800,
+       262
+      ]
+     ],
+     "ink": "inked",
+     "grow": 3,
+     "soft": 4,
+     "grain": 3,
+     "texture": [
+      1000,
+      250,
+      1180,
+      330
+     ],
+     "keep": [
+      [
+       800,
+       228,
+       940,
+       262
+      ]
+     ]
+    },
+    {
+     "id": "F2",
+     "op": "glow",
+     "box": [
+      350,
+      256,
+      975,
+      392
+     ],
+     "colour": "#f1f1f1",
+     "alpha": 1,
+     "core": 0.75
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "STORY",
+     "box": [
+      540,
+      266,
+      930,
+      356
+     ],
+     "font": "Cinzel",
+     "weight": 800,
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.28,
+     "fill": {
+      "stops": [
+       [
+        0,
+        "#f6dc58"
+       ],
+       [
+        0.55,
+        "#d9a821"
+       ],
+       [
+        1,
+        "#9a6a0c"
+       ]
+      ],
+      "dir": "v"
+     },
+     "stroke": [
+      {
+       "colour": "#5c3a0e",
+       "width": 0.05
+      }
+     ],
+     "shadow": [
+      {
+       "colour": "rgba(0,0,0,0.35)",
+       "x": 0.03,
+       "y": 0.05,
+       "blur": 0.08
+      }
+     ]
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "™",
+     "box": [
+      928,
+      316,
+      962,
+      342
+     ],
+     "font": "EB Garamond",
+     "weight": 600,
+     "align": "left",
+     "fill": "#3a3a3a"
+    }
+   ]
+  },
+  "original/logo.png": {
+   "source": "original/front.png",
+   "crop": [
+    405,
+    62,
+    1650,
+    360
+   ],
+   "key": {
+    "ink": "dark",
+    "range": [
+     205,
+     242
+    ]
+   }
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/B-ALL.jpg",
+   "crop": [
+    171,
+    0,
+    1390,
+    1444
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       178,
+       24,
+       382,
+       224
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      530,
+      232,
+      1020,
+      290
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       382,
+       24,
+       1392,
+       226
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      530,
+      232,
+      1020,
+      290
+     ]
+    },
+    {
+     "id": "C1",
+     "op": "lift",
+     "rects": [
+      [
+       226,
+       556,
+       474,
+       674
+      ]
+     ],
+     "ink": "dark",
+     "max": 215,
+     "grow": 2,
+     "soft": 3,
+     "grain": 3,
+     "texture": [
+      240,
+      690,
+      444,
+      722
+     ]
+    },
+    {
+     "id": "C2",
+     "op": "lift",
+     "rects": [
+      [
+       600,
+       730,
+       984,
+       884
+      ]
+     ],
+     "ink": "dark",
+     "max": 215,
+     "grow": 2,
+     "soft": 3,
+     "grain": 3,
+     "texture": [
+      240,
+      690,
+      444,
+      722
+     ]
+    },
+    {
+     "id": "C3",
+     "op": "lift",
+     "rects": [
+      [
+       1134,
+       990,
+       1392,
+       1106
+      ]
+     ],
+     "ink": "dark",
+     "max": 215,
+     "grow": 2,
+     "soft": 3,
+     "grain": 3,
+     "texture": [
+      1140,
+      1122,
+      1380,
+      1188
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       784,
+       1194,
+       1432,
+       1410
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      1140,
+      1122,
+      1380,
+      1188
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       170,
+       1092,
+       768,
+       1340
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      540,
+      1044,
+      768,
+      1080
+     ]
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       164,
+       1340,
+       784,
+       1440
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      540,
+      1044,
+      768,
+      1080
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "P",
+     "box": [
+      186,
+      34,
+      318,
+      214
+     ],
+     "font": "Cinzel",
+     "weight": 800,
+     "align": "center",
+     "valign": "middle",
+     "fit": "grow",
+     "fill": {
+      "stops": [
+       [
+        0,
+        "#f6dc58"
+       ],
+       [
+        0.55,
+        "#d9a821"
+       ],
+       [
+        1,
+        "#9a6a0c"
+       ]
+      ],
+      "dir": "v"
+     },
+     "stroke": [
+      {
+       "colour": "#5c3a0e",
+       "width": 0.03
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "ietro, prince of the kingdom of PoPoLoCrois. It all began on the night of his tenth birthday. He set out to bring home a lost treasure of the realm – but that was only the first page of a great story that would sweep across the whole of PoPoLoCrois…",
+     "box": [
+      326,
+      40,
+      1372,
+      212
+     ],
+     "font": "EB Garamond",
+     "weight": 600,
+     "align": "left",
+     "valign": "middle",
+     "wrap": true,
+     "fill": "#2b2014",
+     "lineHeight": 1.18
+    },
+    {
+     "id": "C1",
+     "op": "text",
+     "text": "Animation as fine as a film brings the story to life.",
+     "box": [
+      200,
+      560,
+      490,
+      690
+     ],
+     "font": "EB Garamond",
+     "weight": 600,
+     "align": "left",
+     "valign": "middle",
+     "wrap": true,
+     "fill": "#2b2014",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "C2",
+     "op": "text",
+     "text": "Events, exploring and battles all happen at the same scale, and the story flows from one to the next without a break.",
+     "box": [
+      596,
+      736,
+      990,
+      884
+     ],
+     "font": "EB Garamond",
+     "weight": 600,
+     "align": "left",
+     "valign": "middle",
+     "wrap": true,
+     "fill": "#2b2014",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "C3",
+     "op": "text",
+     "text": "Over 400 events unfold in a beautiful quarter view.",
+     "box": [
+      1136,
+      990,
+      1380,
+      1110
+     ],
+     "font": "EB Garamond",
+     "weight": 600,
+     "align": "left",
+     "valign": "middle",
+     "wrap": true,
+     "fill": "#2b2014",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      180,
+      1100,
+      764,
+      1290
+     ],
+     "text": "Read this manual and your PlayStation instruction manual before use. Children should have an adult read them."
+    },
+    {
+     "id": "B3",
+     "op": "image",
+     "src": "original/logo.png",
+     "box": [
+      800,
+      1180,
+      1384,
+      1296
+     ],
+     "align": "center",
+     "fit": "contain"
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "psxdc/D-ALL.jpg",
+   "crop": "disc",
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       100,
+       612,
+       332,
+       840
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 8
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       326,
+       620,
+       560,
+       846
+      ]
+     ],
+     "ink": "light",
+     "min": 120,
+     "grow": 3,
+     "soft": 3,
+     "grain": 3,
+     "texture": [
+      150,
+      1010,
+      290,
+      1090
+     ]
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       100,
+       840,
+       560,
+       990
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 8
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       1060,
+       600,
+       1250,
+       812
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      1100,
+      830,
+      1240,
+      900
+     ]
+    },
+    {
+     "id": "D4",
+     "op": "lift",
+     "rects": [
+      [
+       345,
+       1186,
+       905,
+       1290
+      ],
+      [
+       345,
+       1162,
+       900,
+       1186
+      ],
+      [
+       888,
+       1244,
+       942,
+       1280
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      420,
+      1295,
+      620,
+      1330
+     ]
+    },
+    {
+     "id": "D5",
+     "op": "lift",
+     "rects": [
+      [
+       636,
+       1330,
+       852,
+       1366
+      ]
+     ],
+     "ink": "light",
+     "min": 120,
+     "grow": 2,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "D4",
+     "op": "text",
+     "text": "STORY",
+     "box": [
+      555,
+      1180,
+      945,
+      1270
+     ],
+     "font": "Cinzel",
+     "weight": 800,
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.28,
+     "fill": {
+      "stops": [
+       [
+        0,
+        "#f6dc58"
+       ],
+       [
+        0.55,
+        "#d9a821"
+       ],
+       [
+        1,
+        "#9a6a0c"
+       ]
+      ],
+      "dir": "v"
+     },
+     "stroke": [
+      {
+       "colour": "#3a240a",
+       "width": 0.06
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

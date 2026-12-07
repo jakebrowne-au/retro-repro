@@ -10,6 +10,16 @@ items off when they land.
 - [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452 and 1428 px
       (usable); the manual isn’t online. Photograph the disc too (holographic logo).
 - [ ] **Keep the patch’s readme** (aishsha, January 2020) and check the names in the game.
+
+## PoPoLoCrois – Original, in English (PS1, SCPS 10023; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (PoPoLoCrois → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: STORY under the logo (as built) or the patch’s own subtitle; the back’s story lines
+      from the Japanese box (as built) or the patch’s wording; the picture-book manual with the Tamori dedication.
+- [ ] **Keep the patch’s translated manual pages and readme** (v1.5): they are the manual’s text, next round.
+- [ ] **Scan the Japanese manual at 600 dpi** (nothing online), and the front, back and disc if you want print polish
+      (online they are 1444, 1921 and 1448 px, usable).
+- [ ] **Check the patched title screen** for its subtitle wording and the names (Pietro, Narcia, GamiGami Devil, Kai,
+      White Knight, Sania, Ice Demon).
 - [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
 
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
