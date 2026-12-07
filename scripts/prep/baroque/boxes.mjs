@@ -8,6 +8,7 @@
 //                 behind it lifted (off the white ground by fill, off the figure by a small grey-scale closing) and set
 //                 again in English, in the same grey Mincho texture, multiplied over the art as the original is; the
 //                 corner PlayStation logo lifted; BAROQUE re-keyed in its place with “Distorted Delusions” under it
+// manual-cover.png the front's top, for the manual cover above its black band
 // back-panel.png  the back's art and copy, 103 × 128 mm at 600 dpi: the three paragraphs set in English where they stood,
 //                 the white margins kept white, the caution box in English, the questionnaire line replaced by the
 //                 tagline, BAROQUE across the top margin and STING at the foot
@@ -18,7 +19,7 @@
 import fs from 'fs';
 import { runIn } from '../lib/run.mjs';
 const font = f => 'data:font/woff2;base64,' + fs.readFileSync(`fonts/open/${f}.woff2`).toString('base64');
-const FONTS = { MIN6: font('shippori-mincho-b1-latin-600-normal'), MIN8: font('shippori-mincho-b1-latin-800-normal'), GAR: font('eb-garamond-latin-400-normal'), GARI: font('eb-garamond-latin-400-italic'), GAR6: font('eb-garamond-latin-600-normal') };
+const FONTS = { MIN6: font('shippori-mincho-b1-latin-600-normal'), MIN8: font('shippori-mincho-b1-latin-800-normal'), GAR: font('eb-garamond-latin-400-normal'), GARI: font('eb-garamond-latin-400-italic'), GAR6: font('eb-garamond-latin-600-normal'), MONO: font('share-tech-mono-latin-400-normal') };
 
 export const FILES = { F: 'psxdc/F-ALL.jpg', B: 'psxdc/B-ALL.jpg', D: 'launchbox/disc-japan.png' };
 
@@ -54,7 +55,7 @@ export async function build() {
   for (const f of Object.values(FILES)) if (!fs.existsSync(A + f)) throw new Error(`Missing ${A}${f}: run npm run fetch -- ps1 SLPM-86341, then copy the library's files in (see art/README.md).`);
   return runIn(A, FILES, async (I, H) => {
     const R = {};
-    for (const [k, w, st] of [['MIN6', '600'], ['MIN8', '800'], ['GAR', '400'], ['GARI', '400', 'italic'], ['GAR6', '600']]) { const ff = new FontFace('B_' + k, `url(${FONTS[k]})`, { weight: w, style: st || 'normal' }); await ff.load(); document.fonts.add(ff); }
+    for (const [k, w, st] of [['MIN6', '600'], ['MIN8', '800'], ['GAR', '400'], ['GARI', '400', 'italic'], ['GAR6', '600'], ['MONO', '400']]) { const ff = new FontFace('B_' + k, `url(${FONTS[k]})`, { weight: w, style: st || 'normal' }); await ff.load(); document.fonts.add(ff); }
     const lum = (r, g, b) => .3 * r + .59 * g + .11 * b;
     const ctx = c => c.getContext('2d', { willReadFrequently: true });
 
@@ -64,7 +65,7 @@ export async function build() {
       const id = sx.getImageData(0, 0, w, h), d = id.data;
       for (let i = 0; i < d.length; i += 4) { const r = d[i], g = d[i + 1], b = d[i + 2], a = Math.max(0, Math.min(1, (r - Math.max(g, b) - 30) / 70)); d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = a * 255; }
       sx.putImageData(id, 0, 0);
-      const o = H.canvas(w * up, h * up), ox = ctx(o); ox.imageSmoothingQuality = 'high'; ox.filter = `blur(${up * .35}px)`; ox.drawImage(s, 0, 0, w * up, h * up); ox.filter = 'none';
+      const o = H.canvas(w * up, h * up), ox = ctx(o); ox.imageSmoothingQuality = 'high'; ox.filter = `blur(${up * .55}px)`; ox.drawImage(s, 0, 0, w * up, h * up); ox.filter = 'none';
       const od = ox.getImageData(0, 0, w * up, h * up), q = od.data, [cr, cg, cb] = col;
       for (let i = 0; i < q.length; i += 4) { const a = q[i + 3] / 255, t = Math.max(0, Math.min(1, (a - .32) / .3)); q[i] = cr; q[i + 1] = cg; q[i + 2] = cb; q[i + 3] = Math.round(t * t * (3 - 2 * t) * 255); }
       ox.putImageData(od, 0, 0); return H.trim(o); };
@@ -94,26 +95,46 @@ export async function build() {
       const gm = new Uint8Array(N); for (let i = 0; i < N; i++) { if (near[i] || all[i] || mxl[i] > 190) continue; if (lm[i] / Math.max(4, bgl[i]) < .62) gm[i] = 1; }
       H.fill(d, SW, SH, H.dil(gm, SW, SH, 1), { grain: 5, soft: 1 });
       sx.putImageData(id, 0, 0);
-      // into the window: rows 4–435 of the scan, its full width, at 2,000 px
-      const OW = 2000, OH = Math.round(OW * 103.5 / 123), Y0 = 4, k = OW / SW, o = H.canvas(OW, OH), x = ctx(o); x.imageSmoothingQuality = 'high';
-      x.drawImage(s, 0, Y0, SW, OH / k, 0, 0, OW, OH);
-      // the English wall: grey Mincho, ragged right and running off the edge, multiplied over the art like the kana
+      // The full 123 × 125 mm front (cover.frontBand false: the art runs to the foot, as on early PAL fronts).
+      // The 512 px figure cannot be made sharp, so it is printed as two inks on paper: black where the scan is dark,
+      // Baroque red in the mid-tones, nothing on the paper. A steep curve on the smooth enlargement gives the black hard,
+      // clean edges (the smudges where kana were filled merge into the solid ink), and a fine grain at full size makes
+      // the softness read as print. The figure sits lower than on the scan, so BAROQUE has clean paper above it.
+      const OW = 2000, OH = Math.round(OW * 125 / 123), k = OW / SW, FY = Math.round(OH * .2), o = H.canvas(OW, OH), x = ctx(o);
+      const PAPER = [242, 239, 233], INK = [20, 18, 24], RD = [184, 26, 38];
+      { const f = H.canvas(OW, OH), fx = ctx(f); fx.fillStyle = '#fff'; fx.fillRect(0, 0, OW, OH); fx.imageSmoothingQuality = 'high'; fx.filter = `blur(${k * .45}px)`;
+        fx.drawImage(s, 0, 0, SW, SH, 0, FY, OW, SH * k); fx.filter = 'none';
+        const fd = fx.getImageData(0, 0, OW, OH), q = fd.data, sm = (v, e0, e1) => { const t = Math.max(0, Math.min(1, (v - e0) / (e1 - e0))); return t * t * (3 - 2 * t); };
+        let seed = 12345; const rnd = () => { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; };
+        for (let i = 0; i < q.length; i += 4) { const t = 1 - lum(q[i], q[i + 1], q[i + 2]) / 255, n = (rnd() - .5) * .13;
+          const tk = sm(t + n, .66, .76), tr = sm(t + n * 1.4, .16, .34) * (1 - tk) * .92;
+          for (let j = 0; j < 3; j++) { const pr = PAPER[j] * (1 - tr * (1 - RD[j] / 255)); q[i + j] = pr + (INK[j] - pr) * tk; } }
+        x.putImageData(fd, 0, 0); }
+      // the English wall: lighter and finer than before, so it reads as texture behind him; it starts under the logo
       const t = H.canvas(OW, OH), tx = ctx(t); tx.fillStyle = '#fff'; tx.fillRect(0, 0, OW, OH);
-      const pitch = 32 * k, size = 19 * k; tx.font = `600 ${size}px B_MIN6`; tx.fillStyle = 'rgb(146,146,152)'; tx.textBaseline = 'alphabetic';
-      WALL.forEach((l, i) => tx.fillText(l, 44 * k, (91 - Y0) * k + i * pitch));
+      const pitch = 21 * k, size = 13 * k, WY = OH * .25; tx.font = `600 ${size}px B_MIN6`; tx.fillStyle = 'rgb(198,196,200)'; tx.textBaseline = 'alphabetic';
+      for (let i = 0; WY + i * pitch < OH + size; i++) tx.fillText(WALL[i % WALL.length], 44 * k, WY + i * pitch);
       if (!window.NOWALL) { x.save(); x.globalCompositeOperation = 'multiply'; x.drawImage(t, 0, 0); x.restore(); }
-      // BAROQUE where it sat on the head, “Distorted Delusions” under it in place of バロック
-      const lw = 97 * k, lh = lw * LOGO.height / LOGO.width, lx = 84 * k, ly = (141 - Y0) * k; x.drawImage(LOGO, lx, ly, lw, lh);
-      x.font = `italic 400 ${3.4 * k}px B_GARI`; x.fillStyle = `rgb(${RED})`; x.textAlign = 'right'; x.fillText('Distorted Delusions', lx + lw * .93, ly + lh + 4.4 * k);
-      R['original/front.png'] = o.toDataURL('image/png'); }
+      // BAROQUE large on the clean paper top right, “Distorted Delusions” under it
+      const lw = OW * .56, lh = lw * LOGO.height / LOGO.width, lx = OW * .95 - lw, ly = OH * .06; x.drawImage(LOGO, lx, ly, lw, lh);
+      x.font = `italic 400 ${OW * .032}px B_GARI`; x.fillStyle = `rgb(${RED})`; x.textAlign = 'right'; x.textBaseline = 'alphabetic'; x.fillText('Distorted Delusions', lx + lw * .985, ly + lh + OW * .042);
+      R['original/front.png'] = o.toDataURL('image/png');
+      // the manual cover shows the art above its black PAL band (0.828 of the height): the front's top, so BAROQUE stays whole
+      { const mh = Math.round(OW * .828), m = H.canvas(OW, mh); ctx(m).drawImage(o, 0, 0); R['original/manual-cover.png'] = m.toDataURL('image/png'); } }
 
     // ---- back: 600 dpi, 103 × 128 mm, trim from y 3 mm; the scan's x 72–490 fills the 103 mm ----
-    { const B = I.B, X0 = 72, X1 = 490, SW = X1 - X0, SP = SW / 103, K6 = 600 / 25.4, W = Math.round(103 * K6), Ht = Math.round(128 * K6), c = H.canvas(W, Ht), x = ctx(c);
+    { const B = I.B, X0 = 72, X1 = 490, SW = X1 - X0, SP = SW / 103, K6 = 600 / 25.4, W = Math.round(103 * K6), WC = Math.round(138 * K6), Ht = Math.round(128 * K6), c = H.canvas(WC, Ht), x = ctx(c);
       const SH = B.height, s = H.canvas(SW, SH), sx = ctx(s); sx.drawImage(B, -X0, 0);
       // the three paragraphs are white on the art: lift light pixels in their boxes (and all of the corner logo's overlap)
       const id = sx.getImageData(0, 0, SW, SH), d = id.data, m = new Uint8Array(SW * SH);
       for (const [a, b, c2, e, every] of [[146, 47, 488, 93], [144, 260, 488, 297], [264, 355, 490, 395], [92, 36, 124, 74, 1]]) for (let y = b; y < e; y++) for (let X = a - X0; X < c2 - X0; X++) { const i = y * SW + X; if (every || Math.min(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) > 128) m[i] = 1; }
-      H.fill(d, SW, SH, H.dil(m, SW, SH, 2), { grain: 4, soft: 2 }); sx.putImageData(id, 0, 0);
+      H.fill(d, SW, SH, H.dil(m, SW, SH, 2), { grain: 4, soft: 2 });
+      // the dim column of large letters printed down the creature's black arch (GE, EU, GO, IT): grey on black, so they
+      // are inked out in the arch's own black with a little grain (a fill would pull blue in from the left and smear)
+      { let sd = 99; const rn = () => { sd = (sd * 1103515245 + 12345) & 0x7fffffff; return sd / 0x7fffffff; };
+        for (let y = 148; y < 248; y++) for (let X = 287 - X0; X < 338 - X0; X++) { const i = y * SW + X, r = d[i * 4], g = d[i * 4 + 1], bb = d[i * 4 + 2], L = lum(r, g, bb), ch = Math.max(r, g, bb) - Math.min(r, g, bb);
+          if (L > 30 && L < 140 && (ch < 40 || bb < 95)) { const v = 12 + rn() * 12; d[i * 4] = v; d[i * 4 + 1] = v; d[i * 4 + 2] = v + 8; } } }
+      sx.putImageData(id, 0, 0);
       const sc = K6 / SP, M = v => v * K6, Y = v => 3 * K6 + v * K6, AR = [105, 42, 490, 402]; // the art's box on the scan
       x.fillStyle = '#ffffff'; x.fillRect(0, 0, W, Ht); x.imageSmoothingQuality = 'high';
       x.drawImage(s, AR[0] - X0, AR[1], AR[2] - AR[0], AR[3] - AR[1], (AR[0] - X0) * sc, Y(AR[1] / SP), (AR[2] - AR[0]) * sc, (AR[3] - AR[1]) * sc);
@@ -139,6 +160,15 @@ export async function build() {
       x.font = `italic 400 ${M(4.1)}px B_GARI`; x.fillStyle = '#16141a'; x.textAlign = 'right'; x.textBaseline = 'alphabetic'; x.fillText(TAGLINE, M(101), Y(106.4));
       x.fillStyle = `rgb(${RED})`; x.fillRect(M(57), Y(108.5), M(44), M(.3));
       { const w = 17, h = w * STINGB.height / STINGB.width; x.drawImage(STINGB, M(101 - w), Y(117.6 - h), M(w), M(h)); }
+      // the right column (cover.rcBlack false, so the panel runs under it): black, with the manual's depth gauge in the
+      // space between the legal block and the reproduction badge, 1F at the top and B21F, the bottom floor, at the foot
+      { x.fillStyle = '#000'; x.fillRect(M(103), 0, M(35), Ht); const gx = M(120.5), y0 = Y(45), y1 = Y(75), n = 22;
+        x.strokeStyle = 'rgba(239,233,222,.45)'; x.lineWidth = M(.25); x.beginPath(); x.moveTo(gx, y0); x.lineTo(gx, y1); x.stroke();
+        for (let i = 0; i < n; i++) { const y = y0 + (y1 - y0) * i / (n - 1), w = i % 5 ? .7 : 1.3; x.lineWidth = M(.18); x.beginPath(); x.moveTo(gx - M(w), y); x.lineTo(gx + M(w), y); x.stroke(); }
+        x.fillStyle = `rgb(${RED})`; x.fillRect(gx - M(1.8), y1 - M(.5), M(3.6), M(1));
+        x.font = `400 ${M(1.6)}px B_MONO`; x.fillStyle = 'rgba(239,233,222,.75)'; x.textAlign = 'center'; x.textBaseline = 'bottom'; x.fillText('1F', gx, y0 - M(1.2));
+        x.textBaseline = 'top'; x.fillStyle = '#ff8a8f'; x.fillText('B21F', gx, y1 + M(1.4));
+        x.save(); x.translate(gx + M(4.2), (y0 + y1) / 2); x.rotate(Math.PI / 2); x.font = `400 ${M(1.45)}px B_MONO`; x.fillStyle = 'rgba(239,233,222,.6)'; x.textBaseline = 'middle'; x.fillText('THE NERVE TOWER  ·  GOING DOWN', 0, 0); x.restore(); }
       R['original/back-panel.png'] = c.toDataURL('image/png'); }
 
     // ---- disc: the buckling grid, redrawn ----
@@ -150,7 +180,12 @@ export async function build() {
       x.strokeStyle = 'rgba(206,214,228,.82)'; x.lineWidth = .2 * mm; x.lineJoin = 'round';
       const off = N / 2 % step;
       for (let v = off - step; v <= N + step; v += step) { for (const dir of [0, 1]) { x.beginPath(); for (let u = -step; u <= N + step; u += 6) { const [px, py] = warp(dir ? v : u, dir ? u : v); u === -step ? x.moveTo(px, py) : x.lineTo(px, py); } x.stroke(); } }
-      const lw = 40.6 * mm, lh = lw * LOGO.height / LOGO.width, lx = 74 * mm, ly = 51.2 * mm; x.drawImage(LOGO, lx, ly, lw, lh);
+      const lw = 40.6 * mm, lh = lw * LOGO.height / LOGO.width, lx = 74 * mm, ly = 51.2 * mm;
+      // knock the grid out behind the logo and subtitle: their shapes spread by 1.2 mm in the disc's black
+      { const kn = H.canvas(N, N), kx = ctx(kn), r = 1.2 * mm; for (let a = 0; a < 24; a++) for (const f of [1, .5]) kx.drawImage(LOGO, lx + Math.cos(a / 24 * 2 * Math.PI) * r * f, ly + Math.sin(a / 24 * 2 * Math.PI) * r * f, lw, lh);
+        kx.font = `italic 400 ${3.3 * mm}px B_GARI`; kx.textAlign = 'right'; kx.textBaseline = 'alphabetic'; kx.lineJoin = 'round'; kx.lineWidth = 2 * r; kx.strokeStyle = '#000'; kx.strokeText('Distorted Delusions', lx + lw * .96, ly + lh + 4.2 * mm);
+        kx.globalCompositeOperation = 'source-in'; kx.fillStyle = '#17191e'; kx.fillRect(0, 0, N, N); x.drawImage(kn, 0, 0); }
+      x.drawImage(LOGO, lx, ly, lw, lh);
       x.font = `italic 400 ${3.3 * mm}px B_GARI`; x.fillStyle = `rgb(${RED})`; x.textAlign = 'right'; x.textBaseline = 'alphabetic'; x.fillText('Distorted Delusions', lx + lw * .96, ly + lh + 4.2 * mm);
       { const w = 13.6 * mm, h = w * STING.height / STING.width; x.drawImage(STING, 98.6 * mm, 72.2 * mm, w, h); }
       R['original/disc-art.png'] = o.toDataURL('image/png'); }

@@ -4,7 +4,7 @@ Status: review
 Platform: ps1-pal · SLPM 86341
 Direction: Original, in English (the 1999 Japanese first print localised as a PAL one) with The descent manual.
 Brief: research/baroque.md
-PRs: 57 (brief, merged); build PR (open)
+PRs: 57 (brief, merged); build merged; redesign PR (open, 7 December 2026)
 Next: Jake reviews front, back, disc and the 24-page manual; 600 dpi scans replace the 512 px front.
 
 ## Decisions for this game
@@ -15,6 +15,13 @@ Next: Jake reviews front, back, disc and the 24-page manual; 600 dpi scans repla
 - The manual folio is the floor (1F, B1F … B21F), with a depth gauge on the outer edge; pages darken from paper to black.
 - Built by `npm run prep:baroque` (scripts/prep/baroque/): edit the scripts, not settings.json's manual pages.
   `NOWALL=1` renders the front without the English wall, to check the clean-up.
+
+- Redesign (7 December 2026, Jake's OK on the brief): the front is the figure printed in two inks (black and Baroque red)
+  with grain, from the cleaned scan on a steep curve, the art running to the foot (cover.frontBand false), a large red
+  BAROQUE top right and a lighter, finer English wall. Back: the arch's dim letters (GE, EU, GO, IT) inked out; the
+  right column is part of the panel (cover.rcBlack false) and carries the manual's depth gauge. Disc: the grid is
+  knocked out behind the logo. Manual: the cover uses manual-cover.png (the front's top); Death, The Angelic Rifle,
+  Consciousness Orbs, Baroques and Field notes gained a faded capture.
 
 ## Waiting on Jake
 
