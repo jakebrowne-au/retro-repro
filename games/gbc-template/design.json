@@ -1,0 +1,23 @@
+{
+  "game": "game-boy-template",
+  "variant": "Game Boy Color",
+  "status": "concept",
+  "title": "Game Boy box template",
+  "order": 20,
+  "brief": {
+    "idea": "Template demo for the Game Boy box (platforms/gb-pal; Game Boy Color reuses it as platforms/gbc-pal). Not a real game: every slot is empty on purpose.",
+    "palette": "",
+    "type": "",
+    "front": "Band down the left with the console logo slot and PAL VERSION strip, art to the right, publisher and seal slots at the foot. All positions assumed until a PAL box is scanned.",
+    "back": "Header strip with title and logo slot, tagline, three screenshots in Game Boy proportions (160 × 144), blurb, features, legal text, barcode and the repro line.",
+    "disc": "",
+    "manual": "Later.",
+    "poster": "",
+    "extras": "Cart label later.",
+    "references": "docs/game-boy.md (sizes and sources)."
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}

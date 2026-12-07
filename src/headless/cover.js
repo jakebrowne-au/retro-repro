@@ -27,9 +27,17 @@ export async function prepareCover(slug, rawDoc) {
   const spec = resolveSpec(doc.platform || 'ps1-pal', doc.specOverrides);
   const frames = getPlatform(doc.platform || 'ps1-pal').frames;
   const bind = () => bindCover({ S, IMG, LIMG, SEL: null, spec });
-  const DRAW = { front: (...a) => { bind(); return frames.front(...a); }, back: (...a) => { bind(); return frames.back(...a); }, disc: (...a) => { bind(); return frames.disc(...a); }, inside: (...a) => { bind(); return frames.inside(...a); } };
+  const DRAW = {};
+  for (const id of Object.keys(frames)) DRAW[id] = (...a) => { bind(); return frames[id](...a); };
   bind();
   return { doc, S, IMG, LIMG, spec, DRAW, bind };
+}
+
+/** The cover pieces to export, as [id, bleed]: the platform's own list, or the PS1 back, front and disc. */
+function exportPieces(doc, S) {
+  const platform = getPlatform(doc.platform || 'ps1-pal'), b = S.bleed ? 3 : 0;
+  if (platform.pieces && platform.sheet) return platform.pieces(S).map(p => [p.id, p.bleed]);
+  return ['back', 'front', 'disc', ...(S.insideMap && platform.frames.inside ? ['inside'] : [])].map(x => [x, x === 'disc' ? 1 : b]);
 }
 
 window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
@@ -39,7 +47,23 @@ window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
   const out = {}, notes = [];
   const b = S.bleed ? 3 : 0;
   // cover.insideMap adds the inside of the front insert (platforms/ps1-pal/inside-park.js)
-  for (const x of ['back', 'front', 'disc', ...(S.insideMap && getPlatform(doc.platform || 'ps1-pal').frames.inside ? ['inside'] : [])]) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
+  for (const [x, bl] of exportPieces(doc, S)) { bind(); out[`${x}.png`] = b64(await png300(piece(x, bl))); }
+  const platform = getPlatform(doc.platform || 'ps1-pal');
+  if (platform.sheet) {
+    // A platform that prints one flat piece (the Game Boy box dieline) gets a PDF of that piece at 100% on the
+    // smallest A-size sheet it fits, with crop marks, instead of the PS1 A4 back-and-front sheet.
+    bind(); const id = platform.sheet, bl = exportPieces(doc, S).find(p => p[0] === id)[1], [w, h] = dim(id), cv = piece(id, bl);
+    const m = 12, fw = w + 2 * bl + 2 * m, fh = h + 2 * bl + 2 * m, land = fw > fh, [sw, sh2] = [Math.max(fw, fh), Math.min(fw, fh)];
+    const size = sw <= 297 && sh2 <= 210 ? 'a4' : sw <= 420 && sh2 <= 297 ? 'a3' : 'a2';
+    const pdf = new jsPDF({ orientation: land ? 'landscape' : 'portrait', unit: 'mm', format: size });
+    const PW = pdf.internal.pageSize.getWidth(), PH = pdf.internal.pageSize.getHeight(), x0 = (PW - w) / 2, y0 = (PH - h) / 2;
+    pdf.addImage(cv.toDataURL('image/png'), 'PNG', x0 - bl, y0 - bl, w + 2 * bl, h + 2 * bl, undefined, 'FAST');
+    pdf.setLineWidth(.15); const o = bl + 1.5, L = 5;
+    for (const [px, py] of [[x0, y0], [x0 + w, y0], [x0, y0 + h], [x0 + w, y0 + h]]) { const sx = px === x0 ? -1 : 1, sy = py === y0 ? -1 : 1; pdf.line(px + sx * o, py, px + sx * (o + L), py); pdf.line(px, py + sy * o, px, py + sy * (o + L)); }
+    pdf.setFontSize(7); pdf.text(`${S.title} · ${id} ${Math.round(w * 10) / 10} × ${Math.round(h * 10) / 10} mm · print at 100%, no scaling · fan-made reproduction`, x0, PH - 5);
+    out[`${id}-${size.toUpperCase()}.pdf`] = b64(pdf.output('arraybuffer'));
+    return { files: out, notes };
+  }
   bind();
   const sh = sheet();
   out['cover-sheet-A4.png'] = b64(await png300(sh));
@@ -47,7 +71,7 @@ window.rrCover = async function build(slug, rawDoc, { psd = true } = {}) {
   const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   pdf.addImage(sh.toDataURL('image/png'), 'PNG', 0, 0, 210, 297, undefined, 'FAST');
   out['cover-sheet-A4.pdf'] = b64(pdf.output('arraybuffer'));
-  if (psd) for (const id of ['back', 'front']) { bind(); out[`${id}.psd`] = b64(coverPsd(id, { draw: DRAW[id], dim, bleed: b, spec, S })); }
+  if (psd && platform.psd !== false) for (const id of ['back', 'front']) { bind(); out[`${id}.psd`] = b64(coverPsd(id, { draw: DRAW[id], dim, bleed: b, spec, S })); }
   return { files: out, notes };
 };
 /** Just the pieces as 300 dpi PNGs, with no sheet, PDF or PSD: what `npm run snap` and `npm run diff` compare.
@@ -56,7 +80,7 @@ window.rrPieces = async function pieces(slug, rawDoc) {
   await fontsReady();
   const { doc, S, DRAW, bind } = await prepareCover(slug, rawDoc);
   const { piece } = createCoverExporters(DRAW), out = {}, b = S.bleed ? 3 : 0;
-  for (const x of ['back', 'front', 'disc', ...(S.insideMap && getPlatform(doc.platform || 'ps1-pal').frames.inside ? ['inside'] : [])]) { bind(); out[`${x}.png`] = b64(await png300(piece(x, x === 'disc' ? 1 : b))); }
+  for (const [x, bl] of exportPieces(doc, S)) { bind(); out[`${x}.png`] = b64(await png300(piece(x, bl))); }
   for (const [i, v] of (doc.cover.discVariants || []).entries()) {
     const d2 = structuredClone(rawDoc); Object.assign(d2.cover, v.cover || {}); Object.assign(d2.images, v.images || {}); delete d2.cover.discVariants;
     const p2 = await prepareCover(slug, d2); p2.bind();
@@ -70,7 +94,9 @@ window.rrReady = true;
 window.rrAuditCover = async function audit(slug, rawDoc) {
   await fontsReady();
   const { recorder } = await import('./record.js');
-  const { S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
+  const { doc, S, spec, DRAW, bind } = await prepareCover(slug, rawDoc);
+  // The trim, spine and barcode checks below are written for PS1 inserts; other platforms skip them for now.
+  if (getPlatform(doc.platform || 'ps1-pal').sheet) return { unsupported: true, spec };
   const pieces = {};
   for (const id of ['back', 'front', 'disc']) {
     bind();

@@ -3,6 +3,16 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
+- [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
+      129 × 129 × 24 mm from protector listings), and if you can open one flat, the tuck tongue, dust flaps and glue flap.
+- [ ] **600 dpi scans of two or three PAL Game Boy boxes** (front, back, a side, top and bottom) into
+      `reference/gb-pal/`, plus one Game Boy Color box. They set the band, logo, seal, barcode and text positions,
+      which are all assumed for now.
+- [ ] **Logo files for the slots** in `assets/logos/gb-pal/` and `assets/logos/gbc-pal/`: the Game Boy and Game Boy
+      Color logos, the licence seal you want on the front, and any publisher marks (your own scans or vectors).
+- [ ] **Pick the first real Game Boy game** to build on the template (then the cart label and manual come next).
+
 ## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
 - [ ] **Go through the change list** on the design desk (Brave Prove → Original, in English): approve, reject or note
       each row. Picks in the Q&A: Shina or Sheena; button inputs in the back’s margins (needs the manual); a title logo
