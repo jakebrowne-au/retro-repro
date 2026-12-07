@@ -43,6 +43,8 @@ items off when they land.
 - [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
       note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),
       literal or punchier back headline.
+- [ ] **Round 2 on the desk:** B10 (title logo on the back), B11 (King Fossil screenshot), q4 (manual look: blueprint as built).
+- [ ] **Manual check:** controls, Options and tips are ASSUMED; check them in the game or find a scan of the Japanese manual.
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 1412 px, 800 px and a 1432 px disc photo.
 - [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
 

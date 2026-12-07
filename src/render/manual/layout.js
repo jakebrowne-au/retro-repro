@@ -262,6 +262,7 @@ function scanPage(c, pg, W, H, k, prev, idx) {
 // cover, for localised manuals whose cover is new rather than a scan (Gradius Gaiden Original, Jake, 6 December 2026).
 // pg.coverArt names a page image to use as the cover art instead of the booklet's, and with pg.flip the cover is drawn
 // upside down: the second front cover of a head-to-tail booklet, on its back page (Zanac × Zanac, 6 December 2026).
+// Other themes use this cover too when their cover page sets palCover (drawPage in pages.js; Darius Gaiden, 7 December 2026).
 function palPage(c, pg, W, H, ...a) {
   const old = PIMG.cover, art = pg.coverArt && PIMG[pg.coverArt]; c.save();
   if (pg.flip) { c.translate(W, H); c.rotate(P); }
