@@ -1,0 +1,515 @@
+{
+ "about": "Silent Mobius: Genei no Datenshi, Original, in English: Bandai Visual (Emotion Digital Software)'s 1998 Japanese box (SLPS 01803) as if Bandai Visual (Emotion Digital Software) had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (501 px), psxdc/B-ALL.jpg (631 px); no disc scan online. Build: npm run recipe -- silent-mobius-genei-no-datenshi-original --sheet",
+ "art": "silent-mobius-genei-no-datenshi",
+ "fonts": {
+  "Libre Franklin": [
+   {
+    "file": "fonts/open/libre-franklin-latin-800-normal.woff2",
+    "weight": 800
+   },
+   {
+    "file": "fonts/open/libre-franklin-latin-600-normal.woff2",
+    "weight": 600
+   }
+  ],
+  "Cinzel": [
+   {
+    "file": "fonts/open/cinzel-latin-600-normal.woff2",
+    "weight": 600
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    66,
+    501,
+    488
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       420,
+       2,
+       501,
+       82
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       176,
+       336,
+       354,
+       362
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "WEAPON-GROWTH RPG",
+     "box": [
+      180,
+      339,
+      350,
+      360
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "center",
+     "fill": "#e8292b",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.12
+      }
+     ],
+     "tracking": 0.04
+    },
+    {
+     "id": "F4",
+     "op": "lift",
+     "rects": [
+      [
+       332,
+       456,
+       497,
+       488
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3
+    },
+    {
+     "id": "F4",
+     "op": "text",
+     "text": "THE FALLEN ANGEL OF ILLUSION",
+     "box": [
+      300,
+      462,
+      496,
+      480
+     ],
+     "font": "Cinzel",
+     "weight": 600,
+     "align": "right",
+     "fill": "#d8d8de",
+     "stroke": [
+      {
+       "colour": "#202028",
+       "width": 0.12
+      }
+     ],
+     "tracking": 0.06
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/B-ALL.jpg",
+   "crop": [
+    0,
+    0,
+    464,
+    512
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       4,
+       84,
+       78
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       94,
+       6,
+       414,
+       60
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       176,
+       143,
+       260,
+       158
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       300,
+       164,
+       432,
+       178
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       191,
+       118,
+       205
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       154,
+       233,
+       262,
+       248
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       282,
+       222,
+       448,
+       252
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       244,
+       333,
+       378
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 110,
+     "grow": 1
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       263,
+       348,
+       456,
+       371
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B7",
+     "op": "caution",
+     "box": [
+      10,
+      386,
+      220,
+      470
+     ],
+     "text": "Read this manual and your PlayStation instruction manual before use. Children should have an adult read them."
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       478,
+       278,
+       506
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "B9",
+     "op": "lift",
+     "rects": [
+      [
+       318,
+       468,
+       454,
+       506
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 110,
+     "grow": 1
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "Four great systems bring the world\nof Silent Möbius to life!!",
+     "box": [
+      98,
+      9,
+      412,
+      58
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#ffffff",
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Weapon-growth system",
+     "box": [
+      180,
+      146,
+      262,
+      156
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "AI-plus real-time battle",
+     "box": [
+      304,
+      166,
+      432,
+      177
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Variable character select",
+     "box": [
+      12,
+      193,
+      118,
+      204
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Pointer navigation",
+     "box": [
+      158,
+      236,
+      262,
+      247
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#000000",
+       "width": 0.2
+      }
+     ]
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "A deluxe edition with an original story\nand an all-new opening animation!",
+     "box": [
+      285,
+      225,
+      446,
+      250
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#ff3b3b",
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B5",
+     "op": "text",
+     "text": "In the near future, the special police force A.M.P. battles the Lucifer Hawks, invaders from the other world of Nemesis – and the world of Silent Möbius is now faithfully recreated in 3D polygons.\nA.M.P. headquarters, Precinct 00, is guarded by a barrier of both electronics and sorcery. Now this impregnable fortress has fallen to the Lucifer Hawks!! And someone unexpected is behind the plot…?!",
+     "box": [
+      12,
+      250,
+      330,
+      347
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "wrap": true,
+     "lineHeight": 1.22
+    },
+    {
+     "id": "B10",
+     "op": "lift",
+     "rects": [
+      [
+       242,
+       378,
+       284,
+       416
+      ]
+     ],
+     "ink": "light",
+     "min": 150,
+     "grow": 1,
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "B6",
+     "op": "text",
+     "text": "Patlabor arrives on PlayStation at last! The AV-98 Ingram\nraces through Tokyo in 3D polygons!",
+     "box": [
+      270,
+      351,
+      454,
+      369
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#f2d21a",
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B10",
+     "op": "text",
+     "text": "SPECIAL\nDEMO\nINCLUDED!",
+     "box": [
+      243,
+      382,
+      283,
+      412
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "center",
+     "fill": "#ffffff",
+     "lineHeight": 1.0
+    }
+   ]
+  }
+ }
+}

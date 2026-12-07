@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
+- [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
+- [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: keep the katakana logo (as built) or an English wordmark later, subtitle wording, disc.
+- [ ] **600 dpi scans of the Japanese front and back:** online they are 501 px and 631 px.
+- [ ] **A reader of Japanese** to check the box copy (my translations, marked ASSUMED).
+
 ## Langrisser IV & V – Original, in English (PS1, SLPS 01818; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi
       (both discs if you want both).
