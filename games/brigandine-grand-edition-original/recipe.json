@@ -1,0 +1,352 @@
+{
+ "about": "Brigandine: Grand Edition, Original, in English: Hearty Robin's 2000 Japanese box (SLPS 02661) as if Hearty Robin had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.png (680 px), launchbox/box-back-japan.png (765 px), launchbox/disc-japan.png (Disc 1, 1000 px). Build: npm run recipe -- brigandine-grand-edition-original --sheet",
+ "art": "brigandine-grand-edition",
+ "fonts": {
+  "Libre Franklin": [
+   {
+    "file": "fonts/open/libre-franklin-latin-800-normal.woff2",
+    "weight": 800
+   },
+   {
+    "file": "fonts/open/libre-franklin-latin-700-normal.woff2",
+    "weight": 700
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.png",
+   "crop": [
+    0,
+    66,
+    680,
+    638
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       571,
+       0,
+       680,
+       112
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       198,
+       508,
+       462,
+       534
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.png",
+   "crop": [
+    0,
+    0,
+    608,
+    680
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       4,
+       180,
+       122
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4,
+     "texture": [
+      190,
+      4,
+      362,
+      122
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       122,
+       382,
+       332
+      ]
+     ],
+     "ink": "red",
+     "grain": 3,
+     "soft": 4,
+     "min": 110,
+     "grow": 3
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       336,
+       372,
+       382
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       372,
+       178,
+       602,
+       203
+      ]
+     ],
+     "ink": "dark",
+     "grain": 3,
+     "soft": 4,
+     "max": 90,
+     "grow": 1
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       440,
+       600,
+       600,
+       620
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       0,
+       622,
+       420,
+       641
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       8,
+       641,
+       606,
+       680
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "Rune Knights fight on,\neach with their own hopes\nMonsters of awesome power\nGrand strategy, fine tactics\nUse every power you have\nto unite the continent!",
+     "box": [
+      16,
+      130,
+      352,
+      326
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#ee3518",
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.2
+      }
+     ],
+     "lineHeight": 1.12,
+     "valign": "top"
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Now play as the Esgares Empire! The truth of Zemeckis,\nthe conquering emperor, is revealed at last!",
+     "box": [
+      16,
+      340,
+      368,
+      378
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#14203a",
+       "width": 0.22
+      }
+     ],
+     "lineHeight": 1.12
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "47 star voice actors give their all, and\n40 animated scenes bring the story to life!",
+     "box": [
+      374,
+      180,
+      598,
+      201
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "fill": "#14203a",
+     "lineHeight": 1.1
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Up to six players! Who will conquer the continent?",
+     "box": [
+      442,
+      603,
+      598,
+      617
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "fill": "#ffffff",
+     "stroke": [
+      {
+       "colour": "#14203a",
+       "width": 0.22
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      14,
+      503,
+      290,
+      610
+     ]
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-japan.png",
+   "crop": [
+    0,
+    0,
+    1000,
+    1000
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       55,
+       425,
+       225,
+       640
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       222,
+       425,
+       410,
+       545
+      ],
+      [
+       222,
+       590,
+       385,
+       692
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       360,
+       142,
+       676,
+       170
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    }
+   ]
+  }
+ }
+}

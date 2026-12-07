@@ -1,0 +1,455 @@
+{
+ "about": "Gunparade March, Original, in English: Sony Computer Entertainment's 2000 Japanese box (SCPS 10136) as if Sony Computer Entertainment had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: psxdc/F-ALL.jpg (512 px), psxdc/B-ALL.jpg (654 px), psxdc/D-ALL.jpg (500 px). Build: npm run recipe -- gunparade-march-original --sheet",
+ "art": "gunparade-march",
+ "fonts": {
+  "Libre Franklin": [
+   {
+    "file": "fonts/open/libre-franklin-latin-800-normal.woff2",
+    "weight": 800
+   },
+   {
+    "file": "fonts/open/libre-franklin-latin-600-normal.woff2",
+    "weight": 600
+   }
+  ],
+  "EB Garamond": [
+   {
+    "file": "fonts/open/eb-garamond-latin-600-normal.woff2",
+    "weight": 400
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "psxdc/F-ALL.jpg",
+   "crop": [
+    0,
+    0,
+    512,
+    431
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       430,
+       0,
+       512,
+       84
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       160,
+       184,
+       346,
+       220
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 230,
+     "grow": 1
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "HIGH-MOBILITY FANTASY",
+     "box": [
+      150,
+      190,
+      360,
+      214
+     ],
+     "font": "EB Garamond",
+     "weight": 400,
+     "align": "center",
+     "fill": "#f2f2f2",
+     "tracking": 0.12,
+     "stroke": [
+      {
+       "colour": "#101010",
+       "width": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/B-ALL.jpg",
+   "crop": [
+    58,
+    0,
+    485,
+    512
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       60,
+       8,
+       132,
+       80
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       152,
+       112,
+       210,
+       126
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       243,
+       113,
+       476,
+       172
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       68,
+       186,
+       482,
+       262
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       310,
+       282,
+       474,
+       364
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 120,
+     "grow": 1
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       414,
+       412,
+       468,
+       429
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 150,
+     "grow": 1
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      62,
+      383,
+      270,
+      470
+     ],
+     "text": "Read this manual and your PlayStation instruction manual before use. Children should have an adult read them."
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       268,
+       440,
+       485,
+       472
+      ]
+     ],
+     "ink": "light",
+     "grain": 3,
+     "soft": 3,
+     "min": 110,
+     "grow": 1
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       60,
+       476,
+       334,
+       504
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 3
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "SCHOOL MODE",
+     "box": [
+      152,
+      113,
+      232,
+      124
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#ffffff",
+     "tracking": 0.06
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Go to class, get through training and duties, work a part-time job to buy what you want, chase the characters you like: School mode lets you enjoy every part of student life as you please. Make friends with the others, fall in love, even pick fights – act however you like.",
+     "box": [
+      246,
+      115,
+      474,
+      171
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "wrap": true,
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Students by day, soldiers the moment the enemy appears.\nIn this world, what would you do?",
+     "box": [
+      71,
+      188,
+      480,
+      224
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#f2b21c",
+     "lineHeight": 1.12
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "As a student soldier, you fight the Phantom Beast army that is attacking humanity. Comrades, instructors and every other character act on their own will, making a living society around you. The bonds you form are up to you – and your actions change the war, your friendships and humanity’s tomorrow.",
+     "box": [
+      71,
+      226,
+      480,
+      260
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "wrap": true,
+     "lineHeight": 1.16
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "When the Phantom Beasts appear, your unit is sent into action. Depending on your posting you fight as a pilot of the humanoid tank Shikon, as infantry or as a commander. In this unforgiving war, those who fall are dead for good – and what you achieve decides how the war with the Phantom Beasts ends.",
+     "box": [
+      313,
+      285,
+      472,
+      362
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "wrap": true,
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "BATTLE MODE",
+     "box": [
+      402,
+      415,
+      468,
+      427
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "right",
+     "fill": "#ffffff",
+     "tracking": 0.06
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "● To save game data you need a Memory Card (SCPH-1020, sold separately).\nThe PlayStation 2 Memory Card (8MB) cannot be used.",
+     "box": [
+      272,
+      446,
+      482,
+      470
+     ],
+     "font": "Libre Franklin",
+     "weight": 600,
+     "align": "left",
+     "fill": "#ffffff",
+     "lineHeight": 1.2
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "psxdc/D-ALL.jpg",
+   "crop": "disc",
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       34,
+       202,
+       95,
+       306
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       93,
+       202,
+       200,
+       330
+      ]
+     ],
+     "grain": 2,
+     "soft": 3,
+     "ink": "all"
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       93,
+       330,
+       200,
+       380
+      ]
+     ],
+     "grain": 2,
+     "soft": 3,
+     "ink": "light",
+     "min": 115,
+     "grow": 2
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       296,
+       118,
+       330,
+       300
+      ]
+     ],
+     "ink": "brighter",
+     "grain": 3,
+     "soft": 3,
+     "min": 60,
+     "grow": 2,
+     "by": 15
+    },
+    {
+     "id": "D3",
+     "op": "text",
+     "text": "HIGH-MOBILITY FANTASY",
+     "box": [
+      262,
+      200,
+      428,
+      218
+     ],
+     "font": "EB Garamond",
+     "weight": 400,
+     "align": "center",
+     "fill": "#ffffff",
+     "tracking": 0.1,
+     "rotate": 90
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Langrisser IV & V",
+    "serial": "SLPS 01818"
+  },
+  "cover": {
+    "title": "Langrisser IV & V",
+    "spine": "Langrisser IV & V",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/psxdc/F-ALL.jpg",
+    "shots": [
+      "art/psxdc/ss1.jpg",
+      "art/psxdc/ss2.jpg",
+      "art/psxdc/ss3.jpg",
+      "art/psxdc/ss4.jpg"
+    ]
+  }
+}

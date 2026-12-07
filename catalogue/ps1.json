@@ -108,7 +108,9 @@
       "listTitle": "Gunparade March",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "state": "started",
+      "slug": "gunparade-march"
     },
     "SLPM-86009": {
       "title": "Sexy Parodius",
@@ -1084,7 +1086,9 @@
       "tags": [
         "Tactical RPGs and Strategy"
       ],
-      "intakeNote": "on PS1 only as the two-disc Langrisser IV & V"
+      "intakeNote": "on PS1 only as the two-disc Langrisser IV & V",
+      "state": "started",
+      "slug": "langrisser-iv-and-v"
     },
     "SLPS-01823": {
       "title": "Snowboard Kids Plus",
@@ -1158,7 +1162,9 @@
       "tags": [
         "Run-and-Gun, Mech Action and Beat-'em-Ups",
         "Anime, Manga and Licensed Games"
-      ]
+      ],
+      "state": "started",
+      "slug": "70s-robot-anime-geppy-x-the-super-boosted-armor"
     },
     "SLPS-02032": {
       "title": "UFO: A Day in the Life",
@@ -1336,7 +1342,9 @@
       "listTitle": "Brigandine: Grand Edition",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "state": "started",
+      "slug": "brigandine-grand-edition"
     },
     "SLPS-02679": {
       "title": "Rally De Europe",
