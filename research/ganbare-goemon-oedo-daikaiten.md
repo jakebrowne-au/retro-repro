@@ -100,7 +100,12 @@ Japanese box is marked ASSUMED until a reader checks it.
    They’re for layout and motif only (column rhythm, cover shape, blueprint style). All the art itself still comes
    from the game.
 
-## Shaping questions
+## Decisions (locked 2026-12-07)
+Jake: “Go with goemon too”, so all three recommendations stand: the patch’s English logo if the title screen has one
+(otherwise the katakana logo with the English subtitle in the badge), the zeni-coin disc and a 24 pp manual. Holding
+for scans and captures; no build until they land.
+
+## Shaping questions (answered)
 1. **Front logo: the patch’s English title, or keep the katakana logo?** I recommend checking the patched title
    screen first. If it carries a clean English logo, use it outlined in white and keep the diamond badge. If it
    doesn’t, keep がんばれゴエモン (it’s the series’ face, as with Gunparade March and Silent Möbius) and set “THE GRAND
