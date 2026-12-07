@@ -12,16 +12,16 @@
   "manual": "No manual in this edition yet.",
   "poster": "",
   "extras": "",
-  "references": ""
+  "references": "Second pass (7 December 2026): English logo from LaunchBox, Snowboard Kids (N64) clear logo, World, 3840 px (art/launchbox/clear-logo-n64-world.png)."
  },
  "qa": [
   {
    "id": "q1",
    "from": "claude",
    "q": "Front title: the English re-lettering as built (SNOWBOARD KIDS + PLUS, the Western series name), or the printed Japanese logo kept as it is (it already carries “Snobow Kids Plus”) and just moved up above the PAL band?",
-   "a": "",
+   "a": "The real English Snowboard Kids logo from the N64 release, with PLUS on the red cross (Jake, 7 December 2026)",
    "at": "2026-12-07",
-   "answeredAt": ""
+   "answeredAt": "2026-12-07"
   },
   {
    "id": "q2",
@@ -76,7 +76,7 @@
    "id": "F1",
    "piece": "front",
    "original": "PlayStation logo, top right",
-   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "change": "Lifted; the sky it sat on is put back from the clean sky beside it, so no smudge shows. The PAL frame puts its own logo box top left",
    "why": "Every PAL front",
    "status": "approved",
    "note": ""
@@ -85,8 +85,8 @@
    "id": "F2",
    "piece": "front",
    "original": "Katakana logo スノボキッズ プラス with “Snobow Kids Plus” under it, across the foot",
-   "change": "Lifted by its own outline; SNOWBOARD KIDS + PLUS lettered in the logo’s lilac, navy and white above the PAL band, the red plus cross kept",
-   "why": "The PAL band covers the logo; English title (q1)",
+   "change": "Lifted by its own outline and covered by the real English logo from the 1998 N64 Snowboard Kids (Atlus USA), sized to the old logo’s footprint so no patched ground shows, with the Japanese logo’s red cross kept and lettered PLUS",
+   "why": "Second pass (Jake, 7 December 2026): the first pass’s plain type left the old logo’s spot blurred, which Jake found tacky. Names follow the English series title",
    "status": "proposed",
    "note": ""
   },
@@ -112,7 +112,7 @@
    "id": "B1",
    "piece": "back",
    "original": "PlayStation logo box",
-   "change": "Lifted, the ground rebuilt",
+   "change": "Lifted, the white ground flattened",
    "why": "The PAL right column carries the logos",
    "status": "approved",
    "note": ""
@@ -121,7 +121,7 @@
    "id": "B2",
    "piece": "back",
    "original": "Headline ショット弾やアイテムでライバル達を攻撃だ!!",
-   "change": "“Blast your rivals with shots and items!!” in the same crimson with white and steel-blue keylines",
+   "change": "“Blast your rivals with shots and items!!” in the same crimson with white and steel-blue keylines; the white ground above the bubbles is flattened so no halo shows",
    "why": "English copy (q2)",
    "status": "proposed",
    "note": ""
@@ -175,7 +175,7 @@
    "id": "B8",
    "piece": "back",
    "original": "URL, Atlus phone line and hours, 株式会社アトラス and the Tokyo address, the No Resale mark",
-   "change": "Lifted; the Atlus logo stays",
+   "change": "Lifted on the white ground only (clear of the pink bubble and the boots), with Atlus set again from the sharper disc logo",
    "why": "Japan-only contact details",
    "status": "proposed",
    "note": ""
@@ -202,7 +202,7 @@
    "id": "D1",
    "piece": "disc",
    "original": "PlayStation logo and the NTSC J box",
-   "change": "Lifted; the PAL disc layout sets its own",
+   "change": "Lifted and filled flat from the disc’s grey; the PAL disc layout sets its own",
    "why": "Every PAL disc",
    "status": "approved",
    "note": ""
@@ -211,7 +211,7 @@
    "id": "D2",
    "piece": "disc",
    "original": "SLPS 01823, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
-   "change": "Lifted; the PAL disc layout sets them",
+   "change": "Lifted whole (not by ink, which left letters behind) and filled flat; the PAL disc layout sets them",
    "why": "Every PAL disc",
    "status": "approved",
    "note": ""
@@ -220,7 +220,7 @@
    "id": "D3",
    "piece": "disc",
    "original": "Katakana logo in the disc blue",
-   "change": "SNOWBOARD KIDS + PLUS re-lettered in the same blue, as on the front",
+   "change": "The same English N64 logo turned one-colour in the disc blue, its white band kept, with the blue cross lettered PLUS",
    "why": "English title (q1)",
    "status": "proposed",
    "note": ""

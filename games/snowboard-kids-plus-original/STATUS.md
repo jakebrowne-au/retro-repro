@@ -4,8 +4,8 @@ Status: first pass for review
 Platform: ps1-pal · SLPS 01823
 Direction: Atlus’s 1999 Japanese box as if Atlus had released it in PAL, with only the words changed. Built from the edit recipe (docs/recipe.md).
 Brief: games/snowboard-kids-plus-original/design.json (change list, q1–q2)
-PRs: see the branch claude/snowboard-kids-plus
-Next: Jake reviews the change list and sheet on the desk (q1 title, q2 headline); then the 600 dpi scans if he has the box.
+PRs: PR 70 (first pass, merged); second pass (patches) on claude/snowboard-kids-patches
+Next: Jake reviews the second pass (real English N64 logo, clean fills); q2 headline still open; then the 600 dpi scans if he has the box.
 
 ## Decisions for this game
 
