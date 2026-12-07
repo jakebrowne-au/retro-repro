@@ -1,0 +1,273 @@
+{
+ "game": "gunparade-march",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/gunparade-march-original` · edition name “Original, in English”\n\nSony Computer Entertainment’s 2000 Japanese box (SCPS 10136, developed by Alfa System) as if SCE Europe had put it out, with only the words changed. The front is a stark black-and-white photo of soldiers in a sunlit corridor under the purple GPM wing; the logo already carries “Gunparade March”, so the kanji subtitle 高機動幻想 becomes HIGH-MOBILITY FANTASY and the orange katakana stays for now. The back is a dense two-mode layout (SCHOOL MODE and BATTLE MODE, each with screenshots and a paragraph, a yellow headline between), so it is kept and only localised (Gradius Gaiden ruling). The disc’s orange stripes stay; the vertical kanji becomes English. Online scans are 500–654 px, so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/gunparade-march-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- gunparade-march-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "高機動幻想: “HIGH-MOBILITY FANTASY” (as built, literal), or leave the kanji as part of the logo?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "The orange katakana under the logo (front and disc): keep it (as built: lifting it smears the photo at this size), or lift it once there is a 600 dpi scan?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "幻獣: “Phantom Beasts” (as built) or the fan translation’s “Genjyu”? 士魂号: “Shikon” (as built) or “Shikongou”?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: front 512 px, back 654 px, disc 500 px)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "高機動幻想 (Kōkidō Gensō) above the GPM logo",
+   "change": "Lifted; “HIGH-MOBILITY FANTASY” set in the same place in a spaced serif",
+   "why": "The subtitle in English, as the logo’s own “Gunparade March” is",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Orange katakana ガンパレード・マーチ under the logo",
+   "change": "Kept as printed: it is part of the logo and crosses the photo’s white windows, so lifting it leaves a smear at this scan size",
+   "why": "Clean lift needs a sharper scan or a clear logo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F4",
+   "piece": "front",
+   "original": "GPM / Gunparade March logo",
+   "change": "Kept as printed",
+   "why": "Already in English",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SCPS 10136 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "学園モード and 戦闘モード under the SCHOOL MODE and BATTLE MODE titles",
+   "change": "Lifted; small SCHOOL MODE and BATTLE MODE labels",
+   "why": "The big English titles stay",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "School mode paragraph",
+   "change": "Set in English in the same box",
+   "why": "The back’s description",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Yellow headline and the paragraph under it",
+   "change": "“Students by day, soldiers the moment the enemy appears. In this world, what would you do?” and the paragraph in English",
+   "why": "The back’s pitch",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Battle mode paragraph",
+   "change": "Set in English in the same box (the Phantom Beast army, the humanoid tank Shikon)",
+   "why": "The back’s description",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card / analog icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "Memory card note (SCPH-1020; PlayStation 2 memory card not usable)",
+   "change": "Set in English",
+   "why": "A PAL box carries the same note",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: GUNPARADE MARCH",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SCPS 10136, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "Vertical 高機動幻想 beside the hole",
+   "change": "Lifted; HIGH-MOBILITY FANTASY set vertically just outside the PAL hub ring",
+   "why": "As on the front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "White katakana ガンパレード・マーチ over the GPM logo",
+   "change": "Kept as printed (as on the front: lifting it over the stripes leaves a smear)",
+   "why": "Needs a sharper scan",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D5",
+   "piece": "disc",
+   "original": "Sony Computer Entertainment mark, right of the hole",
+   "change": "Kept as printed",
+   "why": "The publisher’s own mark",
+   "status": "approved",
+   "note": ""
+  }
+ ]
+}

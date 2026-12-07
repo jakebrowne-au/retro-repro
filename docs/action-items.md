@@ -3,6 +3,13 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Gunparade March – Original, in English (PS1, SCPS 10136; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Gunparade March → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: 高機動幻想 as “HIGH-MOBILITY FANTASY” (as built), keep the orange katakana
+      (as built), Phantom Beasts / Shikon names.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 512 px, 654 px and 500 px.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
       note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),

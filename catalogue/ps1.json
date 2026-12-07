@@ -108,7 +108,9 @@
       "listTitle": "Gunparade March",
       "tags": [
         "Tactical RPGs and Strategy"
-      ]
+      ],
+      "state": "started",
+      "slug": "gunparade-march"
     },
     "SLPM-86009": {
       "title": "Sexy Parodius",
