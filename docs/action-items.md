@@ -10,6 +10,20 @@ items off when they land.
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 512 px, 654 px and 500 px.
 - [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
 
+## Brigandine: Grand Edition – Original, in English (PS1, SLPS 02661; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Brigandine: Grand Edition → Original, in English): approve,
+      reject or note each row. Picks in the Q&A: front crop moved down to keep GRAND EDITION (as built), Atlus’s
+      English names (as built), E3 Staff logo on the disc (kept), one disc or two.
+- [ ] **600 dpi scans of the Japanese front, back and Disc 1:** online they are 680 px, 765 px and 1000 px.
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
+## 70’s Robot Anime: Geppy-X – Original, in English (PS1, SLPS 01995; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (70’s Robot Anime: Geppy-X → Original, in English): approve,
+      reject or note each row. Picks in the Q&A: disc logo (built: English clear logo in colour), spine wording, aroma
+      mark on the front (built: lifted with the foot), the lyricist’s reading, one disc or all four.
+- [ ] **600 dpi scans of the Japanese front, back and Disc 1:** online they are 640 px, 640 px and a 722 px disc photo.
+- [ ] **A reader of Japanese** to check the back copy and the romanised credits (marked ASSUMED).
+
 ## Darius Gaiden – Original, in English (PS1, SLPS 00574; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Darius Gaiden → Original, in English): approve, reject or
       note each row. Picks in the Q&A: keep the logo’s 外伝 kanji (as built), Interbec logo on the front (as built),

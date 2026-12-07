@@ -1,0 +1,547 @@
+{
+ "about": "70's Robot Anime: Geppy-X: The Super Boosted Armor, Original, in English: Aroma's 1999 Japanese box (SLPS 01995) as if Aroma had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (640 px), launchbox/box-back-japan.jpg (640 px), launchbox/disc-japan-4.png (Disc 1, 722 px photo). Build: npm run recipe -- 70s-robot-anime-geppy-x-the-super-boosted-armor-original --sheet",
+ "art": "70s-robot-anime-geppy-x-the-super-boosted-armor",
+ "fonts": {
+  "Libre Franklin": [
+   {
+    "file": "fonts/open/libre-franklin-latin-800-normal.woff2",
+    "weight": 800
+   },
+   {
+    "file": "fonts/open/libre-franklin-latin-700-normal.woff2",
+    "weight": 700
+   }
+  ],
+  "Roboto Condensed": [
+   {
+    "file": "fonts/open/roboto-condensed-latin-700-normal.woff2",
+    "weight": 700
+   },
+   {
+    "file": "fonts/open/roboto-condensed-latin-500-normal.woff2",
+    "weight": 500
+   }
+  ]
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    0,
+    640,
+    539
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       532,
+       10,
+       628,
+       106
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      430,
+      10,
+      526,
+      106
+     ]
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       0,
+       484,
+       100,
+       511
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      110,
+      484,
+      210,
+      511
+     ]
+    },
+    {
+     "id": "F5",
+     "op": "lift",
+     "rects": [
+      [
+       0,
+       511,
+       100,
+       543
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      110,
+      511,
+      210,
+      543
+     ]
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.jpg",
+   "crop": [
+    0,
+    0,
+    514,
+    542
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       10,
+       16,
+       100,
+       94
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       246,
+       4,
+       514,
+       118
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       252,
+       178,
+       514,
+       412
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       6,
+       505,
+       352,
+       542
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 3
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       248,
+       404,
+       514,
+       506
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "The ’70s. To every boy who was\ncrazy about super robots…\nThat thrill, that excitement\nis back – as an action\nshooting game!",
+     "box": [
+      254,
+      12,
+      508,
+      114
+     ],
+     "font": "Libre Franklin",
+     "weight": 800,
+     "align": "left",
+     "fill": "#e8282e",
+     "lineHeight": 1.08,
+     "valign": "top"
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ Over 8,000 frames of animation – unheard of in a shooting game!",
+     "box": [
+      266,
+      183,
+      510,
+      198
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ A dramatic story straight out of ’70s TV robot anime!",
+     "box": [
+      266,
+      210,
+      510,
+      225
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ Don’t miss the commercial-break demos, full of parody!",
+     "box": [
+      266,
+      237,
+      510,
+      252
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ One episode per stage: the Absolute Finish system!",
+     "box": [
+      266,
+      264,
+      510,
+      279
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ A branching story, all kinds of events – so much to see!",
+     "box": [
+      266,
+      291,
+      510,
+      306
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ Every character voiced by a popular star!",
+     "box": [
+      266,
+      318,
+      510,
+      333
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ Famous anime-song singers turn up the excitement!",
+     "box": [
+      266,
+      345,
+      510,
+      360
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "■ Packed with extras: an encyclopedia of the enemies and movies\nyou have met, and an Extra mode with hidden characters to play!",
+     "box": [
+      266,
+      372,
+      510,
+      402
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "right",
+     "lineHeight": 1.15,
+     "fill": "#ffffff",
+     "size": 8.4,
+     "fit": false
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      8,
+      402,
+      246,
+      504
+     ]
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "– Voice cast –",
+     "box": [
+      256,
+      408,
+      380,
+      420
+     ],
+     "font": "Roboto Condensed",
+     "weight": 700,
+     "align": "center",
+     "fill": "#ffffff",
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Kei\nJin\nRiki\nHisser\nJarg\nDr Kureishi\nDevin",
+     "box": [
+      256,
+      422,
+      318,
+      504
+     ],
+     "font": "Roboto Condensed",
+     "weight": 500,
+     "align": "left",
+     "lineHeight": 1.17,
+     "fill": "#ffffff",
+     "size": 9.4,
+     "fit": false
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Akira Kamiya\nShō Hayami\nKazuya Tatekabe\nKonami Yoshida\nShūichi Ikeda\nIchirō Nagai\nGorō Naya",
+     "box": [
+      316,
+      422,
+      384,
+      504
+     ],
+     "font": "Roboto Condensed",
+     "weight": 500,
+     "align": "right",
+     "lineHeight": 1.17,
+     "fill": "#ffffff",
+     "size": 9.4,
+     "fit": false
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "– Opening theme –",
+     "box": [
+      392,
+      408,
+      512,
+      420
+     ],
+     "font": "Roboto Condensed",
+     "weight": 700,
+     "align": "center",
+     "fill": "#ffffff",
+     "size": 9,
+     "fit": false
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Words & music\nArrangement\nSung by\nInsert songs",
+     "box": [
+      394,
+      422,
+      448,
+      470
+     ],
+     "font": "Roboto Condensed",
+     "weight": 500,
+     "align": "left",
+     "lineHeight": 1.17,
+     "fill": "#ffffff",
+     "size": 9.4,
+     "fit": false
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "Akira Yatsumato\nMasashi Ogata\nIsao Sasaki\nHironobu Kageyama\nMonsieur Yoshizaki\n(Crystal King)\nAkira Kushida\nMIO",
+     "box": [
+      446,
+      422,
+      512,
+      506
+     ],
+     "font": "Roboto Condensed",
+     "weight": 500,
+     "align": "right",
+     "lineHeight": 1.08,
+     "fill": "#ffffff",
+     "size": 8.6,
+     "fit": false
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "launchbox/disc-japan-4.png",
+   "crop": [
+    0,
+    0,
+    722,
+    719
+   ],
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "lift",
+     "rects": [
+      [
+       52,
+       310,
+       168,
+       452
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "D2",
+     "op": "lift",
+     "rects": [
+      [
+       168,
+       300,
+       290,
+       494
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "D3",
+     "op": "lift",
+     "rects": [
+      [
+       250,
+       494,
+       488,
+       620
+      ]
+     ],
+     "ink": "all",
+     "grain": 2,
+     "soft": 4
+    },
+    {
+     "id": "D3",
+     "op": "image",
+     "src": "launchbox/clear-logo-japan-2.png",
+     "box": [
+      262,
+      500,
+      478,
+      612
+     ],
+     "fit": "contain",
+     "align": "center"
+    }
+   ]
+  }
+ }
+}
