@@ -147,16 +147,34 @@ export async function build(slug) {
       const F = I.F;
       // the brush logo with DODONPACHI across it, keyed off the white ground
       const lg = cut(F, G.front.logo), lx = lg.getContext('2d'); H.keyWhite(lx, lg.width, lg.height, { min: 232, chroma: 30 }); const logo = H.trim(lg);
+      const logoK = (() => { const c = H.canvas(logo.width, logo.height), x = c.getContext('2d'); x.drawImage(logo, 0, 0); const W = c.width, Ht = c.height, id = x.getImageData(0, 0, W, Ht), d = id.data, a0 = new Uint8Array(W * Ht);
+        for (let i = 0; i < W * Ht; i++) a0[i] = d[i * 4 + 3] < 128 ? 1 : 0;
+        for (let y = 0; y < Ht; y++) for (let X = 0; X < W; X++) { const i = y * W + X; if (a0[i]) continue; let edge = false;
+          for (let dy = -3; dy <= 3 && !edge; dy++) for (let dx = -3; dx <= 3; dx++) { const yy = y + dy, xx = X + dx; if (yy < 0 || xx < 0 || yy >= Ht || xx >= W || a0[yy * W + xx]) { edge = true; break; } }
+          if (!edge) continue; const r = d[i * 4], g = d[i * 4 + 1], b = d[i * 4 + 2], mn = Math.min(r, g, b), mx = Math.max(r, g, b);
+          if (mn > 110 && mx - mn < 60) { d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = 8; } }
+        x.putImageData(id, 0, 0); return c; })();
       const sps = cut(F, G.front.sps); R['original/sps.png'] = sps.toDataURL('image/png');
-      { // front, rebuilt on white
-        const o = H.canvas(OW, OH), x = o.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, OW, OH); x.imageSmoothingQuality = 'high';
-        const lh = 95 * FM, lw = lh * logo.width / logo.height; x.drawImage(logo, 67 * FM - lw / 2, 4.2 * FM, lw, lh);
-        // アーケード完全移植!! in English, down the left edge, reading top to bottom
+      { // front, on DonPachi's black (Jake, 7 December 2026: the white SPS front read bland next to DonPachi): the brush logo
+        // large over a dimmed, blurred blow-up of the in-game boss (ss1), an orange flare behind it, the English line in heavy white
+        const o = H.canvas(OW, OH), x = o.getContext('2d'); x.fillStyle = '#050304'; x.fillRect(0, 0, OW, OH); x.imageSmoothingQuality = 'high';
+        { const B = I.S1, gx = 82, gy = 44, gw = 156, gh = 168; // ss1's play field inside the pillarbox, below the score bar and above the bomb row
+          const bh = OH * 1.2, bw = bh * gw / gh, bx = 70 * FM - bw / 2; x.save(); x.filter = `blur(${.6 * FM}px) saturate(1.35) brightness(.55)`;
+          x.drawImage(B, gx, gy, gw, gh, bx, -.1 * OH, bw, bh); x.restore();
+          for (const [a, b] of [[bx - 1, bx + 22 * FM], [bx + bw + 1, bx + bw - 22 * FM]]) { const g = x.createLinearGradient(a, 0, b, 0); g.addColorStop(0, '#050304'); g.addColorStop(1, 'rgba(5,3,4,0)'); x.fillStyle = g; x.fillRect(Math.min(a, b) - 2 * FM * (a > b ? 0 : 1), 0, Math.abs(b - a) + 2 * FM, OH); }
+          x.fillStyle = '#050304'; x.fillRect(0, 0, bx, OH); x.fillRect(bx + bw, 0, OW, OH); }
+        { const v = x.createRadialGradient(70 * FM, 42 * FM, 22 * FM, 70 * FM, 50 * FM, 90 * FM); v.addColorStop(0, 'rgba(5,3,4,0)'); v.addColorStop(1, 'rgba(5,3,4,.9)'); x.fillStyle = v; x.fillRect(0, 0, OW, OH); }
+        { x.globalCompositeOperation = 'screen'; const f = x.createRadialGradient(70 * FM, 30 * FM, 0, 70 * FM, 30 * FM, 48 * FM);
+          f.addColorStop(0, 'rgba(255,170,60,.85)'); f.addColorStop(.35, 'rgba(240,90,20,.4)'); f.addColorStop(1, 'rgba(120,20,0,0)'); x.fillStyle = f; x.fillRect(0, 0, OW, OH); x.globalCompositeOperation = 'source-over'; }
+        const lh = 97 * FM, lw = lh * logo.width / logo.height; x.save(); x.shadowColor = 'rgba(255,120,30,.55)'; x.shadowBlur = 4 * FM; x.drawImage(logoK, 70 * FM - lw / 2, 3.4 * FM, lw, lh); x.restore();
+        // アーケード完全移植!! in English, down the left edge, reading top to bottom, heavy and white as the katakana was heavy and black
         // it starts below the PAL frame's PlayStation logo box and PAL label (the manual cover's sit lower than the box's)
         const t = 'ARCADE-PERFECT CONVERSION!!', len = 70 * FM, fs = fitW(x, 'ANTON', t, len);
-        x.save(); x.translate(3.6 * FM, 30.5 * FM); x.rotate(Math.PI / 2); x.font = fnt('ANTON', fs); x.textBaseline = 'alphabetic';
-        x.lineJoin = 'round'; x.strokeStyle = '#ffffff'; x.lineWidth = fs * .08; x.strokeText(t, 0, 0); x.fillStyle = '#0c0c0c'; x.fillText(t, 0, 0); x.restore();
-        const w = 21 * FM, h = w * sps.height / sps.width; x.globalCompositeOperation = 'multiply'; x.drawImage(sps, OW - 3 * FM - w, OH - 3 * FM - h, w, h); x.globalCompositeOperation = 'source-over';
+        x.save(); x.translate(4.2 * FM, 30.5 * FM); x.rotate(Math.PI / 2); x.font = fnt('ANTON', fs); x.textBaseline = 'alphabetic';
+        x.lineJoin = 'round'; x.strokeStyle = '#000000'; x.lineWidth = fs * .12; x.strokeText(t, 0, 0); x.fillStyle = '#ffffff'; x.fillText(t, 0, 0); x.restore();
+        // SPS keyed off its white and set again, outlined white so its blue holds on black (no plate)
+        const sk = cut(F, G.front.sps), skx = sk.getContext('2d'); H.keyWhite(skx, sk.width, sk.height, { min: 225, chroma: 40 }); const spk = H.outline(H.trim(sk), 3);
+        const w = 21 * FM, h = w * spk.height / spk.width; x.drawImage(spk, OW - 3 * FM - w, OH - 3 * FM - h, w, h);
         R['original/front.png'] = o.toDataURL('image/png');
       }
       { // back, kept and re-set at PAL proportions
