@@ -25,7 +25,7 @@
     "discInk": "light",
     "discFpub": false,
     "discFootY": 110,
-    "rcBlack": true,
+    "rcBlack": false,
     "backBg": "art",
     "blurb": "14 May 2032. The Blaze burnt the world, and what is left of humanity has been bent out of shape by its own delusions.\n\nA man with no memory of his sin goes down into the Nerve Tower, to purify what waits below.",
     "chKey": "none",
@@ -38,7 +38,8 @@
     "fpubPlate": false,
     "discRing": false,
     "discFpubBox": "86,55.5,24,7.5",
-    "title": "Baroque"
+    "title": "Baroque",
+    "frontBand": false
   },
   "images": {
     "art": "art/original/front.png",
@@ -58,7 +59,7 @@
     "panel": "art/original/back-panel.png",
     "discFpub": "",
     "manual": {
-      "cover": "art/original/front.png",
+      "cover": "art/original/manual-cover.png",
       "logo": "../../assets/logos/ps1-pal/console-logo.svg",
       "mark": "../../assets/logos/ps1-pal/console-wordmark-white.svg",
       "pages": {
@@ -5478,7 +5479,7 @@
             "t": "text",
             "x": 9,
             "y": 25.5,
-            "w": 100,
+            "w": 57,
             "text": "You will die in the tower. You are meant to.\n\nThere is **no game over**. When you die you wake again in the town, without what you carried, and the tower behind you has changed its shape. But the world has not gone back to where it was. People say new things. Doors that were shut may open.\n\nEvery death is a step forward in the story. Remember what you learnt on the way down; it is all you get to keep.",
             "s": 2.5,
             "f": "\"EB Garamond\",Georgia,serif",
@@ -5487,6 +5488,32 @@
             "wt": 400,
             "bc": "#ff8a8f",
             "h": 58
+          },
+          {
+            "t": "img",
+            "src": "ss2",
+            "x": 68,
+            "y": 22.5,
+            "w": 41,
+            "h": 31,
+            "fit": "cover",
+            "fade": 3.5,
+            "alpha": 0.9
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 54.7,
+            "w": 41,
+            "text": "THE WORLD HAS MOVED ON",
+            "s": 1.45,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#514e4c",
+            "lh": 1.38,
+            "wt": 400,
+            "bc": "#ff8a8f",
+            "ls": 0.14,
+            "a": "left"
           },
           {
             "t": "poly",
@@ -7883,7 +7910,7 @@
             "t": "text",
             "x": 10,
             "y": 25.5,
-            "w": 100,
+            "w": 57,
             "text": "You are given the **Angelic Rifle** before you go down. Whatever it hits dies, in a single shot.\n\nIts bullets are **Littles**: small creatures that are the embodiment of pain, kept in glass ampoules. There are very few of them. Spend one only when you have to.\n\nA full rifle is a promise you can keep once or twice. An empty one is only something heavy to carry.",
             "s": 2.5,
             "f": "\"EB Garamond\",Georgia,serif",
@@ -7892,6 +7919,32 @@
             "wt": 400,
             "bc": "#ff8a8f",
             "h": 52
+          },
+          {
+            "t": "img",
+            "src": "ss10",
+            "x": 69,
+            "y": 22.5,
+            "w": 41,
+            "h": 31,
+            "fit": "cover",
+            "fade": 3.5,
+            "alpha": 0.9
+          },
+          {
+            "t": "text",
+            "x": 69,
+            "y": 54.7,
+            "w": 41,
+            "text": "WORTH A LITTLE?",
+            "s": 1.45,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b7b2ac",
+            "lh": 1.38,
+            "wt": 400,
+            "bc": "#ff8a8f",
+            "ls": 0.14,
+            "a": "left"
           },
           {
             "t": "box",
@@ -8534,7 +8587,7 @@
             "t": "text",
             "x": 9,
             "y": 25.5,
-            "w": 100,
+            "w": 57,
             "text": "In the tower are **Consciousness Orbs**. Throw an item into one and it is not lost: in your next life, someone in the town will hand it back to you.\n\nThat is the only way to carry anything past your death. Choose carefully what you send ahead. At first the orbs will keep only a few things for you.",
             "s": 2.5,
             "f": "\"EB Garamond\",Georgia,serif",
@@ -8543,6 +8596,32 @@
             "wt": 400,
             "bc": "#ff8a8f",
             "h": 44
+          },
+          {
+            "t": "img",
+            "src": "ss11",
+            "x": 68,
+            "y": 22.5,
+            "w": 41,
+            "h": 31,
+            "fit": "cover",
+            "fade": 3.5,
+            "alpha": 0.9
+          },
+          {
+            "t": "text",
+            "x": 68,
+            "y": 54.7,
+            "w": 41,
+            "text": "DEEPER STILL",
+            "s": 1.45,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#b2aea7",
+            "lh": 1.38,
+            "wt": 400,
+            "bc": "#ff8a8f",
+            "ls": 0.14,
+            "a": "left"
           },
           {
             "t": "poly",
@@ -11552,7 +11631,7 @@
             "t": "text",
             "x": 10,
             "y": 25.5,
-            "w": 100,
+            "w": 57,
             "text": "The word comes from the Portuguese **barroco**: a pearl that grew wrong. Misshapen, irregular, and prized all the same.\n\nIn this world a **baroque** is a delusion: the thing a person cannot stop believing, the shape their mind has grown into. After the Blaze, everyone has one. Some have nothing else left.\n\nListen for them. Every baroque you hear is a piece of the truth, bent out of shape.",
             "s": 2.5,
             "f": "\"EB Garamond\",Georgia,serif",
@@ -11561,6 +11640,32 @@
             "wt": 400,
             "bc": "#ff8a8f",
             "h": 56
+          },
+          {
+            "t": "img",
+            "src": "ss1",
+            "x": 69,
+            "y": 22.5,
+            "w": 41,
+            "h": 31,
+            "fit": "cover",
+            "fade": 3.5,
+            "alpha": 0.9
+          },
+          {
+            "t": "text",
+            "x": 69,
+            "y": 54.7,
+            "w": 41,
+            "text": "WHAT IS LEFT OF THE TOWN",
+            "s": 1.45,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#a39f99",
+            "lh": 1.38,
+            "wt": 400,
+            "bc": "#ff8a8f",
+            "ls": 0.14,
+            "a": "left"
           },
           {
             "t": "poly",
@@ -12268,7 +12373,38 @@
             "lh": 1.4,
             "wt": 400,
             "bc": "#ff8a8f",
-            "h": 80
+            "h": 50
+          },
+          {
+            "t": "img",
+            "src": "ss8",
+            "x": 9,
+            "y": 73,
+            "w": 100,
+            "h": 27,
+            "fit": "cover",
+            "fade": {
+              "l": 6,
+              "r": 6,
+              "t": 7,
+              "b": 3
+            },
+            "alpha": 0.9
+          },
+          {
+            "t": "text",
+            "x": 9,
+            "y": 101.2,
+            "w": 100,
+            "text": "ONE MORE FLOOR",
+            "s": 1.45,
+            "f": "\"Share Tech Mono\",\"Courier New\",monospace",
+            "c": "#9e9b95",
+            "lh": 1.38,
+            "wt": 400,
+            "bc": "#ff8a8f",
+            "ls": 0.14,
+            "a": "right"
           },
           {
             "t": "line",
@@ -13331,7 +13467,7 @@
             "x": 9,
             "y": 21.5,
             "w": 100,
-            "text": "This box follows Sting’s 1999 Japanese first print with only its words put into English. Kitō’s figure, the back and the disc’s buckling grid are as Sting printed them.\n\nThe wall of text behind the figure on the front was Japanese; here it is English, set the same size and the same grey. The words on the front and the back are our translation of the Japanese, and follow the English fan translation of the game wherever it has the same lines.\n\nThe controls and the floor readout in this manual have still to be checked against the game.",
+            "text": "This box follows Sting’s 1999 Japanese first print with its words put into English. The back and the disc’s buckling grid are as Sting printed them.\n\nKitō’s figure on the front is printed in two inks, black and Baroque red, because the only copy of the cover to be found is too small to print as it was. The wall of text behind him was Japanese; here it is English, in a paler grey. The words on the front and the back are our translation of the Japanese, and follow the English fan translation of the game wherever it has the same lines.\n\nThe controls and the floor readout in this manual have still to be checked against the game.",
             "s": 2.45,
             "f": "\"EB Garamond\",Georgia,serif",
             "c": "#ddd5c8",
