@@ -150,6 +150,10 @@ items off when they land.
 ## DonPachi (PS1 set: DonPachi, DoDonPachi)
 - [x] **Picked** (6 December 2026): Original, in English, with the TATE manuals; DonPachi uses the 1996 first-print
       front, with the Cyclone Best art as the inlay. Curtain fire kept for later.
+- [ ] **Review the new DoDonPachi front** (7 December 2026): the white SPS front moved onto DonPachi's black, the logo over a blurred blow-up of the in-game boss (psxdc ss1) with an orange flare; the English line is heavy white. The manual cover uses the same art, so it changes too.
+- [ ] **Source a higher-res DonPachi front**: the 1996 first print without the obi (ours is LaunchBox's 384 px copy) → `games/donpachi/art/`.
+- [ ] **Source a 600 dpi DoDonPachi front scan** (SLPS 01364) so the brush logo is sharp (ours is a 640 px scan) → `games/dodonpachi/art/`.
+- [ ] **Optional: DoDonPachi key art.** The 1997 Saturn front or the arcade flyer, if either has art you would rather use behind the logo (Sega Retro blocks automated reading, so they're unchecked). Larger in-game captures (native 240 × 320) would sharpen the background.
 - [ ] **Review the build** (`npm run sheet -- donpachi dodonpachi`, manual pages via `npm run diff -- donpachi dodonpachi` in out/current/): boxes, discs and both 20-page TATE manuals. Back copy and button layouts are ASSUMED. The Cyclone Best art sits on the DonPachi back (no inlay piece in the renderer yet).
 - [ ] **600 dpi scans of your copies:** front **without the obi**, back, spines, obi, disc and inlay of SLPS 00548 and
       SLPS 01364. The DonPachi front matters most: only a 500 px copy with the obi over it exists online.
