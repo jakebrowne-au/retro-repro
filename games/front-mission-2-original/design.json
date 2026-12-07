@@ -1,0 +1,237 @@
+{
+ "game": "front-mission-2",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/front-mission-2-original` · edition name “Original, in English”\n\nSquaresoft’s 1997 Japanese box (SLPS 01000) as if Squaresoft had put it out in Europe, with only the words changed. The front is a single idea: the FRONT MISSION 2 logo stamped into a bullet-pocked rusty plate, bolted to a riveted steel wall. It only needs the corner PlayStation logo and the katakana reading under the logo gone; the crop is moved down so the plate sits in the middle of the PAL window and the Squaresoft logo keeps its place bottom right. The back (Ash, Christina and Griff over a burning skyline, four screenshots) is kept and only localised: the red mincho headline, seven lines of story and four captions set in English where they stood. The disc is grey line art of a wanzer with the logo in grey; only the katakana and the Japanese furniture go. Online scans are below print size, so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/front-mission-2-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- front-mission-2-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Names: the story copy follows the English Front Mission 2: Remake (2023): Second Huffman Conflict, OCU, People’s Republic of Alordesh. Base the edition on the Remake’s English, or on another translation?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back headline: “The front line burns again.” as built, or closer to the Japanese rhythm, “The front line, ablaze once more.”?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Front: the katakana reading フロントミッション セカンド lifted off the plate as built, or kept (it is printed on the plate, not part of the logo)?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: front 1400 px, back 1620 px, disc a 1480 px photo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Katakana reading フロントミッション セカンド under the logo, on the plate",
+   "change": "Lifted; the plate rebuilt. The logo and ™ stay",
+   "why": "The English name is the logo",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Crop: the plate sits low with the Squaresoft logo along the foot",
+   "change": "Crop moved down 229 px so the plate sits in the middle of the PAL window and Squaresoft keeps its place bottom right, above the PAL band",
+   "why": "The PAL band takes the bottom of the box; the steel wall above the plate is plain",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01000 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Red mincho headline 最前線、ふたたび炎上す。",
+   "change": "“The front line burns again.” in the same red serif",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Seven lines of white story copy",
+   "change": "The same story in seven English lines, white with a dark shadow (Second Huffman Conflict, OCU, Alordesh)",
+   "why": "Translation, ASSUMED; names from the 2023 English Remake",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Four white captions by the screenshots",
+   "change": "“A thrilling, epic drama unfolds.”, “Battle scenes to rival the movies.”, “Now in 3D, and more tactical than ever.”, “Machine setup, deeper and richer.”",
+   "why": "Translation, ASSUMED",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "株式会社スクウェア, the Tokyo address and user support phone, ©1997 スクウェア and the character design credit",
+   "change": "Dropped with the legal column; the © line and Jun Suemi’s character design credit move to the PAL legal column",
+   "why": "A PAL back carries no Japanese address",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: FRONT MISSION 2",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 01000, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "Katakana reading under the disc logo and ©1997 スクウェア under Squaresoft",
+   "change": "Lifted; the grey disc rebuilt. The Squaresoft logo stays",
+   "why": "As on the front",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}

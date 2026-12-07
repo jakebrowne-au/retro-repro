@@ -10,6 +10,13 @@ items off when they land.
       logo on the front (built: none, as on the Japanese front).
 - [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 808 px, 500 px and 500 px.
 
+## Front Mission 2 – Original, in English (PS1, SLPS 01000; edit recipe, from the brief queue)
+- [ ] **Go through the change list** on the design desk (Front Mission 2 → Original, in English): approve, reject or
+      note each row. Picks in the Q&A: follow the 2023 Remake’s English names (as built), back headline wording,
+      katakana reading on the front plate lifted (as built) or kept.
+- [ ] **600 dpi scans of the Japanese front, back and disc:** online they are 1400 px, 1620 px and a 1480 px disc photo.
+- [ ] **A reader of Japanese** to check the back’s headline, story and four captions (my translations, marked ASSUMED).
+
 ## Snowboard Kids Plus – Original, in English (PS1, SLPS 01823; edit recipe, from the brief queue)
 - [ ] **Go through the change list** on the design desk (Snowboard Kids Plus → Original, in English): approve, reject
       or note each row. Two picks in the Q&A: English re-lettered title SNOWBOARD KIDS + PLUS (as built) or the
