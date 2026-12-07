@@ -1,0 +1,43 @@
+{
+  "schema": 3,
+  "platform": "gb-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Pokémon Green Version",
+    "serial": "DMG-APBP-UKV",
+    "parent": "pokemon-green",
+    "edition": "Western layout"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "POKÉMON GREEN VERSION",
+    "showTitle": false,
+    "version": "Green\nVersion",
+    "versionLine": "#16602c",
+    "tag": "Become the greatest Pokémon trainer of all time!",
+    "blurb": "You’ve finally been granted your Pokémon trainer’s licence. Now it’s time to head out and become the world’s greatest Pokémon trainer. It’s going to take all you’ve got to collect 150 Pokémon in this enormous world. Catch and train monsters like the shockingly cute Pikachu, and watch your Pokémon evolve.\nNo single Pokémon can win it all. Can you build the ultimate team, defeat the eight Gym Leaders and become the greatest Pokémon Master of all time?\nSome Pokémon only appear in the Red Version: link up with a friend using the Game Link cable (sold separately) to trade and catch them all. Save your collection and progress on the Game Pak’s battery-backed memory.",
+    "backNote": "This game pak for use with the Game Boy compact video game system.",
+    "backCode": "DMG P APBP",
+    "shotCaption": "",
+    "ceText": "Not suitable for children under 36 months. Keep this package or copy this information.",
+    "sealText": "This seal is your assurance that Nintendo has approved the quality of this product. Always look for this seal when buying games and accessories to ensure complete compatibility with your Game Boy system.",
+    "legal": "© 1995, 1996 Nintendo/Creatures inc./GAME FREAK inc. TM and ® are trademarks of Nintendo Co., Ltd.",
+    "foot": "Fan-made reproduction. Not an official release.",
+    "ean": "",
+    "gbBack": "#1d8f45",
+    "gbBackInk": "#ffffff",
+    "frontRepro": false,
+    "bleed": true,
+    "showSlots": false
+  },
+  "images": {
+    "art": "../pokemon-green/art/original/front-western.png",
+    "tlogo": "../pokemon-green/art/original/logo.png",
+    "shots": [
+      "../pokemon-green/art/original/shot-1.png",
+      "../pokemon-green/art/original/shot-2.png"
+    ],
+    "logo": "../../assets/logos/gb-pal/game-boy-wordmark-box-navy.svg",
+    "mark": "../../assets/logos/gb-pal/nintendo-red.svg"
+  }
+}

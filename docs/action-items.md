@@ -10,6 +10,9 @@ items off when they land.
 - [ ] **English captures of Green** to replace the fan-translation screenshots: the title screen and a battle, or
       the overworld (160 × 144 PNG, into games/pokemon-green/art/screens/).
 - [ ] Optional: a cleaner or larger scan of the Japanese Green front (the 3DS card scan is 1172 px), and a seal file.
+- [ ] **Pick a front:** the Japanese roundel (games/pokemon-green) or the Western layout (games/pokemon-green-western,
+      out/pokemon-green-western-review/compare.png); for the Western one, keep Venusaur’s painted green halo or supply a
+      halo-free Venusaur painting (q1 on its design desk).
 
 ## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
 - [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
