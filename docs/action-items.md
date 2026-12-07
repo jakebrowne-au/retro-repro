@@ -6,11 +6,16 @@ items off when they land.
 ## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
 - [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
       129 × 129 × 24 mm from protector listings), and if you can open one flat, the tuck tongue, dust flaps and glue flap.
-- [ ] **600 dpi scans of two or three PAL Game Boy boxes** (front, back, a side, top and bottom) into
-      `reference/gb-pal/`, plus one Game Boy Color box. They set the band, logo, seal, barcode and text positions,
-      which are all assumed for now.
-- [ ] **Logo files for the slots** in `assets/logos/gb-pal/` and `assets/logos/gbc-pal/`: the Game Boy and Game Boy
-      Color logos, the licence seal you want on the front, and any publisher marks (your own scans or vectors).
+- [ ] **600 dpi scans of one or two PAL Game Boy boxes you own** (front, back, a side) into `reference/gb-pal/`, plus
+      one Game Boy Color box. The front band, oval, wordmark, seal and side positions are now read off online scans
+      (Super Mario Land, Link’s Awakening, Kirby’s Dream Land, Super Mario Bros. Deluxe, Wario Land 3); your own
+      scans would confirm them and set the back, which is still assumed.
+- [x] Game Boy, Game Boy Color and Nintendo logo files: Wikimedia Commons SVGs are in `assets/logos/gb-pal/` and
+      `gbc-pal/` (untracked), wired into the two template games.
+- [ ] **The licence seal file** for `images.seal` (your own scan of the Original Nintendo Seal of Quality, or leave
+      the slot empty), and the “ORIGINAL GAME BOY GAME PAK” badge if you want it on fronts (no slot yet).
+- [ ] **Say if you want the back redone to match the real boxes:** they have no header strip; the title logo sits top
+      left, screenshots in a column on the right, barcode bottom left, Nintendo oval bottom right, seal in between.
 - [ ] **Pick the first real Game Boy game** to build on the template (then the cart label and manual come next).
 
 ## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)

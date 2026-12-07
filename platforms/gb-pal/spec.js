@@ -1,6 +1,7 @@
 // Game Boy PAL cardboard box: every value the box renderers use, in millimetres.
 //
-// PROVISIONAL. No PAL box has been measured with a ruler or scanned for this repo yet. The outside size comes from
+// PROVISIONAL. No PAL box has been measured with a ruler for this repo yet; the front band, logo, seal and side
+// positions are read off online scans of real PAL boxes (docs/game-boy.md, Reference scans). The outside size comes from
 // retail box-protector listings (sources in docs/game-boy.md) and every layout position is ASSUMED from photos of
 // PAL Game Boy boxes. Replace each "assumed" value with a measured one from the owner's scans
 // (npm run measure -- reference/gb-pal/<scan> --width <mm>) and note which box it came from.
@@ -29,16 +30,26 @@ export default {
   },
 
   front: {
-    // Vertical band down the left edge carrying the console logo, as on many PAL DMG boxes. Assumed share of w.
-    band: { w: 0.17 /* assumed */, col: '#1b1b1b', ink: '#fff' },
-    // Console logo slot at the top of the band (fractions of the band width / box height). Assumed.
-    logo: { pad: 0.12, y: 0.03, h: 0.2 },
-    // "PAL VERSION" strip at the foot of the band. Assumed.
-    pal: { h: 4.2, bottom: 4 },
-    // Licence seal slot (owner's own scan of the seal goes in images.seal). Assumed: bottom right, 17 mm wide.
-    seal: { w: 17, h: 17, right: 4, bottom: 4 },
-    // Publisher logo slot (images.fpub), bottom left of the art area. Assumed.
-    fpub: { w: 26, h: 10, left: 4, bottom: 4 },
+    // The silver band down the left edge of every PAL Game Boy box (1989–98 artwork), measured from the reference
+    // scans in docs/game-boy.md as shares of the front width: Super Mario Land EU 0.193, Super Mario Land DE 0.197,
+    // Link's Awakening EU 0.196, Kirby's Dream Land UK 0.196. Silver foil scans read #c5c9c6 (Super Mario Land EU);
+    // sheen is a left-to-right gradient standing in for the foil. ink is the GAME BOY lettering: #393a6a (Super Mario
+    // Land EU) to #3c4a8f (Kirby UK); the owner's logo file carries its own colour, ink only colours set text.
+    band: { w: 0.195, col: '#c9cccb', sheen: ['#dfe2e1', '#c2c5c4'], ink: '#393a6a' },
+    // Nintendo oval at the top of the band (images.mark). x and w are shares of the front width, y and h of its
+    // height: Super Mario Land EU 0.008–0.168 × 0.019–0.058, Kirby UK 0.018–0.168 × 0.018–0.054.
+    mark: { x: 0.012, y: 0.019, w: 0.156, h: 0.039 },
+    // GAME BOY wordmark (images.logo, a horizontal file) turned to read bottom to top (rot −90°), filling the band
+    // below the oval. Super Mario Land EU: x 0.006–0.168, y 0.075–0.982 of the front.
+    logo: { rot: -90, x: 0.006, y: 0.075, w: 0.162, h: 0.907 },
+    // No PAL VERSION strip: none of the reference fronts has one (null hides it; { h, bottom } brings it back).
+    pal: null,
+    // Licence seal slot (owner's own scan of the seal goes in images.seal). Super Mario Land EU: x 0.845–0.980,
+    // y 0.860–0.985 of the front.
+    seal: { w: 17.4, h: 17.4, right: 2.6, bottom: 1.9 },
+    // Publisher slot (images.fpub; the Nintendo oval on Nintendo's own games), bottom left of the art. Super Mario
+    // Land EU: x 0.220–0.373, y 0.938–0.985 of the front; left is measured from the band's edge.
+    fpub: { w: 19.7, h: 6.1, left: 3.2, bottom: 1.9 },
     // Title area (when cover.showTitle): left edge and width as shares of the art area. Assumed.
     title: { x: 0.06, w: 0.86, top: 7, max: 13, min: 6 },
   },
@@ -53,9 +64,12 @@ export default {
   },
 
   side: {
-    // Console logo slot near the top of each side, title running up the side. Assumed.
-    logo: { top: 4, h: 0.7 /* share of depth */ },
-    titleShare: 0.42,
+    // Both sides carry the back's colour, the title reading top to bottom from the top, and the Nintendo oval
+    // (images.mark) turned the same way at the foot of one side (the other carries legal text on real boxes).
+    // Link's Awakening EU side: title 0.05–0.37 of the height; oval 0.82–0.985, 0.10–0.30 of the depth from the
+    // front-facing edge. Kirby's Dream Land EU side: title 0.03–0.35. Shares of h (height) and d (depth).
+    title: { top: 0.045, len: 0.33, h: 0.7 },
+    mark: { bottom: 0.015, len: 0.165, x: 0.1, h: 0.21 },
   },
 
   // Checked by the viewer's guides (and later the audit).
