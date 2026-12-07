@@ -3,6 +3,22 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Silhouette Mirage – Original, in English (PS1, SLPS 01449; brief only, research/silhouette-mirage.md)
+- [ ] **Answer the three brief questions:** JP PlayStation or Saturn front; Working Designs names and the
+      *Reprogrammed Hope* subtitle; mirrored “Edo System Restoration Guide” manual, and whether this replaces PR 24.
+- [ ] **600 dpi scans of the JP PlayStation front, back and disc** (online only ~500–600 px), plus the manual and obi.
+- [ ] **Download the Saturn flyers (2400 px) and poster (2380 × 3000)** from LaunchBox, if you want me to use them.
+- [ ] **If you own the Working Designs US copy:** scan its manual and capture English screenshots.
+
+## Persona and Shin Megami Tensei design audit (research/megaten-design-audit.md)
+- [ ] **Persona 2: Innocent Sin front at 600 dpi** (top priority: the online scan is 640 px and prints soft).
+- [ ] **Shin Megami Tensei disc at 600 dpi** (the weakest piece in the set).
+- [ ] **Persona 2: Eternal Punishment:** pick blend (keep JP front, use the US release’s English screenshots and names;
+      recommended) or switch to the US front.
+- [ ] **Say go** for the scan-free fixes: rework the blurred lifts on all seven discs and three backs, and move Soul
+      Hackers’ DEVIL SUMMONER off the logo.
+- [ ] Remaining scans per game are listed in the audit table.
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
