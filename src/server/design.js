@@ -50,8 +50,10 @@ export function tree() {
     const d = readDesign(slug), s = json(path.join(gamesDir, slug, 'settings.json')) || {};
     const open = d.qa.filter(q => !q.a).length, todo = d.actions.filter(a => !a.done);
     return {
-      slug, game: d.game, set: d.set || '', variant: d.variant || slug, status: d.status || '', discOf: d.discOf || '',
-      order: d.order ?? 50, title: d.title || s.game?.title || slug, serial: s.game?.serial || '',
+      slug, game: d.game, set: d.set || '', status: d.status || '', discOf: d.discOf || '',
+      // A folder with no variant name is the game's own scaffold folder (start-edition) or an unnamed pass: label it
+      // plainly and list it after the named editions, so a finished edition is always the first entry.
+      variant: d.variant || (slug === d.game ? 'Game folder (scaffold)' : slug), order: d.order ?? (d.variant ? 50 : 90), title: d.title || s.game?.title || slug, serial: s.game?.serial || '',
       openQuestions: open, jakeTodo: todo.filter(a => a.owner === 'jake').length, claudeTodo: todo.filter(a => a.owner !== 'jake').length,
       hasDesign: !d.missing,
     };
