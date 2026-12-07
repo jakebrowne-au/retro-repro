@@ -41,6 +41,9 @@ assumed, and `npm run audit` warns until a box is measured.
   EU): a top row with a small title, “ONLY FOR” and the wordmark badge (`images.logo`); text across 0.69 of the width;
   three captioned screenshots down the right (`cover.shotCaption`); no age-warning box; the same footer. Colours:
   `cover.gbBack` and `cover.gbBackInk` (the reference backs use a game colour with white or dark lettering).
+- Version line (`cover.version`, measured from the Pokémon Blue UK front, spec `front.version`): rounded type bottom
+  left of the art, white with a soft outline in `cover.versionLine`. `cover.showTitle: false` keeps the title off the
+  front when the logo is already in the art.
 - Colours: `cover.gbBand` and `cover.gbInk` (band and lettering), `cover.gbBack` and `cover.gbBackInk` (back panel),
   `images.bg` behind the back.
 
