@@ -1,0 +1,253 @@
+{
+ "game": "70s-robot-anime-geppy-x-the-super-boosted-armor",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/70s-robot-anime-geppy-x-the-super-boosted-armor-original` · edition name “Original, in English”\n\nAroma’s 1999 Japanese box (SLPS 01995〜8, four discs) as if Aroma had put it out in Europe, with only the words changed. The front is one halftone close-up of the robot, with the 70’s Robot Anime / GEPPY-X logo already in English, so only the PlayStation corner, the aroma mark and the serial go. The back is busy (three character stills, a tall painting, a red headline, eight feature lines and the voice cast and theme-song credits) so it is kept and only localised (Gradius Gaiden ruling); the cast of ’70s and ’80s anime stars is the hook, so the credits are set in English rather than dropped. The disc is Disc 1 (blue); its silver ゲッP-X logo becomes the English clear logo. Online scans are 640 px (under half print size), so this round is a proof of the change list, not a print file.\n\nEvery change below is a row of the change list and an op in `games/70s-robot-anime-geppy-x-the-super-boosted-armor-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- 70s-robot-anime-geppy-x-the-super-boosted-armor-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "No manual in this edition yet.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Disc logo: the English clear logo in full colour on the blue disc (as built), or keep the Japanese silver ゲッP-X logo and only put the line above it into English?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Spine: 70'S ROBOT ANIME GEPPY-X (as built), or just GEPPY-X?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Front: the aroma mark goes with the foot (as built: it would sit half under the PAL band), or move it up and keep it?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q4",
+   "from": "claude",
+   "q": "Back credits: lyricist and composer 八的あきら – I read it as “Akira Yatsumato”, which I can’t confirm. Keep, or set the Japanese name’s correct reading if you know it?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q5",
+   "from": "claude",
+   "q": "Four discs: a PAL release would ship in a multi-disc case. Build just Disc 1 for now (as built), or all four discs?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and Disc 1 at 600 dpi (online: front 640 px, back 640 px, Disc 1 a 722 px photo)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "A reader of Japanese to check the back copy and the romanised credits (my translations, marked ASSUMED)",
+   "owner": "jake",
+   "piece": "back",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted, the halftone sky rebuilt from the patch beside it; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "aroma logo, bottom left",
+   "change": "Lifted with the foot: it would sit half under the PAL band; Aroma stays on the spine, back and disc",
+   "why": "The PAL band covers the bottom edge",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "70’s Robot Anime / GEPPY-X logo, bottom right",
+   "change": "Kept as printed; it clears the PAL band",
+   "why": "Already in English",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SLPS 01995〜8 along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Red headline: ’70年代。スーパーロボットに夢中だった少年達へ…。あの時の感動やわくわくが、ACTシューティングゲームになって帰ってきた。",
+   "change": "“The ’70s. To every boy who was crazy about super robots… That thrill, that excitement is back – as an action shooting game!” set in red where it stood",
+   "why": "The back’s pitch",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "Eight feature lines, right-aligned with white squares",
+   "change": "Eight English lines in the same places (8,000 frames of animation, ’70s robot anime story, parody commercial breaks, one episode per stage, branching story, popular voice cast, anime-song singers, encyclopedia and Extra mode)",
+   "why": "The back’s feature list; red highlight words not kept",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Voice cast and opening theme credits (声の出演 / オープニング主題歌)",
+   "change": "Set in English, names romanised (Kei – Akira Kamiya … Devin – Gorō Naya; Isao Sasaki, Hironobu Kageyama, Monsieur Yoshizaki, Akira Kushida, MIO)",
+   "why": "The famous anime voices and singers are the selling point",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: 70'S ROBOT ANIME GEPPY-X",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SLPS 01995, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "’70年代風ロボットアニメ line and the silver ゲッP-X logo",
+   "change": "Lifted; the English 70’s ROBOT ANIME / GEPPY-X clear logo set in its place, in colour",
+   "why": "The disc should carry the English title like the front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "Disc 1 of 4 (DISC1 with the line-art fighter, aroma logo)",
+   "change": "Kept as printed; built from the Disc 1 photo (disc-japan-4); discs 2–4 are red, yellow and black",
+   "why": "One disc per edition for now",
+   "status": "approved",
+   "note": ""
+  }
+ ]
+}
