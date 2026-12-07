@@ -52,6 +52,10 @@ export default {
     fpub: { w: 19.7, h: 6.1, left: 3.2, bottom: 1.9 },
     // Title area (when cover.showTitle): left edge and width as shares of the art area. Assumed.
     title: { x: 0.06, w: 0.86, top: 7, max: 13, min: 6 },
+    // Version line (cover.version), set in rounded type over the foot of the art. Pokémon Blue UK front: “Blue” and
+    // “Version” left-aligned 0.03 of the width right of the band (x 0.225), baselines 0.915 and 0.972 of the height,
+    // capitals 0.04 high. size is the font size as a share of the height, line the outline width as a share of size.
+    version: { x: 0.03, base: 0.972, lead: 0.057, size: 0.057, line: 0.2, font: 'Fredoka' },
   },
 
   back: {

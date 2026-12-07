@@ -61,12 +61,22 @@ export function frontPanel(c, x, y, prev, e = {}) {
   const ax = x + bw, aw = w - bw;
   // Title logo (images.tlogo) or set title across the top of the art.
   const t = f.title, tx = ax + aw * t.x, tw = aw * t.w;
-  if (IMG.tlogo) containC(c, IMG.tlogo, tx, y + t.top, tw, h * .26);
-  else if (S.showTitle !== false && S.title) {
+  // cover.showTitle false: the title is already in the art (the logo printed in the painting), so neither shows.
+  if (S.showTitle === false) {}
+  else if (IMG.tlogo) containC(c, IMG.tlogo, tx, y + t.top, tw, h * .26);
+  else if (S.title) {
     const sz = fitFont(c, S.title, 800, SF(), t.max, t.min, tw, 2); c.font = `800 ${sz}px ${SF()}`;
     c.save(); c.shadowColor = 'rgba(0,0,0,.75)'; c.shadowBlur = 1.5; c.fillStyle = '#fff'; c.textAlign = 'left'; c.textBaseline = 'top';
     wrap(c, S.title, tw).forEach((l, i) => c.fillText(l, tx, y + t.top + i * sz * .95)); c.restore();
   }
+  // Version line (cover.version, \n between lines) bottom left of the art in rounded type, white with a soft outline
+  // in cover.versionLine, as the PAL Pokémon Red and Blue fronts set “Blue Version”.
+  const vs = f.version; if (vs && S.version) {
+    const vl = String(S.version).split('\n'), sz = h * vs.size, vx = ax + w * vs.x;
+    c.save(); c.font = `700 ${sz}px "${vs.font}", ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.lineJoin = 'round';
+    vl.forEach((l, i) => { const by = y + h * (vs.base - (vl.length - 1 - i) * vs.lead);
+      c.strokeStyle = S.versionLine || '#1b3c8c'; c.lineWidth = sz * vs.line; c.strokeText(l, vx, by); c.fillStyle = S.versionInk || '#fff'; c.fillText(l, vx, by); });
+    c.restore(); }
   // Publisher slot (bottom left of the art) and the licence seal slot (bottom right).
   const fp = f.fpub; slot(c, IMG.fpub, ax + fp.left, y + h - fp.bottom - fp.h, fp.w, fp.h, 'publisher', prev);
   const sl = f.seal; slot(c, IMG.seal, x + w - sl.right - sl.w, y + h - sl.bottom - sl.h, sl.w, sl.h, 'seal', prev);

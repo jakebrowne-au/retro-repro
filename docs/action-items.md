@@ -3,6 +3,14 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Pokémon Green Version – Original, in English (Game Boy, gb-pal; box only, round 1)
+- [ ] **Review front, back and dieline** (out/pokemon-green/) and answer q1–q2 on the design desk: keep the
+      Japanese Venusaur roundel with the English logo where the katakana stood, or the Western Red/Blue arrangement;
+      the invented serial DMG-APBP-UKV and blank barcode panel.
+- [ ] **English captures of Green** to replace the fan-translation screenshots: the title screen and a battle, or
+      the overworld (160 × 144 PNG, into games/pokemon-green/art/screens/).
+- [ ] Optional: a cleaner or larger scan of the Japanese Green front (the 3DS card scan is 1172 px), and a seal file.
+
 ## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
 - [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
       129 × 129 × 24 mm from protector listings), and if you can open one flat, the tuck tongue, dust flaps and glue flap.
