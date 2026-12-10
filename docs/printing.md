@@ -43,6 +43,20 @@ Epson Photo+ app).
   and adjust the colour slider in Epson Print CD rather than editing the design.
 - Disc print quality tips and settings are being researched separately; record what works in the paper log.
 
+## Game Boy and Game Boy Color boxes (gb-pal, gbc-pal, gba-pal)
+`npm run build:game -- <slug>` writes `dieline-A3.pdf` (the whole box flat, 330 × 203 mm, A3 landscape, 100%, crop marks)
+and `dieline.png` (300 dpi). The size is still assumed (129 × 129 × 24 mm, from box-protector listings), so before the
+first real print:
+1. Print the PDF on plain A3 at 100% (never “fit to page”) and cut and fold it. Slide it round a real PAL Game Boy
+   box, or the box protector you use, and check the face, depth and tuck. If anything is out by more than 1 mm, tell
+   Claude the measured size; it changes once in `platforms/gb-pal/spec.js`.
+2. Print the final on 250–300 gsm matte or lustre card that scores and folds cleanly. Score every dashed fold with a
+   bone folder against a ruler before folding; cut the solid line; glue the narrow flap inside the back panel.
+3. Colour: sRGB, printer-managed, as above. Dark fronts (black grounds) band easily on matte: print at the highest
+   quality setting and keep a test strip.
+4. Source resolution decides sharpness: the Great Rocket 2 front is a 1280 px scan (about 267 dpi at print size);
+   a 600 dpi scan lifts it.
+
 ## Paper log
 Keep notes here on each paper you try, so prints can be repeated.
 
