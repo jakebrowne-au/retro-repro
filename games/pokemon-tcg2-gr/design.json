@@ -1,15 +1,15 @@
 {
   "game": "pokemon-tcg2-gr",
   "variant": "Original, in English",
-  "status": "concept",
+  "status": "review",
   "title": "Pokémon Trading Card Game 2",
   "order": 10,
   "brief": {
     "idea": "Pokémon Card GB2: Great Rocket-dan Sanjō! (Game Boy Color only, Japan 28 March 2001) as an official-style PAL release, only the words changed, but built far better than the fan wrap Jake sent: one concept across front, back, spine, ends, cart label and manual. Concept (proposal): “The Club Master’s Binder”: the box reads as the collector’s binder you earn in the game: front a card-sleeve window on the Japanese painting, back a binder page of pocketed cards with the screenshots as slotted cards, ends as binder tabs (TCG Island / GR Island), cart label as a medal.",
     "palette": "Front keeps the Japanese box’s own ground and energy-orb art (colours read from the scan); back a binder page in warm cream with the energy-orb colours as tabs. ASSUMED until scans arrive.",
     "type": "Pokémon logo and “TRADING CARD GAME 2” bar are image slots from Jake’s files (never drawn); subtitle set in one consistent display face, not stretched; house sans, proper leading, for copy (the fan wrap’s Arial blocks and squashed subtitle are what to avoid).",
-    "front": "Japanese front painting at native proportions (no stretched type), English logo lockup in the Game Boy Color band layout, GBC ‘only for’ wording on the band, PAL mark in place of the ESRB badge, seal slot. No fan-wrap collage clutter.",
-    "back": "gbc-pal back with its ‘ONLY FOR’ row and compatibility icon slots (Link Cable, Infrared, Printer, only if the real box shows them), three captioned patched-game screenshots on binder-card frames, Mark and Mint as clean cut-outs with a white outline (scripts/outline-logo.mjs), copy rewritten as three real feature lines, PAL seal wording, barcode, Nintendo oval.",
+    "front": "Built: the Japanese painting (Jake’s 1280 px scan) cropped to the art area, the katakana logo replaced by the supplied English logo on a dark scrim, PAL Game Boy Color band; the “Game Boy Color Exclusive” line left off because the band says it.",
+    "back": "Built: cream ‘binder page’ ground with a faint Poké Ball ring, ONLY FOR the Game Boy Color badge, Mark and Mint cut off the Japanese back, the GR Island map from the Japanese back as the one shot, copy from the Japanese back’s claims (about twice the cards; Card Pop! over infrared, Game Boy Color only; also plays on Game Boy Advance), PAL seal wording. Binder details (tabs, sleeves) wait for round 2.",
     "disc": "",
     "manual": "Round 2: a 16-page binder-style booklet (Club Master roll call, GR Island map, deck-building page, card-type key); needs the Japanese manual scan.",
     "poster": "",
@@ -21,7 +21,7 @@
       "id": "q1",
       "from": "claude",
       "q": "Title for the front: Pokémon Trading Card Game 2 (clean PAL sequel), Pokémon Trading Card Game 2: Here Comes Team Great Rocket! (the usual Western title, as on the fan wrap and StrategyWiki), or the patch’s The Invasion of Team GR!? Recommend the second.",
-      "a": "Pokémon Trading Card Game 2: Here Comes Team Great Rocket! (Jake: “your recommendations”).",
+      "a": "Changed on the evidence, 2026-12-11: Jake supplied the clear logo “Pokémon Trading Card Game 2: The Invasion of Team GR!”, so round 1 uses the patch’s title (and Team GR) as built. Say if you still want “Here Comes Team Great Rocket!”.",
       "at": "2026-12-11",
       "answeredAt": "2026-12-11"
     },
@@ -29,7 +29,7 @@
       "id": "q2",
       "from": "claude",
       "q": "Names: Artemis251 patch (Team GR, Club Masters) or full Western names (Team Great Rocket)? Recommend Team Great Rocket on the box, patch spellings in the manual only where the game differs.",
-      "a": "Team Great Rocket on the box; patch spellings in the manual only where the game differs.",
+      "a": "Team GR, matching the supplied logo (round 1). Claude’s earlier recommendation was Team Great Rocket.",
       "at": "2026-12-11",
       "answeredAt": "2026-12-11"
     },

@@ -1,34 +1,46 @@
 {
   "schema": 3,
   "platform": "gbc-pal",
-  "specOverrides": {},
+  "specOverrides": {
+    "back": {
+      "shots": {
+        "n": 1
+      }
+    }
+  },
   "game": {
     "title": "Pokémon Trading Card Game 2",
-    "serial": "CGB-XXXX-UKV",
+    "serial": "CGB-BPKE-UKV",
     "parent": "pokemon-tcg2-gr",
     "edition": "Original, in English"
   },
   "cover": {
     "layers": [],
     "spine": "POKÉMON TRADING CARD GAME 2",
-    "tag": "ASSUMED: tagline to be set after the brief picks.",
-    "blurb": "ASSUMED: placeholder until the copy is written from the Japanese box and the patch text (see research/pokemon-tcg2-gr.md).",
-    "feat": "1 Player\nBattery save\nGame Link cable compatible",
+    "tag": "Team GR has invaded. Win your cards back!",
+    "blurb": "Team GR has invaded the Pokémon Card Club, and the Club Masters need a hero. Play as Mark or Mint, battle through the Club on TCG Island, then take the fight to the new GR Island and defeat Team GR!\nEvery card from the first game is back, and the Team Rocket expansion and the Expansion Sheet series bring the number of different cards to roughly double.\nCard Pop! over infrared (Game Boy Color only) lets you grow your collection with friends. Also plays on Game Boy Advance.",
+    "feat": "About twice as many cards as the first game\nCard Pop! over infrared to grow your collection\nLink cable and Pocket Printer support",
     "foot": "Fan-made reproduction",
-    "legal": "© Nintendo/Creatures inc./GAME FREAK inc. Fan-made reproduction packaging for display and personal use. Not an official release.",
-    "ean": "200000000001",
-    "showTitle": true,
+    "legal": "© Pokémon. Game Boy is a registered trademark of Nintendo. Licensed by Nintendo.",
+    "ean": "",
+    "showTitle": false,
     "frontRepro": false,
     "bleed": true,
     "showSlots": false,
-    "backCode": "CGB P XXXX",
+    "backCode": "CGB P BPKE",
     "shotCaption": "Game Boy Color Screen",
-    "ceText": "Age and safety wording from the real box goes here (cover.ceText).",
-    "sealText": "The wording printed under the seal on the real box goes here (cover.sealText).",
-    "gbBack": "#1d4fb3",
-    "gbBackInk": "#ffffff"
+    "ceText": "",
+    "sealText": "This seal is your assurance that Nintendo has approved the quality of this product. Always look for this seal when buying games and accessories to ensure complete compatibility with your Game Boy system.",
+    "gbBack": "#f3e8cf",
+    "gbBackInk": "#12307a"
   },
   "images": {
+    "art": "art/original/front.png",
+    "tlogo": "art/original/logo.png",
+    "bg": "art/original/back-bg.png",
+    "shots": [
+      "art/original/shot-1.png"
+    ],
     "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
     "mark": "../../assets/logos/gbc-pal/nintendo-red.svg",
     "fpub": "../../assets/logos/gbc-pal/nintendo-red.svg"
