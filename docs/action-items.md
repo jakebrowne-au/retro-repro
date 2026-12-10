@@ -28,6 +28,52 @@ Picks locked: the tower floor by floor, the hero’s notebook manual, the four p
 - [ ] **Optional finds:** a spring 2000 magazine advert, or Sony’s old Tiny Bullets page on the Wayback Machine, for a
       bigger painting.
 
+## Pokémon Green Version – Original, in English (Game Boy, gb-pal; box only, round 1)
+- [ ] **Review front, back and dieline** (out/pokemon-green/) and answer q1–q2 on the design desk: keep the
+      Japanese Venusaur roundel with the English logo where the katakana stood, or the Western Red/Blue arrangement;
+      the invented serial DMG-APBP-UKV and blank barcode panel.
+- [ ] **English captures of Green** to replace the fan-translation screenshots: the title screen and a battle, or
+      the overworld (160 × 144 PNG, into games/pokemon-green/art/screens/).
+- [ ] Optional: a cleaner or larger scan of the Japanese Green front (the 3DS card scan is 1172 px), and a seal file.
+- [ ] **Pick a front:** the Japanese roundel (games/pokemon-green) or the Western layout (games/pokemon-green-western,
+      out/pokemon-green-western-review/compare.png); for the Western one, keep Venusaur’s painted green halo or supply a
+      halo-free Venusaur painting (q1 on its design desk).
+
+## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
+- [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
+      129 × 129 × 24 mm from protector listings), and if you can open one flat, the tuck tongue, dust flaps and glue flap.
+- [ ] **600 dpi scans of one or two PAL Game Boy boxes you own** (front, back, a side) into `reference/gb-pal/`, plus
+      one Game Boy Color box. The front band, oval, wordmark, seal and side positions are now read off online scans
+      (Super Mario Land, Link’s Awakening, Kirby’s Dream Land, Super Mario Bros. Deluxe, Wario Land 3); your own
+      scans would confirm them and set the back, which is still assumed.
+- [x] Game Boy, Game Boy Color and Nintendo logo files: Wikimedia Commons SVGs are in `assets/logos/gb-pal/` and
+      `gbc-pal/` (untracked), wired into the two template games.
+- [ ] **The licence seal file** for `images.seal` (your own scan of the Original Nintendo Seal of Quality, or leave
+      the slot empty), and the “ORIGINAL GAME BOY GAME PAK” badge if you want it on fronts (no slot yet).
+- [x] Back redone to match the real PAL backs (Kirby's Dream Land UK, Link's Awakening UK; Game Boy Color from
+      Super Mario Bros. Deluxe EU).
+- [ ] **A CE mark file** for the back's age-warning box (`images.ce`), from your own scan, or leave the slot empty.
+- [ ] **Pick the first real Game Boy game** to build on the template (then the cart label and manual come next).
+
+## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (Brave Prove → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: Shina or Sheena; button inputs in the back’s margins (needs the manual); a title logo
+      on the back or none (as built, like the Japanese back).
+- [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452 and 1428 px
+      (usable); the manual isn’t online. Photograph the disc too (holographic logo).
+- [ ] **Keep the patch’s readme** (aishsha, January 2020) and check the names in the game.
+
+## PoPoLoCrois – Original, in English (PS1, SCPS 10023; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (PoPoLoCrois → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: STORY under the logo (as built) or the patch’s own subtitle; the back’s story lines
+      from the Japanese box (as built) or the patch’s wording; the picture-book manual with the Tamori dedication.
+- [ ] **Keep the patch’s translated manual pages and readme** (v1.5): they are the manual’s text, next round.
+- [ ] **Scan the Japanese manual at 600 dpi** (nothing online), and the front, back and disc if you want print polish
+      (online they are 1444, 1921 and 1448 px, usable).
+- [ ] **Check the patched title screen** for its subtitle wording and the names (Pietro, Narcia, GamiGami Devil, Kai,
+      White Knight, Sania, Ice Demon).
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or

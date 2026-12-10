@@ -2,10 +2,14 @@
 // `npm run new:platform -- <id>` adds a folder under platforms/ and a line below.
 import ps1Pal from '../platforms/ps1-pal/index.js';
 import ps1Jewel from '../platforms/ps1-jewel/index.js';
+import gbPal from '../platforms/gb-pal/index.js';
+import gbcPal from '../platforms/gbc-pal/index.js';
 
 export const PLATFORMS = {
   'ps1-pal': ps1Pal,
   'ps1-jewel': ps1Jewel,
+  'gb-pal': gbPal,
+  'gbc-pal': gbcPal,
   // new:platform inserts here
 };
 

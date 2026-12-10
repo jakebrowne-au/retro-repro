@@ -1,0 +1,40 @@
+{
+  "game": "pokemon-green",
+  "variant": "Original, in English",
+  "status": "review",
+  "title": "Pokémon Green Version",
+  "order": 10,
+  "brief": {
+    "idea": "Nintendo’s 1996 Japanese Pocket Monsters Green box as if Nintendo had released it in PAL beside Red and Blue in 1999, with only the words changed: the Venusaur roundel painting kept, the katakana logo replaced by the English Pokémon logo and “Gotta catch ’em all!”, “Green Version” set in rounded type as the PAL Blue box sets “Blue Version”, the measured silver Game Boy band on the left.",
+    "palette": "The Japanese box’s grey and green split ground; green back with white lettering, as the Red back is red.",
+    "type": "Fredoka for the version line (stand-in for the PAL boxes’ rounded lettering); house sans for the back.",
+    "front": "Japanese art (3DS Virtual Console card scan, 1172 px) with the corner labels and 緑 leaf lifted and the lower roundel redrawn behind the English logo.",
+    "back": "PAL Game Boy back layout (platforms/gb-pal): logo top left, copy modelled on the English Red back, age box, two screenshots, seal wording, Nintendo oval and legal lines.",
+    "disc": "",
+    "manual": "Not in this round.",
+    "poster": "",
+    "extras": "Cart label later.",
+    "references": "reference/gb-pal/pokemon-*.jpg (PAL Blue UK front, Red English back, Blue EU back); sources.md."
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Front art: keep the Japanese Venusaur roundel with the English logo where the katakana stood (as built), or move to the Western Red/Blue arrangement (logo on top, creature below), which would need a clean Venusaur painting?",
+      "a": "",
+      "at": "2026-12-07",
+      "answeredAt": ""
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Serial DMG-APBP-UKV and code DMG P APBP are invented in the PAL pattern; the barcode panel is left blank. Keep it blank or print a dummy number?",
+      "a": "",
+      "at": "2026-12-07",
+      "answeredAt": ""
+    }
+  ],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}

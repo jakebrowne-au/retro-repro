@@ -1,0 +1,32 @@
+{
+  "game": "pokemon-green-western",
+  "variant": "Western layout",
+  "status": "review",
+  "title": "Pokémon Green Version",
+  "order": 20,
+  "brief": {
+    "idea": "The same English Pokémon Green box with the front arranged as the PAL Red and Blue boxes are: the English Pokémon logo across the top, Venusaur large below it running off the bottom edge, “Green Version” in rounded type at the foot, the measured silver Game Boy band on the left.",
+    "palette": "Airbrushed green ground, dark at the edges with a pale haze behind the logo (standing in for the Blue box’s blue-violet ground); green back with white lettering, shared with the main variant.",
+    "type": "Fredoka for the version line (stand-in for the PAL boxes’ rounded lettering); house sans for the back.",
+    "front": "Venusaur cut out with its green halo from the Japanese box painting (Ken Sugimori, 3DS Virtual Console card scan, 1172 px), enlarged 1.62 times so the cut where the katakana logo hid its feet falls on the bottom edge; built by scripts/prep/pokemon-green/western.mjs.",
+    "back": "Shared with the main variant (same settings).",
+    "disc": "",
+    "manual": "Not in this round.",
+    "poster": "",
+    "extras": "Cart label later.",
+    "references": "reference/gb-pal/pokemon-*.jpg (PAL Blue UK front, Red English back, Blue EU back); sources.md."
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Venusaur keeps the green halo it is painted with on the Japanese box (it was drawn inside the roundel). Keep the halo, or would you rather a halo-free Venusaur painting if you have one (e.g. a Sugimori official art scan)?",
+      "a": "",
+      "at": "2026-12-08",
+      "answeredAt": ""
+    }
+  ],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}

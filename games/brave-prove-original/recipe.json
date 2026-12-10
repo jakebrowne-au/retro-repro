@@ -1,0 +1,535 @@
+{
+ "about": "Brave Prove, Original, in English: Data West's 1998 Japanese box (SLPS 01316) as if Data West had released it in PAL with only the words changed, framed as the band of thieves' book of techniques (research/brave-prove.md). Every op's id is a row of the change list in design.json. Boxes are in source pixels. Sources: launchbox/box-front-japan.jpg (1400 px), launchbox/box-back-japan.jpg (1500 px), psxdc/D-ALL.jpg (1452 px disc scan). Build: npm run recipe -- brave-prove-original --sheet",
+ "art": "brave-prove",
+ "fonts": {
+  "Barlow Condensed": {
+   "file": "fonts/open/barlow-condensed-latin-800-normal.woff2",
+   "weight": 800
+  },
+  "Libre Franklin": {
+   "file": "fonts/open/libre-franklin-latin-700-normal.woff2",
+   "weight": 700
+  }
+ },
+ "outputs": {
+  "original/datawest.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    490,
+    1258,
+    912,
+    1334
+   ],
+   "key": {
+    "ink": "light",
+    "range": [
+     70,
+     190
+    ],
+    "scale": 3,
+    "colour": "#ffffff"
+   }
+  },
+  "original/front-kana.png": {
+   "source": "launchbox/box-front-japan.jpg",
+   "crop": [
+    0,
+    0,
+    1400,
+    1373
+   ],
+   "ops": [
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       490,
+       290,
+       925,
+       356
+      ]
+     ],
+     "ink": "light",
+     "min": 150,
+     "grow": 3,
+     "soft": 4,
+     "grain": 3
+    }
+   ]
+  },
+  "original/front.png": {
+   "source": "original/front-kana.png",
+   "crop": [
+    0,
+    0,
+    1400,
+    1178
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       1176,
+       0,
+       1400,
+       231
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F3",
+     "op": "patch",
+     "from": [
+      962,
+      112,
+      1192,
+      434
+     ],
+     "to": [
+      1022,
+      112
+     ],
+     "feather": 8
+    },
+    {
+     "id": "F3",
+     "op": "patch",
+     "from": [
+      520,
+      112,
+      966,
+      352
+     ],
+     "to": [
+      580,
+      112
+     ],
+     "feather": 8
+    },
+    {
+     "id": "F3",
+     "op": "patch",
+     "from": [
+      1250,
+      350,
+      1314,
+      436
+     ],
+     "to": [
+      958,
+      350,
+      1022,
+      436
+     ],
+     "feather": 8
+    },
+    {
+     "id": "F3",
+     "op": "patch",
+     "from": [
+      226,
+      112,
+      524,
+      395
+     ],
+     "to": [
+      286,
+      112
+     ],
+     "feather": 8
+    },
+    {
+     "id": "F3",
+     "op": "patch",
+     "from": [
+      118,
+      40,
+      220,
+      324
+     ],
+     "to": [
+      198,
+      120,
+      300,
+      404
+     ],
+     "feather": 12
+    }
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "launchbox/box-back-japan.jpg",
+   "crop": [
+    0,
+    0,
+    1200,
+    1259
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "place": {
+    "x": 0.5,
+    "y": 0.5,
+    "scale": 0.845
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "rect",
+     "box": [
+      10,
+      14,
+      210,
+      204
+     ],
+     "fill": "#101010"
+    },
+    {
+     "id": "B2",
+     "op": "rect",
+     "box": [
+      210,
+      14,
+      1180,
+      204
+     ],
+     "fill": "#101010"
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       52,
+       222,
+       412,
+       832
+      ]
+     ],
+     "ink": "dark",
+     "max": 115,
+     "grow": 3,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       66,
+       828,
+       888,
+       890
+      ]
+     ],
+     "ink": "dark",
+     "max": 115,
+     "grow": 3,
+     "soft": 3,
+     "grain": 3
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       928,
+       562,
+       1172
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       12,
+       1176,
+       505,
+       1252
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       582,
+       1150,
+       1155,
+       1252
+      ]
+     ],
+     "ink": "all",
+     "grain": 3,
+     "soft": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "Courage, wisdom, friendship and love –\nand before he knew it, the boy had grown strong…",
+     "box": [
+      40,
+      40,
+      1160,
+      196
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "center",
+     "valign": "middle",
+     "fill": "#f4e04a",
+     "lineHeight": 1.1,
+     "stroke": [
+      {
+       "colour": "#2a1606",
+       "width": 0.06
+      }
+     ]
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "COURAGE",
+     "box": [
+      64,
+      236,
+      335,
+      270
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "left",
+     "fill": "#8a1f12",
+     "tracking": 0.08
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Lightning combo action. Chain simple moves in real time, then wipe out the enemy with a flashy special.",
+     "box": [
+      64,
+      274,
+      335,
+      374
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "valign": "top",
+     "wrap": true,
+     "fill": "#2a1a0e",
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "WISDOM",
+     "box": [
+      64,
+      386,
+      335,
+      420
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "left",
+     "fill": "#8a1f12",
+     "tracking": 0.08
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "Push blocks, douse torches and blast cracked walls with bombs to find the way on.",
+     "box": [
+      64,
+      424,
+      335,
+      524
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "valign": "top",
+     "wrap": true,
+     "fill": "#2a1a0e",
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "FRIENDSHIP",
+     "box": [
+      64,
+      536,
+      335,
+      570
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "left",
+     "fill": "#8a1f12",
+     "tracking": 0.08
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "A fairy shows Ars the way, and the Elementals lend him their magic and give his sword new powers.",
+     "box": [
+      64,
+      574,
+      335,
+      674
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "valign": "top",
+     "wrap": true,
+     "fill": "#2a1a0e",
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "LOVE",
+     "box": [
+      64,
+      686,
+      335,
+      720
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "left",
+     "fill": "#8a1f12",
+     "tracking": 0.08
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "A demon has stolen Shina’s power. Ars, of the legendary band of thieves, sets out to win it back.",
+     "box": [
+      64,
+      724,
+      335,
+      824
+     ],
+     "font": "Libre Franklin",
+     "weight": 700,
+     "align": "left",
+     "valign": "top",
+     "wrap": true,
+     "fill": "#2a1a0e",
+     "lineHeight": 1.18
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "A classic action RPG, unleashed here and now!",
+     "box": [
+      74,
+      834,
+      884,
+      884
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "align": "left",
+     "valign": "middle",
+     "fill": "#141414",
+     "tracking": 0.02,
+     "stroke": [
+      {
+       "colour": "#ffffff",
+       "width": 0.12
+      }
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      19,
+      936,
+      556,
+      1165
+     ],
+     "text": "Read this manual and your PlayStation instruction manual before use. Children should have an adult read them."
+    }
+   ]
+  },
+  "original/disc-art.png": {
+   "source": "psxdc/D-ALL.jpg",
+   "crop": "disc",
+   "size": [
+    1400
+   ],
+   "ops": [
+    {
+     "id": "D1",
+     "op": "rect",
+     "box": [
+      92,
+      592,
+      574,
+      1000
+     ],
+     "fill": "#040805"
+    },
+    {
+     "id": "D3",
+     "op": "rect",
+     "box": [
+      990,
+      536,
+      1372,
+      606
+     ],
+     "fill": "#040805"
+    },
+    {
+     "id": "D4",
+     "op": "lift",
+     "rects": [
+      [
+       530,
+       358,
+       942,
+       420
+      ]
+     ],
+     "ink": "dark",
+     "max": 150,
+     "grow": 3,
+     "soft": 3,
+     "grain": 2
+    }
+   ]
+  }
+ }
+}

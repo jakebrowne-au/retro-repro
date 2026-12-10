@@ -1,0 +1,264 @@
+{
+ "game": "popolocrois",
+ "variant": "Original, in English",
+ "status": "review",
+ "brief": {
+  "idea": "`games/popolocrois-original` · edition name “Original, in English”\n\nSony Computer Entertainment’s 1996 Japanese box (SCPS 10023) as if SCE had put it out in Europe, framed as the picture book Prince Pietro would be read on the night of his tenth birthday (research/popolocrois.md; Jake picked the recommendations, 7 December 2026). The box already carries the English PoPoLoCrois logo, so the front only loses 物語; the back keeps its parchment and gilt-framed screenshots and becomes the book’s first spread; the disc keeps the night castle as the goodnight last page.\n\nEvery change below is a row of the change list and an op in `games/popolocrois-original/recipe.json`. Build with `npm run recipe -- popolocrois-original --sheet`.",
+  "palette": "",
+  "type": "",
+  "front": "Tamori’s watercolour as the cover plate. Gold PoPoLoCrois logo kept; ポポロクロイス物語 lifted and set as STORY in gold Cinzel.",
+  "back": "The book’s first spread: the box’s own opening lines as storybook text with a gold drop capital, the three captions in plain storybook English, the gilt frames kept, the logo moved above the PAL feature row.",
+  "disc": "The Japanese night castle kept as the goodnight endpaper; STORY in gold under the logo; Sony mark in white lettering right of the hole.",
+  "manual": "Next round: the patch’s translated manual laid out as a picture book (needs the patch’s manual pages and a 600 dpi scan of the Japanese manual). A line for Yohsuke Tamori (1951–2026) goes on its inside back cover.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Subtitle: STORY (as built, from 物語), or the patch’s own wording if its title screen shows one, or no subtitle at all (the PSP release was just PoPoLoCrois)?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Back: the opening lines follow the Japanese box (“to bring home a lost treasure of the realm”). Keep that, or follow the patch’s story wording once you have it?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q3",
+   "from": "claude",
+   "q": "Manual (next round): the patch’s translated manual as the text, laid out as a picture book, with “For Yohsuke Tamori, 1951–2026” on the inside back cover. Picked in the brief; say if you want it changed.",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back and disc at 600 dpi (online: 1444, 1921 and 1448 px, usable)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a2",
+   "text": "Keep the patch’s translated manual pages and readme (v1.5); scan the Japanese manual at 600 dpi",
+   "owner": "jake",
+   "piece": "manual",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  },
+  {
+   "id": "a3",
+   "text": "Check the patched title screen for its subtitle wording and the names (Pietro, Narcia, GamiGami Devil, Kai, White Knight, Sania, Ice Demon)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "SCPS 10023 and the © line along the foot",
+   "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
+   "why": "The PAL band covers the foot",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "ポポロクロイス物語 ™ under the logo",
+   "change": "Lifted; STORY ™ in gold Cinzel, centred under the logo",
+   "why": "物語 means “story”; the logo is already English",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: POPOLOCROIS",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "PlayStation logo and the NTSC J box",
+   "change": "Lifted; the PAL disc layout sets its own",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D2",
+   "piece": "disc",
+   "original": "SCPS 10023, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
+   "change": "Lifted; the PAL disc layout sets them",
+   "why": "Every PAL disc",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "Four lines of story in Japanese, top",
+   "change": "“Pietro, prince of the kingdom of PoPoLoCrois. It all began on the night of his tenth birthday…” as storybook text with a gold drop capital, across the band where the PlayStation box was",
+   "why": "The picture-book concept: the back is the first page",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "C1",
+   "piece": "back",
+   "original": "映画クオリティのアニメーションが物語を演出!",
+   "change": "“Animation as fine as a film brings the story to life.”",
+   "why": "Caption under the plates; no exclamation marks in the storybook voice",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "C2",
+   "piece": "back",
+   "original": "イベント、移動、そして戦闘、すべてが同一サイズで…",
+   "change": "“Events, exploring and battles all happen at the same scale, and the story flows from one to the next without a break.”",
+   "why": "Caption",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "C3",
+   "piece": "back",
+   "original": "美しいクオータービューを舞台に400を越えるイベントが展開される!",
+   "change": "“Over 400 events unfold in a beautiful quarter view.”",
+   "why": "Caption",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "PoPoLoCrois logo with ポポロクロイス物語, bottom right",
+   "change": "Lifted; the gold logo (keyed from the front) set smaller above the PAL feature row, inside the panel",
+   "why": "The original sits under the PAL foot band and past the right column",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D3",
+   "piece": "disc",
+   "original": "SONY COMPUTER ENTERTAINMENT mark, right of the hole",
+   "change": "Lifted; the house Sony mark in white lettering in the same place",
+   "why": "DECISIONS: Sony mark right of the hole, white lettering",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D4",
+   "piece": "disc",
+   "original": "ポポロクロイス物語 ™ under the logo",
+   "change": "Lifted; STORY in gold, as on the front",
+   "why": "Matches the front",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "D5",
+   "piece": "disc",
+   "original": "©YOHSUKE TAMORI along the foot",
+   "change": "Lifted; the PAL publisher and repro line sits there, and the credit moves to the back’s legal column",
+   "why": "The PAL disc foot",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}
