@@ -3,6 +3,31 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Terra Diver: Oubu Sortie (Soukyugurentai, PS1, SLPS 01172) – Original, in English; built, round 1
+- [ ] **Look it over on the design desk** (Soukyugurentai → Original, in English): front, back, disc and the 16-page
+      manual. Picks taken for you: TERRA DIVER under the kanji logo, deadpan corporate tone, PS1 painting, radar disc.
+- [ ] **600 dpi scans of the PS1 front, back, disc and manual:** online the front is 940 px and the back 1173 px; there is
+      no disc or manual scan at all. With a disc scan I’ll localise the real disc instead of the radar one.
+- [ ] **Check the controls** on the manual’s Controls page in the game (Square shot and web, Cross bomb, Circle web
+      shape are my guess).
+- [ ] **Optional, by hand while signed in:** the Saturn box front and the Japanese flyers on LaunchBox
+      (gamesdb.launchbox-app.com/games/details/57149) at full size, and the Soukyugurentai OST cover, for a sharper painting.
+
+## Tiny Bullets (PS1, SCPS 10130) – brief locked, waiting on these before I build (research/tiny-bullets.md)
+Picks locked: the tower floor by floor, the hero’s notebook manual, the four pillar pieces on the disc.
+- [ ] **Scans at 600 dpi:** front, back, spine card, disc, and every manual page (online the front is 512 px, the back
+      654 px, the disc 640 px, and there is no manual).
+- [ ] **Captures from the English-patched game (v1.2), native resolution, PNG:**
+  - [ ] the title screen (does the patch retitle it in English?)
+  - [ ] every screen where the hero, his tribe, the tower, Carla and Gudia are named (dialogue boxes are fine)
+  - [ ] the opening cut-scene: 4–6 stills with the subtitles on
+  - [ ] one capture of each of the nine areas, ideally a wide view of the tower's architecture
+  - [ ] the four pillar pieces (Moon, Dragon, Prism, Sun) as close up as the game shows them
+  - [ ] the slingshot and its shots, the hint screen, the pause or status screen
+  - [ ] each boss, the Undead Minion included
+- [ ] **Optional finds:** a spring 2000 magazine advert, or Sony’s old Tiny Bullets page on the Wayback Machine, for a
+      bigger painting.
+
 ## Pokémon Green Version – Original, in English (Game Boy, gb-pal; box only, round 1)
 - [ ] **Review front, back and dieline** (out/pokemon-green/) and answer q1–q2 on the design desk: keep the
       Japanese Venusaur roundel with the English logo where the katakana stood, or the Western Red/Blue arrangement;

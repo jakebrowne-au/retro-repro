@@ -39,7 +39,8 @@
     "prep:soul-hackers": "node scripts/prep/soul-hackers/index.mjs",
     "prep:donpachi": "node scripts/prep/donpachi/index.mjs",
     "prep:sexy-parodius": "node scripts/prep/sexy-parodius/index.mjs",
-    "prep:gaia-seed": "node scripts/prep/gaia-seed/index.mjs"
+    "prep:gaia-seed": "node scripts/prep/gaia-seed/index.mjs",
+    "prep:soukyugurentai": "node scripts/prep/soukyugurentai/index.mjs"
   },
   "devDependencies": {
     "jpeg-js": "^0.4.4",

@@ -1,0 +1,238 @@
+{
+ "game": "soukyugurentai",
+ "variant": "Original, in English",
+ "status": "building",
+ "brief": {
+  "idea": "`games/soukyugurentai-original` · edition name “Original, in English”\n\nTerra Diver: Oubu Sortie, the PS1 Soukyugurentai, as if Data East had put it out in Europe. The concept is a Jinsei Corporation dispatch order: the game is a megacorp’s private air force at war with a liberation front of small businesses, and its own back is already a company bulletin with staff records. So the front gains a sortie order and the English title, the back is localised where it stands, the disc is the N.A.L.S. lock-on radar and the manual is the squadron’s operating manual, Jinsei internal issue. Full brief: research/soukyugurentai.md.",
+  "palette": "Black, Jinsei red, terminal green; the four craft colours (red Toryu, blue Shiden, green Houga, yellow Oubu).",
+  "type": "Barlow Condensed 800 for headlines, Barlow for copy, Share Tech Mono for file furniture.",
+  "front": "",
+  "back": "",
+  "disc": "",
+  "manual": "Soukyugurentai Squadron Operating Manual (dispatch theme): memo headers, approval seals, staff ID cards, asset sheets, competitor intelligence, classified annex.",
+  "poster": "",
+  "extras": "",
+  "references": ""
+ },
+ "qa": [
+  {
+   "id": "q1",
+   "from": "claude",
+   "q": "Title: TERRA DIVER as the English title under the kanji logo (built), or keep Soukyugurentai as the English title too?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  },
+  {
+   "id": "q2",
+   "from": "claude",
+   "q": "Disc: keep the radar disc (built) or localise the real disc once scanned?",
+   "a": "",
+   "at": "2026-12-07",
+   "answeredAt": ""
+  }
+ ],
+ "actions": [
+  {
+   "id": "a1",
+   "text": "Scan the Japanese front, back, disc and manual at 600 dpi (online: front 940 px, back 1173 px, no disc, no manual)",
+   "owner": "jake",
+   "piece": "front",
+   "done": false,
+   "at": "2026-12-07",
+   "doneAt": ""
+  }
+ ],
+ "moodboard": [],
+ "pieces": {
+  "front": {
+   "status": "",
+   "note": ""
+  },
+  "back": {
+   "status": "",
+   "note": ""
+  },
+  "disc": {
+   "status": "",
+   "note": ""
+  },
+  "manual": {
+   "status": "",
+   "note": ""
+  },
+  "poster": {
+   "status": "",
+   "note": ""
+  },
+  "inlay": {
+   "status": "",
+   "note": ""
+  }
+ },
+ "order": 10,
+ "changes": [
+  {
+   "id": "F1",
+   "piece": "front",
+   "original": "PlayStation logo, top right",
+   "change": "Lifted; the PAL frame puts its own logo box top left",
+   "why": "Every PAL front",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F2",
+   "piece": "front",
+   "original": "Kana reading そうきゅうぐれんたい・おうぶしゅつげき under the logo, between rules",
+   "change": "TERRA DIVER · OUBU SORTIE in the same white, between the same rules; the kanji logo and 黄武出撃 stay as printed",
+   "why": "Terra Diver is the game’s own English name (the arcade board’s export text); no printable English logo exists, so the kanji logo stays and the English title sits where a reading guide sat",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F3",
+   "piece": "front",
+   "original": "Starfield, lower left",
+   "change": "A three-line sortie order in the game’s terminal green: Jinsei Heavy Industries, Orbital Division, Defence Section 2, sortie order 026, S.O.Q-026 Oubu",
+   "why": "Concept: the set is Jinsei’s paperwork for the Oubu’s sortie; the department is the pilots’ own, from the back and the game’s ID screens",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "F5",
+   "piece": "front",
+   "original": "Data East logo, bottom right",
+   "change": "Kept: this front runs to the foot (early PAL style, no black band), so nothing is cut",
+   "why": "The square painting keeps all four craft and the logo",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "PlayStation logo box",
+   "change": "Lifted, the ground rebuilt",
+   "why": "The PAL right column carries the logos",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B2",
+   "piece": "back",
+   "original": "（株）尽星に最強の秘密兵器 ついに登場！",
+   "change": "JINSEI CORP.’S MIGHTIEST SECRET WEAPON / HERE AT LAST! in the same red heavy gothic",
+   "why": "Translation (ASSUMED, sources.md)",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B3",
+   "piece": "back",
+   "original": "ハイパワータイプ ■S.O.Q-026 and the おうぶ reading in 黄武",
+   "change": "HIGH-POWER TYPE ■ S.O.Q-026; OUBU between the two kanji",
+   "why": "Translation; ship names in kanji stay as printed, like the logo",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B4",
+   "piece": "back",
+   "original": "Pilot 下新居田 哲生 and his staff record",
+   "change": "Tetsuo Shimoniida · Age 32 · Jinsei Heavy Industries, Orbital Division, Defence Section 2",
+   "why": "Translation; the staff records are the game’s own corporate joke and the heart of the concept",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B11",
+   "piece": "back",
+   "original": "The Oubu photograph",
+   "change": "FOOTAGE ON FILE in the corner, the game’s own 映像資料 caption from its cut-scenes",
+   "why": "Concept: company footage of the new weapon",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B7",
+   "piece": "back",
+   "original": "Type lines and readings for 屠竜, 紫電 and 鵬牙",
+   "change": "BALANCE / SPEED / POWER TYPE with the S.O.Q numbers; TORYU, SHIDEN, HOUGA between the kanji",
+   "why": "Translation",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B8",
+   "piece": "back",
+   "original": "Three pilots’ names and staff records",
+   "change": "Kaoru Yashida (24, section chief), Ryota Mikazuki (19), Rika Kunimura (22, Jinsei Construction, assistant chief) in English",
+   "why": "Translation (readings from the printed furigana; departments ASSUMED)",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B5",
+   "piece": "back",
+   "original": "注意 caution box in Japanese",
+   "change": "The house English caution box in the same yellow-headed frame",
+   "why": "Every Original edition",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B6",
+   "piece": "back",
+   "original": "For Japan Only and the players / memory card icons",
+   "change": "Lifted; the PAL frame draws the feature boxes",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B10",
+   "piece": "back",
+   "original": "Data East’s Japanese name, address, phone line and the no-rental notice",
+   "change": "Lifted; DATA EAST CORPORATION beside the logo",
+   "why": "A PAL back carries no Japanese address or phone line",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "B9",
+   "piece": "back",
+   "original": "Legal column, NTSC J, price, barcode and the spine strips",
+   "change": "Dropped; the PAL right column and spines replace them",
+   "why": "Every PAL back",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "S1",
+   "piece": "spine",
+   "original": "Japanese spine card",
+   "change": "Standard PAL spine lettering: TERRA DIVER · OUBU SORTIE",
+   "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "approved",
+   "note": ""
+  },
+  {
+   "id": "D1",
+   "piece": "disc",
+   "original": "No disc scan online",
+   "change": "Built from scratch: the N.A.L.S. lock-on web as a radar sweep in Oubu yellow on black, the kanji logo (clear logo) and TERRA DIVER · OUBU SORTIE",
+   "why": "Concept; replace with the real disc localised once Jake scans it",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "M1",
+   "piece": "manual",
+   "original": "No manual scan online",
+   "change": "Soukyugurentai Squadron Operating Manual: Jinsei internal issue, 16 pages, approval seals, staff ID cards, competitor intelligence, a classified annex for the Oubu",
+   "why": "Concept (research/soukyugurentai.md)",
+   "status": "proposed",
+   "note": ""
+  }
+ ]
+}

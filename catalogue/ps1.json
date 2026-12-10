@@ -825,7 +825,9 @@
       "listTitle": "Soukyugurentai: Oubushutsugeki",
       "tags": [
         "Shoot-'em-Ups and Arcade Shooters"
-      ]
+      ],
+      "state": "started",
+      "slug": "soukyugurentai"
     },
     "SLPS-01179": {
       "title": "Spectral Tower II",
