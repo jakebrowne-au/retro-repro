@@ -1,0 +1,44 @@
+{
+  "game": "ffl2-dx",
+  "variant": "Original box, DX rebrand",
+  "status": "review",
+  "title": "Final Fantasy Legend II DX",
+  "order": 19,
+  "brief": {
+    "idea": "Jake's steer (2026-12-11): stick to the official art, a rebrand not a reinvention. The Sunsoft US box (Jake's scans) is kept untouched except: the silver Game Boy band becomes the Game Boy Color band (box renderer), and a gold DX is set after LEGEND II on the front and after the title on the back. Nothing is invented.",
+    "palette": "The box's own royal blue and gold.",
+    "type": "DX set in Cinzel 800, gold gradient with an amber edge, condensed 80%, to sit beside the logo; the logo itself is the scan.",
+    "front": "Built: the scan's art area (x from 272), DX beside LEGEND II, Official Game Boy Game Pak mark and feature bullets kept as printed.",
+    "back": "Built: the whole scanned back, DX beside the title, fan-made line and patch credit in the strip below.",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "Alternatives held back for Jake: a colour burst in the starburst (the same art, new colour), or a plain corner DX badge.",
+    "references": "research/ffl2-dx.md"
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Send 4–5 captures from the patched ROM (title screen, field, battle, menu) to replace the three monochrome screenshots on the back?",
+      "a": "",
+      "at": "2026-12-11"
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Does the patched game need a Game Boy Color, or does it still play on a Game Boy? The back's note (“for use with the Game Boy Compact Video Game System”) and a GBC-only line depend on it.",
+      "a": "",
+      "at": "2026-12-11"
+    },
+    {
+      "id": "q3",
+      "from": "claude",
+      "q": "Keep the US wording and Sunsoft address on the back as printed, or localise to PAL (publisher line, no US address)?",
+      "a": "",
+      "at": "2026-12-11"
+    }
+  ],
+  "items": [],
+  "mood": []
+}
