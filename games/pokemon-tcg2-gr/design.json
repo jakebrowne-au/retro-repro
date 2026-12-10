@@ -21,41 +21,41 @@
       "id": "q1",
       "from": "claude",
       "q": "Title for the front: Pokémon Trading Card Game 2 (clean PAL sequel), Pokémon Trading Card Game 2: Here Comes Team Great Rocket! (the usual Western title, as on the fan wrap and StrategyWiki), or the patch’s The Invasion of Team GR!? Recommend the second.",
-      "a": "",
+      "a": "Pokémon Trading Card Game 2: Here Comes Team Great Rocket! (Jake: “your recommendations”).",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q2",
       "from": "claude",
       "q": "Names: Artemis251 patch (Team GR, Club Masters) or full Western names (Team Great Rocket)? Recommend Team Great Rocket on the box, patch spellings in the manual only where the game differs.",
-      "a": "",
+      "a": "Team Great Rocket on the box; patch spellings in the manual only where the game differs.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q3",
       "from": "claude",
       "q": "Concept: “The Club Master’s Binder” (all pieces as a card collector’s binder), a Team GR heist dossier (box as the stolen-cards case file), or a plain faithful PAL box? Recommend the binder.",
-      "a": "",
+      "a": "The Club Master’s Binder.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q4",
       "from": "claude",
       "q": "Front art: the Japanese painting (needs your scan, 600 dpi) or rebuilt from the first game’s Western layout? Recommend the Japanese painting.",
-      "a": "",
+      "a": "The Japanese painting, from Jake’s scan.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q5",
       "from": "claude",
       "q": "Compatibility row on the back (Game Boy Color and Game Boy Advance, Link Cable, Infrared, Printer): keep only what the real Japanese box and cart show. Do you have the box to check, or should I leave the icon slots empty?",
-      "a": "",
+      "a": "Claude’s call: leave the Link Cable, Infrared and Printer icon slots empty until the real box or cart is checked; keep the GBC and GBA wording ASSUMED.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     }
   ],
   "actions": [],
