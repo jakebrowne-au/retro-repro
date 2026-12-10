@@ -12,3 +12,19 @@ front, back with three captioned screenshots from the patched game.
 
 Needs from Jake: Japanese front and back scans (600 dpi best), a disc/cart label photo, three English captures
 (title screen, a duel, the overworld) from the patched game at 160 × 144.
+
+## Reference sent by Jake, 2026-12-11: a fan-made full-wrap cover (image in chat only, no file yet)
+A fan-made Game Boy Color wrap of "Pokémon Trading Card Game 2: Here Comes Team Great Rocket!". Not a source for facts;
+useful as a layout and wording reference. What it shows (all ASSUMED, none of it from a real box):
+- Title: Pokémon logo, "TRADING CARD GAME" bar, a large "2", subtitle "HERE COMES TEAM GREAT ROCKET!" (also the
+  StrategyWiki title, which gives q1 a fourth option).
+- Front: the Japanese-style art of energy orbs (grass, fire, psychic, dark/water), an opening Poké Ball and loose cards
+  on a blue lightning ground; ESRB "Everyone" badge bottom left (a US convention, wrong for a PAL box: PAL would carry
+  an ELSPA/PEGI mark, so drop it).
+- Back: cream ground, top row "ONLY FOR" with Game Boy Color and Game Boy Advance badges plus Link Cable, Infrared and
+  Printer icons; the heroes Mark and Mint; two screenshots of TCG Island and GR Island; three feature bullets (explore
+  TCG Island and GR Island, battle new trainers, new cards to use); seal, barcode, Nintendo oval.
+- Takeaways for the PAL edition: GBC back layout already has the "ONLY FOR" row (gbc-pal head), so the compatibility
+  badges and the Link/Infrared/Printer icons are image slots Jake supplies; the real feature list still needs checking
+  against the Japanese box or the cart.
+Ask: drop the original image file into games/pokemon-tcg2-gr/art/reference/.
