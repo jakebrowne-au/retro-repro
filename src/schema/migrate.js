@@ -22,7 +22,7 @@ export const migHub=o=>{const h=parseFloat(o.hub);if(h>0&&h<=15)o.hub=h*2;return
 
 /** Image slots a game file can fill. Cover slots map to the cover builder's IMG keys; manual slots to its PIMG keys. */
 export const IMAGE_KEYS = {
-  cover: ['art', 'logo', 'mark', 'fpub', 'panel', 'pub', 'bg', 'tlogo', 'ch', 'cd', 'discArt', 'discPub', 'discFpub', 'discCd', 'vs', 'seal'],
+  cover: ['art', 'logo', 'mark', 'fpub', 'panel', 'pub', 'bg', 'tlogo', 'ch', 'cd', 'discArt', 'discPub', 'discFpub', 'discCd', 'vs', 'seal', 'side', 'end'],
   coverLists: ['shots', 'badges', 'flags', 'fpubL'],
   manual: ['cover', 'logo', 'mark'],
 };

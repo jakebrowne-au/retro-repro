@@ -5,6 +5,12 @@
     "back": {
       "shots": {
         "n": 1
+      },
+      "text": {
+        "x": 0.105,
+        "y": 0.115,
+        "w": 0.6,
+        "bottom": 0.76
       }
     }
   },
@@ -18,8 +24,8 @@
     "layers": [],
     "spine": "POKÉMON TRADING CARD GAME 2",
     "tag": "Team GR has invaded. Win your cards back!",
-    "blurb": "Team GR has invaded the Pokémon Card Club, and the Club Masters need a hero. Play as Mark or Mint, battle through the Club on TCG Island, then take the fight to the new GR Island and defeat Team GR!\nEvery card from the first game is back, and the Team Rocket expansion and the Expansion Sheet series bring the number of different cards to roughly double.\nCard Pop! over infrared (Game Boy Color only) lets you grow your collection with friends. Also plays on Game Boy Advance.",
-    "feat": "About twice as many cards as the first game\nCard Pop! over infrared to grow your collection\nLink cable and Pocket Printer support",
+    "blurb": "Team GR has invaded the Pokémon Card Club, and the Club Masters need a hero. Play as Mark or Mint, battle through the Club on TCG Island, then take the fight to the new GR Island and defeat Team GR!\nEvery card from the first game is back, and the Team Rocket expansion and the Expansion Sheet series bring the number of different cards to roughly double.",
+    "feat": "About twice as many cards as the first game\nCard Pop! over infrared to grow your collection (Game Boy Color only)\nLink cable and Pocket Printer support. Also plays on Game Boy Advance",
     "foot": "Fan-made reproduction",
     "legal": "© Pokémon. Game Boy is a registered trademark of Nintendo. Licensed by Nintendo.",
     "ean": "",
@@ -32,7 +38,9 @@
     "ceText": "",
     "sealText": "This seal is your assurance that Nintendo has approved the quality of this product. Always look for this seal when buying games and accessories to ensure complete compatibility with your Game Boy system.",
     "gbBack": "#f3e8cf",
-    "gbBackInk": "#12307a"
+    "gbBackInk": "#12307a",
+    "backFeat": true,
+    "gbInk": "#ffd23a"
   },
   "images": {
     "art": "art/original/front.png",
@@ -43,6 +51,13 @@
     ],
     "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
     "mark": "../../assets/logos/gbc-pal/nintendo-red.svg",
-    "fpub": "../../assets/logos/gbc-pal/nintendo-red.svg"
+    "fpub": "../../assets/logos/gbc-pal/nintendo-red.svg",
+    "side": "art/original/side.png",
+    "end": "art/original/end.png",
+    "badges": [
+      "art/original/orb-leaf.png",
+      "art/original/orb-fire.png",
+      "art/original/orb-gr.png"
+    ]
   }
 }
