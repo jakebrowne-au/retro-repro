@@ -21,33 +21,33 @@
       "id": "q1",
       "from": "claude",
       "q": "Concept: (a) “Foil booster” (box styled as a Neo Genesis foil pack, Lugia on the front), (b) “Johto card shop” (box as a shop’s display case with price tags per card), or (c) a plain re-skin of the PAL Trading Card Game box? Recommend (a).",
-      "a": "",
+      "a": "Foil booster (Jake: “your recommendations”).",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q2",
       "from": "claude",
       "q": "Which hack release is this: v1.41/v1.42 of Pokémon TCG Neo by Cataclyptic, or the unbalanced ‘Legacy’ version? Which is the box for, and may I name the author in the credits line?",
-      "a": "",
+      "a": "Claude’s call: the balanced v1.41/v1.42 release; credit the author (Cataclyptic) in the credits line if the readme confirms the name.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q3",
       "from": "claude",
       "q": "Hero card or creature for the front: Lugia, Ho-Oh, or the Neo Genesis starter trio (Chikorita, Cyndaquil, Totodile)? Recommend Lugia, with the other two on the back.",
-      "a": "",
+      "a": "Lugia on the front; Ho-Oh and the starters on the back.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     },
     {
       "id": "q4",
       "from": "claude",
       "q": "Fan-made honesty: put a visible ‘Fan-made ROM hack’ flash on the front as well as the back? Recommend yes, small, in the band’s foot.",
-      "a": "",
+      "a": "Yes: a small “Fan-made ROM hack” flash at the foot of the band.",
       "at": "2026-12-11",
-      "answeredAt": ""
+      "answeredAt": "2026-12-11"
     }
   ],
   "actions": [],
