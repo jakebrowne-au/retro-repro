@@ -23,6 +23,7 @@ export default defineConfig(({ mode }) => {
           assets: resolve(import.meta.dirname, 'src/ui/assets/index.html'),
           book: resolve(import.meta.dirname, 'src/ui/book/index.html'),
           desk: resolve(import.meta.dirname, 'src/ui/desk/index.html'),
+          box3d: resolve(import.meta.dirname, 'src/ui/box3d/index.html'),
           headlessCover: resolve(import.meta.dirname, 'src/headless/cover.html'),
           headlessManual: resolve(import.meta.dirname, 'src/headless/manual.html'),
         },

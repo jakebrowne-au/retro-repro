@@ -112,10 +112,16 @@ export function backPanel(c, x, y, prev, e = {}) {
   c.fillStyle = ink;
   if (S.tag) { const sz = fitFont(c, S.tag, 700, SF(), 4.2, 2.6, lw, 2); c.font = `700 ${sz}px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'top';
     for (const l of wrap(c, S.tag, lw)) { c.fillText(l, lx, cy); cy += sz * 1.12; } cy += 1; }
-  if (S.blurb) { const room = bottom - cy; let sz = 3.6;
+  // Opt-in feature rows (cover.backFeat true): one line per cover.feat entry at the foot of the text column, each led
+  // by the matching image in images.badges (a bullet icon), as the Japanese Pokémon boxes lead theirs with Poké Balls.
+  const featRows = S.backFeat ? String(S.feat || '').split('\n').filter(Boolean) : [], featRow = 7.4, featH = featRows.length * featRow + (featRows.length ? 1.5 : 0);
+  if (S.blurb) { const room = bottom - featH - cy; let sz = 3.6;
     const count = s2 => { c.font = `400 ${s2}px ${B}`; return String(S.blurb).split('\n').reduce((n, p2) => n + Math.max(1, wrap(c, p2, lw).length), 0); };
     for (; sz > 1.9; sz -= .1) if (count(sz) * sz * 1.22 <= room) break;
-    lines(S.blurb, `400 ${sz}px ${B}`, lx, cy, lw, sz * 1.22, bottom + .5); }
+    lines(S.blurb, `400 ${sz}px ${B}`, lx, cy, lw, sz * 1.22, bottom - featH + .5); }
+  featRows.forEach((row, i) => { const fy = bottom - featH + 1.5 + i * featRow, bi = IMG.badges && IMG.badges[i], bs = 5.4;
+    if (bi) containC(c, bi, lx, fy, bs, bs); c.fillStyle = ink; c.font = `700 3px ${SF()}`; c.textAlign = 'left'; c.textBaseline = 'top';
+    const wl = wrap(c, row, lw - bs - 1.6).slice(0, 2); wl.forEach((l, j) => c.fillText(l, lx + bs + 1.6, fy + (wl.length === 1 ? 1.1 : -.3) + j * 3.3)); });
   // Age-warning box: CE slot on the left, the Nintendo oval and cover.ceText on the right.
   if (bk.ce) { const b2 = bk.ce, bx = X(b2.x), by = Y(b2.y), bw = w * b2.w, bh = h * b2.h;
     c.strokeStyle = ink; c.lineWidth = .25; c.strokeRect(bx, by, bw, bh);
@@ -151,6 +157,7 @@ export function sidePanel(c, x, y, prev, e = {}) {
   const { h, d } = P.box, sd = P.side, t = title();
   c.save(); clipTo(c, x, y, d, h, e);
   c.fillStyle = backCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), d + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
+  if (IMG.side) cover(c, IMG.side, x - (e.l || 0), y - (e.t || 0), d + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
   // Title: the title logo turned 90° into the top of the side, else set type.
   const tt = y + h * sd.title.top, tl = h * sd.title.len, th = d * sd.title.h;
   if (IMG.tlogo) rotSlot(c, IMG.tlogo, x + (d - th) / 2, tt, th, tl, 90, 'title', prev, true);
@@ -168,6 +175,7 @@ export function endPanel(c, x, y, prev, e = {}) {
   const { w, d } = P.box, sf = P.safe.trim;
   c.save(); clipTo(c, x, y, w, d, e);
   c.fillStyle = bandCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), d + (e.t || 0) + (e.b || 0));
+  if (IMG.end) cover(c, IMG.end, x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), d + (e.t || 0) + (e.b || 0));
   const lw = d * 1.3; slot(c, IMG.mark || IMG.logo, x + sf, y + d * .2, lw, d * .6, 'logo', prev, lightBand());
   const tw = w - 2 * sf - lw - 3, sz = fitFont(c, title(), 800, SF(), Math.min(d * .42, 10), 3, tw, 1);
   c.font = `800 ${sz}px ${SF()}`; c.fillStyle = ink(); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(title(), x + sf + lw + 3 + tw / 2, y + d / 2 + .2, tw);

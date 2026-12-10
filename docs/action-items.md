@@ -348,3 +348,13 @@ Picks locked: the tower floor by floor, the hero’s notebook manual, the four p
       spine card, story inlay and disc. Say where the story page sits in the case.
 - [ ] **Check the obi translation** (緊急司令 and its order), which heads the new back.
 - [ ] **Captures:** the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.
+
+## Pokémon Trading Card Game 2 – Original, in English (Game Boy Color, gbc-pal; round 1: front, back, dieline)
+- [ ] **Review out/pokemon-tcg2-gr/dieline.png** on the desk. Built from your 1280 px scans: the front prints at about 267 dpi, a ghost of the katakana logo shows faintly in the foot, and the back has one real shot (the GR Island map from the Japanese back) with two empty slots dropped.
+- [ ] **Three English captures** (or two more) to replace the map crop; a **600 dpi front and back** if you can; Link/Infrared/Printer icon files for the ‘ONLY FOR’ row; a seal file.
+- [ ] **A reader of Japanese** to check my translation of the back claims (marked ASSUMED).
+- [ ] Title check: round 1 uses “The Invasion of Team GR!” (your logo). Switch to “Here Comes Team Great Rocket!” only if you supply that logo.
+- [ ] **Answer q1–q3 on the design desk:** title (Trading Card Game 2 / The Invasion of Team GR! / Japanese-faithful),
+      names (patch’s Team GR or Western Team Great Rocket), front art (Japanese painting or Western arrangement).
+- [ ] **Scans of the Japanese box front and back** (600 dpi best) into games/pokemon-tcg2-gr/art/, and a cart photo.
+- [ ] **Three English captures** from the patched game (title, a duel, the overworld), 160 × 144 PNG.
