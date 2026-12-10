@@ -5,21 +5,58 @@
   "title": "Pokémon Trading Card Game 2",
   "order": 10,
   "brief": {
-    "idea": "Pokémon Card GB2: Great Rocket-dan Sanjō! (Hudson Soft / The Pokémon Company, Game Boy Color only, Japan, 28 March 2001) as if Nintendo had released it in PAL beside the first Trading Card Game box, with only the words changed. Platform gbc-pal (the Game Boy Color template). Round 1 is the box only.",
-    "palette": "ASSUMED until the Japanese front is scanned: take the ground colours from it.",
-    "type": "Fredoka-style rounded lettering for any version line, as on the Pokémon Green box; house sans for the back.",
-    "front": "Japanese front art kept, katakana logo replaced by the English Pokémon Trading Card Game logo with the sequel numeral, in the Game Boy Color band layout.",
-    "back": "Game Boy Color PAL back layout (platforms/gbc-pal): three captioned screenshots, copy modelled on the English first-game back, seal wording and legal lines.",
+    "idea": "Pokémon Card GB2: Great Rocket-dan Sanjō! (Game Boy Color only, Japan 28 March 2001) as an official-style PAL release, only the words changed, but built far better than the fan wrap Jake sent: one concept across front, back, spine, ends, cart label and manual. Concept (proposal): “The Club Master’s Binder”: the box reads as the collector’s binder you earn in the game: front a card-sleeve window on the Japanese painting, back a binder page of pocketed cards with the screenshots as slotted cards, ends as binder tabs (TCG Island / GR Island), cart label as a medal.",
+    "palette": "Front keeps the Japanese box’s own ground and energy-orb art (colours read from the scan); back a binder page in warm cream with the energy-orb colours as tabs. ASSUMED until scans arrive.",
+    "type": "Pokémon logo and “TRADING CARD GAME 2” bar are image slots from Jake’s files (never drawn); subtitle set in one consistent display face, not stretched; house sans, proper leading, for copy (the fan wrap’s Arial blocks and squashed subtitle are what to avoid).",
+    "front": "Japanese front painting at native proportions (no stretched type), English logo lockup in the Game Boy Color band layout, GBC ‘only for’ wording on the band, PAL mark in place of the ESRB badge, seal slot. No fan-wrap collage clutter.",
+    "back": "gbc-pal back with its ‘ONLY FOR’ row and compatibility icon slots (Link Cable, Infrared, Printer, only if the real box shows them), three captioned patched-game screenshots on binder-card frames, Mark and Mint as clean cut-outs with a white outline (scripts/outline-logo.mjs), copy rewritten as three real feature lines, PAL seal wording, barcode, Nintendo oval.",
     "disc": "",
-    "manual": "Not in this round.",
+    "manual": "Round 2: a 16-page binder-style booklet (Club Master roll call, GR Island map, deck-building page, card-type key); needs the Japanese manual scan.",
     "poster": "",
-    "extras": "Cart label later.",
+    "extras": "Cart label as a Club Medal (round 2). Names follow whichever translation is chosen in q2.",
     "references": "research/pokemon-tcg2-gr.md; sources.md."
   },
   "qa": [
-    {"id": "q1", "from": "claude", "q": "Title: Pokémon Trading Card Game 2 (what an official PAL sequel would be called), or the fan patch's The Invasion of Team GR!, or the Japanese-faithful Great Rocket Gang Arrives?", "a": "", "at": "2026-12-11", "answeredAt": ""},
-    {"id": "q2", "from": "claude", "q": "Names: follow the Artemis251 fan patch (Team GR) or the official Western names (Team Great Rocket)?", "a": "", "at": "2026-12-11", "answeredAt": ""},
-    {"id": "q3", "from": "claude", "q": "Front art: Japanese box painting as is, or rebuilt from the Western first-game layout (logo on top, creature below)? Needs your scans either way.", "a": "", "at": "2026-12-11", "answeredAt": ""}
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Title for the front: Pokémon Trading Card Game 2 (clean PAL sequel), Pokémon Trading Card Game 2: Here Comes Team Great Rocket! (the usual Western title, as on the fan wrap and StrategyWiki), or the patch’s The Invasion of Team GR!? Recommend the second.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Names: Artemis251 patch (Team GR, Club Masters) or full Western names (Team Great Rocket)? Recommend Team Great Rocket on the box, patch spellings in the manual only where the game differs.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q3",
+      "from": "claude",
+      "q": "Concept: “The Club Master’s Binder” (all pieces as a card collector’s binder), a Team GR heist dossier (box as the stolen-cards case file), or a plain faithful PAL box? Recommend the binder.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q4",
+      "from": "claude",
+      "q": "Front art: the Japanese painting (needs your scan, 600 dpi) or rebuilt from the first game’s Western layout? Recommend the Japanese painting.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q5",
+      "from": "claude",
+      "q": "Compatibility row on the back (Game Boy Color and Game Boy Advance, Link Cable, Infrared, Printer): keep only what the real Japanese box and cart show. Do you have the box to check, or should I leave the icon slots empty?",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    }
   ],
   "actions": [],
   "moodboard": [],
