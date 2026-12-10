@@ -3,6 +3,12 @@
 Things only you can do: scans, captures and choices. Claude adds to this list when a box is waiting on you, and ticks
 items off when they land.
 
+## Game Boy Advance box template (platforms/gba-pal; demo game gba-template)
+- [ ] **Scans and a ruler measurement of a real PAL GBA box** when you can: until then gba-pal is the Game Boy box
+      (129 × 129 × 24 mm, your ruling 11 December 2026) with every layout value assumed.
+- [ ] **A GBA wordmark file** for `images.logo` (the template holds the Game Boy one) and a PEGI/ELSPA badge file.
+- [ ] **Pick the first real GBA game**, and say whether the catalogue should grow a GBA system next (docs/gba-plan.md).
+
 ## Terra Diver: Oubu Sortie (Soukyugurentai, PS1, SLPS 01172) – Original, in English; built, round 1
 - [ ] **Look it over on the design desk** (Soukyugurentai → Original, in English): front, back, disc and the 16-page
       manual. Picks taken for you: TERRA DIVER under the kanji logo, deadpan corporate tone, PS1 painting, radar disc.

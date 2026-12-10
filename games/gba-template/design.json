@@ -1,0 +1,23 @@
+{
+  "game": "game-boy-template",
+  "variant": "Game Boy Advance",
+  "status": "concept",
+  "title": "Game Boy box template",
+  "order": 30,
+  "brief": {
+    "idea": "Template demo for a Game Boy Advance box (platforms/gba-pal). Jake ruled on 11 December 2026 to use the Game Boy box dimensions (129 × 129 × 24 mm) for now, so it inherits gb-pal wholesale. Not a real game: every slot is empty on purpose.",
+    "palette": "",
+    "type": "",
+    "front": "Inherited from the Game Boy box (silver band, oval, wordmark turned). Assumed: real GBA fronts are not measured.",
+    "back": "Inherited from the Game Boy back. Assumed.",
+    "disc": "",
+    "manual": "Later.",
+    "poster": "",
+    "extras": "Cart label later.",
+    "references": "docs/gba-plan.md; docs/game-boy.md."
+  },
+  "qa": [],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}
