@@ -1,0 +1,56 @@
+{
+  "game": "pokemon-tcg-neo",
+  "variant": "Neo hack box",
+  "status": "concept",
+  "title": "Pokémon Trading Card Game: Neo",
+  "order": 10,
+  "brief": {
+    "idea": "A fan ROM hack, Pokémon TCG Neo (the original Pokémon Trading Card Game for Game Boy Color with its Generation 1 cards replaced by the Neo era, Neo Genesis to Skyridge, rebalanced), packaged as if Nintendo had put it out beside the PAL Trading Card Game. It is a fan game, so the box says so on the back and the legal line and never claims to be official. Platform gbc-pal. Round 1 is the box only.",
+    "palette": "Neo-era foil: deep navy and violet with silver and gold holofoil, from the Neo Genesis pack and card-frame colours. ASSUMED until Jake’s scans are read.",
+    "type": "Logo and wordmark slots from Jake’s files; one display face for the ‘NEO’ lockup; house sans for the back.",
+    "front": "The PAL Trading Card Game front arrangement (Poké Ball, energy orbs) re-skinned in the Neo palette, with a Neo-era hero (Lugia or Ho-Oh, from Jake’s card scans) in the Poké Ball’s place, ‘NEO’ on the logo bar, GBC band.",
+    "back": "gbc-pal back: three captioned shots from the patched game, copy written from the hack’s own readme (card-pool and balance changes), an honest ‘fan-made ROM hack’ line, no ratings or seal claims that would be false (seal and rating slots stay empty).",
+    "disc": "",
+    "manual": "Round 2: a 24-page ‘Neo set card catalogue’ booklet listing the new cards, needs the hack’s card list.",
+    "poster": "",
+    "extras": "Cart label as a foil booster wrapper (round 2).",
+    "references": "research/pokemon-tcg-neo.md; sources.md."
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Concept: (a) “Foil booster” (box styled as a Neo Genesis foil pack, Lugia on the front), (b) “Johto card shop” (box as a shop’s display case with price tags per card), or (c) a plain re-skin of the PAL Trading Card Game box? Recommend (a).",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Which hack release is this: v1.41/v1.42 of Pokémon TCG Neo by Cataclyptic, or the unbalanced ‘Legacy’ version? Which is the box for, and may I name the author in the credits line?",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q3",
+      "from": "claude",
+      "q": "Hero card or creature for the front: Lugia, Ho-Oh, or the Neo Genesis starter trio (Chikorita, Cyndaquil, Totodile)? Recommend Lugia, with the other two on the back.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    },
+    {
+      "id": "q4",
+      "from": "claude",
+      "q": "Fan-made honesty: put a visible ‘Fan-made ROM hack’ flash on the front as well as the back? Recommend yes, small, in the band’s foot.",
+      "a": "",
+      "at": "2026-12-11",
+      "answeredAt": ""
+    }
+  ],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}

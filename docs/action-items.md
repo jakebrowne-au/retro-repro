@@ -348,3 +348,13 @@ Picks locked: the tower floor by floor, the hero’s notebook manual, the four p
       spine card, story inlay and disc. Say where the story page sits in the case.
 - [ ] **Check the obi translation** (緊急司令 and its order), which heads the new back.
 - [ ] **Captures:** the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.
+
+## Pokémon Trading Card Game: Neo (fan ROM hack, Game Boy Color, gbc-pal; brief only)
+- [ ] **Answer q1–q4 on the design desk:** concept (foil booster recommended), which hack version, hero creature, a
+      front ‘fan-made ROM hack’ flash.
+- [ ] **Scans of the PAL Pokémon Trading Card Game box** (front, back, a side; 600 dpi best) into
+      games/pokemon-tcg-neo/art/reference/: it is the layout base.
+- [ ] **Neo Genesis art from your own card or pack scans** (Lugia, Ho-Oh, the starters, a pack wrapper), and the
+      Pokémon and Trading Card Game logo files.
+- [ ] **Three captures from the patched game** (title, a duel, a pack opening), 160 × 144 PNG, plus the hack’s readme and
+      card list and its exact version.
