@@ -132,3 +132,69 @@ No manual scan is online, so a translated original waits on Jake’s copy.
 ## Missing scans and questions
 
 All in `docs/action-items.md` under Devil Summoner: Soul Hackers.
+
+---
+
+## Round 2 brief – Original, in English, tightened (7 December 2026)
+
+The set is built and approved (PR 56, “Looks great”). This round keeps the same edition, the English Original, and
+fixes what the December audit found (`research/megaten-design-audit.md`), while pulling every piece onto one idea
+from the game’s world. **Jake (7 December 2026): “Whatever you recommend”**, so the recommended answers below are
+picked.
+
+### The hook: one body, two souls, one GUMP
+
+Soul Hackers is about things that share a body. Hitomi carries Nemissa. Demons live inside the GUMP and eat Magnetite.
+People’s souls are pulled into Paradigm X. The discs already say it (disc 1 Hitomi, disc 2 Nemissa). Round 2 makes the
+rest of the set say it too, with the GUMP as the voice that holds it together: GUMP green for system text, red brush
+for the demon side, black for the city at night.
+
+### What changes, piece by piece
+
+- **Front – faithful, lockup fixed.** The brushed DEVIL SUMMONER sat across the violet SOUL HACKERS logo and the two
+  fought. DEVIL SUMMONER moves **above** the logo as a short red brush line, the way the English 3DS logo stacks the
+  series name over the title, right-aligned over HACKERS so it clears the PAL logo in the top-left corner;
+  ソウルハッカーズ stays small in white below. The katakana is lifted off the logo column by column, so the logo’s upright
+  strokes stay sharp. The Spookies, the black and ATLUS stay as
+  printed. Rebuild from a 600 dpi scan when one exists.
+- **Back – kept and localised, lifts healed.** Nemissa and the spotlight stay. The blurred wash along the top, left
+  from lifting the Japanese headline, becomes the spotlight itself (a real glow from the top left, the Thunder Force V
+  fix), not blur. Feature headings in **GUMP green** instead of yellow; the PocketStation panel stays pink. Japanese
+  captures kept.
+- **Spine – standard PAL.** No change.
+- **Discs – faithful, matched.** Discs 1 and 2 take the front’s lockup (centred, as the disc has room). The katakana
+  is lifted off the logo column by column and the first S, which the brush crossed, takes the middle of the last S. The
+  blurred lifts left of the hub are refilled with the disc’s own black and grain. Disc 3 stays as built.
+- **Manual – the GUMP operating manual, with a second voice.** Keep the concept and the draining MAG counter, and add:
+  1. **Nemissa in the margins:** short pink asides, one per spread at most, never on the controls pages.
+  2. **The login page:** the Paradigm X closed-beta login (ID and PASS on black, thin green wireframe city) heads the
+     Paradigm X page (page 18), folding the parked “Closed beta” idea in as one page instead of a second edition, and
+     keeping the book at 24 pages with the health warning on page 1.
+
+### Copy and tone
+
+- **Names:** the 3DS English script (Amami City, Paradigm X, the Spookies, Nemissa, the GUMP).
+- **Voice:** late-90s hacker cool: terse, a little smug, never edgy for its own sake. System text in the GUMP’s flat
+  register (“SUMMON OK. MAG –40.”). Nemissa playful and imperious. British/Australian spelling.
+- **Back headline drafts:** “Allies, talk and fusion: the series you know.” (current) · “Log in. Summon. Don’t lose
+  your soul.” · “The city is online. So are the demons.”
+- No text lifted from the 3DS box, manual or script beyond names.
+
+### Source art shopping list (ranked)
+
+| # | Item | Why | Where | Status |
+|---|---|---|---|---|
+| 1 | **600 dpi scans of Jake’s front and back** | Sharper front; a cleaner back means smaller lifts | Jake’s copy | Online 1,335 and 1,314 px (double width) |
+| 2 | **600 dpi scans of discs 1 and 2** | Discs are rebuilt from photos with silver flare | Jake’s copy | Online ~1,050 px photos |
+| 3 | **Japanese manual, every page** | Manual facts still ASSUMED | Jake’s copy | None online |
+| 4 | **Kaneko demon art for the 12 registry plates** | The manual’s plates are empty | Kazuma Kaneko artbooks (volume to verify); [RPGFan artwork gallery](https://www.rpgfan.com/gallery/shin-megami-tensei-devil-summoner-soul-hackers-artwork/) | Not sourced |
+| 5 | **English 3DS cover and logo** | Reference for the stacked English lockup | [Atlus press release, 2013](https://www.animenewsnetwork.com/press-release/2013-01-25/atlus-unveils-box-set-content-and-final-cover-image-for-upcoming-rpg-shin-megami-tensei/devil-summoner/soul-hackers) · [LaunchBox 3DS](https://gamesdb.launchbox-app.com/games/details/16222-shin-megami-tensei-devil-summoner-soul-hackers) | Reference only |
+| 6 | **Japanese flyers, larger** | Spookies and Nemissa art for the story pages | psxdatacenter (have, 620 px); archive.org magazines | To find |
+| 7 | **Soundtrack cover** | Soundtracks often carry the key art larger | [VGMdb search](https://vgmdb.net/search?q=Soul%20Hackers) | To check |
+| 8 | **Saturn 1997 cover** | Same painting or different, and at what size | LaunchBox Saturn | To check |
+
+### Questions (answered)
+
+1. Front lockup: **DEVIL SUMMONER above the logo** (recommended, picked).
+2. Manual: **both additions** (picked).
+3. Back screenshots: **keep the Japanese captures** (recommended, picked).
