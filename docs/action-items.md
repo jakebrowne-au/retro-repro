@@ -348,3 +348,9 @@ Picks locked: the tower floor by floor, the hero’s notebook manual, the four p
       spine card, story inlay and disc. Say where the story page sits in the case.
 - [ ] **Check the obi translation** (緊急司令 and its order), which heads the new back.
 - [ ] **Captures:** the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.
+
+## Pokémon Trading Card Game 2 – Original, in English (Game Boy Color, gbc-pal; brief only)
+- [ ] **Answer q1–q3 on the design desk:** title (Trading Card Game 2 / The Invasion of Team GR! / Japanese-faithful),
+      names (patch’s Team GR or Western Team Great Rocket), front art (Japanese painting or Western arrangement).
+- [ ] **Scans of the Japanese box front and back** (600 dpi best) into games/pokemon-tcg2-gr/art/, and a cart photo.
+- [ ] **Three English captures** from the patched game (title, a duel, the overworld), 160 × 144 PNG.

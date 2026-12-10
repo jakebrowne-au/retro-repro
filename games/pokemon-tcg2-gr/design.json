@@ -1,0 +1,27 @@
+{
+  "game": "pokemon-tcg2-gr",
+  "variant": "Original, in English",
+  "status": "concept",
+  "title": "Pokémon Trading Card Game 2",
+  "order": 10,
+  "brief": {
+    "idea": "Pokémon Card GB2: Great Rocket-dan Sanjō! (Hudson Soft / The Pokémon Company, Game Boy Color only, Japan, 28 March 2001) as if Nintendo had released it in PAL beside the first Trading Card Game box, with only the words changed. Platform gbc-pal (the Game Boy Color template). Round 1 is the box only.",
+    "palette": "ASSUMED until the Japanese front is scanned: take the ground colours from it.",
+    "type": "Fredoka-style rounded lettering for any version line, as on the Pokémon Green box; house sans for the back.",
+    "front": "Japanese front art kept, katakana logo replaced by the English Pokémon Trading Card Game logo with the sequel numeral, in the Game Boy Color band layout.",
+    "back": "Game Boy Color PAL back layout (platforms/gbc-pal): three captioned screenshots, copy modelled on the English first-game back, seal wording and legal lines.",
+    "disc": "",
+    "manual": "Not in this round.",
+    "poster": "",
+    "extras": "Cart label later.",
+    "references": "research/pokemon-tcg2-gr.md; sources.md."
+  },
+  "qa": [
+    {"id": "q1", "from": "claude", "q": "Title: Pokémon Trading Card Game 2 (what an official PAL sequel would be called), or the fan patch's The Invasion of Team GR!, or the Japanese-faithful Great Rocket Gang Arrives?", "a": "", "at": "2026-12-11", "answeredAt": ""},
+    {"id": "q2", "from": "claude", "q": "Names: follow the Artemis251 fan patch (Team GR) or the official Western names (Team Great Rocket)?", "a": "", "at": "2026-12-11", "answeredAt": ""},
+    {"id": "q3", "from": "claude", "q": "Front art: Japanese box painting as is, or rebuilt from the Western first-game layout (logo on top, creature below)? Needs your scans either way.", "a": "", "at": "2026-12-11", "answeredAt": ""}
+  ],
+  "actions": [],
+  "moodboard": [],
+  "pieces": {}
+}

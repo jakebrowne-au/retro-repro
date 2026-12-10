@@ -1,0 +1,36 @@
+{
+  "schema": 3,
+  "platform": "gbc-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Pokémon Trading Card Game 2",
+    "serial": "CGB-XXXX-UKV",
+    "parent": "pokemon-tcg2-gr",
+    "edition": "Original, in English"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "POKÉMON TRADING CARD GAME 2",
+    "tag": "ASSUMED: tagline to be set after the brief picks.",
+    "blurb": "ASSUMED: placeholder until the copy is written from the Japanese box and the patch text (see research/pokemon-tcg2-gr.md).",
+    "feat": "1 Player\nBattery save\nGame Link cable compatible",
+    "foot": "Fan-made reproduction",
+    "legal": "© Nintendo/Creatures inc./GAME FREAK inc. Fan-made reproduction packaging for display and personal use. Not an official release.",
+    "ean": "200000000001",
+    "showTitle": true,
+    "frontRepro": false,
+    "bleed": true,
+    "showSlots": false,
+    "backCode": "CGB P XXXX",
+    "shotCaption": "Game Boy Color Screen",
+    "ceText": "Age and safety wording from the real box goes here (cover.ceText).",
+    "sealText": "The wording printed under the seal on the real box goes here (cover.sealText).",
+    "gbBack": "#1d4fb3",
+    "gbBackInk": "#ffffff"
+  },
+  "images": {
+    "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
+    "mark": "../../assets/logos/gbc-pal/nintendo-red.svg",
+    "fpub": "../../assets/logos/gbc-pal/nintendo-red.svg"
+  }
+}
