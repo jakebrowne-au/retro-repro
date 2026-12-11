@@ -1,0 +1,68 @@
+{
+ "about": "Cotton 100% [Superlite 1500 Series], Original, in English: Success's 2003 Japanese box (SLPM 87211) as if Success had released it in PAL with only the words changed. Every op's id is a row of the change list in design.json. Boxes are in source pixels. TODO: back-panel crop (the back without its spine strips and legal column), then the game's own ops from the proof sheets. Build: npm run recipe -- cotton-100-original --sheet",
+ "art": "cotton-100",
+ "fonts": {},
+ "outputs": {
+  "original/front.png": {
+   "source": "psxdc/F-ALL.jpg",
+   "crop": [
+    0,
+    0,
+    500,
+    421
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "lift",
+     "rects": [
+      [
+       420,
+       0,
+       500,
+       83
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       285,
+       50,
+       386,
+       74
+      ]
+     ],
+     "ink": "all",
+     "grow": 0,
+     "soft": 2,
+     "grain": 2
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "Series",
+     "box": [
+      286,
+      50,
+      380,
+      76
+     ],
+     "font": "Arial",
+     "weight": 700,
+     "fill": "#0b180b",
+     "align": "left",
+     "valign": "middle"
+    }
+   ]
+  }
+ }
+}

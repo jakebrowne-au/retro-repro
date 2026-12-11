@@ -1,0 +1,23 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Cotton 100% [Superlite 1500 Series]",
+    "serial": "SLPM 87211"
+  },
+  "cover": {
+    "title": "Cotton 100% [Superlite 1500 Series]",
+    "spine": "Cotton 100% [Superlite 1500 Series]",
+    "frontRepro": false
+  },
+  "images": {
+    "art": "art/psxdc/F-ALL.jpg",
+    "shots": [
+      "art/psxdc/ss1.jpg",
+      "art/psxdc/ss2.jpg",
+      "art/psxdc/ss3.jpg",
+      "art/psxdc/ss4.jpg"
+    ]
+  }
+}
