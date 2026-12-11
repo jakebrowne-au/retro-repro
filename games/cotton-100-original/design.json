@@ -3,7 +3,7 @@
  "variant": "Original, in English",
  "status": "proofing",
  "brief": {
-  "idea": "`games/cotton-100-original` · edition name “Original, in English”\n\nSuccess’s 2003 Japanese box (SLPM 87211) as if Success had put it out in Europe, with only the words changed. TODO: one paragraph on what the box shows and what this edition has to solve.\n\nEvery change below is a row of the change list and an op in `games/cotton-100-original/recipe.json`. Mark a row *rejected* and the build leaves it out; add a note and Claude adjusts the recipe. Build with `npm run recipe -- cotton-100-original --sheet`.",
+  "idea": "Cotton’s sweet shop (research/cotton-100.md). Front: the box painting cut out over a sweet-tin lid. Back: a shop shelf, each jar holding a screenshot. Disc: a boiled sweet. Teal harlequin and gold come from the game’s own dialogue screens. Built by `npm run prep:cotton-100`.",
   "palette": "",
   "type": "",
   "front": "",
@@ -18,7 +18,7 @@
  "actions": [
   {
    "id": "a1",
-   "text": "Scan the Japanese front, back, disc at 600 dpi (online: front 500 px, no back, no disc)",
+   "text": "Better art: the LaunchBox Super Famicom flyer (2481 × 3511) and clear logo, or 600 dpi scans of the PS1 box",
    "owner": "jake",
    "piece": "front",
    "done": false,
@@ -65,11 +65,20 @@
    "note": ""
   },
   {
+   "id": "F3",
+   "piece": "front",
+   "original": "White ground and pale blue panel behind the painting",
+   "change": "Painting cut out over a sweet-tin lid",
+   "why": "Sweet-shop concept",
+   "status": "proposed",
+   "note": ""
+  },
+  {
    "id": "F2",
    "piece": "front",
    "original": "“SuperLite 1500 シリーズ” budget band",
-   "change": "シリーズ lifted and set as “Series”, so the band reads SuperLite 1500 Series",
-   "why": "Only the words change",
+   "change": "Dropped: a Japanese price range",
+   "why": "Sweet-shop concept",
    "status": "proposed",
    "note": ""
   },
@@ -79,33 +88,6 @@
    "original": "SLPM 87211 and the © line along the foot",
    "change": "Dropped with the strip below the window; the © line moves to the back’s legal column",
    "why": "The PAL band covers the foot",
-   "status": "approved",
-   "note": ""
-  },
-  {
-   "id": "B1",
-   "piece": "back",
-   "original": "PlayStation logo box",
-   "change": "Lifted, the ground rebuilt",
-   "why": "The PAL right column carries the logos",
-   "status": "approved",
-   "note": ""
-  },
-  {
-   "id": "B5",
-   "piece": "back",
-   "original": "注意 caution box in Japanese",
-   "change": "The house English caution box in the same yellow-headed frame",
-   "why": "Every Original edition",
-   "status": "approved",
-   "note": ""
-  },
-  {
-   "id": "B6",
-   "piece": "back",
-   "original": "For Japan Only and the players / memory card icons",
-   "change": "Lifted; the PAL frame draws the feature boxes",
-   "why": "Every PAL back",
    "status": "approved",
    "note": ""
   },
@@ -122,27 +104,27 @@
    "id": "S1",
    "piece": "spine",
    "original": "Japanese spine card",
-   "change": "Standard PAL spine lettering: COTTON 100% [SUPERLITE 1500 SERIES]",
+   "change": "Standard PAL spine lettering: COTTON 100%",
    "why": "DECISIONS.md: standard PAL spine, always",
+   "status": "proposed",
+   "note": ""
+  },
+  {
+   "id": "B1",
+   "piece": "back",
+   "original": "No scan of the Japanese back found",
+   "change": "New sweet-jar shelf back in the front’s look",
+   "why": "Sweet-shop concept",
    "status": "proposed",
    "note": ""
   },
   {
    "id": "D1",
    "piece": "disc",
-   "original": "PlayStation logo and the NTSC J box",
-   "change": "Lifted; the PAL disc layout sets its own",
-   "why": "Every PAL disc",
-   "status": "approved",
-   "note": ""
-  },
-  {
-   "id": "D2",
-   "piece": "disc",
-   "original": "SLPM 87211, the legal lines, FOR JAPAN ONLY / MADE IN JAPAN and the Compact Disc mark",
-   "change": "Lifted; the PAL disc layout sets them",
-   "why": "Every PAL disc",
-   "status": "approved",
+   "original": "No scan of the Japanese disc found",
+   "change": "Boiled-sweet swirl with the title",
+   "why": "Sweet-shop concept",
+   "status": "proposed",
    "note": ""
   }
  ]

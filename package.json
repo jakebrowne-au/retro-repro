@@ -40,7 +40,8 @@
     "prep:donpachi": "node scripts/prep/donpachi/index.mjs",
     "prep:sexy-parodius": "node scripts/prep/sexy-parodius/index.mjs",
     "prep:gaia-seed": "node scripts/prep/gaia-seed/index.mjs",
-    "prep:soukyugurentai": "node scripts/prep/soukyugurentai/index.mjs"
+    "prep:soukyugurentai": "node scripts/prep/soukyugurentai/index.mjs",
+    "prep:cotton-100": "node scripts/prep/cotton-100/index.mjs"
   },
   "devDependencies": {
     "jpeg-js": "^0.4.4",

@@ -1,11 +1,14 @@
-# Cotton 100% [Superlite 1500 Series] – Original, in English – sources
+# Märchen Adventure Cotton 100% – Original, in English – sources
 
-An edition of Cotton 100% [Superlite 1500 Series]: Success’s 2003 Japanese packaging (SLPM 87211) localised into English. Built from the edit
-recipe `games/cotton-100-original/recipe.json`; every change is a row of the change list in `design.json`.
-`npm run audit -- cotton-100-original` reads this file.
+Success’s 2003 Japanese release (SLPM 87211) as an English edition. Built by `npm run prep:cotton-100`.
+
+## Front
+- Painting and title: psxdc/F-ALL.jpg (500 px), https://psxdatacenter.com/games/J/C/SLPM-87211.html, enlarged four times with Apple’s on-device super resolution. The printed title reads “Märhcen”; left as printed.
 
 ## Back of box
-- Japanese scans: psxdc/F-ALL.jpg (500 px), from https://psxdatacenter.com/games/J/C/SLPM-87211.html and LaunchBox. Kept in ../cotton-100/art/, never in git.
-- PAL check: the catalogue (`npm run catalogue -- pal ps1 SLPM-87211`), eligible, checked 2026-12-05.
-- © 2003 Success: TODO, read off the Japanese back.
-- ASSUMED: translations not written yet.
+- Seven stages, four magic sets, captured fairies, the baseball snowman, Willow candy: https://www.hardcoregaming101.net/cotton-100/
+- One player; 1994 and 2003 dates: https://en.wikipedia.org/wiki/Cotton_100%25
+- Screenshots: psxdc/ss5, 8, 9, 13, 16, 18, https://psxdatacenter.com/games/J/C/SLPM-87211.html
+- ASSUMED: “Silk the fairy needs a hero” (from a store blurb seen only in search results). Jar names are jokes on the pictures, not stage names.
+- ASSUMED: the © line; no back scan to read it from. Memory card use unknown, so no box for it.
+- PAL check: the catalogue, eligible, checked 2026-12-05.
