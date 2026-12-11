@@ -1,0 +1,59 @@
+{
+  "schema": 3,
+  "platform": "gbc-pal",
+  "specOverrides": {
+    "back": {
+      "shots": {
+        "n": 0
+      },
+      "text": {
+        "x": 0.06,
+        "y": 0.115,
+        "w": 0.62,
+        "bottom": 0.76
+      }
+    }
+  },
+  "game": {
+    "title": "Final Fantasy Legend II DX",
+    "serial": "CGB-FAN-DX",
+    "parent": "final-fantasy-legend-2-dx",
+    "edition": "Concept B: The Collection"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "FINAL FANTASY LEGEND II DX",
+    "tag": "Gather every MAGI. Make the collection whole.",
+    "blurb": "Scattered across the worlds are the MAGI, and the heroes who find them change. Build a party, climb the tower and fill every socket.\nHumans, Espers, Monsters and Robots each grow in their own way.\nThis DX edition is a fan-made colour patch of the Game Boy classic: the same adventure, now in full colour.",
+    "feat": "Build a party of Humans, Espers, Monsters and Robots\nClimb the tower to new worlds and collect the MAGI\nDX: the whole adventure now in full colour",
+    "foot": "Fan-made reproduction",
+    "legal": "Final Fantasy Legend II © Square Enix. Game Boy is a registered trademark of Nintendo. DX colour patch by Adam Rippon.",
+    "ean": "",
+    "showTitle": false,
+    "frontRepro": false,
+    "bleed": true,
+    "showSlots": false,
+    "backCode": "FAN-MADE · DX",
+    "shotCaption": "",
+    "ceText": "",
+    "sealText": "",
+    "gbBack": "#f3e8cf",
+    "gbBackInk": "#14265e",
+    "backFeat": true,
+    "gbInk": "#ffd23a"
+  },
+  "images": {
+    "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
+    "mark": "../../assets/logos/gbc-pal/nintendo-red.svg",
+    "art": "art/original/front.png",
+    "bg": "art/original/back-bg.png",
+    "side": "art/original/side.png",
+    "end": "art/original/end.png",
+    "shots": [],
+    "badges": [
+      "art/original/badge-1.png",
+      "art/original/badge-2.png",
+      "art/original/badge-3.png"
+    ]
+  }
+}

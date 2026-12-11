@@ -1,0 +1,852 @@
+{
+ "about": "Terra Diver: Oubu Sortie (Soukyugurentai: Oubushutsugeki), Original, in English: Data East's Japanese box (SLPS 01172) as if Data East had released it in PAL, with the words in English. The front keeps the kanji logo (no printable English logo exists) with TERRA DIVER · OUBU SORTIE in the kana line's place and a sortie-order block in the game's own corporate voice; the back, already a Jinsei company bulletin with staff records, is localised where it stands. Disc and manual: scripts/prep/soukyugurentai (npm run prep:soukyugurentai). Sources: psxdatacenter hi-res front 940 px and back 1173 px (below print size). Build: npm run recipe -- soukyugurentai-original --sheet",
+ "art": "soukyugurentai",
+ "fonts": {
+  "Barlow Condensed": {
+   "file": "fonts/open/barlow-condensed-latin-800-normal.woff2",
+   "weight": 800
+  },
+  "Barlow": [
+   {
+    "file": "fonts/open/barlow-latin-600-normal.woff2",
+    "weight": 600
+   },
+   {
+    "file": "fonts/open/barlow-latin-500-normal.woff2",
+    "weight": 500
+   }
+  ],
+  "Share Tech Mono": {
+   "file": "fonts/open/share-tech-mono-latin-400-normal.woff2",
+   "weight": 400
+  }
+ },
+ "outputs": {
+  "original/front.png": {
+   "source": "psxdc/hires-front.jpg",
+   "crop": [
+    0,
+    0,
+    940,
+    932
+   ],
+   "size": [
+    2000
+   ],
+   "ops": [
+    {
+     "id": "F1",
+     "op": "patch",
+     "from": [
+      0,
+      0,
+      170,
+      172
+     ],
+     "to": [
+      770,
+      0
+     ],
+     "flip": "x",
+     "feather": 14
+    },
+    {
+     "id": "F2",
+     "op": "lift",
+     "rects": [
+      [
+       248,
+       534,
+       742,
+       568
+      ]
+     ],
+     "ink": "light",
+     "grain": 5,
+     "soft": 2,
+     "grow": 2
+    },
+    {
+     "id": "F2",
+     "op": "rect",
+     "box": [
+      256,
+      550,
+      318,
+      552
+     ],
+     "fill": "#ffffff"
+    },
+    {
+     "id": "F2",
+     "op": "rect",
+     "box": [
+      672,
+      550,
+      734,
+      552
+     ],
+     "fill": "#ffffff"
+    },
+    {
+     "id": "F2",
+     "op": "text",
+     "text": "TERRA DIVER · OUBU SORTIE",
+     "box": [
+      326,
+      538,
+      664,
+      564
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "tracking": 0.12,
+     "align": "center",
+     "valign": "middle"
+    },
+    {
+     "id": "F3",
+     "op": "text",
+     "text": "JINSEI HEAVY INDUSTRIES CO., LTD.\nORBITAL DIVISION · DEFENCE SECTION 2\nSORTIE ORDER 026 · S.O.Q-026 OUBU",
+     "box": [
+      34,
+      852,
+      372,
+      912
+     ],
+     "font": "Share Tech Mono",
+     "weight": 400,
+     "fill": "#9fe08a",
+     "align": "left",
+     "valign": "bottom",
+     "lineHeight": 1.18,
+     "shadow": [
+      {
+       "colour": "#000000",
+       "x": 0,
+       "y": 0,
+       "blur": 0.35,
+       "width": 0
+      }
+     ]
+    }
+   ]
+  },
+  "original/manual-cover.png": {
+   "source": "original/front.png",
+   "crop": [
+    0,
+    40,
+    2000,
+    1696
+   ],
+   "size": [
+    1600
+   ]
+  },
+  "original/back-panel.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    104,
+    0,
+    876,
+    915
+   ],
+   "size": {
+    "mm": [
+     103,
+     128
+    ],
+    "dpi": 600
+   },
+   "ops": [
+    {
+     "id": "B1",
+     "op": "lift",
+     "rects": [
+      [
+       104,
+       8,
+       200,
+       152
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      300,
+      461,
+      500,
+      483
+     ]
+    },
+    {
+     "id": "B2",
+     "op": "lift",
+     "rects": [
+      [
+       196,
+       26,
+       694,
+       150
+      ]
+     ],
+     "ink": "red",
+     "grain": 4,
+     "soft": 3,
+     "min": 110,
+     "grow": 4
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "JINSEI CORP.’S MIGHTIEST SECRET WEAPON",
+     "box": [
+      204,
+      36,
+      690,
+      86
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "fill": "#e5261b",
+     "align": "center",
+     "valign": "middle"
+    },
+    {
+     "id": "B2",
+     "op": "text",
+     "text": "HERE AT LAST!",
+     "box": [
+      300,
+      90,
+      600,
+      146
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "fill": "#e5261b",
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.04
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       510,
+       162,
+       742,
+       193
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 2
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "HIGH-POWER TYPE  ■ S.O.Q-026",
+     "box": [
+      516,
+      166,
+      740,
+      190
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B3",
+     "op": "lift",
+     "rects": [
+      [
+       584,
+       208,
+       646,
+       248
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 2
+    },
+    {
+     "id": "B3",
+     "op": "text",
+     "text": "OUBU",
+     "box": [
+      588,
+      216,
+      640,
+      240
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.1
+    },
+    {
+     "id": "B4",
+     "op": "lift",
+     "rects": [
+      [
+       664,
+       384,
+       856,
+       464
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 2
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Tetsuo Shimoniida",
+     "box": [
+      668,
+      387,
+      856,
+      412
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B4",
+     "op": "text",
+     "text": "Age 32 · Jinsei Heavy Industries\nOrbital Division, Defence Section 2",
+     "box": [
+      668,
+      424,
+      856,
+      462
+     ],
+     "font": "Barlow",
+     "weight": 500,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "top",
+     "lineHeight": 1.2
+    },
+    {
+     "id": "B11",
+     "op": "text",
+     "text": "FOOTAGE ON FILE",
+     "box": [
+      372,
+      178,
+      494,
+      198
+     ],
+     "font": "Barlow Condensed",
+     "weight": 800,
+     "fill": "#ffffff",
+     "align": "right",
+     "valign": "middle",
+     "shadow": [
+      {
+       "colour": "#000000",
+       "x": 0.04,
+       "y": 0.06,
+       "blur": 0.1,
+       "width": 0
+      }
+     ]
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       78,
+       600,
+       238,
+       620
+      ],
+      [
+       358,
+       600,
+       518,
+       620
+      ],
+      [
+       638,
+       600,
+       798,
+       620
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 2
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "BALANCE TYPE  ■ S.O.Q-004",
+     "box": [
+      108,
+      602,
+      238,
+      618
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "SPEED TYPE  ■ S.O.Q-010",
+     "box": [
+      362,
+      602,
+      516,
+      618
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle"
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "POWER TYPE  ■ S.O.Q-025",
+     "box": [
+      642,
+      602,
+      796,
+      618
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle"
+    },
+    {
+     "id": "B7",
+     "op": "lift",
+     "rects": [
+      [
+       118,
+       622,
+       184,
+       650
+      ],
+      [
+       390,
+       622,
+       456,
+       650
+      ],
+      [
+       672,
+       622,
+       738,
+       650
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 2
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "TORYU",
+     "box": [
+      130,
+      631,
+      178,
+      644
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.08
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "SHIDEN",
+     "box": [
+      403,
+      631,
+      441,
+      644
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.08
+    },
+    {
+     "id": "B7",
+     "op": "text",
+     "text": "HOUGA",
+     "box": [
+      684,
+      631,
+      726,
+      644
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "center",
+     "valign": "middle",
+     "tracking": 0.08
+    },
+    {
+     "id": "B8",
+     "op": "lift",
+     "rects": [
+      [
+       243,
+       590,
+       350,
+       659
+      ],
+      [
+       522,
+       590,
+       630,
+       659
+      ],
+      [
+       802,
+       590,
+       888,
+       659
+      ]
+     ],
+     "ink": "light",
+     "grain": 4,
+     "soft": 3,
+     "grow": 1
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Kaoru Yashida",
+     "box": [
+      247,
+      592,
+      348,
+      607
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Age 24 · Jinsei Heavy\nIndustries, Orbital Div.\nDefence Sec. 2, Chief",
+     "box": [
+      247,
+      612,
+      348,
+      657
+     ],
+     "font": "Barlow",
+     "weight": 500,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "top",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Ryota Mikazuki",
+     "box": [
+      526,
+      592,
+      628,
+      607
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Age 19 · Jinsei Heavy\nIndustries, Orbital Div.\nDefence Section 2",
+     "box": [
+      526,
+      612,
+      628,
+      657
+     ],
+     "font": "Barlow",
+     "weight": 500,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "top",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Rika Kunimura",
+     "box": [
+      806,
+      592,
+      874,
+      607
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle"
+    },
+    {
+     "id": "B8",
+     "op": "text",
+     "text": "Age 22 · Jinsei\nConstruction, Toyo-\nnoumi Defence, Asst.",
+     "box": [
+      806,
+      612,
+      874,
+      657
+     ],
+     "font": "Barlow",
+     "weight": 500,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "top",
+     "lineHeight": 1.15
+    },
+    {
+     "id": "B5",
+     "op": "lift",
+     "rects": [
+      [
+       104,
+       670,
+       468,
+       848
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3,
+     "texture": [
+      300,
+      461,
+      500,
+      483
+     ]
+    },
+    {
+     "id": "B5",
+     "op": "caution",
+     "box": [
+      108,
+      676,
+      446,
+      814
+     ]
+    },
+    {
+     "id": "B6",
+     "op": "lift",
+     "rects": [
+      [
+       104,
+       852,
+       580,
+       912
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 4,
+     "texture": [
+      300,
+      461,
+      500,
+      483
+     ]
+    },
+    {
+     "id": "B10",
+     "op": "lift",
+     "rects": [
+      [
+       592,
+       690,
+       880,
+       768
+      ],
+      [
+       466,
+       768,
+       890,
+       852
+      ]
+     ],
+     "ink": "all",
+     "grain": 4,
+     "soft": 3,
+     "grow": 3,
+     "texture": [
+      300,
+      461,
+      500,
+      483
+     ]
+    },
+    {
+     "id": "B10",
+     "op": "text",
+     "text": "DATA EAST CORPORATION",
+     "box": [
+      598,
+      702,
+      872,
+      732
+     ],
+     "font": "Barlow",
+     "weight": 600,
+     "fill": "#ffffff",
+     "align": "left",
+     "valign": "middle",
+     "tracking": 0.06
+    }
+   ]
+  },
+  "original/pilot-oubu.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    520,
+    252,
+    668,
+    462
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/pilot-toryu.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    244,
+    480,
+    334,
+    572
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/pilot-shiden.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    522,
+    480,
+    614,
+    572
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/pilot-houga.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    800,
+    480,
+    876,
+    572
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/craft-oubu.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    72,
+    170,
+    500,
+    456
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/craft-toryu.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    76,
+    488,
+    238,
+    598
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/craft-shiden.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    356,
+    488,
+    516,
+    598
+   ],
+   "size": [
+    600
+   ]
+  },
+  "original/craft-houga.png": {
+   "source": "psxdc/hires-back.jpg",
+   "crop": [
+    636,
+    488,
+    796,
+    598
+   ],
+   "size": [
+    600
+   ]
+  }
+ }
+}

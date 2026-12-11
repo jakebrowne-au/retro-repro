@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro Repro folded box</title>
+<link rel="stylesheet" href="../../../fonts/cover.css">
+<link rel="stylesheet" href="../../../fonts/themes.css">
+<link rel="stylesheet" href="./box3d.css">
+<body>
+<header class="top">
+  <h1>Folded box</h1>
+  <label>Game <select id="game"></select></label>
+  <div class="views" id="views">
+    <button data-v="front">Front</button><button data-v="back">Back</button><button data-v="left">Left</button>
+    <button data-v="right">Right</button><button data-v="top">Top</button><button data-v="bottom">Foot</button>
+    <button data-v="three">Three-quarter</button>
+  </div>
+  <label class="chk"><input type="checkbox" id="spin"> Spin</label>
+  <a href="../gallery/index.html">Viewer</a>
+  <a href="../desk/index.html">Design desk</a>
+  <a href="../../../index.html">Studio home</a>
+</header>
+<main id="stage" aria-label="Folded box preview">
+  <div class="scene"><div class="shadow"></div><div class="box" id="box"></div></div>
+  <p id="msg" class="msg">Loading…</p>
+  <p class="hint">Drag to turn, scroll to zoom. Game Boy, Game Boy Color and Game Boy Advance boxes fold from their dieline; PlayStation games sit on a jewel case. Rendered live from the game’s settings.</p>
+</main>
+<script type="module" src="./box3d.js"></script>

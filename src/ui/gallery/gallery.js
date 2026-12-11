@@ -13,6 +13,7 @@ const side = $('#side'), main = $('#main'), flick = $('#flick'), stage = $('#f-s
 
 // Piece types for browsing by piece. `match` picks a game's pieces of that type.
 const TYPES = [
+  { key: 'dieline', label: 'Box dielines', match: p => p.kind === 'dieline' },
   { key: 'front', label: 'Fronts', match: p => p.id === 'front' },
   { key: 'back', label: 'Backs with spines', match: p => p.id === 'back' },
   { key: 'disc', label: 'Discs', match: p => p.id === 'disc' },
@@ -138,7 +139,10 @@ function guides(piece) {
     s += line(`circle cx="${c}" cy="${c}" r="${d.hub / 2 + 1}"`, '#ff3db8');
   } else {
     if (b) s += line(`rect x="${b}" y="${b}" width="${w}" height="${h}"`, '#00e5ff', 'none');
-    if (piece.kind === 'inlay') {
+    if (piece.kind === 'dieline') {
+      // Flat box: a safe area inside every panel (folds are printed on the piece itself).
+      for (const p of piece.panels || []) s += line(`rect x="${b + p.x + safe}" y="${b + p.y + safe}" width="${p.w - 2 * safe}" height="${p.h - 2 * safe}"`, '#ff3db8');
+    } else if (piece.kind === 'inlay') {
       const sp = piece.sp || 13;
       s += line(`line x1="${b + sp}" y1="0" x2="${b + sp}" y2="${H}"`, '#ffd400', '2 1') + line(`line x1="${b + w - sp}" y1="0" x2="${b + w - sp}" y2="${H}"`, '#ffd400', '2 1');
       s += line(`rect x="${b + sp + safe}" y="${b + safe}" width="${w - 2 * sp - 2 * safe}" height="${h - 2 * safe}"`, '#ff3db8');

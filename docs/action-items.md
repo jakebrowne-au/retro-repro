@@ -10,6 +10,83 @@ items off when they land.
 - [ ] **Native-resolution captures:** Willow pickups, bosses, any tea scenes (for the sweet-jar back and manual).
 - [ ] Optional: the Cotton Fantasy (2022) or Rock ’n’ Roll (2021) art books, if they print the box art large.
 
+## Game Boy Advance box template (platforms/gba-pal; demo game gba-template)
+- [ ] **Scans and a ruler measurement of a real PAL GBA box** when you can: until then gba-pal is the Game Boy box
+      (129 × 129 × 24 mm, your ruling 11 December 2026) with every layout value assumed.
+- [ ] **A GBA wordmark file** for `images.logo` (the template holds the Game Boy one) and a PEGI/ELSPA badge file.
+- [ ] **Pick the first real GBA game**, and say whether the catalogue should grow a GBA system next (docs/gba-plan.md).
+
+## Terra Diver: Oubu Sortie (Soukyugurentai, PS1, SLPS 01172) – Original, in English; built, round 1
+- [ ] **Look it over on the design desk** (Soukyugurentai → Original, in English): front, back, disc and the 16-page
+      manual. Picks taken for you: TERRA DIVER under the kanji logo, deadpan corporate tone, PS1 painting, radar disc.
+- [ ] **600 dpi scans of the PS1 front, back, disc and manual:** online the front is 940 px and the back 1173 px; there is
+      no disc or manual scan at all. With a disc scan I’ll localise the real disc instead of the radar one.
+- [ ] **Check the controls** on the manual’s Controls page in the game (Square shot and web, Cross bomb, Circle web
+      shape are my guess).
+- [ ] **Optional, by hand while signed in:** the Saturn box front and the Japanese flyers on LaunchBox
+      (gamesdb.launchbox-app.com/games/details/57149) at full size, and the Soukyugurentai OST cover, for a sharper painting.
+
+## Tiny Bullets (PS1, SCPS 10130) – brief locked, waiting on these before I build (research/tiny-bullets.md)
+Picks locked: the tower floor by floor, the hero’s notebook manual, the four pillar pieces on the disc.
+- [ ] **Scans at 600 dpi:** front, back, spine card, disc, and every manual page (online the front is 512 px, the back
+      654 px, the disc 640 px, and there is no manual).
+- [ ] **Captures from the English-patched game (v1.2), native resolution, PNG:**
+  - [ ] the title screen (does the patch retitle it in English?)
+  - [ ] every screen where the hero, his tribe, the tower, Carla and Gudia are named (dialogue boxes are fine)
+  - [ ] the opening cut-scene: 4–6 stills with the subtitles on
+  - [ ] one capture of each of the nine areas, ideally a wide view of the tower's architecture
+  - [ ] the four pillar pieces (Moon, Dragon, Prism, Sun) as close up as the game shows them
+  - [ ] the slingshot and its shots, the hint screen, the pause or status screen
+  - [ ] each boss, the Undead Minion included
+- [ ] **Optional finds:** a spring 2000 magazine advert, or Sony’s old Tiny Bullets page on the Wayback Machine, for a
+      bigger painting.
+
+## Pokémon Green Version – Original, in English (Game Boy, gb-pal; box only, round 1)
+- [ ] **Review front, back and dieline** (out/pokemon-green/) and answer q1–q2 on the design desk: keep the
+      Japanese Venusaur roundel with the English logo where the katakana stood, or the Western Red/Blue arrangement;
+      the invented serial DMG-APBP-UKV and blank barcode panel.
+- [ ] **English captures of Green** to replace the fan-translation screenshots: the title screen and a battle, or
+      the overworld (160 × 144 PNG, into games/pokemon-green/art/screens/).
+- [ ] Optional: a cleaner or larger scan of the Japanese Green front (the 3DS card scan is 1172 px), and a seal file.
+- [ ] **Pick a front:** the Japanese roundel (games/pokemon-green) or the Western layout (games/pokemon-green-western,
+      out/pokemon-green-western-review/compare.png); for the Western one, keep Venusaur’s painted green halo or supply a
+      halo-free Venusaur painting (q1 on its design desk).
+
+## Game Boy and Game Boy Color box template (platforms/gb-pal, gbc-pal; demo games gb-template, gbc-template)
+- [ ] **Measure a PAL Game Boy box with a ruler:** width, height and depth closed (the template assumes
+      129 × 129 × 24 mm from protector listings), and if you can open one flat, the tuck tongue, dust flaps and glue flap.
+- [ ] **600 dpi scans of one or two PAL Game Boy boxes you own** (front, back, a side) into `reference/gb-pal/`, plus
+      one Game Boy Color box. The front band, oval, wordmark, seal and side positions are now read off online scans
+      (Super Mario Land, Link’s Awakening, Kirby’s Dream Land, Super Mario Bros. Deluxe, Wario Land 3); your own
+      scans would confirm them and set the back, which is still assumed.
+- [x] Game Boy, Game Boy Color and Nintendo logo files: Wikimedia Commons SVGs are in `assets/logos/gb-pal/` and
+      `gbc-pal/` (untracked), wired into the two template games.
+- [ ] **The licence seal file** for `images.seal` (your own scan of the Original Nintendo Seal of Quality, or leave
+      the slot empty), and the “ORIGINAL GAME BOY GAME PAK” badge if you want it on fronts (no slot yet).
+- [x] Back redone to match the real PAL backs (Kirby's Dream Land UK, Link's Awakening UK; Game Boy Color from
+      Super Mario Bros. Deluxe EU).
+- [ ] **A CE mark file** for the back's age-warning box (`images.ce`), from your own scan, or leave the slot empty.
+- [ ] **Pick the first real Game Boy game** to build on the template (then the cart label and manual come next).
+
+## Brave Prove – Original, in English (PS1, SLPS 01316; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (Brave Prove → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: Shina or Sheena; button inputs in the back’s margins (needs the manual); a title logo
+      on the back or none (as built, like the Japanese back).
+- [ ] **600 dpi scans of the front, back, disc, inside cover and manual:** online they are 1400, 1500, 1452 and 1428 px
+      (usable); the manual isn’t online. Photograph the disc too (holographic logo).
+- [ ] **Keep the patch’s readme** (aishsha, January 2020) and check the names in the game.
+
+## PoPoLoCrois – Original, in English (PS1, SCPS 10023; edit recipe, round 1: front, back, disc)
+- [ ] **Go through the change list** on the design desk (PoPoLoCrois → Original, in English): approve, reject or note
+      each row. Picks in the Q&A: STORY under the logo (as built) or the patch’s own subtitle; the back’s story lines
+      from the Japanese box (as built) or the patch’s wording; the picture-book manual with the Tamori dedication.
+- [ ] **Keep the patch’s translated manual pages and readme** (v1.5): they are the manual’s text, next round.
+- [ ] **Scan the Japanese manual at 600 dpi** (nothing online), and the front, back and disc if you want print polish
+      (online they are 1444, 1921 and 1448 px, usable).
+- [ ] **Check the patched title screen** for its subtitle wording and the names (Pietro, Narcia, GamiGami Devil, Kai,
+      White Knight, Sania, Ice Demon).
+- [ ] **A reader of Japanese** to check the back copy (my translations, marked ASSUMED).
+
 ## Silent Möbius: Genei no Datenshi – Original, in English (PS1, SLPS 01803; edit recipe, from the brief queue)
 - [ ] **Scan the disc:** no disc scan is online, so the disc is a placeholder on the front art. Disc 1 at 600 dpi.
 - [ ] **Go through the change list** on the design desk (Silent Möbius → Original, in English): approve, reject or
@@ -278,3 +355,13 @@ items off when they land.
       spine card, story inlay and disc. Say where the story page sits in the case.
 - [ ] **Check the obi translation** (緊急司令 and its order), which heads the new back.
 - [ ] **Captures:** the in-game staff roll; the thermometer at +100 and below zero; a Hug Launcher chain mid-flight.
+
+## Pokémon Trading Card Game 2 – Original, in English (Game Boy Color, gbc-pal; round 1: front, back, dieline)
+- [ ] **Review out/pokemon-tcg2-gr/dieline.png** on the desk. Built from your 1280 px scans: the front prints at about 267 dpi, a ghost of the katakana logo shows faintly in the foot, and the back has one real shot (the GR Island map from the Japanese back) with two empty slots dropped.
+- [ ] **Three English captures** (or two more) to replace the map crop; a **600 dpi front and back** if you can; Link/Infrared/Printer icon files for the ‘ONLY FOR’ row; a seal file.
+- [ ] **A reader of Japanese** to check my translation of the back claims (marked ASSUMED).
+- [ ] Title check: round 1 uses “The Invasion of Team GR!” (your logo). Switch to “Here Comes Team Great Rocket!” only if you supply that logo.
+- [ ] **Answer q1–q3 on the design desk:** title (Trading Card Game 2 / The Invasion of Team GR! / Japanese-faithful),
+      names (patch’s Team GR or Western Team Great Rocket), front art (Japanese painting or Western arrangement).
+- [ ] **Scans of the Japanese box front and back** (600 dpi best) into games/pokemon-tcg2-gr/art/, and a cart photo.
+- [ ] **Three English captures** from the patched game (title, a duel, the overworld), 160 × 144 PNG.

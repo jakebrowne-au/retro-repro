@@ -1,0 +1,15 @@
+{
+  "schema": 3,
+  "platform": "ps1-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Popolocrois",
+    "serial": "SCPS 10023"
+  },
+  "cover": {
+    "title": "Popolocrois",
+    "spine": "Popolocrois",
+    "frontRepro": false
+  },
+  "images": {}
+}

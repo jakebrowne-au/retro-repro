@@ -1,0 +1,42 @@
+{
+  "schema": 3,
+  "platform": "gbc-pal",
+  "specOverrides": {},
+  "game": {
+    "title": "Final Fantasy Legend II DX",
+    "serial": "DMG-PS2",
+    "parent": "final-fantasy-legend-2-dx",
+    "edition": "Original box, DX rebrand"
+  },
+  "cover": {
+    "layers": [],
+    "spine": "FINAL FANTASY LEGEND II DX",
+    "tag": "",
+    "blurb": "",
+    "feat": "",
+    "foot": "Fan-made reproduction. DX colour patch by Adam Rippon (BSD-3-Clause). Base game: Final Fantasy Legend II (USA).",
+    "legal": "",
+    "ean": "",
+    "showTitle": false,
+    "frontRepro": false,
+    "bleed": true,
+    "showSlots": false,
+    "backCode": "",
+    "ceText": "",
+    "sealText": "",
+    "gbBack": "#2a49bd",
+    "gbBackInk": "#f2cf62",
+    "gbInk": "#f2cf62",
+    "backFull": true,
+    "backFullBg": "#fbfaf4",
+    "backFullInk": "#222"
+  },
+  "images": {
+    "art": "art/original/front.png",
+    "bg": "art/original/back-bg.png",
+    "end": "art/original/end.png",
+    "shots": [],
+    "logo": "../../assets/logos/gbc-pal/game-boy-color-logo-horizontal.svg",
+    "mark": "../../assets/logos/gbc-pal/nintendo-red.svg"
+  }
+}
