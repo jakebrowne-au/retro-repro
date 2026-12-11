@@ -1,0 +1,37 @@
+{
+  "game": "ffl2-dx-split",
+  "variant": "Concept: Grey to Colour",
+  "status": "review",
+  "title": "Final Fantasy Legend II DX",
+  "order": 20,
+  "brief": {
+    "idea": "One scene, two palettes: a sky world of floating islands and a far tower, drawn in the four greens of the original screen on the left and in full colour on the lower right, with a diagonal seam of light and a dissolve of single pixels where it changes. The title is pixel type and changes colour across the seam. Back: a green plate with a window onto the seam and the two palettes side by side.",
+    "palette": "",
+    "type": "Cinzel for the lockup (set, not traced; the title is plain text, no logo artwork). House sans for copy.",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "Cart label, manual and inner tray not started.",
+    "references": "research/ffl2-dx.md; sources.md."
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Which concept (or a mix) goes to a full set: cart label, manual, tray? Tower and Collection read as the strongest pair; Grey to Colour tells the hack's story fastest.",
+      "a": "",
+      "at": "2026-12-11"
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Can you send scans of the original box (front, back, spine) and 4–5 captures from the patched ROM? The art so far is all original and procedural: no franchise artwork.",
+      "a": "",
+      "at": "2026-12-11"
+    }
+  ],
+  "items": [],
+  "mood": []
+}

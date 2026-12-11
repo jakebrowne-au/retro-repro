@@ -1,0 +1,37 @@
+{
+  "game": "ffl2-dx-magi",
+  "variant": "Concept: The Collection",
+  "status": "review",
+  "title": "Final Fantasy Legend II DX",
+  "order": 20,
+  "brief": {
+    "idea": "A jeweller's case on deep blue velvet: one great faceted stone radiating light, seven stones in orbit, a heap of small stones at the foot, gold filigree frame. The back is a parchment collector's page with a tray of sockets (filled and empty): collect them all. Generic gems, not the game's artwork.",
+    "palette": "",
+    "type": "Cinzel for the lockup (set, not traced; the title is plain text, no logo artwork). House sans for copy.",
+    "front": "",
+    "back": "",
+    "disc": "",
+    "manual": "",
+    "poster": "",
+    "extras": "Cart label, manual and inner tray not started.",
+    "references": "research/ffl2-dx.md; sources.md."
+  },
+  "qa": [
+    {
+      "id": "q1",
+      "from": "claude",
+      "q": "Which concept (or a mix) goes to a full set: cart label, manual, tray? Tower and Collection read as the strongest pair; Grey to Colour tells the hack's story fastest.",
+      "a": "",
+      "at": "2026-12-11"
+    },
+    {
+      "id": "q2",
+      "from": "claude",
+      "q": "Can you send scans of the original box (front, back, spine) and 4–5 captures from the patched ROM? The art so far is all original and procedural: no franchise artwork.",
+      "a": "",
+      "at": "2026-12-11"
+    }
+  ],
+  "items": [],
+  "mood": []
+}

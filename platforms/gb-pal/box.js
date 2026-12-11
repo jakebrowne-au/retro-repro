@@ -91,6 +91,15 @@ export function backPanel(c, x, y, prev, e = {}) {
   const { w, h } = P.box, bk = P.back, X = f => x + w * f, Y = f => y + h * f, ink = backInk();
   c.save(); clipTo(c, x, y, w, h, e);
   c.fillStyle = backCol(); c.fillRect(x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
+  // Opt-in cover.backFull: the whole back is one image (an official back, edited), set across the panel's width from the
+  // top on cover.backFullBg paper; only the legal and fan-made lines print, in the strip below it.
+  if (S.backFull && IMG.bg) {
+    c.fillStyle = S.backFullBg || '#fff'; c.fillRect(x - (e.l || 0), y - (e.t || 0), w + (e.l || 0) + (e.r || 0), h + (e.t || 0) + (e.b || 0));
+    const ih = w * IMG.bg.height / IMG.bg.width; c.drawImage(IMG.bg, x, y, w, ih);
+    c.fillStyle = S.backFullInk || '#222'; c.textAlign = 'left'; c.textBaseline = 'top'; let fy = y + ih + 1.6;
+    for (const l of String(S.legal || '').split('\n').filter(Boolean)) { c.font = `400 1.95px ${SMF()}`; wrap(c, l, w - 8).forEach(t => { c.fillText(t, x + 4, fy); fy += 2.3; }); }
+    c.font = `700 1.95px ${SMF()}`; c.fillText(S.foot || 'Fan-made reproduction', x + 4, Math.min(fy + .3, y + h - 3)); c.restore(); return;
+  }
   if (IMG.bg) { c.save(); c.globalAlpha = S.bgAlpha != null ? +S.bgAlpha : 1; cover(c, IMG.bg, x, y, w, h); c.restore(); }
   const lines = (txt, font, lx, ly, lw, lead, max = Infinity) => { c.font = font; c.textAlign = 'left'; c.textBaseline = 'top';
     let n = 0; for (const para of String(txt || '').split('\n')) for (const l of wrap(c, para, lw)) { if (ly + lead > max) return ly; c.fillText(l, lx, ly); ly += lead; n++; } return ly; };
